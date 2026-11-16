@@ -226,4 +226,235 @@ le pratiche (li ha l'app ufficiale); la casa da prenotare e i gruppi chat (li ha
 
 ---
 
-*Le sezioni 5–9 seguono più sotto e vengono scritte man mano che il sito prende forma.*
+## 5. Struttura: cosa è cambiato e perché
+
+**Prima**: una linea di 6 tappe (mappa, quiz, candidatura, preparazione, vivere lì, rientro), due costruite e quattro "in sviluppo".
+
+**Adesso**: sette pagine, tutte funzionanti.
+
+| Pagina | Sostituisce | Perché |
+|---|---|---|
+| Inizio: chi sei → le tue mete | Home con le 6 tappe + mappa | La prima cosa utile è vedere le *tue* mete con quanti racconti hanno. La mappa rispondeva a "dov'è" |
+| Meta: 4 domande | Scheda città + pagina città | Soldi, esami, casa sono i primi fattori e i primi problemi [F1][F4] |
+| Confronto | Quiz e affinità | Decide lo studente sui fatti; nessuna classifica da difendere |
+| Prima di partire | "Preparazione" (vuota) | Priorità di Filippo e dolore n. 1 (soldi anticipati, casa) |
+| Sul posto | "Vivere lì" (vuota) | Scadenze strette + momento più duro all'arrivo [F9] |
+| Rientro | "Rientro e racconto" (vuota) | Crediti + il racconto che chiude il giro |
+| Come leggere i dati | Nota "dati fittizi" nel piè di pagina | La fiducia va spiegata, non solo dichiarata |
+
+**Tolta: "Candidatura".** È una pratica dell'università. I suoi dati utili (posti, lingua richiesta) sono nella
+testata della meta.
+
+**Perché 6 mete e non 40.** Cinque mete raccontate (da 5 a 9 racconti l'una) bastano per mostrare il confronto e le
+differenze tra città; la sesta, Tampere, è vuota apposta per mostrare che cosa succede senza racconti. Il gruppo
+punta a raccogliere dati veri per 3–4 città: il prototipo non deve promettere di più.
+
+**Il menu segue il tempo, il contenuto segue le domande.** Le cinque voci del menu sono in ordine di tempo, ma non
+c'è una barra di avanzamento: nessuno "è al 50% dell'Erasmus". La frase iniziale ("A che punto sei") porta alla
+pagina giusta con una riga in evidenza.
+
+---
+
+## 6. Sistema visivo e perché
+
+**L'idea: il punto.** Un punto = uno studente che ha raccontato. Rosso pieno se è come te, cerchio vuoto se è di un
+altro corso o università, giallo se è il tuo, tratteggiato se manca. Il marchio sono due punti: uno pieno (chi è
+tornato) e uno vuoto (tu). Sostituisce il biglietto perché (1) è nostro e non di Studcasa, (2) non parla di viaggi,
+(3) non è una decorazione: è il modo in cui il sito dice la verità sui numeri.
+*Riferimento reale:* i grafici a punti del giornalismo dei dati (un punto per persona), usati quando i casi sono
+pochi e una media ingannerebbe.
+
+**Colori.**
+- Bianco puro di fondo (preferenza di Filippo).
+- Quasi nero `#111114` solo per testo e righe tipografiche: nessun pulsante o riquadro nero.
+- **Rosso `#CC3118` = i racconti.** Punti, etichetta "Racconti", l'unico pulsante pieno di ogni schermata.
+- **Giallo `#FFE83D` = l'evidenziatore.** Tutto ciò che è "tuo" (le tue scelte, la tua borsa, il tuo racconto) e la
+  frase da non perdere nei racconti come te. Come si evidenziano gli appunti prima di passarli a un compagno.
+- Rosso e giallo erano già nella palette di Filippo; l'azzurro è stato tolto per non avere tre colori senza ruolo.
+- **Sì e No non usano più verde e rosso** (problema segnalato da Filippo): gli esiti degli esami sono un cerchio
+  pieno, mezzo o barrato, più la parola.
+
+**Carattere: Archivo, uno solo.** È un carattere a larghezza variabile: largo e pesante per domande e nomi di
+città (voce diretta, da manifesto), stretto per i numeri grandi (un numero a quattro cifre sta in poco spazio),
+normale per il testo. Inter Tight era il riferimento, ma è il carattere "di default" di moltissimi siti recenti:
+Archivo dà più carattere restando una sola famiglia. I file sono nella cartella `font/` (licenza libera OFL):
+nessuna richiesta a Google. *Riferimento reale:* i marchi di abbigliamento citati da Filippo usano grotteschi
+larghi e pesanti su fondo bianco.
+
+**Griglia.** Una colonna larga al massimo 1240 px. Ogni domanda è una sezione: la domanda a sinistra (resta ferma
+mentre scorri), la risposta a destra. Sul telefono diventano una sopra l'altra. Le mete sono **righe**, non schede
+in griglia.
+
+**Forme.** Angoli vivi per i contenuti; tondi solo i punti e ciò che si preme (pulsanti, scelte). Nessuna ombra.
+
+**Movimento.** Due soli: i punti "arrivano" uno dopo l'altro all'apertura (dicono: sono persone, non un grafico) e
+una dissolvenza breve tra le pagine. Entrambi spenti con "riduci movimento".
+
+**Voce.** Seconda persona, frasi corte, verbi concreti: "Ti mancano circa 700 € al mese", "Passa il testimone",
+"Tornare è strano". Mai "Scopri di più". Forme neutre al posto di maschile/femminile ("Sono di ritorno da").
+
+**Cosa NON è stato copiato da Studcasa:** niente scheda-biglietto, niente punteggio della città, niente chat,
+niente annunci né offerte.
+
+---
+
+## 7. Ogni pagina motivata
+
+### Inizio (`index.html`)
+- **Bisogno**: capire subito se il sito ha qualcosa *per me*.
+- **Problema**: le home parlano di sé; lo studente vuole la sua università e il suo corso.
+- **Risposta**: una frase da completare (cosa studi, dove, a che punto sei). Poi le tue mete come righe.
+- **Contenuti**: per ogni meta spesa mediana, crediti convalidati, punti dei racconti, lingua delle lezioni.
+- **Interazioni**: tre menu nella frase; ordina (più raccontate, costa meno, convalidano di più); "Confronta" (max 3).
+- **Stati**: primo accesso (solo frase + "cosa trovi / cosa non è"); frase incompleta (messaggio); meta senza
+  racconti (trattini e posti tratteggiati); poche mete; quarta meta nel confronto (avviso); dati non leggibili.
+- **Accessibilità**: i menu sono `select` veri con etichetta; tutta la riga è un link; "Confronta" è un pulsante con
+  `aria-pressed` e nome completo.
+- **Come capiremmo che funziona**: in un test, 5 studenti su 5 completano la frase senza aiuto in meno di 20 secondi
+  e sanno dire cosa significano i punti rossi.
+
+### Meta (`meta.html?id=…`)
+- **Bisogno**: sapere com'è andata a chi è come me [F1: 63%].
+- **Problema**: le recensioni altrove sono per città, con voti; mancano esami e borsa.
+- **Risposta**: quattro domande, ognuna con un numero grande, la sua base scritta sotto, tutti i punti, e il dato
+  ufficiale accanto. In fondo le parole.
+- **Contenuti**: testata dal bando; "cerchio" dei racconti; soldi (spesa, la tua borsa, quanto ti manca, forbice
+  europea vera); esami (crediti, tabella esame per esame solo dalla tua università); casa (affitto, truffe, quando,
+  difficoltà, dato del paese se esiste); aspettative; racconti.
+- **Interazioni**: scrivere la propria borsa (i conti e la striscia si aggiornano); "Metti nel confronto"; "Ho deciso".
+- **Stati**: nessun racconto (dati ufficiali + domande per l'ufficio + invito a scrivere il primo); nessuno del tuo
+  corso (avviso e cerchio allargato); nessuno della tua università per gli esami; link sbagliato; arrivo senza profilo.
+- **Accessibilità**: ogni striscia ha un riassunto a parole; esiti con forma + parola; tabella vera con intestazioni.
+- **Come capiremmo che funziona**: lo studente sa rispondere a "quanto ti mancherebbe al mese a Lisbona?" e
+  "quale esame rischia di non essere convalidato?" in meno di un minuto.
+
+### Confronto (`confronto.html`)
+- **Bisogno**: scegliere tra due o tre mete [F1: costo, esami, lingua].
+- **Problema**: il quiz dava una percentuale non spiegabile.
+- **Risposta**: stesse righe per ogni meta, ogni cella con la sua base.
+- **Stati**: meno di due mete (scelta rapida); meta senza racconti (trattino + "nessun racconto"); senza borsa.
+- **Come capiremmo che funziona**: lo studente sa motivare la scelta con due numeri letti nella tabella.
+
+### Prima di partire, Sul posto, Rientro
+- **Bisogno**: sapere cosa fare e quando; soldi anticipati e casa prima [F1][F4], corsi da cambiare all'arrivo [F1],
+  crediti al ritorno [F1].
+- **Problema**: liste lunghe e uguali per tutti.
+- **Risposta**: da 4 a 6 cose, ognuna con chi la fa, perché, la scadenza calcolata dalla tua data, cosa dicono i
+  racconti della *tua* meta e il numero ufficiale.
+- **Sul posto** aggiunge "Se qualcosa va storto" (112, uffici, truffa, momenti pesanti) [F9].
+- **Rientro** aggiunge "Tornare è strano" (tre frasi, con rimando ai servizi dell'università) [F11][F12] e il modulo.
+- **Stati**: senza profilo; senza meta (scelta sul posto); senza data; scadenza passata; nessun racconto su un punto.
+- **Come capiremmo che funziona**: quante spunte vengono messe; quanti racconti arrivano dal modulo.
+
+### Il racconto ("Passa il testimone")
+- **Bisogno**: dare un senso al ritorno [F12]; **problema**: nessuno scrive senza motivo.
+- **Risposta**: le stesse domande del questionario; solo 4 obbligatorie; il sito ricorda quanti racconti hai letto;
+  alla fine dice "sei il N° da IULM su Lisbona" e mostra il tuo punto giallo nella pagina della meta.
+- **Onestà**: in un sito statico il racconto resta sul dispositivo. Lo diciamo, e diamo il file da mandare al gruppo.
+
+### Come leggere i dati (`metodo.html`)
+- Spiega punti, cerchio, etichette; separa vero e di prova; elenca le fonti; dice chi siamo e cosa non siamo;
+  permette di cancellare i propri dati.
+
+---
+
+## 8. Cosa è vero e cosa è dimostrativo
+
+**Vero e controllato il 16 novembre 2026** (file `data/ufficiali.json`): numeri ESNsurvey XV e ESU–ESN; gruppi di
+paesi e forbici della borsa dalla Guida Erasmus+ 2026; nomi di università e città; 112.
+
+**Di prova** (con l'etichetta "dato di prova"): gli 11 accordi, i 35 racconti, i 43 esami. Sono scritti per essere
+plausibili, non veri: **nessuna frase è di uno studente reale**.
+
+**Indicazioni generali**: le cose da fare nelle tre pagine pratiche. Dove c'è una fonte è indicata; dove non c'è, la
+pagina dice di chiedere conferma alla propria università.
+
+---
+
+## 9. Verifica, critica, limiti, prossimi passi
+
+### Cosa è stato verificato, e come
+- **Logica**: 19 situazioni (primo accesso, tre profili, meta vuota, meta senza racconti del corso, link sbagliato,
+  confronto pieno e vuoto, le tre pagine pratiche con e senza meta) eseguite con uno script: nessun testo mancante,
+  nessun numero sbagliato o vuoto.
+- **Nel browser** (Chrome): 9 pagine aperte, 0 errori in console, 0 testi mancanti, tutti i link portano a file che
+  esistono. Schermate guardate a 1440 px e a 500 px.
+- **Contrasti misurati**: testo 18,9:1; testo secondario 7,4:1; rosso su bianco 5,2:1; rosso su fondo grigio 4,7:1;
+  bordo dei punti vuoti 4,4:1 (soglia per la grafica: 3:1).
+
+### Cosa NON è stato verificato (da fare a mano prima della presentazione)
+- **Clic e tastiera dal vivo.** Non ho potuto avviare un server locale né un browser comandato: i comportamenti
+  (scelte, spunte, borsa, invio del racconto, scarico del file) sono stati controllati leggendo il codice e con la
+  prova logica, non cliccando. **Fare il giro di `DEMO.md` una volta con Live Server.**
+- **390 px esatti**: Chrome senza finestra non scende sotto 500 px. Lo stile è fluido, ma va guardato su un telefono.
+- **Safari e Firefox**, lettore di schermo.
+
+### Critica severa (come all'esame)
+1. *"I racconti sono inventati: come fate a dire che funziona?"* — Vero. Il prototipo dimostra la forma, non il
+   contenuto. Finché non entrano i dati del questionario, la tesi resta un'ipotesi.
+2. *"Con 3 racconti una mediana non vuol dire niente."* — Per questo sotto ogni numero c'è "pochi: è
+   un'indicazione" e si vedono i punti. Ma il numero grande attira comunque più dell'avviso: con dati veri va
+   provato se nasconderlo sotto i 3.
+3. *"Università + corso + meta: non avrete mai abbastanza racconti."* — È il rischio principale. Il cerchio che si
+   allarga lo attenua, non lo risolve. Serve un accordo con gli uffici internazionali o con ESN per chiedere il
+   racconto al rientro.
+4. *"Il racconto resta nel browser: il giro non si chiude davvero."* — Vero in un sito statico. Il passo successivo
+   è un modulo che scrive in un foglio condiviso.
+5. *"La pagina della meta è lunga."* — Sì. C'è l'indice in alto; sul telefono sarebbero meglio sezioni che si aprono.
+6. *"Le tre pagine pratiche si assomigliano."* — È voluto (una sola cosa da imparare), ma "Sul posto" meriterebbe
+   contenuti specifici della città, che oggi non abbiamo.
+7. *"Chi controlla che un racconto sia vero?"* — Oggi nessuno. Serve almeno un'email universitaria in fase di raccolta.
+
+**Corretto dopo la critica**: rosso scurito per il contrasto sul fondo grigio; etichetta "Ricerca" distinta da
+"Ufficiale" per gli studi scientifici; numeri con il punto delle migliaia; base dei conteggi scritta in modo diverso
+dalla base delle mediane ("5 su 9" non è una mediana).
+
+### Prossimi passi per il gruppo
+1. Fare il giro di `DEMO.md` con Live Server e segnare ciò che non torna.
+2. Caricare le risposte vere del questionario (`data/LEGGIMI.md`) per 3–4 città.
+3. Aggiungere al questionario la domanda sugli esami, uno per uno.
+4. Confrontare i profili della sezione 3 con le ricerche di Elena, Renee, Maria, Sara, Siria e Giulia: i loro file
+   non erano nella cartella e non li ho potuti leggere.
+5. Ricontrollare i numeri quando esce l'ESNsurvey XVI.
+6. Traduzione in inglese (`testi.it.json` → `testi.en.json`).
+
+---
+
+## 10. Fonti
+
+Tutte aperte o cercate il 16 novembre 2026.
+
+- **[F1]** Erasmus Student Network, *ESNsurvey XV – Preliminary report*, 2023. Letto il PDF (copia UNICA):
+  https://www.unica-network.eu/wp-content/uploads/2023/09/xv_esnsurvey_-_preliminary_report.pdf
+- **[F2]** ESNsurvey XV, rapporto finale *Making Quality Mobility a Reality for All*, novembre 2024. Il PDF su esn.org
+  non era leggibile in automatico; cifre riprese da https://esnsurvey.org/ e da EAIE,
+  https://www.eaie.org/resource/research-snapshot-edition-xv-of-the-esn-survey.html
+- **[F3]** ESNsurvey XVI: pagine di lancio (2025), nessun risultato trovato. https://esnsurvey.org/
+- **[F4]** ESU, ESN, *International Student Housing: How are exchange students in Europe navigating the housing
+  crisis?*, 2023. Letto il PDF: https://esu-online.org/wp-content/uploads/2023/08/international_student_housing_report.pdf
+- **[F5]** Commissione europea, *Erasmus+ Programme Guide 2026*, parte B, sostegno individuale agli studenti. Letto il
+  PDF. Pagina ufficiale: https://erasmus-plus.ec.europa.eu/erasmus-programme-guide
+- **[F6]** Agenzia nazionale dei Paesi Bassi, *KA131 Annex 3 – Applicable Rates, Call 2026*. Letto il PDF:
+  https://www.erasmusplus.nl/sites/default/files/2026-05/KA131%20Annex%203%20-%20Applicable%20Rates.pdf
+- **[F7]** Importi 2025/26 negli atenei italiani (es. Firenze, Torino): solo dai risultati di ricerca. Da
+  ricontrollare su https://www.erasmusplus.it/ e sul bando del proprio ateneo.
+- **[F8]** Universidad de Málaga, *Anexo ayudas Erasmus KA131 SMS 2023/24*: solo dai risultati di ricerca.
+- **[F9]** Ward, Okura, Kennedy, Kojima, "The U-curve on trial", *International Journal of Intercultural Relations*
+  22(3), 1998, pp. 277–291. https://doi.org/10.1016/S0147-1767(98)00008-X (riferimento controllato su Crossref;
+  letto il riassunto).
+- **[F10]** Indagine ESN 2016, riassunta da The PIE News, 8 febbraio 2017:
+  https://thepienews.com/news/erasmus-students-local-friends-esn-survey/
+- **[F11]** Gaw, "Reverse culture shock in students returning from overseas", *IJIR* 24(1), 2000, pp. 83–104.
+  https://doi.org/10.1016/S0147-1767(99)00024-3 (non letto per intero).
+- **[F12]** Hessenflow, *Preparing for Reverse Culture Shock: The American Student Experience*, tesi di dottorato,
+  University of Arizona, 2023. http://hdl.handle.net/10150/669630 (letto il riassunto nei risultati di ricerca).
+- **[F13]** Spiegel Research Center (Northwestern) con PowerReviews, 2015–16:
+  https://www.powerreviews.com/powerreviews-partners-with-northwestern/
+- **[F14]** Studcasa: https://studcasa.com , https://studcasa.com/spain/madrid , https://studcasa.com/universities
+  (aperte il 16/11/2026).
+- **[F15]** Erasmus+ App: scheda App Store https://apps.apple.com/gb/app/erasmus/id1234624026 e pagine di università
+  che la descrivono (es. https://www.utwente.nl/en/study-abroad/ErasmusPlusApp). Il sito dell'app richiede l'accesso.
+- **[F16]** iAgora: https://www.iagora.com/ (visto dai risultati di ricerca).
+- **[F17]** Erasmusu su Trustpilot: https://www.trustpilot.com/review/erasmusu.com (visto dai risultati di ricerca).
+- **[F18]** Unibuddy: https://unibuddy.com/ ; dati dell'azienda riportati da ICEF Monitor (non verificati in modo indipendente).
+- **[F19]** Abroad101, blog: https://blog.studyabroad101.com/ ; GoAbroad: https://www.goabroad.com/

@@ -1,26 +1,34 @@
 # HANDOVER
 
-Un sito per studenti che vogliono fare o stanno facendo l'Erasmus. Accompagna lo studente in sei momenti,
-dalla scelta della meta fino al rientro: *Dove posso andare?*, *Quale fa per me?*, *Candidatura*,
-*Preparazione*, *Vivere lì*, *Rientro e racconto*.
+**Quello che avrei voluto sapere prima dell'Erasmus.**
 
-L'idea: mettere accanto alle informazioni ufficiali (UE, ESN, università) i racconti di chi c'è stato davvero,
-per città, università e corso, non per paese.
+HANDOVER mostra a chi sta scegliendo o preparando l'Erasmus com'è andata a studenti come lui: stessa università di
+partenza, stesso corso, stessa meta. Soldi, esami convalidati, casa, aspettative. Chi torna lascia il suo racconto a
+chi parte dopo.
+
+Non è un sito ufficiale e non vende niente: orienta, le pratiche restano alle università.
 
 ## Prototipo universitario
 
-Progetto del corso "Creación y Gestión de Empresas Informativas", Universidad de Málaga.
-È un **prototipo**: **tutti i dati sono fittizi** e servono solo a mostrare come funziona l'interfaccia.
-Sono pronti i momenti 01 (mappa delle mete) e 02 (quiz e confronto delle mete); i momenti 03–06 sono in sviluppo.
+Progetto del corso "Creación y Gestión de Empresas Informativas", Universidad de Málaga, 2026.
+
+- I dati con l'etichetta **Ufficiale** sono veri e hanno la fonte (ESN, ESU, Commissione europea).
+- **Accordi, racconti ed esami sono di prova**: servono a mostrare come funziona il sito.
 
 ## Come aprirlo
 
 - **Online**: dall'indirizzo di GitHub Pages indicato nella descrizione del repository.
 - **Sul proprio computer**: aprire la cartella in VS Code e avviare `index.html` con l'estensione **Live Server**.
-  Con il doppio clic sui file il browser blocca la lettura dei dati (`dati/*.json`).
+  Con il doppio clic il browser blocca la lettura dei dati.
 
-Pensato per schermi desktop (1440 px). HTML, CSS e JavaScript, senza framework.
-La mappa usa d3 e topojson, caricati da internet.
+HTML, CSS e JavaScript, senza framework e senza librerie esterne. Funziona da telefono a desktop.
+
+## Cosa c'è nella cartella
+
+- `index.html` e le altre pagine · `css/` · `js/` · `font/` (Archivo, licenza OFL)
+- `data/` — tutti i contenuti. `data/LEGGIMI.md` spiega come sostituire i dati di prova con quelli veri.
+- `docs/` — `DIREZIONE.md` (la tesi), `HANDOVER_ragionamento.md` (ricerca, fonti e perché di ogni scelta),
+  `DEMO.md` (il giro di 3 minuti), `STATO.md` (cosa è fatto e cosa manca).
 
 ---
 
