@@ -41,31 +41,13 @@ const pin = $("segnaposti"), box = $("box"), stato = $("stato"), area = $("area"
 
 /* ——— 4. Piccoli strumenti ——— */
 
-// Numeri casuali "ripetibili": lo stesso testo dà sempre gli stessi numeri (servono a inventare dati fittizi stabili)
-function seme(s) {
-  let h = 2166136261;
-  for (const ch of s) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); }
-  return () => {
-    h = Math.imul(h ^ (h >>> 15), 2246822507);
-    h = Math.imul(h ^ (h >>> 13), 3266489909);
-    h ^= h >>> 16;
-    return (h >>> 0) / 4294967296;
-  };
-}
-
-// Distanza in linea d'aria tra due università, in km arrotondati a 10
-function km(a, b) {
-  const R = 6371, t = Math.PI / 180, dl = (b.lat - a.lat) * t, dn = (b.lon - a.lon) * t;
-  const x = Math.sin(dl / 2) ** 2 + Math.cos(a.lat * t) * Math.cos(b.lat * t) * Math.sin(dn / 2) ** 2;
-  return Math.round(2 * R * Math.asin(Math.sqrt(x)) / 10) * 10;
-}
-
-// Numeri con il punto delle migliaia anche a 4 cifre ("1.590"): il formato italiano del browser lo omette
-const fmt = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
-const euro = n => (Math.round(n * 100) / 100).toLocaleString("it-IT",
-  { minimumFractionDigits: n < 10 ? 2 : 0, maximumFractionDigits: n < 10 ? 2 : 0 }) + " €";
-const pl = (n, singolare, plurale) => n + " " + (n === 1 ? singolare : plurale);
+// seme(), km(), fmt(), euro(), pl() e il calcolo dei dati di una meta stanno in js/mete-fittizie.js
+// (li usa anche la pagina città, così i numeri sono gli stessi)
 const idMappa = d => String(d.id).padStart(3, "0");   // codice del paese nel file della mappa
+// Icona a freccia (chevron) per i pulsanti della scheda: SVG 20×20, tratto 2px con le punte arrotondate
+const freccia = verso => '<svg class="icona" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="' +
+  (verso === "sinistra" ? "M12.5 4.5 7 10l5.5 5.5" : "M7.5 4.5 13 10l-5.5 5.5") +
+  '" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const fuoco = selettore => { const el = document.querySelector(selettore); if (el) el.focus({ preventScroll: true }); };
 
 
@@ -75,26 +57,7 @@ function calcolaMete(casa, corso) {
   return UNIVERSITA
     .filter(d => d.paese !== casa.paese)
     .filter(() => r() < .62)
-    .map(d => {
-      const P = PAESI[d.paese], costi = P.costiBase, stanzaBase = costi.stanza * d.indiceCosti, rr = seme(d.nome + corso);
-      const racc = Math.floor(rr() * 13), posti = 1 + Math.floor(rr() * 4);
-      const t1 = CARATTERI[Math.floor(rr() * CARATTERI.length)];
-      let t2 = CARATTERI[Math.floor(rr() * CARATTERI.length)];
-      if (t2 === t1) t2 = CARATTERI[(CARATTERI.indexOf(t1) + 3) % CARATTERI.length];
-      return {
-        ...d, P, posti, racc, dist: km(casa, d),
-        stanza: Math.round(stanzaBase / 10) * 10,                       // ufficiale
-        stanzaV: Math.round(stanzaBase * (1 + rr() * .3) / 10) * 10,    // raccontato ("V" = vero)
-        pasto: costi.pasto * Math.min(d.indiceCosti, 1.2),
-        pastoV: costi.pasto * Math.min(d.indiceCosti, 1.2) * (.8 + rr() * .3),
-        // Il caffè non è più mostrato nella scheda, ma il calcolo resta: toglierlo cambierebbe
-        // la sequenza dei numeri casuali e quindi tutti i dati che vengono dopo (es. le convalide)
-        caffe: costi.caffe,
-        caffeV: costi.caffe * (.9 + rr() * .25),
-        conv: racc ? 6 + Math.floor(rr() * 5) : null,
-        tags: [t1, t2]
-      };
-    });
+    .map(d => datiMeta(d, casa, corso, PAESI, CARATTERI));
 }
 
 
@@ -421,34 +384,25 @@ function renderBox() {
   box.style.setProperty("--f2", tinta(d.P.coloriBandiera[1]));
   box.style.setProperty("--f3", tinta(d.P.coloriBandiera[2]));
 
-  // Una cella della griglia: etichetta piccola, numero grande, fonte piccola
-  const cella = (nome, valore, fonte, classi = "") =>
-    '<div class="dato"><span class="dato-nome">' + nome + '</span><span class="dato-valore ' + classi + '">' + valore +
-    '</span><span class="dato-fonte">' + fonte + '</span></div>';
-  // Senza racconti mostro il dato ufficiale, e lo dico
-  const soloUfficiale = "Ufficiale ESN · ancora nessun racconto";
-  const lezioni = LEZIONI[d.P.lezioniInInglese].replace("{lingua}", d.P.lingua.toLowerCase());
-
   box.innerHTML =
-    '<div class="testata"><span class="paesetto">' + d.P.nome.toUpperCase() + '</span><h2>' + d.citta + '</h2>' +
+    // La testata porta alla pagina della città (il link sul nome si allarga a tutta la testata, come nelle schede del quiz)
+    '<div class="testata" data-meta="' + d.id + '"><span class="paesetto">' + d.P.nome.toUpperCase() + '</span>' +
+      '<h2><a class="apri-citta" href="' + linkCittaMomento01(d, casa, corso) + '" aria-label="Apri la pagina di ' + d.citta + '">' + d.citta +
+      '<span class="apri-freccia" aria-hidden="true">' + freccia("destra") + '</span></a></h2>' +
       '<p class="uni">' + d.nome + '</p><p class="dist">' + fmt(d.dist) + ' km · ' + pl(d.posti, "posto", "posti") + ' · ' +
       (d.racc ? pl(d.racc, "racconto", "racconti") : "nessun racconto") + '</p></div>' +
     '<div class="corpo">' +
-      '<div class="dati">' +
-        cella("Stanza al mese", euro(d.racc ? d.stanzaV : d.stanza),
-              d.racc ? "Ufficiale ESN: " + euro(d.stanza) : soloUfficiale, d.racc ? "raccontato" : "") +
-        cella("Un pasto", euro(d.racc ? d.pastoV : d.pasto),
-              d.racc ? "Ufficiale ESN: " + euro(d.pasto) : soloUfficiale, d.racc ? "raccontato" : "") +
-        cella("Lezioni", lezioni, d.racc ? "Secondo i racconti" : "Dato generale del paese", "parole" + (d.racc ? " raccontato" : "")) +
-        cella("Esami convalidati", d.conv !== null ? d.conv + " su 10" : "—",
-              d.conv !== null ? "Studenti della tua università" : "Ancora nessun racconto", d.conv !== null ? "raccontato" : "") +
-      '</div>' +
+      grigliaMeta(d, LEZIONI) +
       '<div class="vita">' + (d.racc ? d.tags.slice(0, 2).map(t => '<span class="tag">' + t + '</span>').join("") : '<span class="tag">Ancora nessun racconto</span>') + '</div>' +
     '</div>' +
     '<div class="piede">' +
-      '<a class="vai" href="quale-fa-per-me.html">Scopri se ' + d.citta + ' fa per te <span aria-hidden="true">→</span></a>' +
-      '<div class="naviga"><button type="button" id="prec" aria-label="Meta precedente">←</button><span>' + (pos + 1) + ' di ' + lista.length +
-      '</span><button type="button" id="succ" aria-label="Meta successiva">→</button></div>' +
+      // Il nome della città è già grande nella testata: nel pulsante resta solo per il lettore di schermo
+      '<a class="vai" href="quale-fa-per-me.html" aria-label="Scopri se ' + d.citta + ' fa per te"><span>Scopri se fa per te</span>' + freccia("destra") + '</a>' +
+      '<div class="naviga">' +
+        '<button type="button" id="prec" aria-label="Meta precedente">' + freccia("sinistra") + '</button>' +
+        '<span class="contatore"><span aria-hidden="true">' + (pos + 1) + ' / ' + lista.length + '</span><span class="sr">Meta ' + (pos + 1) + ' di ' + lista.length + '</span></span>' +
+        '<button type="button" id="succ" aria-label="Meta successiva">' + freccia("destra") + '</button>' +
+      '</div>' +
     '</div>';
   // Le frecce passano alla meta precedente/successiva; la tastiera resta sulla freccia premuta
   $("prec").addEventListener("click", () => { scegli(lista[(pos - 1 + lista.length) % lista.length].id); fuoco("#prec"); });
@@ -549,10 +503,65 @@ document.querySelectorAll("#ordina button").forEach(b => b.addEventListener("cli
 }));
 
 
-/* ——— 12. Avvio: carico i dati, poi disegno ——— */
+/* ——— 12. Tornando con "indietro" ritrovi la mappa com'era ———
+   Quando lasci la pagina salvo le scelte (paese, università, corso, città aperta, ordine, scheda chiusa)
+   e la vista della mappa. Le riprendo SOLO se torni con "indietro" del browser: aprendo la pagina
+   da un link o ricaricandola la mappa riparte da zero, come prima.
+   (Su Chrome e Safari online di solito il browser riprende già la pagina intera dalla memoria
+   e questo non serve; serve quando non può farlo, per esempio con Live Server.) */
+const CHIAVE_STATO = "handover-mappa-stato";
+const tornoIndietro = (performance.getEntriesByType("navigation")[0] || {}).type === "back_forward";
+const leggi = chiave => { try { return JSON.parse(sessionStorage.getItem(chiave)); } catch (_) { return null; } };
+
+function salvaStato() {
+  if (!zoom || !schermo.w) return;
+  const [cx, cy] = T.invert([schermo.w / 2, schermo.h / 2]);   // il punto del mondo al centro della mappa
+  try {
+    sessionStorage.setItem(CHIAVE_STATO, JSON.stringify({
+      fase, paese: paeseScelto, casa: casa && casa.id, corso, sel, ordine,
+      chiusa: area.classList.contains("chiusa"), vista: { cx, cy, livello: T.k / k0 }, scorrimento: scrollY,
+      // eri sulla testata con la tastiera (Tab + Invio)? Allora al ritorno il cursore riparte da lì
+      tastiera: !!document.activeElement && document.activeElement.matches(".apri-citta:focus-visible")
+    }));
+  } catch (_) {}
+}
+addEventListener("pagehide", salvaStato);
+
+// Rimette le scelte salvate (prima di disegnare). Se qualcosa non torna, la mappa parte da zero.
+function riprendiScelte(s) {
+  if (!s || !["paese", "uni", "corso", "risultati"].includes(s.fase)) return false;
+  const u = UNIVERSITA.find(x => x.id === s.casa) || null;
+  if (s.fase !== "paese" && !PAESI[s.paese]) return false;
+  if ((s.fase === "corso" || s.fase === "risultati") && !u) return false;
+  if (s.fase === "risultati" && !CORSI.includes(s.corso)) return false;
+  fase = s.fase; paeseScelto = s.fase === "paese" ? null : s.paese; casa = u;
+  corso = CORSI.includes(s.corso) ? s.corso : null;
+  if (fase === "risultati") {
+    mete = calcolaMete(casa, corso);
+    sel = mete.some(m => m.id === s.sel) ? s.sel : null;
+  }
+  if (["vicine", "racconti", "economiche", "convalide"].includes(s.ordine)) ordine = s.ordine;
+  document.querySelectorAll("#ordina button").forEach(x => x.setAttribute("aria-pressed", x.dataset.o === ordine));
+  if (s.chiusa) { area.classList.add("chiusa"); chiudi.setAttribute("aria-expanded", "false"); }
+  return true;
+}
+// Rimette la vista della mappa (stesso punto al centro, stesso livello di zoom), senza animazione
+function riprendiVista(v) {
+  if (!v || ![v.cx, v.cy, v.livello].every(Number.isFinite)) return;
+  const k = v.livello * k0;
+  vai(d3.zoomIdentity.translate(schermo.w / 2 - k * v.cx, schermo.h / 2 - k * v.cy).scale(k), 0);
+}
+
+
+/* ——— 13. Avvio: carico i dati, poi disegno ——— */
 const carica = file => fetch(file).then(r => { if (!r.ok) throw new Error(file); return r.json(); });
 
-Promise.all([carica("dati/paesi.json"), carica("dati/universita.json"), carica("dati/corsi.json")])
+// Tornando indietro uso la copia dei dati in sessionStorage: la scheda è già disegnata quando la pagina
+// ricompare, così la testata della città può tornare nella scheda con la transizione
+const copiaDati = tornoIndietro ? leggi("handover-dati-mappa") : null;
+(copiaDati && copiaDati.paesi && copiaDati.universita && copiaDati.corsi
+  ? Promise.resolve([copiaDati.paesi, copiaDati.universita, copiaDati.corsi])
+  : Promise.all([carica("dati/paesi.json"), carica("dati/universita.json"), carica("dati/corsi.json")]))
   .then(([datiPaesi, datiUniversita, datiCorsi]) => {
     datiPaesi.paesi.forEach(p => { PAESI[p.codice] = p; ID_A_CODICE[p.idMappa] = p.codice; });
     ALTRI_ERASMUS = datiPaesi.altriPaesiErasmus.map(p => p.idMappa);
@@ -560,9 +569,20 @@ Promise.all([carica("dati/paesi.json"), carica("dati/universita.json"), carica("
     UNIVERSITA = datiUniversita.universita;
     CARATTERI = datiUniversita.caratteriCitta;
     CORSI = datiCorsi.aree;
+    // Copia per la pagina città (dura finché resta aperta la scheda del browser): così disegna subito la testata
+    // e la transizione scheda → città è fluida. Vedi js/citta.js.
+    try { sessionStorage.setItem("handover-dati-mappa", JSON.stringify({ paesi: datiPaesi, universita: datiUniversita, corsi: datiCorsi })); } catch (_) {}
 
+    const salvato = tornoIndietro ? leggi(CHIAVE_STATO) : null;
+    const ripreso = riprendiScelte(salvato);
     preparaMappa();
     render();
+    if (ripreso) {
+      riprendiVista(salvato.vista);
+      // da solo il browser a volte rimette la pagina qualche riga più su: la riporto io dov'era
+      if (Number.isFinite(salvato.scorrimento)) scrollTo({ top: salvato.scorrimento, behavior: "instant" });
+      if (sel !== null && salvato.tastiera) fuoco(".apri-citta");   // con la tastiera il cursore riparte dalla testata usata per uscire
+    }
   }, () => {
     // Solo se i file di dati non si caricano (di solito: pagina aperta con il doppio clic)
     stato.innerHTML = '<p class="errore">Non riesco a leggere i dati della cartella <code>dati</code>. ' +

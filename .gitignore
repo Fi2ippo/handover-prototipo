@@ -9,3 +9,6 @@
 # File nascosti del Mac e cartelle di strumenti
 .DS_Store
 node_modules/
+
+# Brief di lavoro (non fa parte del sito)
+/HANDOVER_brief_Fable.md

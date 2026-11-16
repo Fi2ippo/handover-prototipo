@@ -158,7 +158,7 @@ function disegnaConsigliata(r, S) {
   const art = $("consigliata");
   coloriBandiera(art, r.paese);
   art.innerHTML =
-    '<div class="testa">' + testaHtml(r, S.livelloConsigliata.replace("{livello}", r.livello.testo)) + '<p class="perche">' + S.perche + '</p></div>' +
+    '<div class="testa" data-meta="' + r.meta.id + '">' + testaHtml(r, S.livelloConsigliata.replace("{livello}", r.livello.testo)) + '<p class="perche">' + S.perche + '</p></div>' +
     '<div class="destra"><div class="corpo">' + vociHtml(r.g, S) + '</div>' +
       piedeHtml(r, " · " + racconti(r.meta.racconti), S.apri + " " + r.meta.citta) + '</div>' +
     cuoreHtml(r.meta);
@@ -166,7 +166,7 @@ function disegnaConsigliata(r, S) {
 }
 
 const schedaHtml = (r, S) => '<article class="scheda">' +
-  '<div class="testa">' + testaHtml(r, r.livello.testo) + '</div>' +
+  '<div class="testa" data-meta="' + r.meta.id + '">' + testaHtml(r, r.livello.testo) + '</div>' +
   '<div class="corpo">' + vociHtml(r.g, S) + '</div>' +
   piedeHtml(r, "", S.apri) + cuoreHtml(r.meta) +
 '</article>';

@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HANDOVER — Dove posso andare?</title>
 <link rel="icon" href="data:,">
+<!-- Transizioni tra le pagine (css/transizioni.css). "expect": il browser mostra la pagina solo quando l'ha letta tutta,
+     così l'animazione parte dalla pagina completa (#fine-pagina non esiste apposta: vuol dire "fino alla fine") -->
+<link rel="stylesheet" href="css/transizioni.css">
+<link rel="expect" href="#fine-pagina" blocking="render">
 <link rel="stylesheet" href="css/stile.css">
 </head>
 <body>
@@ -36,7 +40,7 @@
 
     <!-- La scheda: colonna a destra, alta come la mappa, non scorre mai. Si chiude e resta una linguetta. -->
     <aside class="colonna" id="colonna" aria-label="Scheda">
-      <button type="button" class="chiudi-scheda" id="chiudi-scheda" aria-label="Chiudi la scheda" aria-controls="colonna" aria-expanded="true"><span aria-hidden="true">×</span></button>
+      <button type="button" class="chiudi-scheda" id="chiudi-scheda" aria-label="Chiudi" aria-controls="colonna" aria-expanded="true"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
       <div class="box" id="box"></div>
     </aside>
     <button type="button" class="linguetta" id="apri-scheda" aria-label="Apri la scheda" aria-controls="colonna" aria-expanded="false">Apri scheda</button>
@@ -64,7 +68,8 @@
 <!-- Librerie per disegnare la mappa (servono internet) -->
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
-<!-- Il codice della pagina: carica i dati da /dati e fa funzionare la mappa -->
+<!-- I dati fittizi delle mete (gli stessi della pagina città) e il codice della pagina -->
+<script src="js/mete-fittizie.js"></script>
 <script src="js/mappa.js"></script>
 </body>
 </html>

@@ -125,9 +125,22 @@ $("esempio").addEventListener("click", () => {
 
 /* ——— Avvio: carico i dati e riapro la schermata dove eri rimasto ——— */
 const carica = file => fetch(file).then(r => { if (!r.ok) throw new Error(file); return r.json(); });
+// Copia dei dati in sessionStorage (dura finché resta aperta la scheda del browser). Serve alle transizioni tra pagine:
+// - la pagina città disegna subito la testata;
+// - tornando qui con "indietro" le schede ci sono già quando la pagina compare.
+// Aprendo la pagina in altri modi (link, ricarica) i dati si rileggono sempre dai file.
+const COPIA_DATI = "handover-dati";
+let copia = null;
+try {
+  if ((performance.getEntriesByType("navigation")[0] || {}).type === "back_forward") copia = JSON.parse(sessionStorage.getItem(COPIA_DATI));
+} catch (_) {}
+const datiPronti = copia && copia.mete && copia.paesi && copia.quiz
+  ? Promise.resolve([copia.mete, copia.paesi, copia.quiz])
+  : Promise.all([carica("dati/mete.json"), carica("dati/paesi.json"), carica("dati/quiz.json")]);
 
-Promise.all([carica("dati/mete.json"), carica("dati/paesi.json"), carica("dati/quiz.json")]).then(([mete, paesi, quiz]) => {
+datiPronti.then(([mete, paesi, quiz]) => {
   DATI = { mete, paesi, quiz };
+  try { sessionStorage.setItem(COPIA_DATI, JSON.stringify({ mete, paesi, quiz })); } catch (_) {}
   const dove = leggi(CHIAVE_AVANZAMENTO) || {}, finali = leggi(CHIAVE_RISPOSTE);
   bozza = pulisci(dove.risposte || finali || {});
   if (dove.schermata === "quiz") vaiAllaDomanda(Number(dove.passo) || 0, false);

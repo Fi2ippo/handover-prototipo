@@ -1,0 +1,56 @@
+/* =========================================================
+   HANDOVER — transizioni animate tra le pagine
+   (View Transitions tra documenti: Chrome/Edge 126+, Safari 18.2+)
+
+   Collegato da TUTTE le pagine, home compresa (la home non usa stile.css).
+   I browser che non conoscono le View Transitions ignorano questo file: il sito funziona uguale.
+
+   Chi si muove:
+   - "tappe"         la barra dei 6 momenti: resta ferma;
+   - "tappa-attiva"  la pillola nera: scivola nella nuova posizione;
+   - "contenuto"     tutto ciò che sta tra la barra e il piè di pagina: entra ed esce di lato,
+                     nel verso del viaggio (classe "avanti" o "indietro" su <html>, la mette js/navigazione.js);
+   - "tappa-0N"      pillola della home ↔ titolo della pagina di quella tappa;
+   - "meta-<id>"     scheda di una meta ↔ testata della pagina città.
+   Gli ultimi due nomi li dà js/navigazione.js solo durante il passaggio tra le due pagine giuste.
+   ========================================================= */
+
+:root {
+  --durata-pagina: 400ms;
+  --curva-pagina: cubic-bezier(0.22, 1, 0.36, 1);   /* parte veloce e rallenta dolcemente */
+  --spostamento-pagina: 48px;                        /* quanto scorre di lato il contenuto */
+}
+
+@view-transition { navigation: auto; }
+
+#barra-momenti { view-transition-name: tappe; }
+.tappe .tappa.attiva { view-transition-name: tappa-attiva; }
+.pagina { view-transition-name: contenuto; }   /* la barra ha un nome suo: qui resta il resto della pagina */
+
+/* Stessa durata e stessa curva per tutto */
+::view-transition-group(*),
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: var(--durata-pagina);
+  animation-timing-function: var(--curva-pagina);
+}
+
+/* Avanti (verso una tappa successiva): il vecchio esce a sinistra, il nuovo entra da destra */
+::view-transition-old(contenuto) { animation-name: esce-a-sinistra; }
+::view-transition-new(contenuto) { animation-name: entra-da-destra; }
+/* Indietro: il contrario */
+:root.indietro::view-transition-old(contenuto) { animation-name: esce-a-destra; }
+:root.indietro::view-transition-new(contenuto) { animation-name: entra-da-sinistra; }
+
+/* Lo spostamento è l'effetto principale; la dissolvenza aiuta soltanto (più breve dello spostamento) */
+@keyframes esce-a-sinistra   { from { transform: none; } 70% { opacity: 0; } to { transform: translateX(calc(-1 * var(--spostamento-pagina))); opacity: 0; } }
+@keyframes esce-a-destra     { from { transform: none; } 70% { opacity: 0; } to { transform: translateX(var(--spostamento-pagina)); opacity: 0; } }
+@keyframes entra-da-destra   { from { transform: translateX(var(--spostamento-pagina)); opacity: 0; } 30% { opacity: 1; } to { transform: none; } }
+@keyframes entra-da-sinistra { from { transform: translateX(calc(-1 * var(--spostamento-pagina))); opacity: 0; } 30% { opacity: 1; } to { transform: none; } }
+
+/* Chi ha chiesto al sistema "meno movimento": nessuna animazione, la pagina nuova compare subito */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) { animation: none !important; }
+}

@@ -38,7 +38,7 @@
   --testo-meta: 36px;      /* nome della meta nelle schede del confronto */
   --testo-3xl: 24px;       /* riepilogo, città nell'elenco */
   --testo-lista: 22px;     /* elenco delle preferite */
-  --testo-2xl: 20px;       /* frecce ← → */
+  --testo-2xl: 20px;       /* + e − della mappa */
   --testo-xl: 18px;        /* passi, campi di ricerca */
   --testo-l: 17px;
   --testo-ml: 16px;
@@ -72,6 +72,9 @@
   --bordo-riquadro: 1px solid var(--grigio-bordo);   /* stesso bordo per mappa e scheda */
   --area-tocco: 32px;                /* area cliccabile minima di ogni puntino */
   --dim-chiudi: 44px;                /* pulsante tondo × della scheda */
+  --margine-chiudi: 24px;            /* distanza della × dal bordo alto e dal bordo destro della scheda */
+  --dim-freccia: 44px;               /* pulsanti tondi ‹ › in fondo alla scheda città */
+  --dim-icona: 20px;                 /* icone a freccia (SVG) nei pulsanti */
   --margini-scheda: 24px 28px 20px;  /* spazi interni della scheda (alto, lati, basso) */
 
   /* ——— Scheda della città ——— */
@@ -212,8 +215,8 @@ h1 { font-size: var(--testo-titolo); line-height: .95; letter-spacing: -.045em; 
 .colonna { position: relative; display: flex; flex-direction: column; min-width: 0; min-height: 0; background: var(--bianco); border: var(--bordo-riquadro); border-radius: var(--raggio); overflow: hidden; }
 .area.chiusa .colonna { display: none; }
 /* × tondo in alto a destra (sulla scheda città sta dentro la testata colorata) */
-.chiudi-scheda { position: absolute; top: 14px; right: 14px; z-index: 2; width: var(--dim-chiudi); height: var(--dim-chiudi); padding: 0; border: 0; border-radius: 50%;
-                 display: flex; align-items: center; justify-content: center; font: inherit; font-size: 24px; line-height: 1;
+.chiudi-scheda { position: absolute; top: var(--margine-chiudi); right: var(--margine-chiudi); z-index: 2; flex-shrink: 0; width: var(--dim-chiudi); height: var(--dim-chiudi); padding: 0; border: 0; border-radius: 50%;
+                 display: flex; align-items: center; justify-content: center;
                  background: var(--bianco); color: var(--nero); box-shadow: var(--ombra); cursor: pointer; }
 .chiudi-scheda:hover { background: var(--grigio-tenue); }
 /* Scheda chiusa: una linguetta sottile sul bordo destro */
@@ -253,6 +256,17 @@ h1 { font-size: var(--testo-titolo); line-height: .95; letter-spacing: -.045em; 
 .testata h2 { margin-top: 6px; font-size: var(--testo-citta); }
 .testata .uni { margin: 6px 0 0; line-height: 1.35; }
 .testata .dist { color: var(--grigio-testata); font-size: var(--testo-xs); margin: 4px 0 0; }
+/* La testata porta alla pagina della città: il link sul nome si allarga a tutta la testata (la × resta sopra).
+   Segnale leggero: al passaggio del mouse (o con il Tab) compare una freccia accanto al nome. */
+.box .testata { position: relative; }
+.apri-citta { color: inherit; text-decoration: none; }
+.apri-citta::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.apri-citta:focus-visible { outline: none; }
+.box .testata:has(.apri-citta:focus-visible) { outline: 3px solid var(--blu); outline-offset: -3px; }
+.apri-freccia { display: inline-block; width: 0; white-space: nowrap; vertical-align: middle; }   /* larga 0: il nome va a capo come prima */
+.apri-freccia .icona { margin-left: 8px; opacity: 0; transform: translateX(-6px); transition: opacity .2s, transform .35s var(--molla); }
+.box .testata:hover .apri-freccia .icona, .apri-citta:focus-visible .apri-freccia .icona { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .apri-freccia .icona { transition: none; } }
 
 .citta .corpo { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 14px; padding: 18px 28px 0; }
 /* Griglia 2×2: etichetta piccola, numero grande, fonte piccola */
@@ -268,10 +282,19 @@ h1 { font-size: var(--testo-titolo); line-height: .95; letter-spacing: -.045em; 
 .vita { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag { display: inline-block; font-size: var(--testo-xs); padding: 5px 10px; border-radius: var(--raggio-pillola); background: var(--grigio-terra); }
 
-.piede { flex: none; padding: 14px 28px 18px; }
-.piede .vai { margin-top: 0; }
-.naviga { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; font-size: var(--testo-xs); color: var(--grigio-testo); }
-.naviga button { font: inherit; font-size: var(--testo-2xl); border: 0; background: var(--bianco); box-shadow: var(--ombra); border-radius: 50%; width: 44px; height: 44px; cursor: pointer; }
+/* Barra in fondo: [pulsante nero, prende lo spazio che resta] [‹ 2 / 39 ›, non si schiaccia mai].
+   Le regole partono da ".box" perché ".piede" si chiama così anche nelle schede del quiz (più sotto). */
+.box .piede { flex: none; display: flex; flex-wrap: nowrap; align-items: center; justify-content: flex-start; gap: 16px; padding: 14px 28px 18px;
+              container-type: inline-size; }
+.box .piede .vai { flex: 1; min-width: 0; width: auto; margin-top: 0; justify-content: space-between; text-align: left; white-space: nowrap; line-height: 1.25; min-height: 44px; padding: 12px 20px 12px 24px; }
+.naviga { flex-shrink: 0; display: flex; align-items: center; gap: 8px; }
+.naviga button { flex-shrink: 0; width: var(--dim-freccia); height: var(--dim-freccia); padding: 0; border: 0; border-radius: 50%;
+                 display: inline-flex; align-items: center; justify-content: center; background: var(--bianco); box-shadow: var(--ombra); color: var(--nero); cursor: pointer; }
+.naviga button:hover { color: var(--blu); }
+.contatore { white-space: nowrap; font-variant-numeric: tabular-nums; font-size: var(--testo-s); color: var(--grigio-testo); }
+.icona { flex-shrink: 0; display: block; width: var(--dim-icona); height: var(--dim-icona); }
+/* Scheda stretta (barra sotto i 400px utili, cioè la scheda a 1440px): si riduce lo spazio dentro il pulsante nero, mai frecce o contatore */
+@container (max-width: 400px) { .box .piede .vai { gap: 6px; padding: 10px 10px 10px 14px; font-size: var(--testo-m); } }
 
 /* ——— Elenco ordinabile delle mete ——— */
 .elenco { margin-top: 96px; }
@@ -412,6 +435,12 @@ h1 { font-size: var(--testo-titolo); line-height: .95; letter-spacing: -.045em; 
 .testata-citta { margin-top: 72px; padding: 32px; border-radius: var(--raggio-grande); background: linear-gradient(130deg, var(--f1), var(--f2) 55%, var(--f3)); }
 .testata-citta h1 { font-size: var(--testo-meta-grande); line-height: .95; margin: 8px 0; }
 .in-arrivo { margin: 32px 0 16px; font-size: var(--testo-l); line-height: 1.5; color: var(--grigio-testo); }
+.testata-citta .dist { color: var(--grigio-testata); font-size: var(--testo-s); margin: 8px 0 0; }
+/* Pagina città delle mete del momento 01: stessi numeri della scheda, in sezioni; dove manca qualcosa "Racconti in arrivo" */
+.sezione-citta { margin-top: 56px; max-width: 760px; }
+.sezione-citta h2 { font-size: var(--testo-3xl); letter-spacing: -.02em; margin: 0 0 16px; }
+.sezione-citta .in-arrivo { margin: 0; }
+.comandi-citta { display: flex; align-items: center; gap: 28px; margin-top: 56px; }
 
 
 /* =========================================================
