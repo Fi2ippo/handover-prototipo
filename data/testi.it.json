@@ -1,0 +1,280 @@
+{
+  "nota": "TUTTI i testi dell'interfaccia, in italiano. Per tradurre il sito: copia questo file (es. testi.en.json), traduci solo le frasi a destra dei due punti, e cambia il nome del file in js/base.js (funzione carica). Le parole tra graffe, come {citta}, vengono riempite dal sito: non tradurle.",
+
+  "avviso": { "testo": "Prototipo universitario. Accordi e racconti sono di prova; i dati con l'etichetta «Ufficiale» sono veri.", "link": "Come leggere i dati" },
+  "menu": { "nome": "Pagine del sito", "casa": "HANDOVER, torna all'inizio", "mete": "Le mete", "confronto": "Confronto", "prima": "Prima di partire", "posto": "Sul posto", "rientro": "Rientro", "salvate": "{n} mete nel confronto" },
+  "piede": { "firma": "HANDOVER · Prototipo universitario · Design e sviluppo di Fi2ippo con il gruppo HANDOVER · Universidad de Málaga, 2026", "non": "Non è un sito ufficiale e non vende niente", "metodo": "Come leggere i dati" },
+
+  "comune": {
+    "primaChiSei": "Prima dimmi cosa studi e da dove parti: serve a mostrarti i racconti di studenti come te.",
+    "vaiInizio": "Dimmi chi sono",
+    "qualeMeta": "Per quale meta?", "scegli": "Scegli…",
+    "conferma": "Sono indicazioni generali: date e regole precise le decide la tua università. Chiedi sempre conferma al tuo ufficio.",
+    "cambiaMeta": "Non è la tua meta?",
+    "fatte": "{n} di {tot} fatte",
+    "altraMeta": "Un'altra meta?", "tornaMeta": "Rivedi i racconti su {citta}",
+    "chi": "Chi", "vediRacconti": "Guarda i racconti su {citta}"
+  },
+
+  "punti": {
+    "comeTe": "Come te", "altri": "Altro corso o altra università", "mio": "Il tuo racconto",
+    "nessuno": "Nessun racconto ancora. Il primo punto può essere il tuo.",
+    "riassunto": "{n} racconti: da {min} a {max} {unita}, mediana {mediana} {unita}",
+    "scala": "{n} racconti, da «{min}» a «{max}». Valore al centro: {mediana} su 5"
+  },
+  "fiducia": {
+    "ufficiale": "Ufficiale", "ricerca": "Ricerca", "racconti": "Racconti", "dimostrativo": "dato di prova",
+    "controllato": "controllato il {quando}", "controllatoMese": "controllato a {quando}",
+    "chi": { "comeTe": "studenti come te", "uni": "studenti di {uni}, anche di altri corsi", "tutti": "racconti di tutte le università", "nessuno": "" },
+    "bando": "bando di {uni}",
+    "anni": "dal {da} al {a}",
+    "pochi": "pochi: è un'indicazione, non una statistica",
+    "base": { "comeTe": "{n} · studenti come te", "uni": "{n} · studenti di {uni}, anche di altri corsi", "tutti": "{n} · anche di altre università", "nessuno": "" },
+    "baseBreve": { "comeTe": "mediana di {n} come te", "uni": "mediana di {n} partiti da {uni}", "tutti": "mediana di {n}, di tutte le università", "nessuno": "" }
+  },
+
+  "inizio": {
+    "promessa": "Quello che avrei voluto sapere prima dell'Erasmus",
+    "campi": { "area": "Cosa studi", "uni": "La tua università", "momento": "A che punto sei", "meta": "La tua meta" },
+    "frase": { "studio": "Studio", "uni": "La mia università è", "vuotoArea": "cosa?", "vuotoUni": "quale?", "vuotoMomento": "E adesso?", "vuotoMeta": "dove?" },
+    "momenti": { "scelgo": "Sto scegliendo dove andare", "parto": "Sto per partire per", "sono-li": "In questo momento sono a", "tornato": "Sono di ritorno da" },
+    "vai": "Fammi vedere com'è andata agli altri",
+    "errore": "Completa la frase: mancano una o più scelte.",
+    "erroreMeta": "Manca l'ultima scelta: la tua meta.",
+    "trovi": { "titolo": "Cosa trovi", "voci": [
+      "Quanto hanno speso davvero, contro la borsa che riceverai tu.",
+      "Quali esami sono stati convalidati a chi è partito dalla tua università.",
+      "Com'è andata con la casa, truffe comprese.",
+      "Quello che avrebbero voluto sapere prima. Anche le cose brutte."
+    ] },
+    "nonE": { "titolo": "Cosa non è", "voci": [
+      "Non è un sito ufficiale: le pratiche restano alla tua università.",
+      "Non vende case, voli o assicurazioni, e non prende commissioni.",
+      "Non dà voti in stelle: conta i racconti e te li fa vedere tutti.",
+      "Non ti chiede di registrarti: quello che scrivi resta nel tuo browser."
+    ] },
+    "titolo": "{n} mete per te.", "titoloUna": "Una meta per te.",
+    "titoloTe": "{n} racconti, {te} di studenti come te.", "titoloNoTe": "{n} racconti, nessuno ancora del tuo corso.",
+    "adesso": { "parto": "Parti per {citta}: ecco cosa fare, in ordine.", "sono-li": "Sei a {citta}: le cose che contano nelle prime settimane.", "tornato": "Di ritorno da {citta}: i crediti, e il tuo racconto per chi parte dopo." },
+    "adessoVai": { "parto": "Prima di partire", "sono-li": "Sul posto", "tornato": "Rientro" },
+    "ordina": { "nome": "Metti prima", "racconti": "Le più raccontate", "costo": "Dove si spende meno", "crediti": "Dove convalidano di più" },
+    "lezioni": "lezioni in {lingue}",
+    "spesa": "al mese · {base}", "nessunaSpesa": "spesa al mese: nessun racconto",
+    "creditiNumero": "{c} su {p}",
+    "crediti": "crediti convalidati · {base}", "nessunCredito": "crediti: nessuno di {uni} l'ha ancora raccontato",
+    "racconti": "{n} racconti · {te} come te", "raccontoUno": "1 racconto · {te} come te", "zeroRacconti": "Nessun racconto ancora",
+    "confronta": "Confronta", "nelConfronto": "Nel confronto",
+    "aggiungiA": "Aggiungi {citta} al confronto", "togliDa": "Togli {citta} dal confronto",
+    "massimo": "Nel confronto ci stanno al massimo 3 mete: togline una.",
+    "notaMete": "Le mete sono quelle del bando della tua università per il tuo corso. Per candidarti e per le scadenze vale solo il bando ufficiale.",
+    "barra": "Nel confronto: {citta}", "barraUna": "Nel confronto: {citta}. Aggiungine un'altra.", "barraVai": "Confrontale"
+  },
+
+  "meta": {
+    "nonTrovata": { "titolo": "Questa meta non c'è.", "testo": "Forse il link è vecchio, o l'accordo non esiste più.", "vai": "Vai alle mete" },
+    "indietro": "← Tutte le mete",
+    "ospite": "Stai guardando come studente di {uni}, {area}.", "ospiteCambia": "Non sei tu? Cambia",
+    "nessuno": "Nessun racconto ancora",
+    "indice": "Le domande di questa pagina",
+    "scheda": { "posti": "Posti", "durata": "Durata", "mesi": "{n} mesi", "lezioni": "Lezioni in", "richiesto": "Lingua richiesta" },
+    "cerchio": {
+      "titolo": "{n} persone hanno raccontato {citta}.", "uno": "Una persona ha raccontato {citta}.",
+      "dettaglio": "{te} come te, {uni} di {nomeUni} ma di altri corsi, {altri} di altre università.",
+      "allargato": "Nessuno del tuo corso, per ora: i numeri qui sotto usano chi c'è, e lo dicono ogni volta.",
+      "zero": "Nessuno ha ancora raccontato {citta}.", "zeroTesto": "Qui sotto trovi solo i dati ufficiali, e le domande da fare al tuo ufficio."
+    },
+    "vuoto": {
+      "titolo": "Su {citta} non c'è ancora nessun racconto.",
+      "testo": "Non è un errore: nessuno l'ha ancora scritto. Meglio saperlo che leggere una media inventata.",
+      "chiedi": "Intanto, chiedi al tuo ufficio internazionale:",
+      "scrivi": "Hai fatto l'Erasmus a {citta}? Scrivi il primo racconto"
+    },
+    "soldi": {
+      "domanda": "Ce la faccio con i soldi?", "breve": "Soldi",
+      "unita": "al mese, tutto compreso",
+      "tutti": "Tutti i racconti, uno per uno",
+      "borsaTua": "La tua borsa, al mese (€)",
+      "usa": "Usa {n}: è la borsa dichiarata da chi è partito da {uni}",
+      "nonUnica": "Non esiste una cifra uguale per tutti: la trovi nel bando della tua università.",
+      "forbice": "Da {da} a {a} la regola europea prevede tra {min} e {max} € al mese ({tipo}).",
+      "tipo": { "simile": "paesi con costo della vita simile", "piuCaro": "vai in un paese più caro del tuo", "menoCaro": "vai in un paese meno caro del tuo" },
+      "segnoMediana": "mediana {n}", "segnoBorsa": "la tua borsa {n}",
+      "esitoVuoto": "Senza racconti non possiamo fare i conti. Niente numeri inventati.",
+      "esitoChiedi": "Scrivi la tua borsa e vedi quanto ti manca ogni mese.",
+      "esitoManca": "Ti mancano circa {mese} al mese. <span>In {mesi} mesi fanno {totale}, da trovare prima di partire.</span>",
+      "esitoBasta": "La tua borsa copre la spesa mediana. <span>Succede di rado: ricontrolla la cifra sul bando.</span>"
+    },
+    "esami": {
+      "domanda": "Mi convalidano gli esami?", "breve": "Esami",
+      "nessuno": "Nessuno l'ha ancora raccontato",
+      "vuotoTitolo": "Nessuno partito da {uni} ha ancora raccontato com'è andata con gli esami a {citta}.",
+      "numero": "{c} su {p}", "unita": "crediti convalidati al rientro",
+      "quanti": "A quanti è andata bene",
+      "tutti": "Tutti i crediti", "quasi": "Quasi tutti (almeno 8 su 10)", "meno": "Meno di così",
+      "tabella": "Esame per esame, per chi è partito da {uni}",
+      "colCasa": "Esame a {uni}", "colArrivo": "Corso seguito a {citta}", "colEsito": "Com'è andata",
+      "altroCorso": "di un altro corso", "crediti": "crediti",
+      "esiti": { "si": "Convalidato · {n}", "parte": "In parte · {n}", "no": "Non convalidato · {n}" },
+      "tabellaBase": "solo studenti di {uni}: la convalida la decide la tua università",
+      "lingua": "Lezioni in {lingue}. Richiesto: {livello}."
+    },
+    "casa": {
+      "domanda": "Troverò casa?", "breve": "Casa",
+      "unita": "al mese di affitto", "tutti": "Tutti gli affitti raccontati",
+      "truffa": "Truffe sulla casa",
+      "truffe": { "no": "Nessun problema", "tentata": "Hanno provato a truffarmi", "si": "Mi hanno truffato" },
+      "quando": "Quando hanno trovato casa", "prima": "Prima di arrivare", "dopo": "Dopo l'arrivo",
+      "difficolta": "Quanto è stato difficile", "facile": "Facile", "difficile": "Molto difficile"
+    },
+    "aspettative": {
+      "domanda": "Sarà come me la immagino?", "breve": "Aspettative",
+      "numero": "{si} su {n}", "unita": "rifarebbero la stessa scelta",
+      "come": "La città era come se l'aspettavano?", "diversa": "Molto diversa", "uguale": "Proprio così",
+      "rifaresti": "Rifaresti la stessa scelta?", "si": "Sì", "forse": "Forse", "no": "No"
+    },
+    "parole": {
+      "breve": "Le loro parole", "occhiello": "{n} racconti", "domanda": "Quello che avrebbero voluto sapere",
+      "nota": "Anonimi, con università e corso. Prima quelli di studenti come te.",
+      "avrei": "Avrei voluto sapere", "consiglio": "Il mio consiglio",
+      "tuo": "Il tuo racconto", "semestre": "{n}° semestre", "inCorso": "è ancora lì"
+    },
+    "azioni": { "confronta": "Metti {citta} nel confronto", "vaiConfronto": "Vai al confronto", "aggiunta": "Aggiunta al confronto.", "scelgo": "Ho deciso: vado a {citta}" }
+  },
+
+  "confronto": {
+    "titolo": "Fianco a fianco.",
+    "sotto": "Le stesse domande per ogni meta. Nessun punteggio: i numeri sono qui, decidi tu.",
+    "vuoto": "Scegli due o tre mete e le vedi una accanto all'altra, sulle stesse domande.",
+    "vuotoUna": "Hai scelto {citta}. Aggiungine almeno un'altra.",
+    "scegli": "Mete da confrontare", "voce": "Domanda", "togli": "Togli",
+    "nessuno": "nessun racconto",
+    "spesa": "Spesa al mese", "spesaNota": "tutto compreso",
+    "manca": "Ti manca, ogni mese", "mancaNota": "con la tua borsa di {borsa}", "mancaChiedi": "scrivi la tua borsa qui sotto",
+    "mancaTotale": "{totale} in {mesi} mesi", "basta": "La borsa basta",
+    "crediti": "Crediti convalidati", "creditiNota": "a chi è partito da {uni}",
+    "affitto": "Affitto al mese",
+    "truffe": "Truffe sulla casa", "truffeNota": "subite o tentate",
+    "suN": "{si} su {n}",
+    "rifarebbero": "Rifarebbero la scelta",
+    "lezioni": "Lezioni", "lezioniNota": "dal bando", "richiesto": "richiesto: {livello}",
+    "decidi": "Hai deciso?", "scelgo": "Vado a {citta}", "scelta": "Vai a {citta}",
+    "borsaAiuto": "Serve per calcolare quanto ti manca. La trovi nel bando.",
+    "nota": "Ogni numero è una mediana: metà dei racconti sta sopra, metà sotto. Sotto c'è scritto su quanti racconti si basa.",
+    "aggiungi": "Aggiungi un'altra meta al confronto"
+  },
+
+  "prima": {
+    "titoloVuoto": "Prima di partire.", "senzaMeta": "Dimmi dove vai e ti mostro cosa fare, con i racconti di chi c'è già stato.",
+    "occhiello": "Prima di partire", "titolo": "Parti per {citta}.", "sotto": "Sei cose, in ordine. Le pratiche le fa la tua università: qui trovi cosa chiedere e quando.",
+    "lista": "Da fare",
+    "quando": "Quando parti?", "senzaData": "Metti la data e ogni cosa avrà la sua scadenza.",
+    "mancano": "Mancano {n} giorni.", "partito": "Ci siamo: è ora di partire.",
+    "entro": "Meglio entro il {quando}", "scaduta": "Era meglio entro il {quando}: fallo adesso", "giorniPrima": "Meglio {n} giorni prima di partire"
+  },
+  "posto": {
+    "titoloVuoto": "Sul posto.", "senzaMeta": "Dimmi dove sei e ti mostro cosa conta nelle prime settimane.",
+    "occhiello": "Le prime settimane", "titolo": "Sei a {citta}.", "sotto": "Le prime settimane sono le più strette: poche scadenze, ma tutte adesso.",
+    "lista": "Da fare subito", "aiuto": "Se qualcosa va storto",
+    "vaiRacconto": "Scrivi due righe adesso"
+  },
+  "rientro": {
+    "titoloVuoto": "Rientro.", "senzaMeta": "Dimmi da dove torni: ti mostro i passi per i crediti. Il racconto puoi scriverlo anche subito, qui sotto.",
+    "occhiello": "Rientro", "titolo": "Di ritorno da {citta}.", "sotto": "Due cose: farti convalidare i crediti, e lasciare a chi parte dopo quello che hai imparato.",
+    "lista": "I crediti",
+    "strano": { "titolo": "Tornare è strano", "testo": [
+      "A casa è tutto uguale, e tu no. Sentirsi fuori posto per qualche settimana è comune: la ricerca lo chiama «shock di rientro».",
+      "Chi è tornato dice che aiuta parlarne con qualcuno che ha vissuto la stessa cosa. Scrivere il tuo racconto, qui sotto, è un modo di farlo.",
+      "Se il disagio dura o pesa, non restare da solo: la tua università ha un servizio di ascolto per gli studenti. HANDOVER non lo sostituisce."
+    ] }
+  },
+  "passi": {
+    "casa": "A {citta}, {prima} su {n} hanno trovato casa prima di arrivare. {truffe} hanno incontrato una truffa o un tentativo.",
+    "borsa": "Chi è partito da {uni} per {citta} ha dichiarato una borsa di {n} al mese.",
+    "spesa": "A {citta} la spesa mediana è {n} al mese.", "manca": "Con la tua borsa ti mancano {n} al mese.",
+    "crediti": "Da {uni} a {citta}: {c} crediti convalidati su {p}.",
+    "nessuno": "Su questo, per {citta} non c'è ancora nessun racconto."
+  },
+
+  "racconto": {
+    "occhiello": "3 minuti", "titolo": "Passa il testimone",
+    "perche": "Quello che scrivi diventa un punto in più per chi parte dopo di te dalla tua università. Anonimo: si vedono solo università, corso e anno.",
+    "letti": "Prima di partire hai letto {n} racconti. Ne lasci uno?", "lettoUno": "Prima di partire hai letto un racconto. Ne lasci uno?",
+    "tuoi": "I tuoi racconti", "scarica": "Scarica il file per il gruppo HANDOVER", "cancella": "Cancella", "confermaCancella": "Cancello questo racconto da questo dispositivo?",
+    "uniPartenza": "La tua università", "area": "Area di studio", "corso": "Corso di laurea (facoltativo)",
+    "arrivo": "Dove hai fatto l'Erasmus", "anno": "Anno accademico", "semestre": "Semestre", "primo": "Primo", "secondo": "Secondo",
+    "stato": "A che punto sei", "tornato": "Sono già a casa", "inCorso": "Sono ancora lì",
+    "parteParole": "La cosa più importante",
+    "avrei": "Cosa avresti voluto sapere prima?", "avreiAiuto": "Una cosa sola, quella vera. Anche brutta.",
+    "consiglio": "Un consiglio in una frase a chi deve scegliere",
+    "parteSoldi": "Soldi",
+    "spesa": "Quanto spendevi al mese (€)", "spesaAiuto": "Tutto compreso: casa, cibo, uscite, trasporti.",
+    "affitto": "Di cui affitto (€)", "affittoAiuto": "Con le bollette, se le pagavi.",
+    "borsa": "La tua borsa al mese (€)", "borsaAiuto": "Solo la borsa Erasmus, senza altri aiuti.",
+    "parteCasa": "Casa",
+    "casaTrovata": "Quando hai trovato casa?", "prima": "Prima di arrivare", "dopo": "Dopo l'arrivo",
+    "difficolta": "Quanto è stato difficile trovarla?", "d1": "1 · Facile", "d5": "5 · Molto difficile",
+    "truffa": "Hai incontrato truffe?", "truffaNo": "No", "truffaTentata": "Ci hanno provato", "truffaSi": "Sì, ci ho perso dei soldi",
+    "parteEsami": "Esami",
+    "previsti": "Crediti nel Learning Agreement", "convalidati": "Crediti convalidati al rientro", "convalidatiAiuto": "Lascia vuoto se non lo sai ancora.",
+    "parteCitta": "La città",
+    "aspettavi": "Era come te l'aspettavi?", "a1": "1 · Molto diversa", "a5": "5 · Proprio così",
+    "rifaresti": "Rifaresti la stessa scelta?", "si": "Sì", "forse": "Forse", "no": "No",
+    "permesso": "Permesso", "permessoSi": "Potete pubblicare il mio racconto in forma anonima", "permessoAiuto": "Senza questo sì non possiamo mostrarlo a nessuno.",
+    "invia": "Lascia il mio racconto",
+    "dove": "In questo prototipo il racconto si salva solo su questo dispositivo e compare subito nelle pagine del sito. Per farlo arrivare agli altri, scarica il file e mandalo al gruppo HANDOVER.",
+    "errori": { "titolo": "Manca qualcosa:", "arrivo": "dove hai fatto l'Erasmus", "avrei": "cosa avresti voluto sapere (almeno una frase)", "spesa": "quanto spendevi al mese (tra 100 e 4.000 €)", "crediti": "i crediti convalidati non possono superare quelli previsti", "permesso": "il permesso di pubblicarlo" },
+    "fatto": { "titolo": "Fatto. Grazie.", "primo": "Sei il primo racconto su {citta} da {uni}. Da oggi chi parte dopo di te non parte al buio.", "ennesimo": "Sei il {n}° racconto su {citta} da {uni}. Questo punto è il tuo:", "dove": "Lo trovi già nella pagina della meta, e i numeri sono stati ricalcolati con il tuo.", "vedi": "Guardalo nella pagina di {citta}" }
+  },
+
+  "metodo": {
+    "titolo": "Come leggere i dati.",
+    "sotto": "Tre regole: ogni numero dice su quanti racconti si basa, di quando sono, e da dove viene.",
+    "punti": {
+      "titolo": "Ogni punto è una persona",
+      "testo": "HANDOVER non mostra medie da sole. Mostra tutti i racconti, uno per uno, come punti. Così vedi subito quanti sono e quanto sono diversi tra loro.",
+      "comeTe": "è partito dalla tua università e studia nella tua area.",
+      "altri": "è stato nella stessa meta, ma viene da un altro corso o da un'altra università.",
+      "mio": "l'hai scritto tu, su questo dispositivo.",
+      "vuotoNome": "Posto vuoto", "vuoto": "nessuno ha ancora raccontato. Lo diciamo, invece di riempire il buco."
+    },
+    "cerchio": { "titolo": "Su chi si calcola un numero", "testo": [
+      "Si parte dagli studenti come te. Se sono meno di 3, il cerchio si allarga: prima agli altri corsi della tua università, poi a tutti quelli che sono stati in quella meta.",
+      "Per gli esami il cerchio non esce mai dalla tua università, perché è lei che decide cosa convalidare.",
+      "Sotto ogni numero c'è scritto quale cerchio è stato usato. Il numero è una mediana: metà dei racconti sta sopra, metà sotto. Con meno di 5 racconti compare l'avviso «pochi»."
+    ] },
+    "etichette": {
+      "titolo": "Le etichette",
+      "ufficiale": "Viene da un documento pubblico (Commissione europea, ESN, il bando di un'università). C'è scritto quale, e quando l'abbiamo riaperto per controllare.",
+      "racconti": "Viene dagli studenti. C'è scritto quanti sono, di quali anni, e a quale cerchio appartengono.",
+      "dimostrativo": "In questo prototipo accordi e racconti sono di prova: plausibili, ma non veri. L'etichetta sparisce quando il gruppo carica i dati del questionario."
+    },
+    "vero": {
+      "titolo": "Cosa è vero, cosa è di prova",
+      "veri": "Vero e controllato",
+      "veriVoci": [
+        "I numeri delle indagini ESN e ESU–ESN (borse, casa, truffe, crediti).",
+        "Le regole europee sulla borsa: i gruppi di paesi e le forbici della Guida Erasmus+ 2026.",
+        "I nomi delle università e delle città.",
+        "Il numero di emergenza 112."
+      ],
+      "prova": "Di prova",
+      "provaVoci": [
+        "Gli accordi tra università: posti, durata, lingua richiesta.",
+        "Tutti i racconti: spese, affitti, crediti, frasi.",
+        "Gli esami e le loro convalide.",
+        "Le cose da fare nelle pagine pratiche sono indicazioni generali: ogni università ha regole sue."
+      ]
+    },
+    "fonti": { "titolo": "Le fonti", "nota": "Ogni dato «Ufficiale» del sito rimanda a una di queste." },
+    "chi": { "titolo": "Chi siamo, e cosa non siamo", "testo": [
+      "HANDOVER è un progetto di sette studenti per il corso «Creación y Gestión de Empresas Informativas», Universidad de Málaga, 2026.",
+      "Non è un sito dell'Unione europea, di ESN o di un'università. Orienta: le candidature, i documenti e le convalide restano alla tua università.",
+      "Non vende niente e non guadagna su quello che descrive: niente case, niente offerte, niente commissioni."
+    ] },
+    "tuoi": {
+      "titolo": "I tuoi dati",
+      "testo": "Quello che scrivi (università, corso, borsa, mete salvate, cose spuntate, racconti) resta nel tuo browser, su questo dispositivo. Non viene mandato a nessuno.",
+      "cancella": "Cancella tutto da questo dispositivo", "conferma": "Cancello profilo, mete salvate, spunte e racconti da questo dispositivo?", "fatto": "Fatto: su questo dispositivo non c'è più niente."
+    }
+  }
+}

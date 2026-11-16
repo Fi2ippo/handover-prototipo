@@ -1,29 +1,23 @@
 <!doctype html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HANDOVER — Rientro e racconto</title>
-<link rel="icon" href="data:,">
-<!-- Transizioni tra le pagine (css/transizioni.css). "expect": il browser mostra la pagina solo quando l'ha letta tutta,
-     così l'animazione parte dalla pagina completa (#fine-pagina non esiste apposta: vuol dire "fino alla fine") -->
-<link rel="stylesheet" href="css/transizioni.css">
-<link rel="expect" href="#fine-pagina" blocking="render">
-<link rel="stylesheet" href="css/stile.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rientro · HANDOVER</title>
+  <meta name="description" content="I crediti da farsi convalidare, e il tuo racconto per chi parte dopo.">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="font/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/handover.css">
 </head>
-<body>
-<div class="pagina">
-  <header>
-    <!-- La barra dei momenti: la disegna js/navigazione.js (uguale in tutte le pagine) -->
-    <nav id="barra-momenti"></nav>
-    <script src="js/navigazione.js"></script>
-  </header>
-
-  <!-- Pagina "in sviluppo": titolo, etichetta, cosa conterrà e link li scrive js/navigazione.js -->
-  <main class="in-sviluppo" id="in-sviluppo"></main>
-</div>
-
-<!-- Piè di pagina: firma (e nota sui dati), la scrive js/navigazione.js -->
-<footer class="piede-sito" id="piede-sito"></footer>
+<body data-pagina="rientro">
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <div id="testata"></div>
+  <!-- Il contenuto lo scrive js/passi.js leggendo i file della cartella data/ -->
+  <main id="contenuto" tabindex="-1">
+    <noscript><p style="padding:48px 0">HANDOVER ha bisogno di JavaScript per leggere i dati. Attivalo e ricarica la pagina.</p></noscript>
+  </main>
+  <div id="piede"></div>
+  <script src="js/base.js"></script>
+  <script src="js/passi.js"></script>
 </body>
 </html>

@@ -1,0 +1,68 @@
+{
+  "nota": "Le cose da fare nei tre momenti pratici. 'numero' = chiave di un numero pubblico in ufficiali.json (numeri). 'fonte' = id di una fonte in ufficiali.json. 'racconti' = quale dato dei racconti mostrare accanto (casa, borsa, corsi, crediti). 'giorniPrima' = quanti giorni prima della partenza conviene averla fatta. I passi senza fonte sono indicazioni generali: ogni università ha regole e scadenze sue.",
+
+  "prima": [
+    { "id": "la", "titolo": "Fai firmare il Learning Agreement a tutti e tre", "chi": "Tu, la tua università, l'università che ti ospita", "giorniPrima": 60,
+      "testo": "È l'elenco degli esami che farai fuori e di quelli che ti verranno convalidati a casa. Senza le tre firme non hai niente in mano. Fatti approvare subito anche due corsi di riserva.",
+      "numero": "corsiCambiati", "racconti": "corsi" },
+    { "id": "lingua", "titolo": "Chiedi in che lingua è ogni singolo corso", "chi": "Tu, scrivendo all'università che ti ospita", "giorniPrima": 60,
+      "testo": "La lingua scritta nel bando vale per l'università, non per il corso. Chiedilo corso per corso, per email, e tieni la risposta." },
+    { "id": "borsa", "titolo": "Chiedi quanto è la tua borsa e quando arriva", "chi": "L'ufficio internazionale della tua università", "giorniPrima": 45,
+      "testo": "La cifra cambia da paese a paese e da ateneo ad ateneo: è scritta nel tuo bando. Quasi sempre una parte arriva dopo che sei partito: chiedi la data.",
+      "numero": "borsaDopo", "racconti": "borsa" },
+    { "id": "conti", "titolo": "Fai i conti: borsa contro spesa vera", "chi": "Tu", "giorniPrima": 45,
+      "testo": "Guarda quanto hanno speso davvero gli studenti nella tua meta e quanto ti manca ogni mese. Metti da parte almeno le prime due mensilità.",
+      "numero": "borsaMenoMeta", "racconti": "spesa", "link": "soldi" },
+    { "id": "casa", "titolo": "Cerca casa presto, e non pagare alla cieca", "chi": "Tu", "giorniPrima": 90,
+      "testo": "Chiedi prima all'università che ti ospita se ha uno studentato. Se cerchi sui social: mai una caparra senza aver visto la stanza, almeno in videochiamata, e senza un contratto scritto.",
+      "numero": "truffe", "racconti": "casa", "link": "casa" },
+    { "id": "sanita", "titolo": "Controlla la tessera sanitaria europea", "chi": "Tu", "giorniPrima": 30,
+      "testo": "È gratuita e ti dà accesso alle cure pubbliche necessarie negli altri paesi europei. Controlla che non scada mentre sei via, e chiedi alla tua università se serve anche un'assicurazione.",
+      "fonte": "guida2026" }
+  ],
+
+  "posto": [
+    { "id": "arrivo", "titolo": "Passa dall'ufficio internazionale e fatti registrare l'arrivo", "chi": "Tu, nei primi giorni",
+      "testo": "Di solito è da quella data che contano la mobilità e la borsa. Chiedi lì quali altre registrazioni servono in città." },
+    { "id": "corsi", "titolo": "Controlla subito se i tuoi corsi esistono e non si sovrappongono", "chi": "Tu, nella prima settimana",
+      "testo": "Se devi cambiare, il Learning Agreement va modificato e firmato di nuovo da tutti. C'è una scadenza: chiedila il primo giorno.",
+      "numero": "corsiCambiati", "racconti": "corsi" },
+    { "id": "scritto", "titolo": "Fatti approvare ogni cambio per iscritto", "chi": "Tu e il tuo coordinatore a casa",
+      "testo": "Un'email di approvazione prima di frequentare il corso nuovo. Al rientro è quella che ti salva l'esame." },
+    { "id": "contratto", "titolo": "Casa: contratto e ricevuta della caparra", "chi": "Tu",
+      "testo": "Se non li hai ancora, chiedili adesso. Senza ricevuta, riavere la caparra a fine semestre è difficile.",
+      "numero": "caparra" },
+    { "id": "persone", "titolo": "Iscriviti a una cosa che non c'entra con le lezioni", "chi": "Tu, entro il primo mese",
+      "testo": "Uno sport, un coro, un'associazione, un corso di lingua. Conoscere gli altri Erasmus viene da sé; conoscere chi vive lì no, e va cercato.",
+      "numero": "integrazione" },
+    { "id": "appunti", "titolo": "Segnati adesso quello che avresti voluto sapere", "chi": "Tu, per chi parte dopo",
+      "testo": "Tra sei mesi non te lo ricorderai più così bene. Bastano due righe: le ritrovi quando scrivi il tuo racconto.", "link": "rientro" }
+  ],
+
+  "aiuto": [
+    { "id": "112", "grande": "112", "titolo": "Emergenza", "testo": "Il numero di emergenza unico, gratuito, in tutti i paesi dell'Unione europea.", "fonte": "ue112" },
+    { "id": "ufficio", "titolo": "Qualcosa non va con corsi, documenti, casa", "testo": "Prima l'ufficio internazionale dell'università che ti ospita: è lì, e conosce le regole del posto. Poi il tuo coordinatore a casa, sempre per iscritto." },
+    { "id": "truffa", "titolo": "Hai pagato una casa che non esiste", "testo": "Smetti di pagare, conserva messaggi e ricevute, avvisa la tua banca, denuncia alla polizia del posto e dillo all'ufficio internazionale: spesso conoscono una sistemazione temporanea.", "numero": "truffe" },
+    { "id": "giu", "titolo": "Le prime settimane sono pesanti", "testo": "Capita a quasi tutti, e non vuol dire che hai sbagliato meta: la ricerca trova che la fatica è più alta all'arrivo e poi cala. Se non cala, l'università che ti ospita e la tua hanno un servizio di ascolto per gli studenti: usalo.", "fonte": "ward98" }
+  ],
+
+  "rientro": [
+    { "id": "tor", "titolo": "Chiedi il certificato degli esami (Transcript of Records)", "chi": "L'università che ti ha ospitato",
+      "testo": "È il documento con esami e voti. Chiedi prima di partire quando lo mandano e a chi: senza, la convalida non parte.", "fonte": "guida2026" },
+    { "id": "consegna", "titolo": "Consegna tutto e chiedi i tempi", "chi": "Tu e l'ufficio internazionale della tua università",
+      "testo": "Certificato degli esami, Learning Agreement con tutte le modifiche, email di approvazione. Chiedi una data per la convalida.",
+      "numero": "creditiMedi", "racconti": "crediti" },
+    { "id": "controlla", "titolo": "Controlla esame per esame", "chi": "Tu",
+      "testo": "Quando la convalida arriva, confrontala con il Learning Agreement. Se manca un esame, scrivi subito e allega l'approvazione.",
+      "numero": "creditiZero" },
+    { "id": "saldo", "titolo": "Chiedi il saldo della borsa", "chi": "L'ufficio internazionale della tua università",
+      "testo": "Spesso l'ultima parte della borsa arriva solo dopo i documenti di fine mobilità. Chiedi cosa manca." }
+  ],
+
+  "domandePerUfficio": [
+    "Quali esami del mio piano sono stati convalidati agli studenti partiti negli ultimi due anni?",
+    "Posso avere il contatto di qualcuno che c'è già stato?",
+    "In che lingua sono, uno per uno, i corsi che posso scegliere?",
+    "Quanto è la borsa per questa meta, e quando viene pagata?"
+  ]
+}
