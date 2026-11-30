@@ -1,0 +1,297 @@
+id,nome_studcasa,nome_it,paese,iso,regione,statuto_erasmus,gruppo_costo,fuso_iana,coordinate,erasmus_app,stato_ricerca,affitto_stanza_eur,affitto_stato,affitto_fonte,url_studcasa
+ar-buenos-aires,Buenos Aires,,Argentina,AR,America meridionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/argentina/buenos-aires
+ar-cordoba,Cordoba,,Argentina,AR,America meridionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/argentina/cordoba
+ar-santa-fe,Santa Fe,,Argentina,AR,America meridionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/argentina/santa-fe
+au-sydney,Sydney,,Australia,AU,Oceania,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/australia/sydney
+au-melbourne,Melbourne,,Australia,AU,Oceania,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/australia/melbourne
+au-brisbane,Brisbane,,Australia,AU,Oceania,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/australia/brisbane
+au-wollongong,Wollongong,,Australia,AU,Oceania,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/australia/wollongong
+au-adelaide,Adelaide,,Australia,AU,Oceania,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/australia/adelaide
+at-vienna,Vienna,,Austria,AT,Europa centrale,membro_ue,1,Europe/Vienna,unavailable,not_checked,censita,,,,https://www.studcasa.com/austria/vienna
+at-graz,Graz,,Austria,AT,Europa centrale,membro_ue,1,Europe/Vienna,unavailable,not_checked,censita,,,,https://www.studcasa.com/austria/graz
+at-innsbruck,Innsbruck,,Austria,AT,Europa centrale,membro_ue,1,Europe/Vienna,unavailable,not_checked,censita,,,,https://www.studcasa.com/austria/innsbruck
+at-linz,Linz,,Austria,AT,Europa centrale,membro_ue,1,Europe/Vienna,unavailable,not_checked,censita,,,,https://www.studcasa.com/austria/linz
+at-salzburg,Salzburg,,Austria,AT,Europa centrale,membro_ue,1,Europe/Vienna,unavailable,not_checked,censita,,,,https://www.studcasa.com/austria/salzburg
+az-baku,Baku,,Azerbaigian,AZ,Caucaso,non_associato,,Asia/Baku,unavailable,not_checked,censita,,,,https://www.studcasa.com/azerbaijan/baku
+bh-manama,Manama,,Bahrein,BH,Medio Oriente,non_associato,,Asia/Bahrain,unavailable,not_checked,censita,,,,https://www.studcasa.com/bahrain/manama
+be-brussels,Brussels,,Belgio,BE,Europa occidentale,membro_ue,1,Europe/Brussels,unavailable,not_checked,censita,,,,https://www.studcasa.com/belgium/brussels
+be-antwerpen,Antwerpen,,Belgio,BE,Europa occidentale,membro_ue,1,Europe/Brussels,unavailable,not_checked,censita,,,,https://www.studcasa.com/belgium/antwerpen
+be-leuven,Leuven,,Belgio,BE,Europa occidentale,membro_ue,1,Europe/Brussels,unavailable,not_checked,censita,,,,https://www.studcasa.com/belgium/leuven
+be-liege,Liege,,Belgio,BE,Europa occidentale,membro_ue,1,Europe/Brussels,unavailable,not_checked,censita,,,,https://www.studcasa.com/belgium/liege
+be-gent,Gent,,Belgio,BE,Europa occidentale,membro_ue,1,Europe/Brussels,unavailable,not_checked,censita,,,,https://www.studcasa.com/belgium/gent
+bo-la-paz,La Paz,,Bolivia,BO,America meridionale,non_associato,,America/La_Paz,unavailable,not_checked,censita,,,,https://www.studcasa.com/bolivia/la-paz
+bo-cochabamba,Cochabamba,,Bolivia,BO,America meridionale,non_associato,,America/La_Paz,unavailable,not_checked,censita,,,,https://www.studcasa.com/bolivia/cochabamba
+ba-sarajevo,Sarajevo,,Bosnia ed Erzegovina,BA,Balcani occidentali,non_associato,,Europe/Sarajevo,unavailable,not_checked,censita,,,,https://www.studcasa.com/bosnia-and-herzegovina/sarajevo
+br-rio-de-janeiro,Rio de Janeiro,,Brasile,BR,America meridionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/brazil/rio-de-janeiro
+br-sao-paulo,Sao Paulo,,Brasile,BR,America meridionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/brazil/sao-paulo
+br-belo-horizonte,Belo Horizonte,,Brasile,BR,America meridionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/brazil/belo-horizonte
+br-ribeirao-preto,Ribeirao Preto,,Brasile,BR,America meridionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/brazil/ribeirao-preto
+br-curitiba,Curitiba,,Brasile,BR,America meridionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/brazil/curitiba
+cm-yaounde,Yaounde,,Camerun,CM,Africa subsahariana,non_associato,,Africa/Douala,unavailable,not_checked,censita,,,,https://www.studcasa.com/cameroon/yaounde
+ca-montreal,Montreal,,Canada,CA,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/canada/montreal
+ca-toronto,Toronto,,Canada,CA,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/canada/toronto
+ca-vancouver,Vancouver,,Canada,CA,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/canada/vancouver
+ca-ottawa,Ottawa,,Canada,CA,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/canada/ottawa
+ca-qu-bec-city,Québec City,,Canada,CA,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/canada/qu-bec-city
+ca-london-ontario,London (Ontario),,Canada,CA,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/canada/london-ontario
+ca-hamilton,Hamilton,,Canada,CA,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/canada/hamilton
+ca-edmonton,Edmonton,,Canada,CA,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/canada/edmonton
+ca-antigonish,Antigonish,,Canada,CA,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/canada/antigonish
+ca-waterloo-ontario,Waterloo (Ontario),,Canada,CA,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/canada/waterloo-ontario
+ca-halifax,Halifax,,Canada,CA,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/canada/halifax
+ca-st-catharines,St. Catharines,,Canada,CA,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/canada/st-catharines
+cl-santiago,Santiago,,Cile,CL,America meridionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/chile/santiago
+cl-valparaiso-vina-del-mar,Valparaiso / Vina del Mar,,Cile,CL,America meridionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/chile/valparaiso-vina-del-mar
+cl-concepcion,Concepción,,Cile,CL,America meridionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/chile/concepcion
+cn-shanghai,Shanghai,,Cina,CN,Asia orientale,non_associato,,Asia/Shanghai,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/shanghai
+cn-beijing,Beijing,,Cina,CN,Asia orientale,non_associato,,Asia/Shanghai,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/beijing
+cn-macau,Macau,,Cina,CN,Asia orientale,non_associato,,Asia/Macau,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/macau
+cn-chengdu,Chengdu,,Cina,CN,Asia orientale,non_associato,,Asia/Shanghai,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/chengdu
+cn-suzhou,Suzhou,,Cina,CN,Asia orientale,non_associato,,Asia/Shanghai,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/suzhou
+cn-hangzhou,Hangzhou,,Cina,CN,Asia orientale,non_associato,,Asia/Shanghai,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/hangzhou
+cn-nanjing,Nanjing,,Cina,CN,Asia orientale,non_associato,,Asia/Shanghai,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/nanjing
+cn-guangzhou,Guangzhou,,Cina,CN,Asia orientale,non_associato,,Asia/Shanghai,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/guangzhou
+cn-wuhan,Wuhan,,Cina,CN,Asia orientale,non_associato,,Asia/Shanghai,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/wuhan
+cn-shenzhen,Shenzhen,,Cina,CN,Asia orientale,non_associato,,Asia/Shanghai,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/shenzhen
+cn-tianjin,Tianjin,,Cina,CN,Asia orientale,non_associato,,Asia/Shanghai,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/tianjin
+cn-hefei,Hefei,,Cina,CN,Asia orientale,non_associato,,Asia/Shanghai,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/hefei
+cn-zhuhai,Zhuhai,,Cina,CN,Asia orientale,non_associato,,Asia/Shanghai,unavailable,not_checked,censita,,,,https://www.studcasa.com/china/zhuhai
+co-bogota,Bogota,,Colombia,CO,America meridionale,non_associato,,America/Bogota,unavailable,not_checked,censita,,,,https://www.studcasa.com/colombia/bogota
+co-cali,Cali,,Colombia,CO,America meridionale,non_associato,,America/Bogota,unavailable,not_checked,censita,,,,https://www.studcasa.com/colombia/cali
+co-medellin,Medellin,,Colombia,CO,America meridionale,non_associato,,America/Bogota,unavailable,not_checked,censita,,,,https://www.studcasa.com/colombia/medellin
+cr-san-jose,San Jose,,Costa Rica,CR,America centrale,non_associato,,America/Costa_Rica,unavailable,not_checked,censita,,,,https://www.studcasa.com/costa-rica/san-jose
+hr-zagreb,Zagreb,,Croazia,HR,Europa sud-orientale,membro_ue,3,Europe/Zagreb,unavailable,not_checked,censita,,,,https://www.studcasa.com/croatia/zagreb
+cy-nicosia,Nicosia,,Cipro,CY,Europa meridionale,membro_ue,2,Asia/Nicosia,unavailable,not_checked,censita,,,,https://www.studcasa.com/cyprus/nicosia
+cz-prague,Prague,Praga,Cechia,CZ,Europa centrale,membro_ue,2,Europe/Prague,unverified,present,pilota_parziale,,unavailable,,https://www.studcasa.com/czech-republic/prague
+cz-brno,Brno,,Cechia,CZ,Europa centrale,membro_ue,2,Europe/Prague,unavailable,not_checked,censita,,,,https://www.studcasa.com/czech-republic/brno
+cz-ostrava,Ostrava,,Cechia,CZ,Europa centrale,membro_ue,2,Europe/Prague,unavailable,not_checked,censita,,,,https://www.studcasa.com/czech-republic/ostrava
+cz-olomouc,Olomouc,,Cechia,CZ,Europa centrale,membro_ue,2,Europe/Prague,unavailable,not_checked,censita,,,,https://www.studcasa.com/czech-republic/olomouc
+dk-copenhagen,Copenhagen,,Danimarca,DK,Europa settentrionale,membro_ue,1,Europe/Copenhagen,unavailable,not_checked,censita,,,,https://www.studcasa.com/denmark/copenhagen
+dk-odense,Odense,,Danimarca,DK,Europa settentrionale,membro_ue,1,Europe/Copenhagen,unavailable,not_checked,censita,,,,https://www.studcasa.com/denmark/odense
+do-santo-domingo,Santo Domingo,,Repubblica Dominicana,DO,Caraibi,non_associato,,America/Santo_Domingo,unavailable,not_checked,censita,,,,https://www.studcasa.com/dominican-republic/santo-domingo
+ec-quito,Quito,,Ecuador,EC,America meridionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/ecuador/quito
+eg-cairo,Cairo,,Egitto,EG,Africa settentrionale,non_associato,,Africa/Cairo,unavailable,not_checked,censita,,,,https://www.studcasa.com/egypt/cairo
+ee-tallinn,Tallinn,,Estonia,EE,Europa settentrionale,membro_ue,2,Europe/Tallinn,unavailable,not_checked,censita,,,,https://www.studcasa.com/estonia/tallinn
+ee-tartu,Tartu,,Estonia,EE,Europa settentrionale,membro_ue,2,Europe/Tallinn,unavailable,not_checked,censita,,,,https://www.studcasa.com/estonia/tartu
+fi-helsinki,Helsinki,,Finlandia,FI,Europa settentrionale,membro_ue,1,Europe/Helsinki,unavailable,not_checked,censita,,,,https://www.studcasa.com/finland/helsinki
+fi-jyvaskyla,Jyvaskyla,,Finlandia,FI,Europa settentrionale,membro_ue,1,Europe/Helsinki,unavailable,not_checked,censita,,,,https://www.studcasa.com/finland/jyvaskyla
+fi-turku,Turku,,Finlandia,FI,Europa settentrionale,membro_ue,1,Europe/Helsinki,unavailable,not_checked,censita,,,,https://www.studcasa.com/finland/turku
+fi-vaasa,Vaasa,,Finlandia,FI,Europa settentrionale,membro_ue,1,Europe/Helsinki,unavailable,not_checked,censita,,,,https://www.studcasa.com/finland/vaasa
+fi-oulu,Oulu,,Finlandia,FI,Europa settentrionale,membro_ue,1,Europe/Helsinki,unavailable,not_checked,censita,,,,https://www.studcasa.com/finland/oulu
+fi-kuopio,Kuopio,,Finlandia,FI,Europa settentrionale,membro_ue,1,Europe/Helsinki,unavailable,not_checked,censita,,,,https://www.studcasa.com/finland/kuopio
+fi-tampere,Tampere,,Finlandia,FI,Europa settentrionale,membro_ue,1,Europe/Helsinki,unavailable,not_checked,censita,,,,https://www.studcasa.com/finland/tampere
+fr-paris,Paris,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/paris
+fr-lyon,Lyon,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/lyon
+fr-lille,Lille,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/lille
+fr-montpellier,Montpellier,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/montpellier
+fr-toulouse,Toulouse,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/toulouse
+fr-grenoble,Grenoble,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/grenoble
+fr-rennes,Rennes,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/rennes
+fr-aix-en-provence,Aix-en-Provence,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/aix-en-provence
+fr-bordeaux,Bordeaux,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/bordeaux
+fr-marseille,Marseille,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/marseille
+fr-nice,Nice,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/nice
+fr-reims,Reims,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/reims
+fr-rouen,Rouen,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/rouen
+fr-strasbourg,Strasbourg,,Francia,FR,Europa occidentale,membro_ue,1,Europe/Paris,unavailable,not_checked,censita,,,,https://www.studcasa.com/france/strasbourg
+de-berlin,Berlin,Berlino,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unverified,present,pilota_parziale,659,verified,mlp_2026,https://www.studcasa.com/germany/berlin
+de-munich,Munich,,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unavailable,not_checked,censita,,,,https://www.studcasa.com/germany/munich
+de-frankfurt,Frankfurt,,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unavailable,not_checked,censita,,,,https://www.studcasa.com/germany/frankfurt
+de-cologne,Cologne,,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unavailable,not_checked,censita,,,,https://www.studcasa.com/germany/cologne
+de-dortmund,Dortmund,,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unavailable,not_checked,censita,,,,https://www.studcasa.com/germany/dortmund
+de-pforzheim,Pforzheim,,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unavailable,not_checked,censita,,,,https://www.studcasa.com/germany/pforzheim
+de-valendar,Valendar,,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unavailable,not_checked,censita,,,,https://www.studcasa.com/germany/valendar
+de-aachen,Aachen,,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unavailable,not_checked,censita,,,,https://www.studcasa.com/germany/aachen
+de-hamburg,Hamburg,,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unavailable,not_checked,censita,,,,https://www.studcasa.com/germany/hamburg
+de-leipzig,Leipzig,,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unavailable,not_checked,censita,,,,https://www.studcasa.com/germany/leipzig
+de-nuremberg,Nuremberg,,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unavailable,not_checked,censita,,,,https://www.studcasa.com/germany/nuremberg
+de-stuttgart,Stuttgart,,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unavailable,not_checked,censita,,,,https://www.studcasa.com/germany/stuttgart
+de-tubingen,Tübingen,,Germania,DE,Europa centrale,membro_ue,1,Europe/Berlin,unavailable,not_checked,censita,,,,https://www.studcasa.com/germany/tubingen
+gh-accra,Accra,,Ghana,GH,Africa subsahariana,non_associato,,Africa/Accra,unavailable,not_checked,censita,,,,https://www.studcasa.com/ghana/accra
+gr-athens,Athens,,Grecia,GR,Europa meridionale,membro_ue,2,Europe/Athens,unavailable,not_checked,censita,,,,https://www.studcasa.com/greece/athens
+gr-thessaloniki,Thessaloniki,,Grecia,GR,Europa meridionale,membro_ue,2,Europe/Athens,unavailable,not_checked,censita,,,,https://www.studcasa.com/greece/thessaloniki
+hk-hong-kong,Hong Kong,,Hong Kong,HK,Asia orientale,non_associato,,Asia/Hong_Kong,unavailable,not_checked,censita,,,,https://www.studcasa.com/hong-kong/hong-kong
+hu-budapest,Budapest,,Ungheria,HU,Europa centrale,membro_ue,3,Europe/Budapest,unavailable,not_checked,censita,,,,https://www.studcasa.com/hungary/budapest
+is-reykjavik,Reykjavik,,Islanda,IS,Europa settentrionale,associato,1,Atlantic/Reykjavik,unavailable,not_checked,censita,,,,https://www.studcasa.com/iceland/reykjavik
+in-mumbai,Mumbai,,India,IN,Asia meridionale,non_associato,,Asia/Kolkata,unavailable,not_checked,censita,,,,https://www.studcasa.com/india/mumbai
+in-bangalore,Bangalore,,India,IN,Asia meridionale,non_associato,,Asia/Kolkata,unavailable,not_checked,censita,,,,https://www.studcasa.com/india/bangalore
+in-chennai,Chennai,,India,IN,Asia meridionale,non_associato,,Asia/Kolkata,unavailable,not_checked,censita,,,,https://www.studcasa.com/india/chennai
+in-pune,Pune,,India,IN,Asia meridionale,non_associato,,Asia/Kolkata,unavailable,not_checked,censita,,,,https://www.studcasa.com/india/pune
+id-jakarta,Jakarta,,Indonesia,ID,Asia sud-orientale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/indonesia/jakarta
+id-bandung,Bandung,,Indonesia,ID,Asia sud-orientale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/indonesia/bandung
+ie-dublin,Dublin,,Irlanda,IE,Europa occidentale,membro_ue,1,Europe/Dublin,unavailable,not_checked,censita,,,,https://www.studcasa.com/ireland/dublin
+ie-maynooth,Maynooth,,Irlanda,IE,Europa occidentale,membro_ue,1,Europe/Dublin,unavailable,not_checked,censita,,,,https://www.studcasa.com/ireland/maynooth
+ie-limerick,Limerick,,Irlanda,IE,Europa occidentale,membro_ue,1,Europe/Dublin,unavailable,not_checked,censita,,,,https://www.studcasa.com/ireland/limerick
+ie-galway,Galway,,Irlanda,IE,Europa occidentale,membro_ue,1,Europe/Dublin,unavailable,not_checked,censita,,,,https://www.studcasa.com/ireland/galway
+it-milan,Milan,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/milan
+it-rome,Rome,Roma,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unverified,present,pilota_parziale,615,verified,immobiliare_stanze_2026,https://www.studcasa.com/italy/rome
+it-bologna,Bologna,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/bologna
+it-turin,Turin,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/turin
+it-padova,Padova,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/padova
+it-naples,Naples,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/naples
+it-trento,Trento,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/trento
+it-parma,Parma,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/parma
+it-bari,Bari,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/bari
+it-castellanza,Castellanza,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/castellanza
+it-bergamo,Bergamo,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/bergamo
+it-lecce,Lecce,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/lecce
+it-cagliari,Cagliari,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/cagliari
+it-florence,Florence,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/florence
+it-genoa,Genoa,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/genoa
+it-modena,Modena,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/modena
+it-pavia,Pavia,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/pavia
+it-pisa,Pisa,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/pisa
+it-rimini,Rimini,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/rimini
+it-venice,Venice,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/venice
+it-verona,Verona,,Italia,IT,Europa meridionale,membro_ue,1,Europe/Rome,unavailable,not_checked,censita,,,,https://www.studcasa.com/italy/verona
+jp-tokyo,Tokyo,,Giappone,JP,Asia orientale,non_associato,,Asia/Tokyo,unavailable,not_checked,censita,,,,https://www.studcasa.com/japan/tokyo
+jp-kyoto,Kyoto,,Giappone,JP,Asia orientale,non_associato,,Asia/Tokyo,unavailable,not_checked,censita,,,,https://www.studcasa.com/japan/kyoto
+jp-nagoya,Nagoya,,Giappone,JP,Asia orientale,non_associato,,Asia/Tokyo,unavailable,not_checked,censita,,,,https://www.studcasa.com/japan/nagoya
+jp-beppu,Beppu,,Giappone,JP,Asia orientale,non_associato,,Asia/Tokyo,unavailable,not_checked,censita,,,,https://www.studcasa.com/japan/beppu
+jp-fukuoka,Fukuoka,,Giappone,JP,Asia orientale,non_associato,,Asia/Tokyo,unavailable,not_checked,censita,,,,https://www.studcasa.com/japan/fukuoka
+jp-kobe,Kobe,,Giappone,JP,Asia orientale,non_associato,,Asia/Tokyo,unavailable,not_checked,censita,,,,https://www.studcasa.com/japan/kobe
+kz-almaty,Almaty,,Kazakistan,KZ,Asia centrale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/kazakhstan/almaty
+lv-riga,Riga,,Lettonia,LV,Europa settentrionale,membro_ue,2,Europe/Riga,unavailable,not_checked,censita,,,,https://www.studcasa.com/latvia/riga
+lt-vilnius,Vilnius,,Lituania,LT,Europa settentrionale,membro_ue,3,Europe/Vilnius,unavailable,not_checked,censita,,,,https://www.studcasa.com/lithuania/vilnius
+lt-kaunas,Kaunas,,Lituania,LT,Europa settentrionale,membro_ue,3,Europe/Vilnius,unavailable,not_checked,censita,,,,https://www.studcasa.com/lithuania/kaunas
+lt-klaipeda,Klaipėda,,Lituania,LT,Europa settentrionale,membro_ue,3,Europe/Vilnius,unavailable,not_checked,censita,,,,https://www.studcasa.com/lithuania/klaipeda
+my-kuala-lumpur,Kuala Lumpur,,Malesia,MY,Asia sud-orientale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/malaysia/kuala-lumpur
+mx-mexico-city,Mexico City,,Messico,MX,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/mexico/mexico-city
+mx-monterrey,Monterrey,,Messico,MX,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/mexico/monterrey
+mx-guadalajara,Guadalajara,,Messico,MX,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/mexico/guadalajara
+mx-puebla,Puebla,,Messico,MX,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/mexico/puebla
+mx-queretaro,Queretaro,,Messico,MX,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/mexico/queretaro
+mx-leon,Leon,,Messico,MX,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/mexico/leon
+ma-casablanca,Casablanca,,Marocco,MA,Africa settentrionale,non_associato,,Africa/Casablanca,unavailable,not_checked,censita,,,,https://www.studcasa.com/morocco/casablanca
+ma-rabat,Rabat,,Marocco,MA,Africa settentrionale,non_associato,,Africa/Casablanca,unavailable,not_checked,censita,,,,https://www.studcasa.com/morocco/rabat
+nl-amsterdam,Amsterdam,,Paesi Bassi,NL,Europa occidentale,membro_ue,1,Europe/Amsterdam,unavailable,not_checked,censita,,,,https://www.studcasa.com/netherlands/amsterdam
+nl-groningen,Groningen,,Paesi Bassi,NL,Europa occidentale,membro_ue,1,Europe/Amsterdam,unavailable,not_checked,censita,,,,https://www.studcasa.com/netherlands/groningen
+nl-maastricht,Maastricht,,Paesi Bassi,NL,Europa occidentale,membro_ue,1,Europe/Amsterdam,unavailable,not_checked,censita,,,,https://www.studcasa.com/netherlands/maastricht
+nl-rotterdam,Rotterdam,,Paesi Bassi,NL,Europa occidentale,membro_ue,1,Europe/Amsterdam,unavailable,not_checked,censita,,,,https://www.studcasa.com/netherlands/rotterdam
+nl-breukelen,Breukelen,,Paesi Bassi,NL,Europa occidentale,membro_ue,1,Europe/Amsterdam,unavailable,not_checked,censita,,,,https://www.studcasa.com/netherlands/breukelen
+nl-delft,Delft,,Paesi Bassi,NL,Europa occidentale,membro_ue,1,Europe/Amsterdam,unavailable,not_checked,censita,,,,https://www.studcasa.com/netherlands/delft
+nl-utrecht,Utrecht,,Paesi Bassi,NL,Europa occidentale,membro_ue,1,Europe/Amsterdam,unavailable,not_checked,censita,,,,https://www.studcasa.com/netherlands/utrecht
+nz-auckland,Auckland,,Nuova Zelanda,NZ,Oceania,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/new-zealand/auckland
+no-oslo,Oslo,,Norvegia,NO,Europa settentrionale,associato,1,Europe/Oslo,unavailable,not_checked,censita,,,,https://www.studcasa.com/norway/oslo
+no-bergen,Bergen,,Norvegia,NO,Europa settentrionale,associato,1,Europe/Oslo,unavailable,not_checked,censita,,,,https://www.studcasa.com/norway/bergen
+no-kristiansand,Kristiansand,,Norvegia,NO,Europa settentrionale,associato,1,Europe/Oslo,unavailable,not_checked,censita,,,,https://www.studcasa.com/norway/kristiansand
+no-lillehammer,Lillehammer,,Norvegia,NO,Europa settentrionale,associato,1,Europe/Oslo,unavailable,not_checked,censita,,,,https://www.studcasa.com/norway/lillehammer
+no-molde,Molde,,Norvegia,NO,Europa settentrionale,associato,1,Europe/Oslo,unavailable,not_checked,censita,,,,https://www.studcasa.com/norway/molde
+no-trondheim,Trondheim,,Norvegia,NO,Europa settentrionale,associato,1,Europe/Oslo,unavailable,not_checked,censita,,,,https://www.studcasa.com/norway/trondheim
+pe-lima,Lima,,Perù,PE,America meridionale,non_associato,,America/Lima,unavailable,not_checked,censita,,,,https://www.studcasa.com/peru/lima
+ph-manila,Manila,,Filippine,PH,Asia sud-orientale,non_associato,,Asia/Manila,unavailable,not_checked,censita,,,,https://www.studcasa.com/philippines/manila
+pl-warsaw,Warsaw,,Polonia,PL,Europa centrale,membro_ue,3,Europe/Warsaw,unavailable,not_checked,censita,,,,https://www.studcasa.com/poland/warsaw
+pl-krakow,Krakow,,Polonia,PL,Europa centrale,membro_ue,3,Europe/Warsaw,unavailable,not_checked,censita,,,,https://www.studcasa.com/poland/krakow
+pl-wroclaw,Wroclaw,,Polonia,PL,Europa centrale,membro_ue,3,Europe/Warsaw,unavailable,not_checked,censita,,,,https://www.studcasa.com/poland/wroclaw
+pl-poznan,Poznan,,Polonia,PL,Europa centrale,membro_ue,3,Europe/Warsaw,unavailable,not_checked,censita,,,,https://www.studcasa.com/poland/poznan
+pl-lodz,Lodz,,Polonia,PL,Europa centrale,membro_ue,3,Europe/Warsaw,unavailable,not_checked,censita,,,,https://www.studcasa.com/poland/lodz
+pl-gdansk,Gdańsk,,Polonia,PL,Europa centrale,membro_ue,3,Europe/Warsaw,unavailable,not_checked,censita,,,,https://www.studcasa.com/poland/gdansk
+pl-lublin,Lublin,,Polonia,PL,Europa centrale,membro_ue,3,Europe/Warsaw,unavailable,not_checked,censita,,,,https://www.studcasa.com/poland/lublin
+pl-szczecin,Szczecin,,Polonia,PL,Europa centrale,membro_ue,3,Europe/Warsaw,unavailable,not_checked,censita,,,,https://www.studcasa.com/poland/szczecin
+pt-lisbon,Lisbon,Lisbona,Portogallo,PT,Europa meridionale,membro_ue,2,Europe/Lisbon,unverified,present,pilota_parziale,570,estimated,idealista_pt_2t2026,https://www.studcasa.com/portugal/lisbon
+pt-porto,Porto,,Portogallo,PT,Europa meridionale,membro_ue,2,Europe/Lisbon,unavailable,not_checked,censita,,,,https://www.studcasa.com/portugal/porto
+pt-braga,Braga,,Portogallo,PT,Europa meridionale,membro_ue,2,Europe/Lisbon,unavailable,not_checked,censita,,,,https://www.studcasa.com/portugal/braga
+pt-coimbra,Coimbra,,Portogallo,PT,Europa meridionale,membro_ue,2,Europe/Lisbon,unavailable,not_checked,censita,,,,https://www.studcasa.com/portugal/coimbra
+ro-bucharest,Bucharest,,Romania,RO,Europa sud-orientale,membro_ue,3,Europe/Bucharest,unavailable,not_checked,censita,,,,https://www.studcasa.com/romania/bucharest
+ro-cluj-napoca,Cluj-Napoca,,Romania,RO,Europa sud-orientale,membro_ue,3,Europe/Bucharest,unavailable,not_checked,censita,,,,https://www.studcasa.com/romania/cluj-napoca
+ro-timisoara,Timisoara,,Romania,RO,Europa sud-orientale,membro_ue,3,Europe/Bucharest,unavailable,not_checked,censita,,,,https://www.studcasa.com/romania/timisoara
+sn-dakar,Dakar,,Senegal,SN,Africa subsahariana,non_associato,,Africa/Dakar,unavailable,not_checked,censita,,,,https://www.studcasa.com/senegal/dakar
+sg-singapore,Singapore,,Singapore,SG,Asia sud-orientale,non_associato,,Asia/Singapore,unavailable,not_checked,censita,,,,https://www.studcasa.com/singapore/singapore
+sk-bratislava,Bratislava,,Slovacchia,SK,Europa centrale,membro_ue,2,Europe/Bratislava,unavailable,not_checked,censita,,,,https://www.studcasa.com/slovakia/bratislava
+si-ljubljana,Ljubljana,,Slovenia,SI,Europa centrale,membro_ue,2,Europe/Ljubljana,unavailable,not_checked,censita,,,,https://www.studcasa.com/slovenia/ljubljana
+za-cape-town,Cape Town,,Sudafrica,ZA,Africa subsahariana,non_associato,,Africa/Johannesburg,unavailable,not_checked,censita,,,,https://www.studcasa.com/south-africa/cape-town
+kr-seoul,Seoul,,Corea del Sud,KR,Asia orientale,non_associato,,Asia/Seoul,unavailable,not_checked,censita,,,,https://www.studcasa.com/south-korea/seoul
+kr-daejeon,Daejeon,,Corea del Sud,KR,Asia orientale,non_associato,,Asia/Seoul,unavailable,not_checked,censita,,,,https://www.studcasa.com/south-korea/daejeon
+kr-suwon,Suwon,,Corea del Sud,KR,Asia orientale,non_associato,,Asia/Seoul,unavailable,not_checked,censita,,,,https://www.studcasa.com/south-korea/suwon
+kr-daegu,Daegu,,Corea del Sud,KR,Asia orientale,non_associato,,Asia/Seoul,unavailable,not_checked,censita,,,,https://www.studcasa.com/south-korea/daegu
+kr-incheon,Incheon,,Corea del Sud,KR,Asia orientale,non_associato,,Asia/Seoul,unavailable,not_checked,censita,,,,https://www.studcasa.com/south-korea/incheon
+es-madrid,Madrid,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/madrid
+es-barcelona,Barcelona,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/barcelona
+es-valencia,Valencia,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/valencia
+es-seville,Seville,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/seville
+es-malaga,Malaga,Málaga,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unverified,present,pilota_parziale,450,estimated,idealista_hab_2t2026,https://www.studcasa.com/spain/malaga
+es-bilbao,Bilbao,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/bilbao
+es-cordoba,Cordoba,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/cordoba
+es-granada,Granada,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/granada
+es-pamplona,Pamplona,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/pamplona
+es-oviedo,Oviedo,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/oviedo
+es-san-sebastian,San Sebastian,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/san-sebastian
+es-murcia,Murcia,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/murcia
+es-a-coruna,A Coruna,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/a-coruna
+es-alcala-de-henares,Alcalá de Henares,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/alcala-de-henares
+es-alicante,Alicante,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/alicante
+es-cadiz,Cadiz,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/cadiz
+es-castellon-de-la-plana,Castelló de la Plana,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/castellon-de-la-plana
+es-huelva,Huelva,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/huelva
+es-jaen,Jaén,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/jaen
+es-las-palmas-de-gran-canaria,Las Palmas de Gran Canaria,,Spagna,ES,Europa meridionale,membro_ue,2,Atlantic/Canary,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/las-palmas-de-gran-canaria
+es-palma,Palma,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/palma
+es-salamanca,Salamanca,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/salamanca
+es-santander,Santander,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/santander
+es-valladolid,Valladolid,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/valladolid
+es-zaragoza,Zaragoza,,Spagna,ES,Europa meridionale,membro_ue,2,Europe/Madrid,unavailable,not_checked,censita,,,,https://www.studcasa.com/spain/zaragoza
+se-stockholm,Stockholm,,Svezia,SE,Europa settentrionale,membro_ue,1,Europe/Stockholm,unavailable,not_checked,censita,,,,https://www.studcasa.com/sweden/stockholm
+se-uppsala,Uppsala,,Svezia,SE,Europa settentrionale,membro_ue,1,Europe/Stockholm,unavailable,not_checked,censita,,,,https://www.studcasa.com/sweden/uppsala
+se-lund,Lund,,Svezia,SE,Europa settentrionale,membro_ue,1,Europe/Stockholm,unavailable,not_checked,censita,,,,https://www.studcasa.com/sweden/lund
+se-vasteras,Vasteras,,Svezia,SE,Europa settentrionale,membro_ue,1,Europe/Stockholm,unavailable,not_checked,censita,,,,https://www.studcasa.com/sweden/vasteras
+se-jonkoping,Jonkoping,,Svezia,SE,Europa settentrionale,membro_ue,1,Europe/Stockholm,unavailable,not_checked,censita,,,,https://www.studcasa.com/sweden/jonkoping
+se-skovde,Skovde,,Svezia,SE,Europa settentrionale,membro_ue,1,Europe/Stockholm,unavailable,not_checked,censita,,,,https://www.studcasa.com/sweden/skovde
+se-kalmar,Kalmar,,Svezia,SE,Europa settentrionale,membro_ue,1,Europe/Stockholm,unavailable,not_checked,censita,,,,https://www.studcasa.com/sweden/kalmar
+se-gothenburg,Gothenburg,,Svezia,SE,Europa settentrionale,membro_ue,1,Europe/Stockholm,unavailable,not_checked,censita,,,,https://www.studcasa.com/sweden/gothenburg
+se-karlskrona,Karlskrona,,Svezia,SE,Europa settentrionale,membro_ue,1,Europe/Stockholm,unavailable,not_checked,censita,,,,https://www.studcasa.com/sweden/karlskrona
+se-trollhattan,Trollhättan,,Svezia,SE,Europa settentrionale,membro_ue,1,Europe/Stockholm,unavailable,not_checked,censita,,,,https://www.studcasa.com/sweden/trollhattan
+se-umea,Umeå,,Svezia,SE,Europa settentrionale,membro_ue,1,Europe/Stockholm,unavailable,not_checked,censita,,,,https://www.studcasa.com/sweden/umea
+ch-zurich,Zurich,,Svizzera,CH,Europa centrale,non_associato,,Europe/Zurich,unavailable,not_checked,censita,,,,https://www.studcasa.com/switzerland/zurich
+ch-lausanne,Lausanne,,Svizzera,CH,Europa centrale,non_associato,,Europe/Zurich,unavailable,not_checked,censita,,,,https://www.studcasa.com/switzerland/lausanne
+ch-geneva,Geneva,,Svizzera,CH,Europa centrale,non_associato,,Europe/Zurich,unavailable,not_checked,censita,,,,https://www.studcasa.com/switzerland/geneva
+ch-st-gallen,St Gallen,,Svizzera,CH,Europa centrale,non_associato,,Europe/Zurich,unavailable,not_checked,censita,,,,https://www.studcasa.com/switzerland/st-gallen
+ch-bern,Bern,,Svizzera,CH,Europa centrale,non_associato,,Europe/Zurich,unavailable,not_checked,censita,,,,https://www.studcasa.com/switzerland/bern
+ch-basel,Basel,,Svizzera,CH,Europa centrale,non_associato,,Europe/Zurich,unavailable,not_checked,censita,,,,https://www.studcasa.com/switzerland/basel
+ch-winterthur,Winterthur,,Svizzera,CH,Europa centrale,non_associato,,Europe/Zurich,unavailable,not_checked,censita,,,,https://www.studcasa.com/switzerland/winterthur
+ch-olten,Olten,,Svizzera,CH,Europa centrale,non_associato,,Europe/Zurich,unavailable,not_checked,censita,,,,https://www.studcasa.com/switzerland/olten
+tw-taipei,Taipei,,Taiwan,TW,Asia orientale,non_associato,,Asia/Taipei,unavailable,not_checked,censita,,,,https://www.studcasa.com/taiwan/taipei
+tw-kaohsiung,Kaohsiung,,Taiwan,TW,Asia orientale,non_associato,,Asia/Taipei,unavailable,not_checked,censita,,,,https://www.studcasa.com/taiwan/kaohsiung
+tw-taoyuan,Taoyuan,,Taiwan,TW,Asia orientale,non_associato,,Asia/Taipei,unavailable,not_checked,censita,,,,https://www.studcasa.com/taiwan/taoyuan
+tw-hsinchu,Hsinchu,,Taiwan,TW,Asia orientale,non_associato,,Asia/Taipei,unavailable,not_checked,censita,,,,https://www.studcasa.com/taiwan/hsinchu
+th-bangkok,Bangkok,,Thailandia,TH,Asia sud-orientale,non_associato,,Asia/Bangkok,unavailable,not_checked,censita,,,,https://www.studcasa.com/thailand/bangkok
+tn-tunis,Tunis,,Tunisia,TN,Africa settentrionale,non_associato,,Africa/Tunis,unavailable,not_checked,censita,,,,https://www.studcasa.com/tunisia/tunis
+tr-istanbul,Istanbul,,Turchia,TR,Europa sud-orientale / Asia occidentale,associato,3,Europe/Istanbul,unavailable,not_checked,censita,,,,https://www.studcasa.com/turkey/istanbul
+tr-ankara,Ankara,,Turchia,TR,Europa sud-orientale / Asia occidentale,associato,3,Europe/Istanbul,unavailable,not_checked,censita,,,,https://www.studcasa.com/turkey/ankara
+tr-izmir,Izmir,,Turchia,TR,Europa sud-orientale / Asia occidentale,associato,3,Europe/Istanbul,unavailable,not_checked,censita,,,,https://www.studcasa.com/turkey/izmir
+ae-dubai,Dubai,,Emirati Arabi Uniti,AE,Medio Oriente,non_associato,,Asia/Dubai,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-arab-emirates/dubai
+ae-al-ain,Al-Ain,,Emirati Arabi Uniti,AE,Medio Oriente,non_associato,,Asia/Dubai,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-arab-emirates/al-ain
+gb-london,London,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/london
+gb-glasgow,Glasgow,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/glasgow
+gb-nottingham,Nottingham,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/nottingham
+gb-edinburgh,Edinburgh,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/edinburgh
+gb-manchester,Manchester,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/manchester
+gb-belfast,Belfast,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/belfast
+gb-cardiff-wales,Cardiff (Wales),,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/cardiff-wales
+gb-newcastle,Newcastle,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/newcastle
+gb-sheffield,Sheffield,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/sheffield
+gb-lancaster,Lancaster,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/lancaster
+gb-durham,Durham,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/durham
+gb-hatfield,Hatfield,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/hatfield
+gb-guildford,Guildford,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/guildford
+gb-sunderland,Sunderland,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/sunderland
+gb-coventry,Coventry,,Regno Unito,GB,Europa occidentale,non_associato,,Europe/London,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-kingdom/coventry
+us-new-york,New York,,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/new-york
+us-los-angeles,Los Angeles,,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/los-angeles
+us-boston,Boston,,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/boston
+us-san-diego,San Diego,,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/san-diego
+us-miami,Miami,,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/miami
+us-bloomington,Bloomington (IN),,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/bloomington
+us-raleigh,Raleigh,,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/raleigh
+us-columbia-south-carolina,Columbia (SC),,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/columbia-south-carolina
+us-fort-lauderdale-florida,Fort Lauderdale (FL),,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/fort-lauderdale-florida
+us-new-orleans-louisiana,New Orleans (LA),,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/new-orleans-louisiana
+us-philadelphia-pa,Philadelphia (PA),,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/philadelphia-pa
+us-blacksburg-va,Blacksburg (VA),,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/blacksburg-va
+us-buffalo-ny,Buffalo (NY),,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/buffalo-ny
+us-charleston-sc,Charleston (SC),,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/charleston-sc
+us-orlando,Orlando,,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/orlando
+us-el-paso-tx,El Paso (TX),,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/el-paso-tx
+us-wilmington-north-carolina,Wilmington (NC),,Stati Uniti,US,America settentrionale,non_associato,,,unavailable,not_checked,censita,,,,https://www.studcasa.com/united-states/wilmington-north-carolina
+uy-montevideo,Montevideo,,Uruguay,UY,America meridionale,non_associato,,America/Montevideo,unavailable,not_checked,censita,,,,https://www.studcasa.com/uruguay/montevideo
+vn-hanoi,Hanoi,,Vietnam,VN,Asia sud-orientale,non_associato,,Asia/Ho_Chi_Minh,unavailable,not_checked,censita,,,,https://www.studcasa.com/vietnam/hanoi
+vn-ho-chi-minh-city,Ho Chi Minh City,,Vietnam,VN,Asia sud-orientale,non_associato,,Asia/Ho_Chi_Minh,unavailable,not_checked,censita,,,,https://www.studcasa.com/vietnam/ho-chi-minh-city

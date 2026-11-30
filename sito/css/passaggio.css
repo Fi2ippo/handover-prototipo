@@ -1,0 +1,101 @@
+/* Il cielo e i controlli condivisi restano separati dal contenuto. */
+body[data-pagina="reindirizza"] main a { color: #fff; }
+
+main:has(> [data-passaggio-segnaposto]) { min-height: min(72svh, 640px); }
+.mondo [data-passaggio-segnaposto] { padding-top: clamp(34px, 7vw, 90px); }
+.mondo #racconti-citta:empty { min-height: 300px; }
+.percorso-primi-giorni:empty { min-height: 179px; }
+
+@view-transition { navigation: auto; }
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+}
+
+@keyframes passaggio-opacita {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root { view-transition-name: none; }
+  body { view-transition-name: passaggio-cielo; }
+  body > main { view-transition-name: passaggio-contenuto; }
+  .testata { view-transition-name: passaggio-testata; }
+  .percorso-tappe { view-transition-name: passaggio-tappe; }
+  .percorso-tappe .attiva { view-transition-name: passaggio-pillola; }
+  .erasmo-partenza { view-transition-name: passaggio-erasmo; }
+  .erasmo[open] .erasmo-binario { view-transition-name: passaggio-erasmo-barra; }
+  .mondo-sfera, :is(.mondo-citta, .mondo-percorso) .mondo-eroe > .mondo-mappa {
+    view-transition-name: passaggio-globo;
+  }
+
+  /* Nel volo la mappa ha già il suo raccordo, condiviso con il fotogramma del globo. */
+  :root:has(.mondo-istantanea, .mondo-ponte:not([hidden]), [data-arrivo])
+    :is(body > main, .mondo-sfera) { view-transition-name: none; }
+  .mondo-citta:has(.mondo-ponte:not([hidden])) .mondo-eroe > .mondo-mappa { view-transition-name: none; }
+
+  ::view-transition-group(*) {
+    animation-duration: 280ms;
+    animation-timing-function: cubic-bezier(.22, 1, .36, 1);
+  }
+  ::view-transition-group(passaggio-cielo),
+  ::view-transition-group(passaggio-globo),
+  ::view-transition-group(passaggio-contenuto),
+  ::view-transition-group(passaggio-testata),
+  ::view-transition-group(passaggio-tappe),
+  ::view-transition-group(passaggio-erasmo),
+  ::view-transition-group(passaggio-erasmo-barra) { animation-name: none; }
+  ::view-transition-group(passaggio-globo) { z-index: 1; }
+  ::view-transition-group(mondo) { z-index: 1; }
+  ::view-transition-group(passaggio-contenuto) { z-index: 2; }
+  ::view-transition-group(passaggio-testata),
+  ::view-transition-group(passaggio-tappe),
+  ::view-transition-group(passaggio-pillola),
+  ::view-transition-group(passaggio-erasmo) { z-index: 3; }
+  ::view-transition-group(passaggio-erasmo-barra) { z-index: 4; }
+
+  ::view-transition-old(passaggio-cielo) { animation: none; }
+  ::view-transition-new(passaggio-cielo) {
+    mix-blend-mode: normal;
+    animation: passaggio-opacita 280ms cubic-bezier(.22, 1, .36, 1) both;
+  }
+  ::view-transition-old(passaggio-testata):not(:only-child),
+  ::view-transition-old(passaggio-tappe):not(:only-child),
+  ::view-transition-old(passaggio-pillola):not(:only-child),
+  ::view-transition-old(passaggio-erasmo):not(:only-child),
+  ::view-transition-old(passaggio-erasmo-barra):not(:only-child) { animation: none; opacity: 0; }
+  ::view-transition-new(passaggio-testata),
+  ::view-transition-new(passaggio-tappe),
+  ::view-transition-new(passaggio-pillola),
+  ::view-transition-new(passaggio-erasmo),
+  ::view-transition-new(passaggio-erasmo-barra) { animation: none; }
+
+  /* La riserva anima solo la parte in primo piano, anche nelle pagine con la mappa. */
+  :is(.passaggio-attesa, .passaggio-entrata, .passaggio-uscita) :where(
+    main:not(.mondo-scena, .mondo-confronto, :has(> .mondo-eroe, > [data-passaggio-segnaposto])),
+    main.mondo-scena > :not(.mondo-sfera),
+    main:has(> .mondo-eroe) > :not(.mondo-eroe),
+    main.mondo-confronto > section > :not(.mondo-eroe),
+    main .mondo-eroe-testo,
+    footer
+  ) { animation: var(--passaggio-animazione, none); }
+
+  .passaggio-attesa { --passaggio-animazione: passaggio-attesa 1ms both; }
+  .passaggio-entrata { --passaggio-animazione: passaggio-compare 280ms cubic-bezier(.22, 1, .36, 1) both; }
+  .passaggio-uscita { --passaggio-animazione: passaggio-opacita 180ms ease reverse both; }
+  .passaggio-entrata .percorso-tappe .attiva {
+    animation: passaggio-opacita 280ms cubic-bezier(.22, 1, .36, 1) both;
+  }
+  .passaggio-entrata .percorso-foto-eroe {
+    animation: passaggio-opacita 280ms cubic-bezier(.22, 1, .36, 1) both;
+  }
+
+  @keyframes passaggio-attesa {
+    from, to { opacity: 0; }
+  }
+  @keyframes passaggio-compare {
+    from { opacity: 0; translate: 0 8px; }
+    to { opacity: 1; translate: none; }
+  }
+}

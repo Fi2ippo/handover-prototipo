@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HANDOVER · Dove vai in Erasmus?</title>
+  <meta name="description" content="Cerca la tua città Erasmus o trovala sul globo: guide e consigli di chi c'è già stato.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/pagine.css">
+  <link rel="stylesheet" href="css/azzera.css">
+</head>
+<body class="pagina-home">
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+
+  <header class="testata testata-compatta testata-semplice">
+    <div class="barra">
+      <a class="marchio" href="index.html" data-marchio>HANDOVER</a>
+    </div>
+  </header>
+
+  <main id="contenuto" class="home" tabindex="-1">
+
+    <!-- In alto, centrati: titolo e ricerca -->
+    <section class="hero" id="scoperta">
+      <h1 class="titolo">Dove vai in Erasmus?</h1>
+      <nav class="selettore homepage-scelte" aria-label="Cosa vuoi fare">
+        <button type="button" aria-current="page" id="cerca-meta">Cerca una meta</button>
+        <a href="shaker.html">Confronta più mete</a>
+      </nav>
+
+      <form class="ricerca ricerca-home" id="ricerca" role="search">
+        <label for="campo" class="nascosto">Cerca una città o un paese</label>
+        <svg class="lente" aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="campo" type="text" autocomplete="off" spellcheck="false"
+               placeholder="Scrivi una città o un paese, oppure sceglila sul globo"
+               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggerimenti">
+        <button class="svuota" id="svuota" type="button" aria-label="Svuota la ricerca" hidden>×</button>
+        <button class="invia-ricerca" type="submit" aria-label="Cerca">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <ul class="suggerimenti" id="suggerimenti" role="listbox" aria-label="Città trovate" hidden></ul>
+      </form>
+    </section>
+
+    <!-- Al centro: il globo. Sopra di lui la scheda della città e il percorso -->
+    <section class="scena" id="scena" aria-label="Globo delle destinazioni">
+      <div class="colonna-globo" id="colonna-globo" aria-hidden="true"></div>
+      <div class="inquadratura-globo" id="inquadratura-globo" aria-hidden="true"></div>
+      <canvas id="globo" class="globo" tabindex="0"
+              role="img" aria-label="Globo interattivo con le destinazioni. Trascina o usa le frecce per ruotare. Seleziona un paese o una città. Puoi scegliere le città anche dalla ricerca."></canvas>
+      <p class="globo-aiuto" id="globo-aiuto">Trascina per ruotare · seleziona un paese o una città</p>
+      <p class="globo-nota" id="globo-nota" hidden>Il globo non si può disegnare su questo dispositivo: usa la ricerca o i nomi qui sopra.</p>
+
+      <aside class="anteprima pannello-paese" id="pannello-paese" aria-labelledby="paese-nome" hidden>
+        <div class="paese-testa">
+          <div>
+            <h2 id="paese-nome" tabindex="-1"></h2>
+            <p id="paese-descrizione"></p>
+          </div>
+          <button class="chiudi" id="paese-chiudi" type="button" aria-label="Chiudi l’elenco delle città">×</button>
+        </div>
+        <div class="paese-elenco">
+          <ul class="paese-citta" id="paese-citta" aria-label="Città del paese"></ul>
+        </div>
+      </aside>
+      <aside class="anteprima" id="scelta" hidden aria-labelledby="scelta-nome"></aside>
+
+      <!-- Percorso: pannello a destra, il globo resta visibile -->
+      <div id="percorso" class="percorso" hidden aria-live="polite">
+        <div class="percorso-testa">
+          <button class="testo-btn" id="indietro" type="button">← Indietro</button>
+          <span class="percorso-passo" id="percorso-passo">1 di 3</span>
+          <button class="chiudi" id="esci" type="button" aria-label="Esci dal percorso">×</button>
+        </div>
+        <div class="avanzamento" aria-hidden="true"><span id="barra"></span></div>
+        <ul class="riassunto" id="riassunto" aria-label="Le tue risposte"></ul>
+        <div id="domanda" class="domanda"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="piede">
+    <span>Prototipo universitario · Universidad de Málaga, 2026</span>
+    <span>Dati delle città con fonte e stato di verifica. I racconti sono di prova. <a href="metodo.html">Come leggiamo i dati</a></span>
+  </footer>
+
+  <script src="js/marchio.js"></script>
+  <script src="js/contesto.js"></script>
+  <script src="js/testata.js"></script>
+  <script src="js/dati.js"></script>
+  <script src="js/checklist.js"></script>
+  <script src="js/globo.js"></script>
+  <script src="js/ricerca.js"></script>
+  <script src="js/anteprima.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/azzera.js"></script>
+</body>
+</html>

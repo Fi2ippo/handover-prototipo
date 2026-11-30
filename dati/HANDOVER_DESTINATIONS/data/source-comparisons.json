@@ -1,0 +1,574 @@
+{
+  "schema": "2.0",
+  "generato": "2026-11-19",
+  "descrizione": "Confronto delle fonti per l'affitto della stanza: valori, misure, tipo di prezzo, scarto e decisione.",
+  "confronti": [
+    {
+      "city_id": "at-vienna",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "ha_q3_2026",
+          "value": 619,
+          "currency": "EUR",
+          "measure": "stanza arredata",
+          "period": "Q3 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 475,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato (5 risposte)",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": null,
+      "esito": "estimated",
+      "nota": "Una sola fonte di mercato (HousingAnywhere)."
+    },
+    {
+      "city_id": "be-brussels",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "ha_q3_2026",
+          "value": 650,
+          "currency": "EUR",
+          "measure": "stanza arredata",
+          "period": "Q3 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "bx1_2026",
+          "value": 705,
+          "currency": "EUR",
+          "measure": "media degli alloggi per studenti (kot e stanze)",
+          "period": "2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "jeminforme_bxl",
+          "value": "450–750",
+          "currency": "EUR",
+          "measure": "forbice indicativa dei kot",
+          "period": "non dichiarato",
+          "price_type": "richiesto",
+          "comparabile": false
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 533,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato (3 risposte)",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": 8.5,
+      "esito": "verified",
+      "nota": "Due fonti entro l'8% (HousingAnywhere 650 €, BX1 705 €); BX1 include i kot."
+    },
+    {
+      "city_id": "cz-prague",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "immobiliare_europa_2025",
+          "value": 702,
+          "currency": "EUR",
+          "measure": "stanza singola",
+          "period": "2025",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "cushman_cz_2026",
+          "value": 13800,
+          "currency": "CZK",
+          "measure": "alloggio studentesco privato (posto letto/stanza)",
+          "period": "2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "cushman_cz_2026",
+          "value": 6000,
+          "currency": "CZK",
+          "measure": "residenza universitaria pubblica",
+          "period": "2026",
+          "price_type": "listino",
+          "comparabile": false
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 800,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato (1 risposta)",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": null,
+      "esito": "unavailable",
+      "nota": "Conflitto: 702 € (Immobiliare, 2025) contro 13.800 CZK (Cushman 2026, alloggio studentesco privato). Misure diverse, nessuna seconda fonte sulla stanza in appartamento."
+    },
+    {
+      "city_id": "de-berlin",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "mlp_2026",
+          "value": 659,
+          "currency": "EUR",
+          "measure": "stanza in WG, affitto caldo (con spese)",
+          "period": "2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "ha_q4_2025",
+          "value": 633,
+          "currency": "EUR",
+          "measure": "stanza arredata",
+          "period": "Q4 2025",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 4254,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato (5 risposte): valore anomalo",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": 4.1,
+      "esito": "verified",
+      "nota": "Due fonti entro il 4% (MLP/IW 659 € caldo, HousingAnywhere 633 €). Attenzione: affitto caldo = spese incluse."
+    },
+    {
+      "city_id": "dk-copenhagen",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "bolius_boligportal",
+          "value": 4800,
+          "currency": "DKK",
+          "measure": "stanza privata (dati 2022)",
+          "period": "2022",
+          "price_type": "richiesto",
+          "comparabile": true
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": null,
+      "esito": "unavailable",
+      "nota": "Unico dato di mercato del 2022: troppo vecchio per il 2026."
+    },
+    {
+      "city_id": "es-madrid",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "idealista_hab_2t2026",
+          "value": 550,
+          "currency": "EUR",
+          "measure": "stanza in appartamento condiviso, media città",
+          "period": "2º trim. 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "idealista_hab_1t2026",
+          "value": 587,
+          "currency": "EUR",
+          "measure": "stanza in appartamento condiviso, media città",
+          "period": "1º trim. 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "ha_q3_2026",
+          "value": 660,
+          "currency": "EUR",
+          "measure": "stanza arredata, affitto medio termine",
+          "period": "Q3 2026",
+          "price_type": "richiesto",
+          "comparabile": false
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 542,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato da studenti Erasmus (14 risposte)",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": 6.7,
+      "esito": "estimated",
+      "nota": "Valore idealista più recente. HousingAnywhere (660 €) misura stanze arredate a medio termine: +20%, non confermabile come stesso dato."
+    },
+    {
+      "city_id": "es-malaga",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "idealista_hab_2t2026",
+          "value": 450,
+          "currency": "EUR",
+          "measure": "stanza in appartamento condiviso",
+          "period": "2º trim. 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "idealista_hab_1t2026",
+          "value": 437,
+          "currency": "EUR",
+          "measure": "stanza in appartamento condiviso",
+          "period": "1º trim. 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 386,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato da studenti Erasmus (7 risposte)",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": 3.0,
+      "esito": "estimated",
+      "nota": "Una sola fonte di mercato (idealista, due trimestri coerenti). Manca una seconda fonte indipendente."
+    },
+    {
+      "city_id": "fi-helsinki",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "hoas_2026",
+          "value": "477–589",
+          "currency": "EUR",
+          "measure": "stanza in appartamento condiviso HOAS per studenti in scambio",
+          "period": "2026",
+          "price_type": "listino",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": null,
+      "esito": "unavailable",
+      "nota": "Nessuna fonte sul mercato privato. Disponibile solo il listino HOAS per studenti in scambio (477–589 €)."
+    },
+    {
+      "city_id": "fr-paris",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "locservice_2026",
+          "value": 776,
+          "currency": "EUR",
+          "measure": "alloggio richiesto da studenti, spese incluse (CC)",
+          "period": "2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "immojeune_2026",
+          "value": 823,
+          "currency": "EUR",
+          "measure": "annunci per studenti",
+          "period": "giugno 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 543,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato (13 risposte)",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": 6.1,
+      "esito": "verified",
+      "nota": "Due fonti studentesche entro il 6% (LocService 776 € spese incluse, ImmoJeune 823 €). Misurano 'alloggio per studenti', non solo stanze in condivisione."
+    },
+    {
+      "city_id": "hu-budapest",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "ha_q3_2026",
+          "value": 380,
+          "currency": "EUR",
+          "measure": "stanza arredata",
+          "period": "Q3 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 350,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato (4 risposte)",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": null,
+      "esito": "estimated",
+      "nota": "Una sola fonte di mercato (HousingAnywhere). L'app (350 €, 4 risposte) è coerente ma misura un'altra cosa (spesa dichiarata)."
+    },
+    {
+      "city_id": "ie-dublin",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "daft_q1_2026",
+          "value": 804,
+          "currency": "EUR",
+          "measure": "stanza singola in casa, senza bagno privato, Dublino centro",
+          "period": "Q1 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "daft_q1_2026",
+          "value": 944,
+          "currency": "EUR",
+          "measure": "stanza doppia in casa, senza bagno privato, Dublino centro",
+          "period": "Q1 2026",
+          "price_type": "richiesto",
+          "comparabile": false
+        },
+        {
+          "source_id": "daft_q1_2026",
+          "value": 1002,
+          "currency": "EUR",
+          "measure": "stanza singola in appartamento, senza bagno privato, Dublino centro",
+          "period": "Q1 2026",
+          "price_type": "richiesto",
+          "comparabile": false
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 0,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato = 0 (2 risposte): valore non plausibile",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": null,
+      "esito": "estimated",
+      "nota": "Una sola fonte (Daft.ie, stanza singola in casa, Dublino centro). Fuori dal centro i prezzi sono diversi."
+    },
+    {
+      "city_id": "it-rome",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "immobiliare_stanze_2026",
+          "value": 615,
+          "currency": "EUR",
+          "measure": "stanza singola",
+          "period": "agosto 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "ha_q3_2026",
+          "value": 610,
+          "currency": "EUR",
+          "measure": "stanza arredata",
+          "period": "Q3 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 632,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato (10 risposte)",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": 0.8,
+      "esito": "verified",
+      "nota": "Due fonti indipendenti entro l'1% (Immobiliare.it 615 €, HousingAnywhere 610 €)."
+    },
+    {
+      "city_id": "nl-amsterdam",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "ha_q3_2026",
+          "value": 1000,
+          "currency": "EUR",
+          "measure": "stanza arredata",
+          "period": "Q3 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 800,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato (1 risposta)",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": null,
+      "esito": "estimated",
+      "nota": "Una sola fonte di mercato (HousingAnywhere). L'app ha 1 sola risposta."
+    },
+    {
+      "city_id": "pl-warsaw",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "otodom_2026",
+          "value": 1301,
+          "currency": "PLN",
+          "measure": "quota per persona di un 40–59 m² diviso in tre (calcolo)",
+          "period": "aprile 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "otodom_2026",
+          "value": "1100–2000",
+          "currency": "PLN",
+          "measure": "forbice delle stanze singole in annuncio",
+          "period": "aprile 2026",
+          "price_type": "richiesto",
+          "comparabile": false
+        },
+        {
+          "source_id": "amron_2026",
+          "value": 813,
+          "currency": "PLN",
+          "measure": "residenza pubblica, stanza singola",
+          "period": "2026",
+          "price_type": "listino",
+          "comparabile": false
+        },
+        {
+          "source_id": "amron_2026",
+          "value": 674,
+          "currency": "PLN",
+          "measure": "residenza pubblica, stanza condivisa",
+          "period": "2026",
+          "price_type": "listino",
+          "comparabile": false
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 306,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato (4 risposte)",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": null,
+      "esito": "estimated",
+      "nota": "Valore calcolato da Otodom (quota di un appartamento diviso in tre), non una media di stanze. Circa 300 € al cambio indicativo: coerente con l'app (306 €)."
+    },
+    {
+      "city_id": "pt-lisbon",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "idealista_pt_2t2026",
+          "value": 570,
+          "currency": "EUR",
+          "measure": "stanza in appartamento condiviso",
+          "period": "2º trim. 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "ha_q3_2026",
+          "value": 560,
+          "currency": "EUR",
+          "measure": "stanza arredata",
+          "period": "Q3 2026",
+          "price_type": "richiesto",
+          "comparabile": true
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 364,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato (8 risposte)",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": 1.8,
+      "esito": "verified",
+      "nota": "Due fonti indipendenti entro il 2% (idealista 570 €, HousingAnywhere 560 €)."
+    },
+    {
+      "city_id": "se-stockholm",
+      "campo": "affitto_stanza_condivisa",
+      "valori": [
+        {
+          "source_id": "sssb_2026",
+          "value": "4450–4770",
+          "currency": "SEK",
+          "measure": "stanza in corridoio della fondazione SSSB",
+          "period": "luglio 2026",
+          "price_type": "listino",
+          "comparabile": false
+        },
+        {
+          "source_id": "zmarta_2026",
+          "value": "9116–9660",
+          "currency": "SEK",
+          "measure": "monolocale in subaffitto (non è una stanza)",
+          "period": "2026",
+          "price_type": "richiesto",
+          "comparabile": false
+        },
+        {
+          "source_id": "erasmusapp_living",
+          "value": 400,
+          "currency": "EUR",
+          "measure": "alloggio dichiarato (4 risposte)",
+          "period": "non dichiarato",
+          "price_type": "pagato",
+          "comparabile": false
+        }
+      ],
+      "scarto_percentuale_tra_comparabili_in_eur": null,
+      "esito": "unavailable",
+      "nota": "Nessuna fonte sulla stanza nel mercato privato. Disponibili solo stanze SSSB (listino) e monolocali in subaffitto (altra misura)."
+    }
+  ]
+}

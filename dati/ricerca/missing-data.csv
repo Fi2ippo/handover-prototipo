@@ -1,0 +1,413 @@
+city_id,campo,stato,motivo,fonti_alternative
+es-malaga,fascia_affitto,unavailable,Nessuna fonte con minimo e massimo documentati. La guida Studcasa indica 350–500 € senza metodo: solo confronto interno.,"osservatori nazionali (INE Urban Audit, Immobiliare.it, idealista) con quartili"
+es-malaga,costo_senza_affitto,unavailable,L'Erasmus+ App mostra 486 €/mese di 'costo di vita' (7 risposte) ma non dice se include l'alloggio: non pubblicabile finché non è chiarito.,chiarimento Erasmus+ App; ESNsurvey per paese; uffici internazionali
+es-malaga,spesa_totale,unavailable,Nessuna fonte specifica per Málaga. La fascia Studcasa (750–1.250 €) è la stessa per tutta la Spagna.,uffici internazionali (stime ufficiali di bilancio per studenti in arrivo)
+es-malaga,trasporti,unavailable,Da cercare: tariffe studenti EMT Málaga e Metro de Málaga (fonte ufficiale dell'azienda di trasporto).,sito ufficiale dell'azienda di trasporto locale
+es-malaga,alloggio_universitario,unavailable,L'UMA non gestisce alloggi propri: indirizza a residenze private convenzionate. Prezzi delle residenze non ancora raccolti da fonte ufficiale.,listini ufficiali delle residenze universitarie
+it-rome,fascia_affitto,unavailable,Nessuna fascia documentata a livello di città.,"osservatori nazionali (INE Urban Audit, Immobiliare.it, idealista) con quartili"
+it-rome,costo_senza_affitto,unavailable,"Erasmus+ App: 695 € di 'costo di vita' (10 risposte), definizione non chiara.",chiarimento Erasmus+ App; ESNsurvey per paese; uffici internazionali
+it-rome,spesa_totale,unavailable,La fascia Studcasa (750–1.300 €) è la stessa per tutta l'Italia.,uffici internazionali (stime ufficiali di bilancio per studenti in arrivo)
+it-rome,trasporti,unavailable,Da cercare: abbonamento studenti ATAC / Regione Lazio.,sito ufficiale dell'azienda di trasporto locale
+it-rome,alloggio_universitario,unavailable,Da cercare: residenze DiSCo Lazio (riservate a chi ha borsa regionale) e residenze degli atenei.,listini ufficiali delle residenze universitarie
+pt-lisbon,fascia_affitto,unavailable,La guida Studcasa indica 600–800 € senza metodo: solo confronto interno.,"osservatori nazionali (INE Urban Audit, Immobiliare.it, idealista) con quartili"
+pt-lisbon,costo_senza_affitto,unavailable,"Erasmus+ App: 558 € di 'costo di vita' (8 risposte), definizione non chiara.",chiarimento Erasmus+ App; ESNsurvey per paese; uffici internazionali
+pt-lisbon,spesa_totale,unavailable,La fascia Studcasa (750–1.150 €) è la stessa per tutto il Portogallo.,uffici internazionali (stime ufficiali di bilancio per studenti in arrivo)
+pt-lisbon,trasporti,unavailable,"Da cercare: passe Navegante (tariffa giovani/studenti), fonte Transportes Metropolitanos de Lisboa.",sito ufficiale dell'azienda di trasporto locale
+pt-lisbon,alloggio_universitario,unavailable,Da cercare: residenze dei Serviços de Ação Social dell'Universidade de Lisboa.,listini ufficiali delle residenze universitarie
+cz-prague,affitto_stanza,unavailable,Nessuna misura recente e documentata del prezzo di una stanza in appartamento condiviso. Erasmus+ App: 800 € con 1 sola risposta; Immobiliare.it: 702 € (2025); HousingAnywhere non pubblica la cifra. Conflitto aperto.,report originale idealista / Sreality / Bezrealitky; osservatori universitari
+cz-prague,costo_senza_affitto,unavailable,Erasmus+ App: 690 € con 1 risposta. Non utilizzabile.,chiarimento Erasmus+ App; ESNsurvey per paese; uffici internazionali
+cz-prague,spesa_totale,unavailable,La fascia Studcasa (550–900 €) è la stessa per tutta la Cechia.,uffici internazionali (stime ufficiali di bilancio per studenti in arrivo)
+cz-prague,trasporti,unavailable,Da cercare: tariffe PID per studenti (Pražská integrovaná doprava).,sito ufficiale dell'azienda di trasporto locale
+de-berlin,fascia_affitto,unavailable,Collegi Studierendenwerk: fascia da raccogliere dal sito ufficiale stw.berlin.,"osservatori nazionali (INE Urban Audit, Immobiliare.it, idealista) con quartili"
+de-berlin,costo_senza_affitto,unavailable,Erasmus+ App: 4.785 € con 5 risposte. Dato corrotto da valori anomali.,chiarimento Erasmus+ App; ESNsurvey per paese; uffici internazionali
+de-berlin,spesa_totale,unavailable,La fascia Studcasa (850–1.300 €) è la stessa per tutta la Germania.,uffici internazionali (stime ufficiali di bilancio per studenti in arrivo)
+de-berlin,trasporti,unavailable,Da cercare: Semesterticket / Deutschlandticket per studenti (fonte BVG/VBB o università).,sito ufficiale dell'azienda di trasporto locale
+de-berlin,alloggio_universitario,unavailable,Da cercare: listino studierendenWERK BERLIN.,listini ufficiali delle residenze universitarie
+es-malaga,clima,unverified,Trascritto da Wikipedia,https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos
+it-rome,clima,unverified,Trascritto da Wikipedia,https://www.ncei.noaa.gov/products/land-based-station/climate-normals
+pt-lisbon,clima,unverified,Trascritto da Wikipedia,https://www.ipma.pt/pt/oclima/normais.clima/
+cz-prague,clima,unverified,Trascritto da Wikipedia,https://www.chmi.cz/historicka-data/pocasi/mesicni-data
+de-berlin,clima,unverified,Trascritto da Wikipedia,https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/multi_annual/
+es-malaga,lingua_corsi,unavailable,Non verificata,catalogo corsi per studenti in scambio dell'università
+es-malaga,indicatore_Affordability,unavailable,Metodo non approvato,"Derivarlo dall'affitto della stanza scelto in city-costs.json (fasce documentate, es. sotto 400 / 400–550 / 550–700 / oltre 700 €)."
+es-malaga,indicatore_Warmth,unavailable,Metodo non approvato,Derivarlo dalle normali climatiche 1991–2020 (temperatura media di gennaio e numero di mesi sopra 15 °C) da city-climate.json.
+es-malaga,indicatore_English,unavailable,Metodo non approvato,"Solo come dato nazionale dichiarato (es. EF English Proficiency Index o Eurostat 'lingue straniere conosciute'), mai come punteggio della città. Per i corsi: lingua verificata dall'università."
+es-malaga,indicatore_Safety,unavailable,Metodo non approvato,Eurostat urb_clivcon (reati registrati per città) dove esiste; altrimenti non mostrarlo. Evitare indici crowdsourced senza metodo.
+es-malaga,indicatore_Culture,unavailable,Metodo non approvato,Non trasformarlo in numero: è un giudizio. Meglio i racconti degli studenti (sezione Racconti).
+es-malaga,indicatore_Nightlife,unavailable,Metodo non approvato,"Come Cultura: solo dai racconti, con il numero di racconti dichiarato."
+it-rome,lingua_corsi,unavailable,Non verificata,catalogo corsi per studenti in scambio dell'università
+it-rome,indicatore_Affordability,unavailable,Metodo non approvato,"Derivarlo dall'affitto della stanza scelto in city-costs.json (fasce documentate, es. sotto 400 / 400–550 / 550–700 / oltre 700 €)."
+it-rome,indicatore_Warmth,unavailable,Metodo non approvato,Derivarlo dalle normali climatiche 1991–2020 (temperatura media di gennaio e numero di mesi sopra 15 °C) da city-climate.json.
+it-rome,indicatore_English,unavailable,Metodo non approvato,"Solo come dato nazionale dichiarato (es. EF English Proficiency Index o Eurostat 'lingue straniere conosciute'), mai come punteggio della città. Per i corsi: lingua verificata dall'università."
+it-rome,indicatore_Safety,unavailable,Metodo non approvato,Eurostat urb_clivcon (reati registrati per città) dove esiste; altrimenti non mostrarlo. Evitare indici crowdsourced senza metodo.
+it-rome,indicatore_Culture,unavailable,Metodo non approvato,Non trasformarlo in numero: è un giudizio. Meglio i racconti degli studenti (sezione Racconti).
+it-rome,indicatore_Nightlife,unavailable,Metodo non approvato,"Come Cultura: solo dai racconti, con il numero di racconti dichiarato."
+pt-lisbon,lingua_corsi,unavailable,Non verificata,catalogo corsi per studenti in scambio dell'università
+pt-lisbon,indicatore_Affordability,unavailable,Metodo non approvato,"Derivarlo dall'affitto della stanza scelto in city-costs.json (fasce documentate, es. sotto 400 / 400–550 / 550–700 / oltre 700 €)."
+pt-lisbon,indicatore_Warmth,unavailable,Metodo non approvato,Derivarlo dalle normali climatiche 1991–2020 (temperatura media di gennaio e numero di mesi sopra 15 °C) da city-climate.json.
+pt-lisbon,indicatore_English,unavailable,Metodo non approvato,"Solo come dato nazionale dichiarato (es. EF English Proficiency Index o Eurostat 'lingue straniere conosciute'), mai come punteggio della città. Per i corsi: lingua verificata dall'università."
+pt-lisbon,indicatore_Safety,unavailable,Metodo non approvato,Eurostat urb_clivcon (reati registrati per città) dove esiste; altrimenti non mostrarlo. Evitare indici crowdsourced senza metodo.
+pt-lisbon,indicatore_Culture,unavailable,Metodo non approvato,Non trasformarlo in numero: è un giudizio. Meglio i racconti degli studenti (sezione Racconti).
+pt-lisbon,indicatore_Nightlife,unavailable,Metodo non approvato,"Come Cultura: solo dai racconti, con il numero di racconti dichiarato."
+cz-prague,lingua_corsi,unavailable,Non verificata,catalogo corsi per studenti in scambio dell'università
+cz-prague,indicatore_Affordability,unavailable,Metodo non approvato,"Derivarlo dall'affitto della stanza scelto in city-costs.json (fasce documentate, es. sotto 400 / 400–550 / 550–700 / oltre 700 €)."
+cz-prague,indicatore_Warmth,unavailable,Metodo non approvato,Derivarlo dalle normali climatiche 1991–2020 (temperatura media di gennaio e numero di mesi sopra 15 °C) da city-climate.json.
+cz-prague,indicatore_English,unavailable,Metodo non approvato,"Solo come dato nazionale dichiarato (es. EF English Proficiency Index o Eurostat 'lingue straniere conosciute'), mai come punteggio della città. Per i corsi: lingua verificata dall'università."
+cz-prague,indicatore_Safety,unavailable,Metodo non approvato,Eurostat urb_clivcon (reati registrati per città) dove esiste; altrimenti non mostrarlo. Evitare indici crowdsourced senza metodo.
+cz-prague,indicatore_Culture,unavailable,Metodo non approvato,Non trasformarlo in numero: è un giudizio. Meglio i racconti degli studenti (sezione Racconti).
+cz-prague,indicatore_Nightlife,unavailable,Metodo non approvato,"Come Cultura: solo dai racconti, con il numero di racconti dichiarato."
+de-berlin,lingua_corsi,unavailable,Non verificata,catalogo corsi per studenti in scambio dell'università
+de-berlin,indicatore_Affordability,unavailable,Metodo non approvato,"Derivarlo dall'affitto della stanza scelto in city-costs.json (fasce documentate, es. sotto 400 / 400–550 / 550–700 / oltre 700 €)."
+de-berlin,indicatore_Warmth,unavailable,Metodo non approvato,Derivarlo dalle normali climatiche 1991–2020 (temperatura media di gennaio e numero di mesi sopra 15 °C) da city-climate.json.
+de-berlin,indicatore_English,unavailable,Metodo non approvato,"Solo come dato nazionale dichiarato (es. EF English Proficiency Index o Eurostat 'lingue straniere conosciute'), mai come punteggio della città. Per i corsi: lingua verificata dall'università."
+de-berlin,indicatore_Safety,unavailable,Metodo non approvato,Eurostat urb_clivcon (reati registrati per città) dove esiste; altrimenti non mostrarlo. Evitare indici crowdsourced senza metodo.
+de-berlin,indicatore_Culture,unavailable,Metodo non approvato,Non trasformarlo in numero: è un giudizio. Meglio i racconti degli studenti (sezione Racconti).
+de-berlin,indicatore_Nightlife,unavailable,Metodo non approvato,"Come Cultura: solo dai racconti, con il numero di racconti dichiarato."
+ar-buenos-aires,tutti,da_fare,Solo inventario,fase 5
+ar-buenos-aires,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ar-cordoba,tutti,da_fare,Solo inventario,fase 5
+ar-cordoba,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ar-santa-fe,tutti,da_fare,Solo inventario,fase 5
+ar-santa-fe,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+au-sydney,tutti,da_fare,Solo inventario,fase 5
+au-sydney,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+au-melbourne,tutti,da_fare,Solo inventario,fase 5
+au-melbourne,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+au-brisbane,tutti,da_fare,Solo inventario,fase 5
+au-brisbane,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+au-wollongong,tutti,da_fare,Solo inventario,fase 5
+au-wollongong,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+au-adelaide,tutti,da_fare,Solo inventario,fase 5
+au-adelaide,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+at-vienna,tutti,da_fare,Solo inventario,fase 5
+at-graz,tutti,da_fare,Solo inventario,fase 5
+at-innsbruck,tutti,da_fare,Solo inventario,fase 5
+at-linz,tutti,da_fare,Solo inventario,fase 5
+at-salzburg,tutti,da_fare,Solo inventario,fase 5
+az-baku,tutti,da_fare,Solo inventario,fase 5
+bh-manama,tutti,da_fare,Solo inventario,fase 5
+be-brussels,tutti,da_fare,Solo inventario,fase 5
+be-antwerpen,tutti,da_fare,Solo inventario,fase 5
+be-leuven,tutti,da_fare,Solo inventario,fase 5
+be-liege,tutti,da_fare,Solo inventario,fase 5
+be-gent,tutti,da_fare,Solo inventario,fase 5
+bo-la-paz,tutti,da_fare,Solo inventario,fase 5
+bo-cochabamba,tutti,da_fare,Solo inventario,fase 5
+ba-sarajevo,tutti,da_fare,Solo inventario,fase 5
+br-rio-de-janeiro,tutti,da_fare,Solo inventario,fase 5
+br-rio-de-janeiro,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+br-sao-paulo,tutti,da_fare,Solo inventario,fase 5
+br-sao-paulo,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+br-belo-horizonte,tutti,da_fare,Solo inventario,fase 5
+br-belo-horizonte,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+br-ribeirao-preto,tutti,da_fare,Solo inventario,fase 5
+br-ribeirao-preto,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+br-curitiba,tutti,da_fare,Solo inventario,fase 5
+br-curitiba,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+cm-yaounde,tutti,da_fare,Solo inventario,fase 5
+ca-montreal,tutti,da_fare,Solo inventario,fase 5
+ca-montreal,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ca-toronto,tutti,da_fare,Solo inventario,fase 5
+ca-toronto,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ca-vancouver,tutti,da_fare,Solo inventario,fase 5
+ca-vancouver,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ca-ottawa,tutti,da_fare,Solo inventario,fase 5
+ca-ottawa,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ca-qu-bec-city,tutti,da_fare,Solo inventario,fase 5
+ca-qu-bec-city,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ca-london-ontario,tutti,da_fare,Solo inventario,fase 5
+ca-london-ontario,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ca-hamilton,tutti,da_fare,Solo inventario,fase 5
+ca-hamilton,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ca-edmonton,tutti,da_fare,Solo inventario,fase 5
+ca-edmonton,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ca-antigonish,tutti,da_fare,Solo inventario,fase 5
+ca-antigonish,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ca-waterloo-ontario,tutti,da_fare,Solo inventario,fase 5
+ca-waterloo-ontario,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ca-halifax,tutti,da_fare,Solo inventario,fase 5
+ca-halifax,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ca-st-catharines,tutti,da_fare,Solo inventario,fase 5
+ca-st-catharines,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+cl-santiago,tutti,da_fare,Solo inventario,fase 5
+cl-santiago,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+cl-valparaiso-vina-del-mar,tutti,da_fare,Solo inventario,fase 5
+cl-valparaiso-vina-del-mar,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+cl-concepcion,tutti,da_fare,Solo inventario,fase 5
+cl-concepcion,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+cn-shanghai,tutti,da_fare,Solo inventario,fase 5
+cn-beijing,tutti,da_fare,Solo inventario,fase 5
+cn-macau,tutti,da_fare,Solo inventario,fase 5
+cn-chengdu,tutti,da_fare,Solo inventario,fase 5
+cn-suzhou,tutti,da_fare,Solo inventario,fase 5
+cn-hangzhou,tutti,da_fare,Solo inventario,fase 5
+cn-nanjing,tutti,da_fare,Solo inventario,fase 5
+cn-guangzhou,tutti,da_fare,Solo inventario,fase 5
+cn-wuhan,tutti,da_fare,Solo inventario,fase 5
+cn-shenzhen,tutti,da_fare,Solo inventario,fase 5
+cn-tianjin,tutti,da_fare,Solo inventario,fase 5
+cn-hefei,tutti,da_fare,Solo inventario,fase 5
+cn-zhuhai,tutti,da_fare,Solo inventario,fase 5
+co-bogota,tutti,da_fare,Solo inventario,fase 5
+co-cali,tutti,da_fare,Solo inventario,fase 5
+co-medellin,tutti,da_fare,Solo inventario,fase 5
+cr-san-jose,tutti,da_fare,Solo inventario,fase 5
+hr-zagreb,tutti,da_fare,Solo inventario,fase 5
+cy-nicosia,tutti,da_fare,Solo inventario,fase 5
+cz-brno,tutti,da_fare,Solo inventario,fase 5
+cz-ostrava,tutti,da_fare,Solo inventario,fase 5
+cz-olomouc,tutti,da_fare,Solo inventario,fase 5
+dk-copenhagen,tutti,da_fare,Solo inventario,fase 5
+dk-odense,tutti,da_fare,Solo inventario,fase 5
+do-santo-domingo,tutti,da_fare,Solo inventario,fase 5
+ec-quito,tutti,da_fare,Solo inventario,fase 5
+ec-quito,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+eg-cairo,tutti,da_fare,Solo inventario,fase 5
+ee-tallinn,tutti,da_fare,Solo inventario,fase 5
+ee-tartu,tutti,da_fare,Solo inventario,fase 5
+fi-helsinki,tutti,da_fare,Solo inventario,fase 5
+fi-jyvaskyla,tutti,da_fare,Solo inventario,fase 5
+fi-turku,tutti,da_fare,Solo inventario,fase 5
+fi-vaasa,tutti,da_fare,Solo inventario,fase 5
+fi-oulu,tutti,da_fare,Solo inventario,fase 5
+fi-kuopio,tutti,da_fare,Solo inventario,fase 5
+fi-tampere,tutti,da_fare,Solo inventario,fase 5
+fr-paris,tutti,da_fare,Solo inventario,fase 5
+fr-lyon,tutti,da_fare,Solo inventario,fase 5
+fr-lille,tutti,da_fare,Solo inventario,fase 5
+fr-montpellier,tutti,da_fare,Solo inventario,fase 5
+fr-toulouse,tutti,da_fare,Solo inventario,fase 5
+fr-grenoble,tutti,da_fare,Solo inventario,fase 5
+fr-rennes,tutti,da_fare,Solo inventario,fase 5
+fr-aix-en-provence,tutti,da_fare,Solo inventario,fase 5
+fr-bordeaux,tutti,da_fare,Solo inventario,fase 5
+fr-marseille,tutti,da_fare,Solo inventario,fase 5
+fr-nice,tutti,da_fare,Solo inventario,fase 5
+fr-reims,tutti,da_fare,Solo inventario,fase 5
+fr-rouen,tutti,da_fare,Solo inventario,fase 5
+fr-strasbourg,tutti,da_fare,Solo inventario,fase 5
+de-munich,tutti,da_fare,Solo inventario,fase 5
+de-frankfurt,tutti,da_fare,Solo inventario,fase 5
+de-cologne,tutti,da_fare,Solo inventario,fase 5
+de-dortmund,tutti,da_fare,Solo inventario,fase 5
+de-pforzheim,tutti,da_fare,Solo inventario,fase 5
+de-valendar,tutti,da_fare,Solo inventario,fase 5
+de-aachen,tutti,da_fare,Solo inventario,fase 5
+de-hamburg,tutti,da_fare,Solo inventario,fase 5
+de-leipzig,tutti,da_fare,Solo inventario,fase 5
+de-nuremberg,tutti,da_fare,Solo inventario,fase 5
+de-stuttgart,tutti,da_fare,Solo inventario,fase 5
+de-tubingen,tutti,da_fare,Solo inventario,fase 5
+gh-accra,tutti,da_fare,Solo inventario,fase 5
+gr-athens,tutti,da_fare,Solo inventario,fase 5
+gr-thessaloniki,tutti,da_fare,Solo inventario,fase 5
+hk-hong-kong,tutti,da_fare,Solo inventario,fase 5
+hu-budapest,tutti,da_fare,Solo inventario,fase 5
+is-reykjavik,tutti,da_fare,Solo inventario,fase 5
+in-mumbai,tutti,da_fare,Solo inventario,fase 5
+in-bangalore,tutti,da_fare,Solo inventario,fase 5
+in-chennai,tutti,da_fare,Solo inventario,fase 5
+in-pune,tutti,da_fare,Solo inventario,fase 5
+id-jakarta,tutti,da_fare,Solo inventario,fase 5
+id-jakarta,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+id-bandung,tutti,da_fare,Solo inventario,fase 5
+id-bandung,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ie-dublin,tutti,da_fare,Solo inventario,fase 5
+ie-maynooth,tutti,da_fare,Solo inventario,fase 5
+ie-limerick,tutti,da_fare,Solo inventario,fase 5
+ie-galway,tutti,da_fare,Solo inventario,fase 5
+it-milan,tutti,da_fare,Solo inventario,fase 5
+it-bologna,tutti,da_fare,Solo inventario,fase 5
+it-turin,tutti,da_fare,Solo inventario,fase 5
+it-padova,tutti,da_fare,Solo inventario,fase 5
+it-naples,tutti,da_fare,Solo inventario,fase 5
+it-trento,tutti,da_fare,Solo inventario,fase 5
+it-parma,tutti,da_fare,Solo inventario,fase 5
+it-bari,tutti,da_fare,Solo inventario,fase 5
+it-castellanza,tutti,da_fare,Solo inventario,fase 5
+it-bergamo,tutti,da_fare,Solo inventario,fase 5
+it-lecce,tutti,da_fare,Solo inventario,fase 5
+it-cagliari,tutti,da_fare,Solo inventario,fase 5
+it-florence,tutti,da_fare,Solo inventario,fase 5
+it-genoa,tutti,da_fare,Solo inventario,fase 5
+it-modena,tutti,da_fare,Solo inventario,fase 5
+it-pavia,tutti,da_fare,Solo inventario,fase 5
+it-pisa,tutti,da_fare,Solo inventario,fase 5
+it-rimini,tutti,da_fare,Solo inventario,fase 5
+it-venice,tutti,da_fare,Solo inventario,fase 5
+it-verona,tutti,da_fare,Solo inventario,fase 5
+jp-tokyo,tutti,da_fare,Solo inventario,fase 5
+jp-kyoto,tutti,da_fare,Solo inventario,fase 5
+jp-nagoya,tutti,da_fare,Solo inventario,fase 5
+jp-beppu,tutti,da_fare,Solo inventario,fase 5
+jp-fukuoka,tutti,da_fare,Solo inventario,fase 5
+jp-kobe,tutti,da_fare,Solo inventario,fase 5
+kz-almaty,tutti,da_fare,Solo inventario,fase 5
+kz-almaty,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+lv-riga,tutti,da_fare,Solo inventario,fase 5
+lt-vilnius,tutti,da_fare,Solo inventario,fase 5
+lt-kaunas,tutti,da_fare,Solo inventario,fase 5
+lt-klaipeda,tutti,da_fare,Solo inventario,fase 5
+my-kuala-lumpur,tutti,da_fare,Solo inventario,fase 5
+my-kuala-lumpur,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+mx-mexico-city,tutti,da_fare,Solo inventario,fase 5
+mx-mexico-city,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+mx-monterrey,tutti,da_fare,Solo inventario,fase 5
+mx-monterrey,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+mx-guadalajara,tutti,da_fare,Solo inventario,fase 5
+mx-guadalajara,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+mx-puebla,tutti,da_fare,Solo inventario,fase 5
+mx-puebla,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+mx-queretaro,tutti,da_fare,Solo inventario,fase 5
+mx-queretaro,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+mx-leon,tutti,da_fare,Solo inventario,fase 5
+mx-leon,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+ma-casablanca,tutti,da_fare,Solo inventario,fase 5
+ma-rabat,tutti,da_fare,Solo inventario,fase 5
+nl-amsterdam,tutti,da_fare,Solo inventario,fase 5
+nl-groningen,tutti,da_fare,Solo inventario,fase 5
+nl-maastricht,tutti,da_fare,Solo inventario,fase 5
+nl-rotterdam,tutti,da_fare,Solo inventario,fase 5
+nl-breukelen,tutti,da_fare,Solo inventario,fase 5
+nl-delft,tutti,da_fare,Solo inventario,fase 5
+nl-utrecht,tutti,da_fare,Solo inventario,fase 5
+nz-auckland,tutti,da_fare,Solo inventario,fase 5
+nz-auckland,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+no-oslo,tutti,da_fare,Solo inventario,fase 5
+no-bergen,tutti,da_fare,Solo inventario,fase 5
+no-kristiansand,tutti,da_fare,Solo inventario,fase 5
+no-lillehammer,tutti,da_fare,Solo inventario,fase 5
+no-molde,tutti,da_fare,Solo inventario,fase 5
+no-trondheim,tutti,da_fare,Solo inventario,fase 5
+pe-lima,tutti,da_fare,Solo inventario,fase 5
+ph-manila,tutti,da_fare,Solo inventario,fase 5
+pl-warsaw,tutti,da_fare,Solo inventario,fase 5
+pl-krakow,tutti,da_fare,Solo inventario,fase 5
+pl-wroclaw,tutti,da_fare,Solo inventario,fase 5
+pl-poznan,tutti,da_fare,Solo inventario,fase 5
+pl-lodz,tutti,da_fare,Solo inventario,fase 5
+pl-gdansk,tutti,da_fare,Solo inventario,fase 5
+pl-lublin,tutti,da_fare,Solo inventario,fase 5
+pl-szczecin,tutti,da_fare,Solo inventario,fase 5
+pt-porto,tutti,da_fare,Solo inventario,fase 5
+pt-braga,tutti,da_fare,Solo inventario,fase 5
+pt-coimbra,tutti,da_fare,Solo inventario,fase 5
+ro-bucharest,tutti,da_fare,Solo inventario,fase 5
+ro-cluj-napoca,tutti,da_fare,Solo inventario,fase 5
+ro-timisoara,tutti,da_fare,Solo inventario,fase 5
+sn-dakar,tutti,da_fare,Solo inventario,fase 5
+sg-singapore,tutti,da_fare,Solo inventario,fase 5
+sk-bratislava,tutti,da_fare,Solo inventario,fase 5
+si-ljubljana,tutti,da_fare,Solo inventario,fase 5
+za-cape-town,tutti,da_fare,Solo inventario,fase 5
+kr-seoul,tutti,da_fare,Solo inventario,fase 5
+kr-daejeon,tutti,da_fare,Solo inventario,fase 5
+kr-suwon,tutti,da_fare,Solo inventario,fase 5
+kr-daegu,tutti,da_fare,Solo inventario,fase 5
+kr-incheon,tutti,da_fare,Solo inventario,fase 5
+es-madrid,tutti,da_fare,Solo inventario,fase 5
+es-barcelona,tutti,da_fare,Solo inventario,fase 5
+es-valencia,tutti,da_fare,Solo inventario,fase 5
+es-seville,tutti,da_fare,Solo inventario,fase 5
+es-bilbao,tutti,da_fare,Solo inventario,fase 5
+es-cordoba,tutti,da_fare,Solo inventario,fase 5
+es-granada,tutti,da_fare,Solo inventario,fase 5
+es-pamplona,tutti,da_fare,Solo inventario,fase 5
+es-oviedo,tutti,da_fare,Solo inventario,fase 5
+es-san-sebastian,tutti,da_fare,Solo inventario,fase 5
+es-murcia,tutti,da_fare,Solo inventario,fase 5
+es-a-coruna,tutti,da_fare,Solo inventario,fase 5
+es-alcala-de-henares,tutti,da_fare,Solo inventario,fase 5
+es-alicante,tutti,da_fare,Solo inventario,fase 5
+es-cadiz,tutti,da_fare,Solo inventario,fase 5
+es-castellon-de-la-plana,tutti,da_fare,Solo inventario,fase 5
+es-huelva,tutti,da_fare,Solo inventario,fase 5
+es-jaen,tutti,da_fare,Solo inventario,fase 5
+es-las-palmas-de-gran-canaria,tutti,da_fare,Solo inventario,fase 5
+es-palma,tutti,da_fare,Solo inventario,fase 5
+es-salamanca,tutti,da_fare,Solo inventario,fase 5
+es-santander,tutti,da_fare,Solo inventario,fase 5
+es-valladolid,tutti,da_fare,Solo inventario,fase 5
+es-zaragoza,tutti,da_fare,Solo inventario,fase 5
+se-stockholm,tutti,da_fare,Solo inventario,fase 5
+se-uppsala,tutti,da_fare,Solo inventario,fase 5
+se-lund,tutti,da_fare,Solo inventario,fase 5
+se-vasteras,tutti,da_fare,Solo inventario,fase 5
+se-jonkoping,tutti,da_fare,Solo inventario,fase 5
+se-skovde,tutti,da_fare,Solo inventario,fase 5
+se-kalmar,tutti,da_fare,Solo inventario,fase 5
+se-gothenburg,tutti,da_fare,Solo inventario,fase 5
+se-karlskrona,tutti,da_fare,Solo inventario,fase 5
+se-trollhattan,tutti,da_fare,Solo inventario,fase 5
+se-umea,tutti,da_fare,Solo inventario,fase 5
+ch-zurich,tutti,da_fare,Solo inventario,fase 5
+ch-lausanne,tutti,da_fare,Solo inventario,fase 5
+ch-geneva,tutti,da_fare,Solo inventario,fase 5
+ch-st-gallen,tutti,da_fare,Solo inventario,fase 5
+ch-bern,tutti,da_fare,Solo inventario,fase 5
+ch-basel,tutti,da_fare,Solo inventario,fase 5
+ch-winterthur,tutti,da_fare,Solo inventario,fase 5
+ch-olten,tutti,da_fare,Solo inventario,fase 5
+tw-taipei,tutti,da_fare,Solo inventario,fase 5
+tw-kaohsiung,tutti,da_fare,Solo inventario,fase 5
+tw-taoyuan,tutti,da_fare,Solo inventario,fase 5
+tw-hsinchu,tutti,da_fare,Solo inventario,fase 5
+th-bangkok,tutti,da_fare,Solo inventario,fase 5
+tn-tunis,tutti,da_fare,Solo inventario,fase 5
+tr-istanbul,tutti,da_fare,Solo inventario,fase 5
+tr-ankara,tutti,da_fare,Solo inventario,fase 5
+tr-izmir,tutti,da_fare,Solo inventario,fase 5
+ae-dubai,tutti,da_fare,Solo inventario,fase 5
+ae-al-ain,tutti,da_fare,Solo inventario,fase 5
+gb-london,tutti,da_fare,Solo inventario,fase 5
+gb-glasgow,tutti,da_fare,Solo inventario,fase 5
+gb-nottingham,tutti,da_fare,Solo inventario,fase 5
+gb-edinburgh,tutti,da_fare,Solo inventario,fase 5
+gb-manchester,tutti,da_fare,Solo inventario,fase 5
+gb-belfast,tutti,da_fare,Solo inventario,fase 5
+gb-cardiff-wales,tutti,da_fare,Solo inventario,fase 5
+gb-newcastle,tutti,da_fare,Solo inventario,fase 5
+gb-sheffield,tutti,da_fare,Solo inventario,fase 5
+gb-lancaster,tutti,da_fare,Solo inventario,fase 5
+gb-durham,tutti,da_fare,Solo inventario,fase 5
+gb-hatfield,tutti,da_fare,Solo inventario,fase 5
+gb-guildford,tutti,da_fare,Solo inventario,fase 5
+gb-sunderland,tutti,da_fare,Solo inventario,fase 5
+gb-coventry,tutti,da_fare,Solo inventario,fase 5
+us-new-york,tutti,da_fare,Solo inventario,fase 5
+us-new-york,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-los-angeles,tutti,da_fare,Solo inventario,fase 5
+us-los-angeles,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-boston,tutti,da_fare,Solo inventario,fase 5
+us-boston,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-san-diego,tutti,da_fare,Solo inventario,fase 5
+us-san-diego,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-miami,tutti,da_fare,Solo inventario,fase 5
+us-miami,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-bloomington,tutti,da_fare,Solo inventario,fase 5
+us-bloomington,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-raleigh,tutti,da_fare,Solo inventario,fase 5
+us-raleigh,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-columbia-south-carolina,tutti,da_fare,Solo inventario,fase 5
+us-columbia-south-carolina,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-fort-lauderdale-florida,tutti,da_fare,Solo inventario,fase 5
+us-fort-lauderdale-florida,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-new-orleans-louisiana,tutti,da_fare,Solo inventario,fase 5
+us-new-orleans-louisiana,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-philadelphia-pa,tutti,da_fare,Solo inventario,fase 5
+us-philadelphia-pa,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-blacksburg-va,tutti,da_fare,Solo inventario,fase 5
+us-blacksburg-va,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-buffalo-ny,tutti,da_fare,Solo inventario,fase 5
+us-buffalo-ny,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-charleston-sc,tutti,da_fare,Solo inventario,fase 5
+us-charleston-sc,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-orlando,tutti,da_fare,Solo inventario,fase 5
+us-orlando,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-el-paso-tx,tutti,da_fare,Solo inventario,fase 5
+us-el-paso-tx,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+us-wilmington-north-carolina,tutti,da_fare,Solo inventario,fase 5
+us-wilmington-north-carolina,fuso_iana,unavailable,Paese con più fusi,tz database IANA / GeoNames
+uy-montevideo,tutti,da_fare,Solo inventario,fase 5
+vn-hanoi,tutti,da_fare,Solo inventario,fase 5
+vn-ho-chi-minh-city,tutti,da_fare,Solo inventario,fase 5

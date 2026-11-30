@@ -1,0 +1,1324 @@
+{
+  "fonte": "Unsplash",
+  "licenza": "https://unsplash.com/license",
+  "foto": [
+    {
+      "citta": "es-malaga",
+      "posizione": "copertina",
+      "richiesta": "7vKP5BAm8wg",
+      "unsplash": "7vKP5BAm8wg",
+      "autore": "Willian Justen de Vasconcellos",
+      "urlAutore": "https://unsplash.com/@willianjusten",
+      "urlFoto": "https://unsplash.com/photos/7vKP5BAm8wg",
+      "immagine": "https://images.unsplash.com/photo-1512753360435-329c4535a9a7?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 2400,
+      "candidati": []
+    },
+    {
+      "citta": "es-malaga",
+      "posizione": "mattina",
+      "richiesta": "students walking sunny university campus Spain palm trees",
+      "candidati": [],
+      "nota": "Nessuna foto adatta del campus di Teatinos."
+    },
+    {
+      "citta": "es-malaga",
+      "posizione": "pomeriggio",
+      "richiesta": "Malaga beach sunset people Malagueta",
+      "unsplash": "mCLL2NTXc4M",
+      "autore": "Victor Rosario",
+      "urlAutore": "https://unsplash.com/@victorrosario",
+      "urlFoto": "https://unsplash.com/photos/mCLL2NTXc4M",
+      "immagine": "https://images.unsplash.com/photo-1726565305860-8f6eb962685a?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "mCLL2NTXc4M",
+          "autore": "Victor Rosario",
+          "urlAutore": "https://unsplash.com/@victorrosario",
+          "urlFoto": "https://unsplash.com/photos/mCLL2NTXc4M",
+          "immagine": "https://images.unsplash.com/photo-1726565305860-8f6eb962685a?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-malaga/pomeriggio-1.jpg"
+        },
+        {
+          "unsplash": "uaJ0Hg1MzIo",
+          "autore": "Victor Rosario",
+          "urlAutore": "https://unsplash.com/@victorrosario",
+          "urlFoto": "https://unsplash.com/photos/uaJ0Hg1MzIo",
+          "immagine": "https://images.unsplash.com/photo-1726565305996-08a316995026?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-malaga/pomeriggio-2.jpg"
+        },
+        {
+          "unsplash": "YDBTtrTayq0",
+          "autore": "Yuliya Matuzava",
+          "urlAutore": "https://unsplash.com/@juliamatuzova",
+          "urlFoto": "https://unsplash.com/photos/YDBTtrTayq0",
+          "immagine": "https://images.unsplash.com/photo-1641494364505-1de301927ed9?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-malaga/pomeriggio-3.jpg"
+        }
+      ],
+      "nota": "La Malagueta in pieno giorno. Le riserve sono attribuite alla costa di Málaga."
+    },
+    {
+      "citta": "es-malaga",
+      "posizione": "sera",
+      "richiesta": "tapas bar friends evening Spain",
+      "candidati": [],
+      "nota": "Nessuna foto adatta di un locale di tapas nel centro di Málaga."
+    },
+    {
+      "citta": "es-malaga",
+      "posizione": "uscita-1",
+      "richiesta": "Caminito del Rey gorge walkway",
+      "unsplash": "ZwVSuJuJKSM",
+      "autore": "Maksim Shutov",
+      "urlAutore": "https://unsplash.com/@maksimshutov",
+      "urlFoto": "https://unsplash.com/photos/ZwVSuJuJKSM",
+      "immagine": "https://images.unsplash.com/photo-1722424490047-e506132e505a?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "ZwVSuJuJKSM",
+          "autore": "Maksim Shutov",
+          "urlAutore": "https://unsplash.com/@maksimshutov",
+          "urlFoto": "https://unsplash.com/photos/ZwVSuJuJKSM",
+          "immagine": "https://images.unsplash.com/photo-1722424490047-e506132e505a?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-malaga/uscita-1-1.jpg"
+        },
+        {
+          "unsplash": "xV-PV_lTNG4",
+          "autore": "Filip Andrejevic",
+          "urlAutore": "https://unsplash.com/@fandrejevic",
+          "urlFoto": "https://unsplash.com/photos/xV-PV_lTNG4",
+          "immagine": "https://images.unsplash.com/photo-1708784457545-5a6c4b00293a?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-malaga/uscita-1-2.jpg"
+        },
+        {
+          "unsplash": "lfYV8QeTryc",
+          "autore": "Vale G",
+          "urlAutore": "https://unsplash.com/@valeriano78",
+          "urlFoto": "https://unsplash.com/photos/lfYV8QeTryc",
+          "immagine": "https://images.unsplash.com/photo-1661338292520-07647d6f49e9?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-malaga/uscita-1-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "es-malaga",
+      "posizione": "uscita-2",
+      "richiesta": "Spanish tapas table friends",
+      "candidati": [],
+      "nota": "Nessuna foto adatta di un gruppo a tavola per le tapas a Málaga."
+    },
+    {
+      "citta": "es-malaga",
+      "posizione": "uscita-3",
+      "richiesta": "Alhambra Granada sunset",
+      "unsplash": "aRPcD0gfsFc",
+      "autore": "Susie Mullen",
+      "urlAutore": "https://unsplash.com/@sumu15",
+      "urlFoto": "https://unsplash.com/photos/aRPcD0gfsFc",
+      "immagine": "https://images.unsplash.com/photo-1788453854230-3e4c9bb0478b?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "aRPcD0gfsFc",
+          "autore": "Susie Mullen",
+          "urlAutore": "https://unsplash.com/@sumu15",
+          "urlFoto": "https://unsplash.com/photos/aRPcD0gfsFc",
+          "immagine": "https://images.unsplash.com/photo-1788453854230-3e4c9bb0478b?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-malaga/uscita-3-1.jpg"
+        },
+        {
+          "unsplash": "q65jpki_tqk",
+          "autore": "Steffen Lemmerzahl",
+          "urlAutore": "https://unsplash.com/@steffen_l",
+          "urlFoto": "https://unsplash.com/photos/q65jpki_tqk",
+          "immagine": "https://images.unsplash.com/photo-1774249235807-ec9d9e582941?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-malaga/uscita-3-2.jpg"
+        },
+        {
+          "unsplash": "-GgsabkLn-I",
+          "autore": "Jorge Fernández Salas",
+          "urlAutore": "https://unsplash.com/@jorgefdezsalas",
+          "urlFoto": "https://unsplash.com/photos/-GgsabkLn-I",
+          "immagine": "https://images.unsplash.com/photo-1620677366021-9ee336349345?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-malaga/uscita-3-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "pt-lisbon",
+      "posizione": "copertina",
+      "richiesta": "m-7qmB3dehs",
+      "unsplash": "m-7qmB3dehs",
+      "autore": "Guillermo Latorre",
+      "urlAutore": "https://unsplash.com/@superwillyfoc",
+      "urlFoto": "https://unsplash.com/photos/m-7qmB3dehs",
+      "immagine": "https://images.unsplash.com/photo-1588689916439-18abec8a3d9a?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 2400,
+      "candidati": []
+    },
+    {
+      "citta": "pt-lisbon",
+      "posizione": "mattina",
+      "richiesta": "students university Lisbon sunny",
+      "candidati": [],
+      "nota": "Nessuna foto adatta della Cidade Universitária."
+    },
+    {
+      "citta": "pt-lisbon",
+      "posizione": "pomeriggio",
+      "richiesta": "Lisbon yellow tram golden hour Alfama",
+      "unsplash": "keHRjsRq5Fw",
+      "autore": "Sandra Grünewald",
+      "urlAutore": "https://unsplash.com/@elmuff",
+      "urlFoto": "https://unsplash.com/photos/keHRjsRq5Fw",
+      "immagine": "https://images.unsplash.com/photo-1580650410820-5b807397c590?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "keHRjsRq5Fw",
+          "autore": "Sandra Grünewald",
+          "urlAutore": "https://unsplash.com/@elmuff",
+          "urlFoto": "https://unsplash.com/photos/keHRjsRq5Fw",
+          "immagine": "https://images.unsplash.com/photo-1580650410820-5b807397c590?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/pt-lisbon/pomeriggio-1.jpg"
+        },
+        {
+          "unsplash": "ljhCEaHYWJ8",
+          "autore": "Aayush Gupta",
+          "urlAutore": "https://unsplash.com/@aayush_gupta",
+          "urlFoto": "https://unsplash.com/photos/ljhCEaHYWJ8",
+          "immagine": "https://images.unsplash.com/photo-1585208798174-6cedd86e019a?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/pt-lisbon/pomeriggio-2.jpg"
+        },
+        {
+          "unsplash": "TJerm-9q6TE",
+          "autore": "Sven Hornburg",
+          "urlAutore": "https://unsplash.com/@_s9h8_",
+          "urlFoto": "https://unsplash.com/photos/TJerm-9q6TE",
+          "immagine": "https://images.unsplash.com/photo-1567874204251-4f8898db1461?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/pt-lisbon/pomeriggio-3.jpg"
+        }
+      ],
+      "nota": "La foto scelta è documentata in Alfama. Le riserve mostrano il tram di Lisbona."
+    },
+    {
+      "citta": "pt-lisbon",
+      "posizione": "sera",
+      "richiesta": "n96gnRav4Ww",
+      "unsplash": "n96gnRav4Ww",
+      "autore": "Kristijan Arsov",
+      "urlAutore": "https://unsplash.com/@aarsoph",
+      "urlFoto": "https://unsplash.com/photos/n96gnRav4Ww",
+      "immagine": "https://images.unsplash.com/photo-1743442682054-6b44279e8527?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": []
+    },
+    {
+      "citta": "pt-lisbon",
+      "posizione": "uscita-1",
+      "richiesta": "Pena Palace Sintra",
+      "unsplash": "Y0KQMF2_QL8",
+      "autore": "Mark Lawson",
+      "urlAutore": "https://unsplash.com/@mark_lawson",
+      "urlFoto": "https://unsplash.com/photos/Y0KQMF2_QL8",
+      "immagine": "https://images.unsplash.com/photo-1592862546334-f958506f9631?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "Y0KQMF2_QL8",
+          "autore": "Mark Lawson",
+          "urlAutore": "https://unsplash.com/@mark_lawson",
+          "urlFoto": "https://unsplash.com/photos/Y0KQMF2_QL8",
+          "immagine": "https://images.unsplash.com/photo-1592862546334-f958506f9631?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/pt-lisbon/uscita-1-1.jpg"
+        },
+        {
+          "unsplash": "ar9jizD0V88",
+          "autore": "Dmitry Voronov",
+          "urlAutore": "https://unsplash.com/@onthecrow",
+          "urlFoto": "https://unsplash.com/photos/ar9jizD0V88",
+          "immagine": "https://images.unsplash.com/photo-1740607392547-e05ecb1a196f?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/pt-lisbon/uscita-1-2.jpg"
+        },
+        {
+          "unsplash": "ifBdsztiHY4",
+          "autore": "Merve Selcuk Simsek",
+          "urlAutore": "https://unsplash.com/@mervess",
+          "urlFoto": "https://unsplash.com/photos/ifBdsztiHY4",
+          "immagine": "https://images.unsplash.com/photo-1584902944277-e940bafc669d?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/pt-lisbon/uscita-1-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "pt-lisbon",
+      "posizione": "uscita-2",
+      "richiesta": "surfing Portugal sunset Costa da Caparica",
+      "unsplash": "LQ_yUKNUQSg",
+      "autore": "Rodrigo Costa",
+      "urlAutore": "https://unsplash.com/@lifephotos_",
+      "urlFoto": "https://unsplash.com/photos/LQ_yUKNUQSg",
+      "immagine": "https://images.unsplash.com/photo-1740400950966-ddfc3055e0f7?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "LQ_yUKNUQSg",
+          "autore": "Rodrigo Costa",
+          "urlAutore": "https://unsplash.com/@lifephotos_",
+          "urlFoto": "https://unsplash.com/photos/LQ_yUKNUQSg",
+          "immagine": "https://images.unsplash.com/photo-1740400950966-ddfc3055e0f7?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/pt-lisbon/uscita-2-1.jpg"
+        },
+        {
+          "unsplash": "BXUu79N-uI0",
+          "autore": "Linda Robert",
+          "urlAutore": "https://unsplash.com/@photolin",
+          "urlFoto": "https://unsplash.com/photos/BXUu79N-uI0",
+          "immagine": "https://images.unsplash.com/photo-1573220125510-f53ddea375ec?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/pt-lisbon/uscita-2-2.jpg"
+        },
+        {
+          "unsplash": "j4SiswahS20",
+          "autore": "Jacqueline vanN",
+          "urlAutore": "https://unsplash.com/@jacquelinevann",
+          "urlFoto": "https://unsplash.com/photos/j4SiswahS20",
+          "immagine": "https://images.unsplash.com/photo-1664186869106-7f86a61a9f85?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/pt-lisbon/uscita-2-3.jpg"
+        }
+      ],
+      "nota": "Costa da Caparica al tramonto. Nella foto scelta si vede la spiaggia, la lezione di surf resta fuori campo."
+    },
+    {
+      "citta": "pt-lisbon",
+      "posizione": "uscita-3",
+      "richiesta": "Cascais beach summer",
+      "unsplash": "NPfbyH4ZshI",
+      "autore": "Eduard Pretsi",
+      "urlAutore": "https://unsplash.com/@eduard199x",
+      "urlFoto": "https://unsplash.com/photos/NPfbyH4ZshI",
+      "immagine": "https://images.unsplash.com/photo-1784729891989-2bab2db69f27?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "NPfbyH4ZshI",
+          "autore": "Eduard Pretsi",
+          "urlAutore": "https://unsplash.com/@eduard199x",
+          "urlFoto": "https://unsplash.com/photos/NPfbyH4ZshI",
+          "immagine": "https://images.unsplash.com/photo-1784729891989-2bab2db69f27?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/pt-lisbon/uscita-3-1.jpg"
+        },
+        {
+          "unsplash": "oPRfYn-GoWM",
+          "autore": "Kasia Derenda",
+          "urlAutore": "https://unsplash.com/@kasiade",
+          "urlFoto": "https://unsplash.com/photos/oPRfYn-GoWM",
+          "immagine": "https://images.unsplash.com/photo-1746250181111-70cfcd1fd560?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/pt-lisbon/uscita-3-2.jpg"
+        },
+        {
+          "unsplash": "1V-hH2oF3ls",
+          "autore": "CALIN STAN",
+          "urlAutore": "https://unsplash.com/@calinstan",
+          "urlFoto": "https://unsplash.com/photos/1V-hH2oF3ls",
+          "immagine": "https://images.unsplash.com/photo-1587973878097-ef3aabd5eeaa?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/pt-lisbon/uscita-3-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "es-barcelona",
+      "posizione": "copertina",
+      "richiesta": "ZzcJZhjtMAc",
+      "unsplash": "ZzcJZhjtMAc",
+      "autore": "Paul",
+      "urlAutore": "https://unsplash.com/@paul_colorado",
+      "urlFoto": "https://unsplash.com/photos/ZzcJZhjtMAc",
+      "immagine": "https://images.unsplash.com/photo-1781301338308-1e71cfc52265?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 2400,
+      "candidati": []
+    },
+    {
+      "citta": "es-barcelona",
+      "posizione": "mattina",
+      "richiesta": "Universitat de Barcelona courtyard cloister",
+      "candidati": [],
+      "nota": "Nessuna foto adatta del chiostro dell’Edifici Històric."
+    },
+    {
+      "citta": "es-barcelona",
+      "posizione": "pomeriggio",
+      "richiesta": "Barceloneta beach people sunset",
+      "unsplash": "6sTo_ZfYeeI",
+      "autore": "B dim",
+      "urlAutore": "https://unsplash.com/@bdim404",
+      "urlFoto": "https://unsplash.com/photos/6sTo_ZfYeeI",
+      "immagine": "https://images.unsplash.com/photo-1791449810902-c648b924d26f?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "6sTo_ZfYeeI",
+          "autore": "B dim",
+          "urlAutore": "https://unsplash.com/@bdim404",
+          "urlFoto": "https://unsplash.com/photos/6sTo_ZfYeeI",
+          "immagine": "https://images.unsplash.com/photo-1791449810902-c648b924d26f?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/pomeriggio-1.jpg"
+        },
+        {
+          "unsplash": "FL2yb5Q7wO4",
+          "autore": "Ilia",
+          "urlAutore": "https://unsplash.com/@swipt",
+          "urlFoto": "https://unsplash.com/photos/FL2yb5Q7wO4",
+          "immagine": "https://images.unsplash.com/photo-1735331024750-94af87f82145?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/pomeriggio-2.jpg"
+        },
+        {
+          "unsplash": "pF3NxW5NIBs",
+          "autore": "Jorge Fernández Salas",
+          "urlAutore": "https://unsplash.com/@jorgefdezsalas",
+          "urlFoto": "https://unsplash.com/photos/pF3NxW5NIBs",
+          "immagine": "https://images.unsplash.com/photo-1614632044762-0a6694a82eb0?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/pomeriggio-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "es-barcelona",
+      "posizione": "sera",
+      "richiesta": "El Born Barcelona street night people",
+      "unsplash": "yyxsPNEMeXU",
+      "autore": "Armin Pfarr",
+      "urlAutore": "https://unsplash.com/@arpablo",
+      "urlFoto": "https://unsplash.com/photos/yyxsPNEMeXU",
+      "immagine": "https://images.unsplash.com/photo-1697547300342-b6fcb8aac164?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "yyxsPNEMeXU",
+          "autore": "Armin Pfarr",
+          "urlAutore": "https://unsplash.com/@arpablo",
+          "urlFoto": "https://unsplash.com/photos/yyxsPNEMeXU",
+          "immagine": "https://images.unsplash.com/photo-1697547300342-b6fcb8aac164?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/sera-1.jpg"
+        },
+        {
+          "unsplash": "Rfdi9Hvwufg",
+          "autore": "Armin Pfarr",
+          "urlAutore": "https://unsplash.com/@arpablo",
+          "urlFoto": "https://unsplash.com/photos/Rfdi9Hvwufg",
+          "immagine": "https://images.unsplash.com/photo-1697547242633-b51ee7f9ef1e?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/sera-2.jpg"
+        }
+      ],
+      "nota": "Due inquadrature serali dello stesso locale al Born."
+    },
+    {
+      "citta": "es-barcelona",
+      "posizione": "uscita-1",
+      "richiesta": "Montserrat mountains monastery",
+      "unsplash": "p8_vYWbUFz8",
+      "autore": "Asael Peña",
+      "urlAutore": "https://unsplash.com/@asaelamaury",
+      "urlFoto": "https://unsplash.com/photos/p8_vYWbUFz8",
+      "immagine": "https://images.unsplash.com/photo-1677791043193-38cf61217b19?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "p8_vYWbUFz8",
+          "autore": "Asael Peña",
+          "urlAutore": "https://unsplash.com/@asaelamaury",
+          "urlFoto": "https://unsplash.com/photos/p8_vYWbUFz8",
+          "immagine": "https://images.unsplash.com/photo-1677791043193-38cf61217b19?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/uscita-1-1.jpg"
+        },
+        {
+          "unsplash": "JH2DwJUjjR0",
+          "autore": "ian kelsall",
+          "urlAutore": "https://unsplash.com/@iankelsall1",
+          "urlFoto": "https://unsplash.com/photos/JH2DwJUjjR0",
+          "immagine": "https://images.unsplash.com/photo-1596203164608-3b34693e05d5?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/uscita-1-2.jpg"
+        },
+        {
+          "unsplash": "s-BS4FP-oWA",
+          "autore": "Elliot Voilmy",
+          "urlAutore": "https://unsplash.com/@itsaroadmap",
+          "urlFoto": "https://unsplash.com/photos/s-BS4FP-oWA",
+          "immagine": "https://images.unsplash.com/photo-1767363336131-886f0d727124?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/uscita-1-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "es-barcelona",
+      "posizione": "uscita-2",
+      "richiesta": "Park Guell sunset Barcelona view",
+      "unsplash": "kabl9GeApcM",
+      "autore": "Collins Lesulie",
+      "urlAutore": "https://unsplash.com/@clesulie",
+      "urlFoto": "https://unsplash.com/photos/kabl9GeApcM",
+      "immagine": "https://images.unsplash.com/photo-1791665707005-c6df7adbcfc1?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "kabl9GeApcM",
+          "autore": "Collins Lesulie",
+          "urlAutore": "https://unsplash.com/@clesulie",
+          "urlFoto": "https://unsplash.com/photos/kabl9GeApcM",
+          "immagine": "https://images.unsplash.com/photo-1791665707005-c6df7adbcfc1?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/uscita-2-1.jpg"
+        },
+        {
+          "unsplash": "wTUL95k7TEs",
+          "autore": "gina",
+          "urlAutore": "https://unsplash.com/@threelions",
+          "urlFoto": "https://unsplash.com/photos/wTUL95k7TEs",
+          "immagine": "https://images.unsplash.com/photo-1728300940037-d0dd8f2f1d38?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/uscita-2-2.jpg"
+        },
+        {
+          "unsplash": "VWE6dSkZBmw",
+          "autore": "Sung Shin",
+          "urlAutore": "https://unsplash.com/@ironstagram",
+          "urlFoto": "https://unsplash.com/photos/VWE6dSkZBmw",
+          "immagine": "https://images.unsplash.com/photo-1587203835042-7167273f13d3?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/uscita-2-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "es-barcelona",
+      "posizione": "uscita-3",
+      "richiesta": "Sitges beach sunset",
+      "unsplash": "gW5iXHTKJt8",
+      "autore": "Max",
+      "urlAutore": "https://unsplash.com/@maxprivate0202",
+      "urlFoto": "https://unsplash.com/photos/gW5iXHTKJt8",
+      "immagine": "https://images.unsplash.com/photo-1737781371561-66630b3402de?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "gW5iXHTKJt8",
+          "autore": "Max",
+          "urlAutore": "https://unsplash.com/@maxprivate0202",
+          "urlFoto": "https://unsplash.com/photos/gW5iXHTKJt8",
+          "immagine": "https://images.unsplash.com/photo-1737781371561-66630b3402de?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/uscita-3-1.jpg"
+        },
+        {
+          "unsplash": "N1C0XutvJfc",
+          "autore": "ana G. Pascual",
+          "urlAutore": "https://unsplash.com/@anagpascual",
+          "urlFoto": "https://unsplash.com/photos/N1C0XutvJfc",
+          "immagine": "https://images.unsplash.com/photo-1693989471077-d68e1b53fb4c?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/uscita-3-2.jpg"
+        },
+        {
+          "unsplash": "GzUk4jLdkCw",
+          "autore": "Howard Walsh",
+          "urlAutore": "https://unsplash.com/@hswalsh",
+          "urlFoto": "https://unsplash.com/photos/GzUk4jLdkCw",
+          "immagine": "https://images.unsplash.com/photo-1768318386781-b6a7f21dad73?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/es-barcelona/uscita-3-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "gr-athens",
+      "posizione": "copertina",
+      "richiesta": "9jPm8rKaxXA",
+      "unsplash": "9jPm8rKaxXA",
+      "autore": "Stratigo Douka",
+      "urlAutore": "https://unsplash.com/@stratigodouka",
+      "urlFoto": "https://unsplash.com/photos/9jPm8rKaxXA",
+      "immagine": "https://images.unsplash.com/photo-1749290756646-79266d27153a?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 2400,
+      "candidati": []
+    },
+    {
+      "citta": "gr-athens",
+      "posizione": "mattina",
+      "richiesta": "students campus Athens sunny",
+      "candidati": [],
+      "nota": "Nessuna foto adatta dei Propilei dell’Università di Atene."
+    },
+    {
+      "citta": "gr-athens",
+      "posizione": "pomeriggio",
+      "richiesta": "a-lN07O_ZNI",
+      "unsplash": "a-lN07O_ZNI",
+      "autore": "Andrea Leopardi",
+      "urlAutore": "https://unsplash.com/@whatyouhide",
+      "urlFoto": "https://unsplash.com/photos/a-lN07O_ZNI",
+      "immagine": "https://images.unsplash.com/photo-1630933868840-1e9299a5b8dd?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": []
+    },
+    {
+      "citta": "gr-athens",
+      "posizione": "sera",
+      "richiesta": "Lycabettus sunset Athens people",
+      "unsplash": "tXvYG-QsEE0",
+      "autore": "Sander Crombach",
+      "urlAutore": "https://unsplash.com/@sandercrombach",
+      "urlFoto": "https://unsplash.com/photos/tXvYG-QsEE0",
+      "immagine": "https://images.unsplash.com/photo-1648414426969-ffb90b806dc1?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "tXvYG-QsEE0",
+          "autore": "Sander Crombach",
+          "urlAutore": "https://unsplash.com/@sandercrombach",
+          "urlFoto": "https://unsplash.com/photos/tXvYG-QsEE0",
+          "immagine": "https://images.unsplash.com/photo-1648414426969-ffb90b806dc1?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/gr-athens/sera-1.jpg"
+        },
+        {
+          "unsplash": "49d9_H8AaXs",
+          "autore": "Fotis Fotopoulos",
+          "urlAutore": "https://unsplash.com/@ffstop",
+          "urlFoto": "https://unsplash.com/photos/49d9_H8AaXs",
+          "immagine": "https://images.unsplash.com/photo-1643313895411-09709a1c2614?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/gr-athens/sera-2.jpg"
+        },
+        {
+          "unsplash": "mq7vFK-aNiA",
+          "autore": "BEN ELLIOTT",
+          "urlAutore": "https://unsplash.com/@benjaminelliott",
+          "urlFoto": "https://unsplash.com/photos/mq7vFK-aNiA",
+          "immagine": "https://images.unsplash.com/photo-1775649135642-bc8d451b095d?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/gr-athens/sera-3.jpg"
+        }
+      ],
+      "nota": "Il Licabetto è documentato nella foto scelta, scattata con luce diffusa. Le riserve mostrano Atene al tramonto."
+    },
+    {
+      "citta": "gr-athens",
+      "posizione": "uscita-1",
+      "richiesta": "Temple of Poseidon Sounion sunset",
+      "unsplash": "3qPfYTosbWE",
+      "autore": "Cristina Gottardi",
+      "urlAutore": "https://unsplash.com/@cristina_gottardi",
+      "urlFoto": "https://unsplash.com/photos/3qPfYTosbWE",
+      "immagine": "https://images.unsplash.com/photo-1520283451192-c3b05d7db25b?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "3qPfYTosbWE",
+          "autore": "Cristina Gottardi",
+          "urlAutore": "https://unsplash.com/@cristina_gottardi",
+          "urlFoto": "https://unsplash.com/photos/3qPfYTosbWE",
+          "immagine": "https://images.unsplash.com/photo-1520283451192-c3b05d7db25b?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/gr-athens/uscita-1-1.jpg"
+        },
+        {
+          "unsplash": "oobcb5qceAo",
+          "autore": "GEORGE DESIPRIS",
+          "urlAutore": "https://unsplash.com/@desipris",
+          "urlFoto": "https://unsplash.com/photos/oobcb5qceAo",
+          "immagine": "https://images.unsplash.com/photo-1562487899-78dbad57b4b5?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/gr-athens/uscita-1-2.jpg"
+        },
+        {
+          "unsplash": "sl09E7q-Pgo",
+          "autore": "Matthieu Rochette",
+          "urlAutore": "https://unsplash.com/@matthieur68",
+          "urlFoto": "https://unsplash.com/photos/sl09E7q-Pgo",
+          "immagine": "https://images.unsplash.com/photo-1738095276605-b3189b4fda87?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/gr-athens/uscita-1-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "gr-athens",
+      "posizione": "uscita-2",
+      "richiesta": "Aegina island harbour Greece",
+      "unsplash": "YlB7PqY8iGA",
+      "autore": "Xristina Bellou",
+      "urlAutore": "https://unsplash.com/@kristin1988",
+      "urlFoto": "https://unsplash.com/photos/YlB7PqY8iGA",
+      "immagine": "https://images.unsplash.com/photo-1632216618610-8bba75e05af0?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "YlB7PqY8iGA",
+          "autore": "Xristina Bellou",
+          "urlAutore": "https://unsplash.com/@kristin1988",
+          "urlFoto": "https://unsplash.com/photos/YlB7PqY8iGA",
+          "immagine": "https://images.unsplash.com/photo-1632216618610-8bba75e05af0?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/gr-athens/uscita-2-1.jpg"
+        },
+        {
+          "unsplash": "HEW5uPEnv7g",
+          "autore": "Diego Allen",
+          "urlAutore": "https://unsplash.com/@dalleng",
+          "urlFoto": "https://unsplash.com/photos/HEW5uPEnv7g",
+          "immagine": "https://images.unsplash.com/photo-1676850428364-a43a2f425741?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/gr-athens/uscita-2-2.jpg"
+        },
+        {
+          "unsplash": "NxSV-VaJhx8",
+          "autore": "Dimitra Peppa",
+          "urlAutore": "https://unsplash.com/@dipstories",
+          "urlFoto": "https://unsplash.com/photos/NxSV-VaJhx8",
+          "immagine": "https://images.unsplash.com/photo-1689413228440-bfbdcef126cf?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/gr-athens/uscita-2-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "gr-athens",
+      "posizione": "uscita-3",
+      "richiesta": "Delphi Greece ruins mountains",
+      "unsplash": "SgQJoLH1PU8",
+      "autore": "Saara Sanamo",
+      "urlAutore": "https://unsplash.com/@saarasan",
+      "urlFoto": "https://unsplash.com/photos/SgQJoLH1PU8",
+      "immagine": "https://images.unsplash.com/photo-1707588300742-f47ba2b163fd?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "SgQJoLH1PU8",
+          "autore": "Saara Sanamo",
+          "urlAutore": "https://unsplash.com/@saarasan",
+          "urlFoto": "https://unsplash.com/photos/SgQJoLH1PU8",
+          "immagine": "https://images.unsplash.com/photo-1707588300742-f47ba2b163fd?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/gr-athens/uscita-3-1.jpg"
+        },
+        {
+          "unsplash": "JHEDdsu8MeU",
+          "autore": "Jeffrey Zhang",
+          "urlAutore": "https://unsplash.com/@jeffreyzhang_920",
+          "urlFoto": "https://unsplash.com/photos/JHEDdsu8MeU",
+          "immagine": "https://images.unsplash.com/photo-1761906269769-5cb6b00c58b9?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/gr-athens/uscita-3-2.jpg"
+        },
+        {
+          "unsplash": "Iv-JXqaTILU",
+          "autore": "Etienne Dayer",
+          "urlAutore": "https://unsplash.com/@etienneflorent",
+          "urlFoto": "https://unsplash.com/photos/Iv-JXqaTILU",
+          "immagine": "https://images.unsplash.com/photo-1693002875978-8910f21126d9?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/gr-athens/uscita-3-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "cz-prague",
+      "posizione": "copertina",
+      "richiesta": "6En4WYsNYXM",
+      "unsplash": "6En4WYsNYXM",
+      "autore": "William Zhang",
+      "urlAutore": "https://unsplash.com/@ceye2eye",
+      "urlFoto": "https://unsplash.com/photos/6En4WYsNYXM",
+      "immagine": "https://images.unsplash.com/photo-1600623471616-8c1966c91ff6?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 2400,
+      "candidati": []
+    },
+    {
+      "citta": "cz-prague",
+      "posizione": "mattina",
+      "richiesta": "Prague Old Town students autumn golden",
+      "candidati": [],
+      "nota": "Nessuna foto adatta del Carolinum."
+    },
+    {
+      "citta": "cz-prague",
+      "posizione": "pomeriggio",
+      "richiesta": "Petrin hill view Prague sunset",
+      "unsplash": "e9-GpmJVk4Q",
+      "autore": "Joshua Kettle",
+      "urlAutore": "https://unsplash.com/@joshuakettle",
+      "urlFoto": "https://unsplash.com/photos/e9-GpmJVk4Q",
+      "immagine": "https://images.unsplash.com/photo-1734280985052-e94a85458f1f?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "e9-GpmJVk4Q",
+          "autore": "Joshua Kettle",
+          "urlAutore": "https://unsplash.com/@joshuakettle",
+          "urlFoto": "https://unsplash.com/photos/e9-GpmJVk4Q",
+          "immagine": "https://images.unsplash.com/photo-1734280985052-e94a85458f1f?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/pomeriggio-1.jpg"
+        },
+        {
+          "unsplash": "m8bsJGs6fpY",
+          "autore": "Tamar",
+          "urlAutore": "https://unsplash.com/@tamarhellinga",
+          "urlFoto": "https://unsplash.com/photos/m8bsJGs6fpY",
+          "immagine": "https://images.unsplash.com/photo-1630149323963-0d7129c69521?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/pomeriggio-2.jpg"
+        },
+        {
+          "unsplash": "4xQsS_W40mc",
+          "autore": "Reuben",
+          "urlAutore": "https://unsplash.com/@re",
+          "urlFoto": "https://unsplash.com/photos/4xQsS_W40mc",
+          "immagine": "https://images.unsplash.com/photo-1615117774652-8d14b3915f43?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/pomeriggio-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "cz-prague",
+      "posizione": "sera",
+      "richiesta": "Naplavka riverside Prague evening",
+      "unsplash": "zlOZilyGil8",
+      "autore": "Dominik Dvořák",
+      "urlAutore": "https://unsplash.com/@eter94",
+      "urlFoto": "https://unsplash.com/photos/zlOZilyGil8",
+      "immagine": "https://images.unsplash.com/photo-1520797414667-a08b7d3aff39?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "zlOZilyGil8",
+          "autore": "Dominik Dvořák",
+          "urlAutore": "https://unsplash.com/@eter94",
+          "urlFoto": "https://unsplash.com/photos/zlOZilyGil8",
+          "immagine": "https://images.unsplash.com/photo-1520797414667-a08b7d3aff39?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/sera-1.jpg"
+        },
+        {
+          "unsplash": "HUrCRpGRWdY",
+          "autore": "Fernando Lavin",
+          "urlAutore": "https://unsplash.com/@filmlav",
+          "urlFoto": "https://unsplash.com/photos/HUrCRpGRWdY",
+          "immagine": "https://images.unsplash.com/photo-1616444704092-2f4a83fc7a53?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/sera-2.jpg"
+        }
+      ],
+      "nota": "Il battello e il lungofiume di Náplavka con luce diurna."
+    },
+    {
+      "citta": "cz-prague",
+      "posizione": "uscita-1",
+      "richiesta": "Cesky Krumlov panorama",
+      "unsplash": "GGJoejbTQmg",
+      "autore": "Vlad Kiselov",
+      "urlAutore": "https://unsplash.com/@wladkiselev",
+      "urlFoto": "https://unsplash.com/photos/GGJoejbTQmg",
+      "immagine": "https://images.unsplash.com/photo-1572376390533-dca20771dc30?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "GGJoejbTQmg",
+          "autore": "Vlad Kiselov",
+          "urlAutore": "https://unsplash.com/@wladkiselev",
+          "urlFoto": "https://unsplash.com/photos/GGJoejbTQmg",
+          "immagine": "https://images.unsplash.com/photo-1572376390533-dca20771dc30?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/uscita-1-1.jpg"
+        },
+        {
+          "unsplash": "1eShNpNUB1U",
+          "autore": "Mike Swigunski",
+          "urlAutore": "https://unsplash.com/@mike_swigunski",
+          "urlFoto": "https://unsplash.com/photos/1eShNpNUB1U",
+          "immagine": "https://images.unsplash.com/photo-1589312893179-38d2eb60655d?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/uscita-1-2.jpg"
+        },
+        {
+          "unsplash": "3ppiS9JPhNw",
+          "autore": "Christopher Izquierdo",
+          "urlAutore": "https://unsplash.com/@chris_izquierdo",
+          "urlFoto": "https://unsplash.com/photos/3ppiS9JPhNw",
+          "immagine": "https://images.unsplash.com/photo-1635161878871-f95bc454a2e0?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/uscita-1-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "cz-prague",
+      "posizione": "uscita-2",
+      "richiesta": "Kutna Hora St Barbara cathedral",
+      "unsplash": "bf3lJPZOmzY",
+      "autore": "Ondřej e.s. Kormoš",
+      "urlAutore": "https://unsplash.com/@kormoran80",
+      "urlFoto": "https://unsplash.com/photos/bf3lJPZOmzY",
+      "immagine": "https://images.unsplash.com/photo-1762685374391-39d0dfd29c2a?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "bf3lJPZOmzY",
+          "autore": "Ondřej e.s. Kormoš",
+          "urlAutore": "https://unsplash.com/@kormoran80",
+          "urlFoto": "https://unsplash.com/photos/bf3lJPZOmzY",
+          "immagine": "https://images.unsplash.com/photo-1762685374391-39d0dfd29c2a?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/uscita-2-1.jpg"
+        },
+        {
+          "unsplash": "c0sPzuc9KZ4",
+          "autore": "Adrian Villa",
+          "urlAutore": "https://unsplash.com/@adrivillab",
+          "urlFoto": "https://unsplash.com/photos/c0sPzuc9KZ4",
+          "immagine": "https://images.unsplash.com/photo-1724426560921-c364a86aa0e9?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/uscita-2-2.jpg"
+        },
+        {
+          "unsplash": "WjLfQjWgNtc",
+          "autore": "Martin Porter",
+          "urlAutore": "https://unsplash.com/@martinporter",
+          "urlFoto": "https://unsplash.com/photos/WjLfQjWgNtc",
+          "immagine": "https://images.unsplash.com/photo-1790426008238-6241c817104d?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/uscita-2-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "cz-prague",
+      "posizione": "uscita-3",
+      "richiesta": "Karlstejn castle autumn",
+      "unsplash": "CaVsaeyB_nQ",
+      "autore": "Michael Sten",
+      "urlAutore": "https://unsplash.com/@michaelson",
+      "urlFoto": "https://unsplash.com/photos/CaVsaeyB_nQ",
+      "immagine": "https://images.unsplash.com/photo-1570910355453-4849bd6e79eb?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "CaVsaeyB_nQ",
+          "autore": "Michael Sten",
+          "urlAutore": "https://unsplash.com/@michaelson",
+          "urlFoto": "https://unsplash.com/photos/CaVsaeyB_nQ",
+          "immagine": "https://images.unsplash.com/photo-1570910355453-4849bd6e79eb?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/uscita-3-1.jpg"
+        },
+        {
+          "unsplash": "nJAaLLnlPr8",
+          "autore": "Anton Hulenko",
+          "urlAutore": "https://unsplash.com/@fyn_art",
+          "urlFoto": "https://unsplash.com/photos/nJAaLLnlPr8",
+          "immagine": "https://images.unsplash.com/photo-1680025452637-35e9fdfd631d?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/uscita-3-2.jpg"
+        },
+        {
+          "unsplash": "6LKJ4TNGsRI",
+          "autore": "Ale",
+          "urlAutore": "https://unsplash.com/@goodguyale",
+          "urlFoto": "https://unsplash.com/photos/6LKJ4TNGsRI",
+          "immagine": "https://images.unsplash.com/photo-1722950830265-5675bd7c4cdc?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/cz-prague/uscita-3-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "de-berlin",
+      "posizione": "copertina",
+      "richiesta": "KBksjC79P_4",
+      "unsplash": "KBksjC79P_4",
+      "autore": "Artem Sapegin",
+      "urlAutore": "https://unsplash.com/@sapegin",
+      "urlFoto": "https://unsplash.com/photos/KBksjC79P_4",
+      "immagine": "https://images.unsplash.com/photo-1498463805989-f61ca7700381?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 2400,
+      "candidati": []
+    },
+    {
+      "citta": "de-berlin",
+      "posizione": "mattina",
+      "richiesta": "Humboldt University Berlin Unter den Linden",
+      "unsplash": "hZ_PTxX0nto",
+      "autore": "Tobias Westphal",
+      "urlAutore": "https://unsplash.com/@tobiaswestphal",
+      "urlFoto": "https://unsplash.com/photos/hZ_PTxX0nto",
+      "immagine": "https://images.unsplash.com/photo-1777583187888-af3ba93b3926?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "hZ_PTxX0nto",
+          "autore": "Tobias Westphal",
+          "urlAutore": "https://unsplash.com/@tobiaswestphal",
+          "urlFoto": "https://unsplash.com/photos/hZ_PTxX0nto",
+          "immagine": "https://images.unsplash.com/photo-1777583187888-af3ba93b3926?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/mattina-1.jpg"
+        },
+        {
+          "unsplash": "jELQsfL5IOk",
+          "autore": "Kevin Woblick",
+          "urlAutore": "https://unsplash.com/@kovah",
+          "urlFoto": "https://unsplash.com/photos/jELQsfL5IOk",
+          "immagine": "https://images.unsplash.com/photo-1717930851080-ee2293bd501d?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/mattina-2.jpg"
+        }
+      ],
+      "nota": "Due foto degli edifici della Humboldt. Il contesto universitario è riconoscibile, con poche persone in scena."
+    },
+    {
+      "citta": "de-berlin",
+      "posizione": "pomeriggio",
+      "richiesta": "Tempelhofer Feld sunset people",
+      "unsplash": "UMsPyu9nYns",
+      "autore": "Marek Lumi",
+      "urlAutore": "https://unsplash.com/@mareklumi",
+      "urlFoto": "https://unsplash.com/photos/UMsPyu9nYns",
+      "immagine": "https://images.unsplash.com/photo-1706977497015-3c9542e47415?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "UMsPyu9nYns",
+          "autore": "Marek Lumi",
+          "urlAutore": "https://unsplash.com/@mareklumi",
+          "urlFoto": "https://unsplash.com/photos/UMsPyu9nYns",
+          "immagine": "https://images.unsplash.com/photo-1706977497015-3c9542e47415?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/pomeriggio-1.jpg"
+        },
+        {
+          "unsplash": "TeujKGoFLNo",
+          "autore": "HANVIN CHEONG",
+          "urlAutore": "https://unsplash.com/@hktram0311",
+          "urlFoto": "https://unsplash.com/photos/TeujKGoFLNo",
+          "immagine": "https://images.unsplash.com/photo-1679037674661-cf8f18d67f50?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/pomeriggio-2.jpg"
+        },
+        {
+          "unsplash": "V-VYB-hs5Qk",
+          "autore": "Ralf Knüfer",
+          "urlAutore": "https://unsplash.com/@textstation",
+          "urlFoto": "https://unsplash.com/photos/V-VYB-hs5Qk",
+          "immagine": "https://images.unsplash.com/photo-1597070892633-54d9b794f33c?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/pomeriggio-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "de-berlin",
+      "posizione": "sera",
+      "richiesta": "Spree river Berlin evening friends",
+      "unsplash": "FGO-C_ngQI0",
+      "autore": "Christian Lue",
+      "urlAutore": "https://unsplash.com/@christianlue",
+      "urlFoto": "https://unsplash.com/photos/FGO-C_ngQI0",
+      "immagine": "https://images.unsplash.com/photo-1659874508486-fdae5316b85d?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "FGO-C_ngQI0",
+          "autore": "Christian Lue",
+          "urlAutore": "https://unsplash.com/@christianlue",
+          "urlFoto": "https://unsplash.com/photos/FGO-C_ngQI0",
+          "immagine": "https://images.unsplash.com/photo-1659874508486-fdae5316b85d?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/sera-1.jpg"
+        },
+        {
+          "unsplash": "E8E4Y93Nb3o",
+          "autore": "Sebastiano Corti",
+          "urlAutore": "https://unsplash.com/@sebacorti",
+          "urlFoto": "https://unsplash.com/photos/E8E4Y93Nb3o",
+          "immagine": "https://images.unsplash.com/photo-1702260288251-1cecc3c41d08?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/sera-2.jpg"
+        },
+        {
+          "unsplash": "y_ALT_MgOU4",
+          "autore": "Daniel Lonn",
+          "urlAutore": "https://unsplash.com/@shellfish",
+          "urlFoto": "https://unsplash.com/photos/y_ALT_MgOU4",
+          "immagine": "https://images.unsplash.com/flagged/photo-1576244549105-151b8d32e296?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/sera-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "de-berlin",
+      "posizione": "uscita-1",
+      "richiesta": "Sanssouci Potsdam palace gardens",
+      "unsplash": "VJYQCNDRgFM",
+      "autore": "Gergana Ilieva",
+      "urlAutore": "https://unsplash.com/@maistormani8",
+      "urlFoto": "https://unsplash.com/photos/VJYQCNDRgFM",
+      "immagine": "https://images.unsplash.com/photo-1756217600458-7959e7ec8d63?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "VJYQCNDRgFM",
+          "autore": "Gergana Ilieva",
+          "urlAutore": "https://unsplash.com/@maistormani8",
+          "urlFoto": "https://unsplash.com/photos/VJYQCNDRgFM",
+          "immagine": "https://images.unsplash.com/photo-1756217600458-7959e7ec8d63?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/uscita-1-1.jpg"
+        },
+        {
+          "unsplash": "ijiU1WyjhcM",
+          "autore": "J. Weisner",
+          "urlAutore": "https://unsplash.com/@j_weismehr",
+          "urlFoto": "https://unsplash.com/photos/ijiU1WyjhcM",
+          "immagine": "https://images.unsplash.com/photo-1700773428312-6e159972fc7f?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/uscita-1-2.jpg"
+        },
+        {
+          "unsplash": "RW0UmO67zaA",
+          "autore": "Dmitrii Maksimiuk",
+          "urlAutore": "https://unsplash.com/@dmmaksimiuk",
+          "urlFoto": "https://unsplash.com/photos/RW0UmO67zaA",
+          "immagine": "https://images.unsplash.com/photo-1759592508114-5ee1f86a4887?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/uscita-1-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "de-berlin",
+      "posizione": "uscita-2",
+      "richiesta": "Mauerpark Berlin Sunday karaoke crowd",
+      "unsplash": "asrOyVzuv28",
+      "autore": "Stefaan Van Parys",
+      "urlAutore": "https://unsplash.com/@stefaanvp",
+      "urlFoto": "https://unsplash.com/photos/asrOyVzuv28",
+      "immagine": "https://images.unsplash.com/photo-1574439711512-a43a0fa9fabe?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "asrOyVzuv28",
+          "autore": "Stefaan Van Parys",
+          "urlAutore": "https://unsplash.com/@stefaanvp",
+          "urlFoto": "https://unsplash.com/photos/asrOyVzuv28",
+          "immagine": "https://images.unsplash.com/photo-1574439711512-a43a0fa9fabe?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/uscita-2-1.jpg"
+        },
+        {
+          "unsplash": "SiwI2DVMZHI",
+          "autore": "Norbert Braun",
+          "urlAutore": "https://unsplash.com/@medion4you",
+          "urlFoto": "https://unsplash.com/photos/SiwI2DVMZHI",
+          "immagine": "https://images.unsplash.com/photo-1641135719852-3d84519bc8cc?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/uscita-2-2.jpg"
+        },
+        {
+          "unsplash": "DsU1vtkXNQw",
+          "autore": "Jacob Mitani",
+          "urlAutore": "https://unsplash.com/@jacobmitani12",
+          "urlFoto": "https://unsplash.com/photos/DsU1vtkXNQw",
+          "immagine": "https://images.unsplash.com/photo-1721410118750-37cd3b8577b8?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/uscita-2-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "de-berlin",
+      "posizione": "uscita-3",
+      "richiesta": "Teufelsberg Berlin graffiti",
+      "unsplash": "KZW2exw6jUE",
+      "autore": "Palle Knudsen",
+      "urlAutore": "https://unsplash.com/@palle1958",
+      "urlFoto": "https://unsplash.com/photos/KZW2exw6jUE",
+      "immagine": "https://images.unsplash.com/photo-1665845042199-1ba3d96d63ef?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "KZW2exw6jUE",
+          "autore": "Palle Knudsen",
+          "urlAutore": "https://unsplash.com/@palle1958",
+          "urlFoto": "https://unsplash.com/photos/KZW2exw6jUE",
+          "immagine": "https://images.unsplash.com/photo-1665845042199-1ba3d96d63ef?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/uscita-3-1.jpg"
+        },
+        {
+          "unsplash": "CpliJR2ijfo",
+          "autore": "Gero Camp",
+          "urlAutore": "https://unsplash.com/@gerocamp",
+          "urlFoto": "https://unsplash.com/photos/CpliJR2ijfo",
+          "immagine": "https://images.unsplash.com/photo-1581941920471-52fa526486e3?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/uscita-3-2.jpg"
+        },
+        {
+          "unsplash": "MbfF6OhCraQ",
+          "autore": "Samuel Svec",
+          "urlAutore": "https://unsplash.com/@viewofsamu",
+          "urlFoto": "https://unsplash.com/photos/MbfF6OhCraQ",
+          "immagine": "https://images.unsplash.com/photo-1628542751100-e1bacec2e8c1?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/de-berlin/uscita-3-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "dk-copenhagen",
+      "posizione": "copertina",
+      "richiesta": "-hwDGRQzAeM",
+      "unsplash": "-hwDGRQzAeM",
+      "autore": "Febiyan",
+      "urlAutore": "https://unsplash.com/@febiyanr",
+      "urlFoto": "https://unsplash.com/photos/-hwDGRQzAeM",
+      "immagine": "https://images.unsplash.com/photo-1561113500-8f4ad4f80a93?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 2400,
+      "candidati": []
+    },
+    {
+      "citta": "dk-copenhagen",
+      "posizione": "mattina",
+      "richiesta": "University of Copenhagen students",
+      "candidati": [],
+      "nota": "Nessuna foto adatta dell’Università di Copenaghen a Frue Plads."
+    },
+    {
+      "citta": "dk-copenhagen",
+      "posizione": "pomeriggio",
+      "richiesta": "Copenhagen canal bikes summer Christianshavn",
+      "unsplash": "W-JqkBBvjBo",
+      "autore": "Marko Sabolić",
+      "urlAutore": "https://unsplash.com/@msabolic",
+      "urlFoto": "https://unsplash.com/photos/W-JqkBBvjBo",
+      "immagine": "https://images.unsplash.com/photo-1689090180529-f00a4e2d7361?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "W-JqkBBvjBo",
+          "autore": "Marko Sabolić",
+          "urlAutore": "https://unsplash.com/@msabolic",
+          "urlFoto": "https://unsplash.com/photos/W-JqkBBvjBo",
+          "immagine": "https://images.unsplash.com/photo-1689090180529-f00a4e2d7361?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/pomeriggio-1.jpg"
+        },
+        {
+          "unsplash": "3fMAXOMCHzs",
+          "autore": "Mheo Tuhel",
+          "urlAutore": "https://unsplash.com/@mheotuhel",
+          "urlFoto": "https://unsplash.com/photos/3fMAXOMCHzs",
+          "immagine": "https://images.unsplash.com/photo-1786874951278-b2f341f504b5?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/pomeriggio-2.jpg"
+        },
+        {
+          "unsplash": "n-lIC_r54fM",
+          "autore": "Thijs Kennis",
+          "urlAutore": "https://unsplash.com/@thijskennis",
+          "urlFoto": "https://unsplash.com/photos/n-lIC_r54fM",
+          "immagine": "https://images.unsplash.com/photo-1610397706467-2b65528e440a?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/pomeriggio-3.jpg"
+        }
+      ],
+      "nota": "Il canale di Christianshavn è documentato. Le barche caratterizzano la scena."
+    },
+    {
+      "citta": "dk-copenhagen",
+      "posizione": "sera",
+      "richiesta": "Reffen street food Copenhagen evening",
+      "unsplash": "5CxSdYFlWMI",
+      "autore": "heino eisner",
+      "urlAutore": "https://unsplash.com/@eisner",
+      "urlFoto": "https://unsplash.com/photos/5CxSdYFlWMI",
+      "immagine": "https://images.unsplash.com/photo-1768661608122-c54964a01423?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "5CxSdYFlWMI",
+          "autore": "heino eisner",
+          "urlAutore": "https://unsplash.com/@eisner",
+          "urlFoto": "https://unsplash.com/photos/5CxSdYFlWMI",
+          "immagine": "https://images.unsplash.com/photo-1768661608122-c54964a01423?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/sera-1.jpg"
+        }
+      ],
+      "nota": "Una foto documentata di Reffen al crepuscolo."
+    },
+    {
+      "citta": "dk-copenhagen",
+      "posizione": "uscita-1",
+      "richiesta": "Louisiana Museum of Modern Art sea",
+      "unsplash": "I9mYpuqXT0Q",
+      "autore": "Martine Mussies",
+      "urlAutore": "https://unsplash.com/@martinemussies",
+      "urlFoto": "https://unsplash.com/photos/I9mYpuqXT0Q",
+      "immagine": "https://images.unsplash.com/photo-1781422921588-47c8a77dc09b?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "I9mYpuqXT0Q",
+          "autore": "Martine Mussies",
+          "urlAutore": "https://unsplash.com/@martinemussies",
+          "urlFoto": "https://unsplash.com/photos/I9mYpuqXT0Q",
+          "immagine": "https://images.unsplash.com/photo-1781422921588-47c8a77dc09b?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/uscita-1-1.jpg"
+        },
+        {
+          "unsplash": "k4dKvZFwW7M",
+          "autore": "Nils Söderman",
+          "urlAutore": "https://unsplash.com/@nilssoderman",
+          "urlFoto": "https://unsplash.com/photos/k4dKvZFwW7M",
+          "immagine": "https://images.unsplash.com/photo-1657360215298-c1ffb1853321?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/uscita-1-2.jpg"
+        },
+        {
+          "unsplash": "yE1TJJh1grg",
+          "autore": "Martine Mussies",
+          "urlAutore": "https://unsplash.com/@martinemussies",
+          "urlFoto": "https://unsplash.com/photos/yE1TJJh1grg",
+          "immagine": "https://images.unsplash.com/photo-1781422921589-9ee93e12b96f?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/uscita-1-3.jpg"
+        }
+      ],
+      "nota": "Tre viste documentate del museo e dei suoi spazi all’aperto, con luce diurna."
+    },
+    {
+      "citta": "dk-copenhagen",
+      "posizione": "uscita-2",
+      "richiesta": "Kronborg castle Helsingor",
+      "unsplash": "j1WRuNEoDWM",
+      "autore": "Jens Herrndorff",
+      "urlAutore": "https://unsplash.com/@jens_h",
+      "urlFoto": "https://unsplash.com/photos/j1WRuNEoDWM",
+      "immagine": "https://images.unsplash.com/photo-1504009229495-48c34a4796ed?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "j1WRuNEoDWM",
+          "autore": "Jens Herrndorff",
+          "urlAutore": "https://unsplash.com/@jens_h",
+          "urlFoto": "https://unsplash.com/photos/j1WRuNEoDWM",
+          "immagine": "https://images.unsplash.com/photo-1504009229495-48c34a4796ed?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/uscita-2-1.jpg"
+        },
+        {
+          "unsplash": "YNAW-FDjVTQ",
+          "autore": "Madalina Spoiala",
+          "urlAutore": "https://unsplash.com/@madelaines",
+          "urlFoto": "https://unsplash.com/photos/YNAW-FDjVTQ",
+          "immagine": "https://images.unsplash.com/photo-1790756990900-b66ca7a3c717?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/uscita-2-2.jpg"
+        },
+        {
+          "unsplash": "tKyv6aSwSq8",
+          "autore": "Sandra Grünewald",
+          "urlAutore": "https://unsplash.com/@elmuff",
+          "urlFoto": "https://unsplash.com/photos/tKyv6aSwSq8",
+          "immagine": "https://images.unsplash.com/photo-1586797222690-e8a311ed2598?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/uscita-2-3.jpg"
+        }
+      ]
+    },
+    {
+      "citta": "dk-copenhagen",
+      "posizione": "uscita-3",
+      "richiesta": "Oresund bridge sunset",
+      "unsplash": "DEHBFJyBRlU",
+      "autore": "Karl Hörnfeldt",
+      "urlAutore": "https://unsplash.com/@karlhornfeldt",
+      "urlFoto": "https://unsplash.com/photos/DEHBFJyBRlU",
+      "immagine": "https://images.unsplash.com/photo-1665354248121-69d2fdb8864f?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+      "larghezza": 1400,
+      "candidati": [
+        {
+          "unsplash": "DEHBFJyBRlU",
+          "autore": "Karl Hörnfeldt",
+          "urlAutore": "https://unsplash.com/@karlhornfeldt",
+          "urlFoto": "https://unsplash.com/photos/DEHBFJyBRlU",
+          "immagine": "https://images.unsplash.com/photo-1665354248121-69d2fdb8864f?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/uscita-3-1.jpg"
+        },
+        {
+          "unsplash": "X0wvdQZbZAw",
+          "autore": "Karl Hörnfeldt",
+          "urlAutore": "https://unsplash.com/@karlhornfeldt",
+          "urlFoto": "https://unsplash.com/photos/X0wvdQZbZAw",
+          "immagine": "https://images.unsplash.com/photo-1694434326112-a876d5213047?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/uscita-3-2.jpg"
+        },
+        {
+          "unsplash": "JTsAgJPGP0s",
+          "autore": "Julian Hochgesang",
+          "urlAutore": "https://unsplash.com/@julianhochgesang",
+          "urlFoto": "https://unsplash.com/photos/JTsAgJPGP0s",
+          "immagine": "https://images.unsplash.com/photo-1640032314090-fa092cec87f4?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0",
+          "provino": "provini/dk-copenhagen/uscita-3-3.jpg"
+        }
+      ]
+    }
+  ]
+}

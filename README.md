@@ -1,35 +1,28 @@
 # HANDOVER
 
-**Quello che avrei voluto sapere prima dell'Erasmus.**
+Piattaforma consultiva che accompagna lo studente Erasmus: dalla scelta della meta alla preparazione della partenza.
+Progetto universitario, corso «Creación y Gestión de Empresas Informativas», Universidad de Málaga.
 
-HANDOVER mostra a chi sta scegliendo o preparando l'Erasmus com'è andata a studenti come lui: stessa università di
-partenza, stesso corso, stessa meta. Soldi, esami convalidati, casa, aspettative. Chi torna lascia il suo racconto a
-chi parte dopo.
+## Come è organizzata la cartella
 
-Non è un sito ufficiale e non vende niente: orienta, le pratiche restano alle università.
+| Cartella | Cosa contiene |
+|---|---|
+| `sito/` | **Il sito.** HTML, CSS e JavaScript senza framework. Si apre con Live Server dalla cartella `sito/`. |
+| `riferimenti/` | Tutto ciò che serve per progettare e implementare: schermate, specifiche, prompt per Codex e documenti. |
+| `dati/` | Il database delle destinazioni (HANDOVER_DESTINATIONS), le fonti originali (lista ECHE) e i file di ricerca. |
+| `strumenti/` | Script e istruzioni: `genera-dati.mjs` aggiorna i JSON del sito dal database, `PUBBLICAZIONE.md` spiega come pubblicare su GitHub Pages. |
+| `_da_eliminare/` | Versioni vecchie e doppioni. Non serve più: si può cancellare quando vuoi. |
 
-## Prototipo universitario
+## Dentro `riferimenti/`
 
-Progetto del corso "Creación y Gestión de Empresas Informativas", Universidad de Málaga, 2026.
+- `schermate_definitive/` — le immagini definitive, numerate nell'ordine del percorso.
+- `shaker/` — specifica, schermate e prompt per la funzione «Confronta le mete».
+- `city_preview/` — specifica, schermate e prompt per la nuova scheda città.
+- `globo_con_confini/` — la versione del sito con il globo a paesi delimitati (riferimento per ripristinarlo).
+- `documenti/` — brief, esplorazione del brand, audit di Studcasa e note di progetto.
 
-- I dati con l'etichetta **Ufficiale** sono veri e hanno la fonte (ESN, ESU, Commissione europea).
-- **Accordi, racconti ed esami sono di prova**: servono a mostrare come funziona il sito.
+## Regole di lavoro
 
-## Come aprirlo
-
-- **Online**: dall'indirizzo di GitHub Pages indicato nella descrizione del repository.
-- **Sul proprio computer**: aprire la cartella in VS Code e avviare `index.html` con l'estensione **Live Server**.
-  Con il doppio clic il browser blocca la lettura dei dati.
-
-HTML, CSS e JavaScript, senza framework e senza librerie esterne. Funziona da telefono a desktop.
-
-## Cosa c'è nella cartella
-
-- `index.html` e le altre pagine · `css/` · `js/` · `font/` (Archivo, licenza OFL)
-- `data/` — tutti i contenuti. `data/LEGGIMI.md` spiega come sostituire i dati di prova con quelli veri.
-- `docs/` — `DIREZIONE.md` (la tesi), `HANDOVER_ragionamento.md` (ricerca, fonti e perché di ogni scelta),
-  `DEMO.md` (il giro di 3 minuti), `STATO.md` (cosa è fatto e cosa manca).
-
----
-
-Design e sviluppo di Fi2ippo con il gruppo HANDOVER · Universidad de Málaga, 2026
+- Tutto in italiano. L'inglese solo alla fine.
+- Nessun dato inventato presentato come vero: ciò che è di esempio ha l'etichetta «esempio».
+- Stile: bianco, nero e grigi, font Archivo, card arrotondate, poche azioni per schermata.

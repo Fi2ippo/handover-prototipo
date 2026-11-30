@@ -1,0 +1,161 @@
+city_id,campo,stato,motivo,fonti_alternative
+at-vienna,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+be-brussels,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+cz-prague,affitto_stanza_condivisa,unavailable,"Conflitto: 702 € (Immobiliare, 2025) contro 13.800 CZK (Cushman 2026, alloggio studentesco privato). Misure diverse, nessuna seconda fonte sulla stanza in appartamento.",immobiliare_europa_2025: 702 EUR (stanza singola); cushman_cz_2026: 13800 CZK (alloggio studentesco privato (posto letto/stanza)); cushman_cz_2026: 6000 CZK (residenza universitaria pubblica); erasmusapp_living: 800 EUR (alloggio dichiarato (1 risposta))
+cz-prague,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+de-berlin,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+dk-copenhagen,affitto_stanza_condivisa,unavailable,Unico dato di mercato del 2022: troppo vecchio per il 2026.,bolius_boligportal: 4800 DKK (stanza privata (dati 2022))
+dk-copenhagen,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+ee-tallinn,affitto_stanza_condivisa,unavailable,non ancora cercato,"HousingAnywhere, portali nazionali"
+ee-tallinn,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+es-madrid,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+es-malaga,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+fi-helsinki,affitto_stanza_condivisa,unavailable,Nessuna fonte sul mercato privato. Disponibile solo il listino HOAS per studenti in scambio (477–589 €).,hoas_2026: 477–589 EUR (stanza in appartamento condiviso HOAS per studenti in scambio)
+fi-helsinki,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+fr-paris,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+gr-athens,affitto_stanza_condivisa,unavailable,non ancora cercato,"HousingAnywhere, portali nazionali"
+gr-athens,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+hr-zagreb,affitto_stanza_condivisa,unavailable,non ancora cercato,"HousingAnywhere, portali nazionali"
+hr-zagreb,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+hu-budapest,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+ie-dublin,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+is-reykjavik,affitto_stanza_condivisa,unavailable,non ancora cercato,"HousingAnywhere, portali nazionali"
+is-reykjavik,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+it-rome,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+lt-vilnius,affitto_stanza_condivisa,unavailable,non ancora cercato,"HousingAnywhere, portali nazionali"
+lt-vilnius,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+lv-riga,affitto_stanza_condivisa,unavailable,non ancora cercato,"HousingAnywhere, portali nazionali"
+lv-riga,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+nl-amsterdam,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+no-oslo,affitto_stanza_condivisa,unavailable,non ancora cercato,"HousingAnywhere, portali nazionali"
+no-oslo,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+pl-warsaw,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+pt-lisbon,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+ro-bucharest,affitto_stanza_condivisa,unavailable,non ancora cercato,"HousingAnywhere, portali nazionali"
+ro-bucharest,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+se-stockholm,affitto_stanza_condivisa,unavailable,Nessuna fonte sulla stanza nel mercato privato. Disponibili solo stanze SSSB (listino) e monolocali in subaffitto (altra misura).,sssb_2026: 4450–4770 SEK (stanza in corridoio della fondazione SSSB); zmarta_2026: 9116–9660 SEK (monolocale in subaffitto (non è una stanza)); erasmusapp_living: 400 EUR (alloggio dichiarato (4 risposte))
+se-stockholm,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+si-ljubljana,affitto_stanza_condivisa,unavailable,non ancora cercato,"HousingAnywhere, portali nazionali"
+si-ljubljana,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+sk-bratislava,affitto_stanza_condivisa,unavailable,non ancora cercato,"HousingAnywhere, portali nazionali"
+sk-bratislava,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+tr-ankara,affitto_stanza_condivisa,unavailable,non ancora cercato,"HousingAnywhere, portali nazionali"
+tr-ankara,costo_vita_senza_affitto,unavailable,definizione delle voci assente nelle fonti consultate,"Eurostat (indici dei prezzi), indagini ESN, siti delle università (budget indicativi)"
+dk-copenhagen,clima_media,unavailable,non presente nel file della stazione letta,servizio meteo nazionale
+dk-copenhagen,clima_massima,unavailable,non presente nel file della stazione letta,servizio meteo nazionale
+dk-copenhagen,clima_minima,unavailable,non presente nel file della stazione letta,servizio meteo nazionale
+es-madrid,clima_massima,unavailable,non presente nel file della stazione letta,Madrid Barajas
+es-madrid,clima_minima,unavailable,non presente nel file della stazione letta,Madrid Barajas
+pt-lisbon,clima_massima,unavailable,non trascritto,servizio meteo nazionale
+pt-lisbon,clima_minima,unavailable,non trascritto,servizio meteo nazionale
+se-stockholm,clima_precipitazione,unavailable,non presente nel file della stazione letta,"Stockholm Bromma, Stockholm Arlanda"
+at-vienna,abbonamento_mensile,unavailable,l'operatore propone soprattutto l'annuale,https://www.wienerlinien.at/
+be-brussels,abbonamento_mensile,unavailable,l'operatore propone soprattutto l'annuale,https://www.stib-mivb.be/
+at-vienna,universita.campus,unavailable,Universität Wien: non ancora raccolto,https://www.univie.ac.at
+at-vienna,universita.ufficio_internazionale,unavailable,Universität Wien: non ancora raccolto,https://www.univie.ac.at
+at-vienna,universita.lingue_insegnamento,unavailable,Universität Wien: non ancora raccolto,https://www.univie.ac.at
+at-vienna,universita.campus,unavailable,Technische Universität Wien: non ancora raccolto,https://www.tuwien.at
+at-vienna,universita.ufficio_internazionale,unavailable,Technische Universität Wien: non ancora raccolto,https://www.tuwien.at
+at-vienna,universita.lingue_insegnamento,unavailable,Technische Universität Wien: non ancora raccolto,https://www.tuwien.at
+at-vienna,universita.campus,unavailable,Wirtschaftsuniversität Wien: non ancora raccolto,https://www.wu.ac.at
+at-vienna,universita.ufficio_internazionale,unavailable,Wirtschaftsuniversität Wien: non ancora raccolto,https://www.wu.ac.at
+at-vienna,universita.lingue_insegnamento,unavailable,Wirtschaftsuniversität Wien: non ancora raccolto,https://www.wu.ac.at
+be-brussels,universita.campus,unavailable,Université libre de Bruxelles: non ancora raccolto,https://www.ulb.be
+be-brussels,universita.ufficio_internazionale,unavailable,Université libre de Bruxelles: non ancora raccolto,https://www.ulb.be
+be-brussels,universita.lingue_insegnamento,unavailable,Université libre de Bruxelles: non ancora raccolto,https://www.ulb.be
+be-brussels,universita.campus,unavailable,Vrije Universiteit Brussel: non ancora raccolto,https://www.vub.be
+be-brussels,universita.ufficio_internazionale,unavailable,Vrije Universiteit Brussel: non ancora raccolto,https://www.vub.be
+be-brussels,universita.lingue_insegnamento,unavailable,Vrije Universiteit Brussel: non ancora raccolto,https://www.vub.be
+cz-prague,universita.campus,unavailable,Univerzita Karlova: non ancora raccolto,https://cuni.cz
+cz-prague,universita.ufficio_internazionale,unavailable,Univerzita Karlova: non ancora raccolto,https://cuni.cz
+cz-prague,universita.lingue_insegnamento,unavailable,Univerzita Karlova: non ancora raccolto,https://cuni.cz
+cz-prague,universita.campus,unavailable,České vysoké učení technické v Praze: non ancora raccolto,https://www.cvut.cz
+cz-prague,universita.ufficio_internazionale,unavailable,České vysoké učení technické v Praze: non ancora raccolto,https://www.cvut.cz
+cz-prague,universita.lingue_insegnamento,unavailable,České vysoké učení technické v Praze: non ancora raccolto,https://www.cvut.cz
+de-berlin,universita.campus,unavailable,Freie Universität Berlin: non ancora raccolto,https://www.fu-berlin.de
+de-berlin,universita.ufficio_internazionale,unavailable,Freie Universität Berlin: non ancora raccolto,https://www.fu-berlin.de
+de-berlin,universita.lingue_insegnamento,unavailable,Freie Universität Berlin: non ancora raccolto,https://www.fu-berlin.de
+de-berlin,universita.campus,unavailable,Humboldt-Universität zu Berlin: non ancora raccolto,https://www.hu-berlin.de
+de-berlin,universita.ufficio_internazionale,unavailable,Humboldt-Universität zu Berlin: non ancora raccolto,https://www.hu-berlin.de
+de-berlin,universita.lingue_insegnamento,unavailable,Humboldt-Universität zu Berlin: non ancora raccolto,https://www.hu-berlin.de
+de-berlin,universita.campus,unavailable,Technische Universität Berlin: non ancora raccolto,https://www.tu.berlin
+de-berlin,universita.ufficio_internazionale,unavailable,Technische Universität Berlin: non ancora raccolto,https://www.tu.berlin
+de-berlin,universita.lingue_insegnamento,unavailable,Technische Universität Berlin: non ancora raccolto,https://www.tu.berlin
+dk-copenhagen,universita.campus,unavailable,Københavns Universitet: non ancora raccolto,https://www.ku.dk
+dk-copenhagen,universita.ufficio_internazionale,unavailable,Københavns Universitet: non ancora raccolto,https://www.ku.dk
+dk-copenhagen,universita.lingue_insegnamento,unavailable,Københavns Universitet: non ancora raccolto,https://www.ku.dk
+dk-copenhagen,universita.campus,unavailable,Copenhagen Business School: non ancora raccolto,https://www.cbs.dk
+dk-copenhagen,universita.ufficio_internazionale,unavailable,Copenhagen Business School: non ancora raccolto,https://www.cbs.dk
+dk-copenhagen,universita.lingue_insegnamento,unavailable,Copenhagen Business School: non ancora raccolto,https://www.cbs.dk
+es-madrid,universita.campus,unavailable,Universidad Complutense de Madrid: non ancora raccolto,https://www.ucm.es
+es-madrid,universita.ufficio_internazionale,unavailable,Universidad Complutense de Madrid: non ancora raccolto,https://www.ucm.es
+es-madrid,universita.lingue_insegnamento,unavailable,Universidad Complutense de Madrid: non ancora raccolto,https://www.ucm.es
+es-madrid,universita.campus,unavailable,Universidad Autónoma de Madrid: non ancora raccolto,https://www.uam.es
+es-madrid,universita.ufficio_internazionale,unavailable,Universidad Autónoma de Madrid: non ancora raccolto,https://www.uam.es
+es-madrid,universita.lingue_insegnamento,unavailable,Universidad Autónoma de Madrid: non ancora raccolto,https://www.uam.es
+es-madrid,universita.campus,unavailable,Universidad Politécnica de Madrid: non ancora raccolto,https://www.upm.es
+es-madrid,universita.ufficio_internazionale,unavailable,Universidad Politécnica de Madrid: non ancora raccolto,https://www.upm.es
+es-madrid,universita.lingue_insegnamento,unavailable,Universidad Politécnica de Madrid: non ancora raccolto,https://www.upm.es
+es-malaga,universita.campus,unavailable,Universidad de Málaga: non ancora raccolto,https://www.uma.es
+es-malaga,universita.ufficio_internazionale,unavailable,Universidad de Málaga: non ancora raccolto,https://www.uma.es
+es-malaga,universita.lingue_insegnamento,unavailable,Universidad de Málaga: non ancora raccolto,https://www.uma.es
+fi-helsinki,universita.campus,unavailable,Helsingin yliopisto: non ancora raccolto,https://www.helsinki.fi
+fi-helsinki,universita.ufficio_internazionale,unavailable,Helsingin yliopisto: non ancora raccolto,https://www.helsinki.fi
+fi-helsinki,universita.lingue_insegnamento,unavailable,Helsingin yliopisto: non ancora raccolto,https://www.helsinki.fi
+fi-helsinki,universita.campus,unavailable,"Aalto-yliopisto (campus di Otaniemi, a Espoo): non ancora raccolto",https://www.aalto.fi
+fi-helsinki,universita.ufficio_internazionale,unavailable,"Aalto-yliopisto (campus di Otaniemi, a Espoo): non ancora raccolto",https://www.aalto.fi
+fi-helsinki,universita.lingue_insegnamento,unavailable,"Aalto-yliopisto (campus di Otaniemi, a Espoo): non ancora raccolto",https://www.aalto.fi
+fr-paris,universita.campus,unavailable,Sorbonne Université: non ancora raccolto,https://www.sorbonne-universite.fr
+fr-paris,universita.ufficio_internazionale,unavailable,Sorbonne Université: non ancora raccolto,https://www.sorbonne-universite.fr
+fr-paris,universita.lingue_insegnamento,unavailable,Sorbonne Université: non ancora raccolto,https://www.sorbonne-universite.fr
+fr-paris,universita.campus,unavailable,Université Paris Cité: non ancora raccolto,https://u-paris.fr
+fr-paris,universita.ufficio_internazionale,unavailable,Université Paris Cité: non ancora raccolto,https://u-paris.fr
+fr-paris,universita.lingue_insegnamento,unavailable,Université Paris Cité: non ancora raccolto,https://u-paris.fr
+fr-paris,universita.campus,unavailable,Université Paris 1 Panthéon-Sorbonne: non ancora raccolto,https://www.pantheonsorbonne.fr
+fr-paris,universita.ufficio_internazionale,unavailable,Université Paris 1 Panthéon-Sorbonne: non ancora raccolto,https://www.pantheonsorbonne.fr
+fr-paris,universita.lingue_insegnamento,unavailable,Université Paris 1 Panthéon-Sorbonne: non ancora raccolto,https://www.pantheonsorbonne.fr
+hu-budapest,universita.campus,unavailable,Eötvös Loránd Tudományegyetem: non ancora raccolto,https://www.elte.hu
+hu-budapest,universita.ufficio_internazionale,unavailable,Eötvös Loránd Tudományegyetem: non ancora raccolto,https://www.elte.hu
+hu-budapest,universita.lingue_insegnamento,unavailable,Eötvös Loránd Tudományegyetem: non ancora raccolto,https://www.elte.hu
+hu-budapest,universita.campus,unavailable,Budapesti Műszaki és Gazdaságtudományi Egyetem: non ancora raccolto,https://www.bme.hu
+hu-budapest,universita.ufficio_internazionale,unavailable,Budapesti Műszaki és Gazdaságtudományi Egyetem: non ancora raccolto,https://www.bme.hu
+hu-budapest,universita.lingue_insegnamento,unavailable,Budapesti Műszaki és Gazdaságtudományi Egyetem: non ancora raccolto,https://www.bme.hu
+ie-dublin,universita.campus,unavailable,Trinity College Dublin: non ancora raccolto,https://www.tcd.ie
+ie-dublin,universita.ufficio_internazionale,unavailable,Trinity College Dublin: non ancora raccolto,https://www.tcd.ie
+ie-dublin,universita.lingue_insegnamento,unavailable,Trinity College Dublin: non ancora raccolto,https://www.tcd.ie
+ie-dublin,universita.campus,unavailable,University College Dublin: non ancora raccolto,https://www.ucd.ie
+ie-dublin,universita.ufficio_internazionale,unavailable,University College Dublin: non ancora raccolto,https://www.ucd.ie
+ie-dublin,universita.lingue_insegnamento,unavailable,University College Dublin: non ancora raccolto,https://www.ucd.ie
+it-rome,universita.campus,unavailable,Sapienza Università di Roma: non ancora raccolto,https://www.uniroma1.it
+it-rome,universita.ufficio_internazionale,unavailable,Sapienza Università di Roma: non ancora raccolto,https://www.uniroma1.it
+it-rome,universita.lingue_insegnamento,unavailable,Sapienza Università di Roma: non ancora raccolto,https://www.uniroma1.it
+it-rome,universita.campus,unavailable,"Università degli Studi di Roma ""Tor Vergata"": non ancora raccolto",https://web.uniroma2.it
+it-rome,universita.ufficio_internazionale,unavailable,"Università degli Studi di Roma ""Tor Vergata"": non ancora raccolto",https://web.uniroma2.it
+it-rome,universita.lingue_insegnamento,unavailable,"Università degli Studi di Roma ""Tor Vergata"": non ancora raccolto",https://web.uniroma2.it
+it-rome,universita.campus,unavailable,Università degli Studi Roma Tre: non ancora raccolto,https://www.uniroma3.it
+it-rome,universita.ufficio_internazionale,unavailable,Università degli Studi Roma Tre: non ancora raccolto,https://www.uniroma3.it
+it-rome,universita.lingue_insegnamento,unavailable,Università degli Studi Roma Tre: non ancora raccolto,https://www.uniroma3.it
+nl-amsterdam,universita.campus,unavailable,Universiteit van Amsterdam: non ancora raccolto,https://www.uva.nl
+nl-amsterdam,universita.ufficio_internazionale,unavailable,Universiteit van Amsterdam: non ancora raccolto,https://www.uva.nl
+nl-amsterdam,universita.lingue_insegnamento,unavailable,Universiteit van Amsterdam: non ancora raccolto,https://www.uva.nl
+nl-amsterdam,universita.campus,unavailable,Vrije Universiteit Amsterdam: non ancora raccolto,https://vu.nl
+nl-amsterdam,universita.ufficio_internazionale,unavailable,Vrije Universiteit Amsterdam: non ancora raccolto,https://vu.nl
+nl-amsterdam,universita.lingue_insegnamento,unavailable,Vrije Universiteit Amsterdam: non ancora raccolto,https://vu.nl
+pl-warsaw,universita.campus,unavailable,Uniwersytet Warszawski: non ancora raccolto,https://www.uw.edu.pl
+pl-warsaw,universita.ufficio_internazionale,unavailable,Uniwersytet Warszawski: non ancora raccolto,https://www.uw.edu.pl
+pl-warsaw,universita.lingue_insegnamento,unavailable,Uniwersytet Warszawski: non ancora raccolto,https://www.uw.edu.pl
+pl-warsaw,universita.campus,unavailable,Politechnika Warszawska: non ancora raccolto,https://www.pw.edu.pl
+pl-warsaw,universita.ufficio_internazionale,unavailable,Politechnika Warszawska: non ancora raccolto,https://www.pw.edu.pl
+pl-warsaw,universita.lingue_insegnamento,unavailable,Politechnika Warszawska: non ancora raccolto,https://www.pw.edu.pl
+pt-lisbon,universita.campus,unavailable,Universidade de Lisboa: non ancora raccolto,https://www.ulisboa.pt
+pt-lisbon,universita.ufficio_internazionale,unavailable,Universidade de Lisboa: non ancora raccolto,https://www.ulisboa.pt
+pt-lisbon,universita.lingue_insegnamento,unavailable,Universidade de Lisboa: non ancora raccolto,https://www.ulisboa.pt
+pt-lisbon,universita.campus,unavailable,Universidade NOVA de Lisboa: non ancora raccolto,https://www.unl.pt
+pt-lisbon,universita.ufficio_internazionale,unavailable,Universidade NOVA de Lisboa: non ancora raccolto,https://www.unl.pt
+pt-lisbon,universita.lingue_insegnamento,unavailable,Universidade NOVA de Lisboa: non ancora raccolto,https://www.unl.pt
+se-stockholm,universita.campus,unavailable,Stockholms universitet: non ancora raccolto,https://www.su.se
+se-stockholm,universita.ufficio_internazionale,unavailable,Stockholms universitet: non ancora raccolto,https://www.su.se
+se-stockholm,universita.lingue_insegnamento,unavailable,Stockholms universitet: non ancora raccolto,https://www.su.se
+se-stockholm,universita.campus,unavailable,Kungliga Tekniska högskolan (KTH): non ancora raccolto,https://www.kth.se
+se-stockholm,universita.ufficio_internazionale,unavailable,Kungliga Tekniska högskolan (KTH): non ancora raccolto,https://www.kth.se
+se-stockholm,universita.lingue_insegnamento,unavailable,Kungliga Tekniska högskolan (KTH): non ancora raccolto,https://www.kth.se

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HANDOVER · Come leggiamo i dati</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/pagine.css">
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <header class="testata">
+    <div class="barra">
+      <a class="marchio" href="index.html" data-marchio>HANDOVER</a>
+      <nav class="menu" aria-label="Principale" hidden>
+        <a href="index.html">Destinazioni</a>
+        <a href="casa.html">Casa</a>
+        <a href="racconti.html">Racconti</a>
+      </nav>
+      <a class="contesto" id="contesto" href="index.html#ricerca" hidden></a>
+    </div>
+  </header>
+  <main id="contenuto" class="pagina pagina-metodo" tabindex="-1">
+    <div class="testa-pag">
+      <h1 class="h1">Come leggiamo i dati</h1>
+    </div>
+    <section class="sezione" aria-labelledby="titolo-stati">
+      <h2 class="h2" id="titolo-stati">Stato di verifica</h2>
+      <dl class="metodo-stati">
+        <div><dt>Ufficiale</dt><dd>Dato pubblicato dall’ente responsabile.</dd></div>
+        <div><dt>Verificato</dt><dd>Due fonti indipendenti e comparabili concordano.</dd></div>
+        <div><dt>Stima</dt><dd>Una sola fonte pertinente, oppure fonti con scarto elevato.</dd></div>
+        <div><dt>Racconti</dt><dd>Dato dichiarato dagli studenti. I racconti del prototipo sono di prova.</dd></div>
+        <div><dt>Da verificare</dt><dd>Dato ancora da ricontrollare sulla fonte originale.</dd></div>
+        <div><dt>Dato non ancora disponibile</dt><dd>Manca un valore documentato.</dd></div>
+      </dl>
+    </section>
+    <section class="sezione" aria-labelledby="titolo-fonti">
+      <h2 class="h2" id="titolo-fonti">Fonti e periodi</h2>
+      <ul class="fonti-metodo">
+        <li><a href="https://download.geonames.org/export/dump/">GeoNames</a> fornisce coordinate, fusi orari, lingue dei paesi e valute. Licenza <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+        <li>Il numero di università deriva dall’<a href="https://erasmus-plus.ec.europa.eu/resources-and-tools/documents-and-guidelines/higher-education-institutions-holding-an-eche-2021-2027">elenco della Commissione europea degli istituti con Carta Erasmus</a>, aggiornato al 24 settembre 2026. Il tipo di istituto è dedotto dal nome. Verifica gli accordi con la tua università.</li>
+        <li>L’affitto è il prezzo richiesto negli annunci per una stanza privata in un appartamento condiviso. La scheda mostra la valuta della fonte e il periodo di riferimento.</li>
+        <li>Per il clima usiamo le <a href="https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-6-WMO-Normals-9120/">normali climatiche WMO 1991–2020</a> dei servizi meteorologici nazionali. I consigli per la valigia sono elaborati dalla redazione HANDOVER.</li>
+        <li>Le tariffe e i requisiti dei trasporti provengono dalle fonti indicate in ogni scheda. Le agevolazioni possono dipendere dal tipo di iscrizione o dalla residenza.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="piede"><span>Prototipo universitario · Universidad de Málaga, 2026</span></footer>
+  <script src="js/marchio.js"></script>
+  <script src="js/contesto.js"></script>
+  <script>Contesto.destinazioni().then(lista => Contesto.mostra(document.getElementById("contesto"), lista)).catch(() => {});</script>
+</body>
+</html>

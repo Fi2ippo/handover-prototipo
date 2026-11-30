@@ -1,0 +1,20 @@
+city_id,campo,fonte_a,valore_a,fonte_b,valore_b,problema,decisione
+cz-prague,erasmus_app,erasmusapp_living,vita 690 / alloggio 800 € (1 risp.),,,campione molto piccolo (meno di 3 risposte),non usato come valore principale
+cz-prague,erasmus_app,erasmusapp_living,vita 690 / alloggio 800 € (1 risp.),,,alloggio maggiore del costo di vita: definizione dei due campi poco chiara,non usato come valore principale
+de-berlin,erasmus_app,erasmusapp_living,vita 4785 / alloggio 4254 € (5 risp.),,,costo di vita oltre 3 volte la media dell'app: probabile valore anomalo nel campione,non usato come valore principale
+ee-tallinn,erasmus_app,erasmusapp_living,vita 385 / alloggio 1336 € (2 risp.),,,campione molto piccolo (meno di 3 risposte),non usato come valore principale
+ee-tallinn,erasmus_app,erasmusapp_living,vita 385 / alloggio 1336 € (2 risp.),,,alloggio maggiore del costo di vita: definizione dei due campi poco chiara,non usato come valore principale
+ie-dublin,erasmus_app,erasmusapp_living,vita 475 / alloggio 0 € (2 risp.),,,campione molto piccolo (meno di 3 risposte),non usato come valore principale
+ie-dublin,erasmus_app,erasmusapp_living,vita 475 / alloggio 0 € (2 risp.),,,alloggio = 0: non plausibile,non usato come valore principale
+is-reykjavik,erasmus_app,erasmusapp_living,vita 1050 / alloggio 554 € (2 risp.),,,campione molto piccolo (meno di 3 risposte),non usato come valore principale
+nl-amsterdam,erasmus_app,erasmusapp_living,vita 500 / alloggio 800 € (1 risp.),,,campione molto piccolo (meno di 3 risposte),non usato come valore principale
+nl-amsterdam,erasmus_app,erasmusapp_living,vita 500 / alloggio 800 € (1 risp.),,,alloggio maggiore del costo di vita: definizione dei due campi poco chiara,non usato come valore principale
+tr-ankara,erasmus_app,erasmusapp_living,vita 399 / alloggio 163 € (2 risp.),,,campione molto piccolo (meno di 3 risposte),non usato come valore principale
+cz-prague,affitto_stanza_condivisa,immobiliare_europa_2025,702 €,cushman_cz_2026,13.800 CZK,"misure diverse (stanza in appartamento contro alloggio studentesco privato), anni diversi",valore null finché non c'è una seconda fonte comparabile
+es-madrid,affitto_stanza_condivisa,idealista_hab_2t2026,550 €,ha_q3_2026,660 €,scarto del 20%: HousingAnywhere misura stanze arredate a medio termine,tenuto 550 € come stima
+pt-lisbon,affitto_stanza_condivisa,idealista_pt_2t2026,570 €,erasmusapp_living,364 €,prezzo richiesto contro spesa dichiarata da 8 studenti,non sono la stessa misura: entrambi conservati con il loro tipo
+fr-paris,affitto_stanza_condivisa,locservice_2026,776 €,erasmusapp_living,543 €,prezzo richiesto contro spesa dichiarata,non sono la stessa misura
+vn-hanoi,fuso_iana,geonames,Asia/Bangkok,uso comune,Asia/Ho_Chi_Minh,il database IANA assegna il nord del Vietnam ad Asia/Bangkok; stesso orario (UTC+7),"tenuto il valore GeoNames, conforme a IANA"
+kz-astana,nome_capitale,geonames countryInfo,Nur-Sultan,nome attuale,Astana,nome vecchio nel file paesi di GeoNames,usato Astana
+dk-copenhagen,clima,wmo_normals_9120,solo precipitazioni (06186),,,la stazione nell'archivio non ha le temperature,temperature null; cercare la stazione di Kastrup
+pt-lisbon,clima,wiki_clima,tabella IPMA riportata da Wikipedia,,,Portogallo assente dall'archivio WMO,stato unverified finché non si legge la fonte IPMA

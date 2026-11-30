@@ -1,0 +1,375 @@
+{
+  "schema": "2.0",
+  "generato": "2026-11-19",
+  "descrizione": "Indicatori qualitativi derivati dai dati con regole dichiarate. Nessun punteggio inventato.",
+  "indicatori": [
+    {
+      "city_id": "at-vienna",
+      "inverno": {
+        "valore": "freddo",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": "più caro",
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "probabile (requisito di età)",
+        "source_id": "wienerlinien_2026"
+      },
+      "lingua_locale": "tedesco",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "5 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "be-brussels",
+      "inverno": {
+        "valore": "freddo",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": "più caro",
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "probabile",
+        "source_id": "stib_2026"
+      },
+      "lingua_locale": "francese e olandese",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "3 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "cz-prague",
+      "inverno": {
+        "valore": "freddo",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": null,
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "probabile con ISIC",
+        "source_id": "pid_2026"
+      },
+      "lingua_locale": "ceco",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "1 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "de-berlin",
+      "inverno": {
+        "valore": "freddo",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": "più caro",
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "probabile se iscritti all'ateneo ospitante (da verificare)",
+        "source_id": "bvg_dt_2026"
+      },
+      "lingua_locale": "tedesco",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "5 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "dk-copenhagen",
+      "inverno": {
+        "valore": null,
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": null,
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "probabilmente no",
+        "source_id": "dot_dk_2026"
+      },
+      "lingua_locale": "danese",
+      "racconti_studenti_disponibili": {
+        "valore": false,
+        "dettaglio": "nessuna"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "es-madrid",
+      "inverno": {
+        "valore": "fresco",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": "più caro",
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "probabile: il requisito è l'età, non la residenza (da confermare)",
+        "source_id": "crtm_bocm_2026"
+      },
+      "lingua_locale": "spagnolo",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "14 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "es-malaga",
+      "inverno": {
+        "valore": "mite",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": "simile",
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "da verificare",
+        "source_id": "emt_malaga_2026"
+      },
+      "lingua_locale": "spagnolo",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "7 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "fi-helsinki",
+      "inverno": {
+        "valore": "rigido",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": null,
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "sì (sconto previsto per studenti in scambio)",
+        "source_id": "hsl_2026"
+      },
+      "lingua_locale": "finlandese e svedese",
+      "racconti_studenti_disponibili": {
+        "valore": false,
+        "dettaglio": "nessuna"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "fr-paris",
+      "inverno": {
+        "valore": "fresco",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": "più caro",
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "probabile (residenza nella regione)",
+        "source_id": "idfm_2026"
+      },
+      "lingua_locale": "francese",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "13 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "hu-budapest",
+      "inverno": {
+        "valore": "freddo",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": "più economico",
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "sì se cittadini UE con indirizzo ungherese",
+        "source_id": "bkk_2026"
+      },
+      "lingua_locale": "ungherese",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "4 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "ie-dublin",
+      "inverno": {
+        "valore": "fresco",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": "più caro",
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "probabile",
+        "source_id": "tfi_2026"
+      },
+      "lingua_locale": "inglese (e irlandese)",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "2 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "it-rome",
+      "inverno": {
+        "valore": "fresco",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": "più caro",
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "no (salvo residenza)",
+        "source_id": "atac_2026"
+      },
+      "lingua_locale": "italiano",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "10 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "nl-amsterdam",
+      "inverno": {
+        "valore": "freddo",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": "più caro",
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "no",
+        "source_id": "gvb_2026"
+      },
+      "lingua_locale": "olandese",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "1 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "pl-warsaw",
+      "inverno": {
+        "valore": "rigido",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": null,
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "sì con ISIC",
+        "source_id": "ztm_waw_2026"
+      },
+      "lingua_locale": "polacco",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "4 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "pt-lisbon",
+      "inverno": {
+        "valore": "mite",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wiki_clima"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": "più caro",
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "da verificare",
+        "source_id": "navegante_2026"
+      },
+      "lingua_locale": "portoghese",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "8 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    },
+    {
+      "city_id": "se-stockholm",
+      "inverno": {
+        "valore": "rigido",
+        "regola": "media di gennaio: <0 rigido, 0–5 freddo, 5–10 fresco, ≥10 mite",
+        "source_id": "wmo_normals_9120"
+      },
+      "affitto_stanza_rispetto_a_malaga": {
+        "valore": null,
+        "regola": "confronto con Málaga (450 €, stima): ±15% = simile; solo valori in euro"
+      },
+      "sconto_trasporti_per_erasmus": {
+        "valore": "da verificare",
+        "source_id": "sl_2026"
+      },
+      "lingua_locale": "svedese",
+      "racconti_studenti_disponibili": {
+        "valore": true,
+        "dettaglio": "4 risposte nell'Erasmus+ App"
+      },
+      "punteggi": null,
+      "nota_punteggi": "Nessun punteggio numerico: il brief vieta punteggi inventati e i punteggi Studcasa non sono riutilizzabili."
+    }
+  ]
+}

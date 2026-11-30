@@ -1,0 +1,131 @@
+{
+  "nota": "Scenario della demo in aula. I dati con «stato: stima» o «di prova» vanno mostrati con l'etichetta «di prova» o «stima».",
+  "studente": {
+    "nome": "Giulia",
+    "universita": {
+      "codice": "I MILANO05",
+      "nome": "Libera Università di Lingue e Comunicazione IULM",
+      "breve": "IULM",
+      "citta": "Milano",
+      "partenza": "it-milan"
+    },
+    "facolta": "Scienze politiche e sociali",
+    "corso": "Scienze della comunicazione"
+  },
+  "meta": {
+    "citta": "es-malaga",
+    "universita": "Universidad de Málaga",
+    "codiceErasmus": "E MALAGA01",
+    "facolta": "Facultad de Ciencias de la Comunicación · Teatinos",
+    "accordo": {
+      "stato": "da verificare",
+      "testo": "L'elenco delle mete IULM 2027/28 esce a gennaio 2027: nella demo diamo per scontato che Málaga ci sia."
+    }
+  },
+  "periodo": {
+    "fase": "scegli",
+    "semestre": "1",
+    "annoAccademico": "2027/28",
+    "periodo": "Autunno 2027",
+    "partenza": "2027-09-05",
+    "fine": "2028-01-31",
+    "dateEsempio": true
+  },
+  "calendario": {
+    "2027/28": {
+      "1": {
+        "inizio": "2027-09-05",
+        "fine": "2028-01-31"
+      },
+      "2": {
+        "inizio": "2028-02-01",
+        "fine": "2028-06-30"
+      }
+    }
+  },
+  "universita_calendario": {
+    "stato": "stima",
+    "fonte": "calendario UMA 2026/27 (Facultad de Ciencias de la Comunicación), spostato di un anno",
+    "accoglienza": "prima settimana di settembre (da confermare)",
+    "inizio_lezioni": "2027-09-20",
+    "fine_lezioni": "2027-12-17",
+    "vacanze_natale": [
+      "2027-12-18",
+      "2028-01-06"
+    ],
+    "esami_1": [
+      "2028-01-10",
+      "2028-01-21"
+    ],
+    "esami_2": [
+      "2028-02-07",
+      "2028-02-18"
+    ]
+  },
+  "festivi_malaga": {
+    "stato": "ufficiale",
+    "fonte": "Junta de Andalucía e Comune di Málaga, calendario 2027",
+    "date": [
+      [
+        "2027-09-08",
+        "Virgen de la Victoria (locale)"
+      ],
+      [
+        "2027-10-12",
+        "Fiesta Nacional"
+      ],
+      [
+        "2027-11-01",
+        "Ognissanti"
+      ],
+      [
+        "2027-12-06",
+        "Costituzione"
+      ],
+      [
+        "2027-12-08",
+        "Immacolata"
+      ],
+      [
+        "2027-12-25",
+        "Natale"
+      ]
+    ],
+    "2028": "i festivi del 2028 (1 e 6 gennaio) non sono ancora pubblicati"
+  },
+  "volo": {
+    "stato": "esempio",
+    "andata": {
+      "data": "2027-09-05",
+      "compagnia": "Ryanair",
+      "da": "BGY · Milano Bergamo",
+      "partenza": "06:30",
+      "a": "AGP · Málaga",
+      "arrivo": "09:10",
+      "durata": "2 h 40"
+    },
+    "alternativa": "easyJet, Ryanair e Wizz Air volano anche da Malpensa (MXP)",
+    "prezzo": "40–120 € solo andata se prenoti presto (indicativo)",
+    "dallaeroporto": "treno Cercanías C1 fino al centro, circa 12 minuti"
+  },
+  "borsa": {
+    "stato": "stima",
+    "mensile": 350,
+    "valuta": "EUR",
+    "fonte": "Agenzia Erasmus+ INDIRE, importo 2026/27 per la Spagna (gruppo 2); quello 2027/28 esce con il bando",
+    "giorni": 148,
+    "totale_stimato": 1715,
+    "testo": "circa 1.715 € per 4 mesi e 27 giorni (dal 5 settembre al 31 gennaio)"
+  },
+  "scadenze_iulm": {
+    "test_lingua": "2026-10-31",
+    "bando": "gennaio 2027",
+    "candidatura": "2027-02-26 (stima)",
+    "graduatoria": "2027-03-31 (stima)"
+  },
+  "scadenze_uma": {
+    "nomination": "metà aprile – metà giugno 2027",
+    "scelta_esami": "da fine giugno a metà settembre 2027 (piattaforma UMA)",
+    "transcript": "da metà marzo 2028"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "schema": "2.0",
+  "generato": "2026-11-19",
+  "descrizione": "Scheletro delle guide di città: solo struttura e fonti, nessun testo redatto né copiato.",
+  "guide": [
+    {
+      "city_id": "at-vienna",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "ha_q3_2026",
+        "wienerlinien_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "be-brussels",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "ha_q3_2026",
+        "stib_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "cz-prague",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "pid_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "de-berlin",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "bvg_dt_2026",
+        "mlp_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "dk-copenhagen",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "dot_dk_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "es-madrid",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "crtm_bocm_2026",
+        "idealista_hab_2t2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "es-malaga",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "emt_malaga_2026",
+        "idealista_hab_2t2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "fi-helsinki",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "hsl_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "fr-paris",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "idfm_2026",
+        "locservice_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "hu-budapest",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "bkk_2026",
+        "ha_q3_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "ie-dublin",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "daft_q1_2026",
+        "tfi_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "it-rome",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "atac_2026",
+        "immobiliare_stanze_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "nl-amsterdam",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "gvb_2026",
+        "ha_q3_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "pl-warsaw",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "otodom_2026",
+        "ztm_waw_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "pt-lisbon",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "idealista_pt_2t2026",
+        "navegante_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    },
+    {
+      "city_id": "se-stockholm",
+      "stato": "da_scrivere",
+      "sezioni": [
+        "casa",
+        "soldi",
+        "trasporti",
+        "clima e valigia",
+        "università",
+        "burocrazia"
+      ],
+      "fonti_da_usare": [
+        "sl_2026"
+      ],
+      "nota": "Le guide si scrivono dopo il questionario agli studenti. Nessun testo Studcasa riutilizzato."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HANDOVER · Versiones</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --testo: #1D1D1F; --grigio: #86868B; --font: -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    html, body { height: 100%; }
+    body {
+      min-height: 100vh; display: flex; flex-direction: column; align-items: center; overflow: hidden;
+      background: #F5F5F7; color: var(--testo); font-family: var(--font); -webkit-font-smoothing: antialiased;
+      user-select: none; -webkit-user-select: none;
+    }
+    header { margin-top: clamp(48px, 9vh, 96px); text-align: center; }
+    h1 { font-size: clamp(40px, 4.4vw, 56px); font-weight: 600; letter-spacing: -.035em; line-height: 1.05; }
+    .sotto { margin-top: 8px; font-size: clamp(17px, 1.6vw, 21px); color: var(--grigio); letter-spacing: -.01em; }
+
+    .pila { position: relative; width: min(520px, 88vw); height: min(330px, 56vw); margin-top: clamp(48px, 8vh, 80px); }
+    .carta {
+      position: absolute; inset: 0; border-radius: 24px; padding: 26px 28px; cursor: pointer; touch-action: pan-y;
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 1px 0 rgba(255,255,255,.35) inset, 0 24px 50px rgba(0,0,0,.14);
+      transition: transform .55s cubic-bezier(.22, 1, .36, 1), opacity .45s;
+      will-change: transform;
+    }
+    .carta.trascina { transition: none; }
+    .riga { display: flex; justify-content: space-between; align-items: baseline; }
+    .marchio { font-size: 15px; font-weight: 600; letter-spacing: .02em; }
+    .grande { font-size: clamp(64px, 9vw, 96px); font-weight: 600; letter-spacing: -.05em; line-height: 1; }
+    .data { font-size: 15px; opacity: .6; }
+
+    .v0 { background: #E8E8ED; color: var(--testo); }
+    .v1 { background: #1D1D1F; color: #F5F5F7; }
+    .v2 { background: #FF7A1A; color: #fff; }
+
+    .aiuto { margin-top: 92px; font-size: 13px; color: var(--grigio); text-align: center; line-height: 1.6; padding: 0 20px; }
+    .ricomincia {
+      position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+      opacity: 0; pointer-events: none; transition: opacity .4s .2s;
+    }
+    .ricomincia.visibile { opacity: 1; pointer-events: auto; }
+    .ricomincia p { font-size: 17px; color: var(--grigio); }
+    .ricomincia button { border: 0; border-radius: 999px; padding: 12px 22px; background: var(--testo); color: #fff; font: 500 15px var(--font); cursor: pointer; }
+    .ricomincia button:focus, .carta:focus { outline: none; }
+    @media (prefers-reduced-motion: reduce) { .carta { transition: opacity .2s; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HANDOVER</h1>
+    <p class="sotto">Handover también hizo su Erasmus.</p>
+  </header>
+
+  <div class="pila" id="pila">
+    <div class="ricomincia" id="ricomincia">
+      <p>Ya has visto todas las versiones.</p>
+      <button type="button" id="rimetti">Volver a barajar</button>
+    </div>
+  </div>
+
+  <script>
+    // Dalla versione 0 alla 2: la prima dell'elenco sta in cima alla pila.
+    const VERSIONI = [
+      { classe: "v0", numero: "v.0", data: "5 de noviembre de 2026", link: "1-mappa-piatta/dove-posso-andare.html" },
+      { classe: "v1", numero: "v.1", data: "19 de noviembre de 2026", link: "2-bianco-e-nero/index.html" },
+      { classe: "v2", numero: "v.2", data: "26 de noviembre de 2026", link: "../index.html" },
+    ];
+    const pila = document.getElementById("pila");
+    const ricomincia = document.getElementById("ricomincia");
+    let carte = [];
+
+    // La carta in cima è piena; quelle sotto spuntano un po' più in basso e più piccole.
+    function disponi() {
+      const rimaste = carte.filter(c => !c.scartata);
+      rimaste.forEach((c, posto) => {
+        c.el.style.zIndex = 10 - posto;
+        c.el.style.transform = `translateY(${posto * 22}px) scale(${1 - posto * .05})`;
+        c.el.style.opacity = 1;
+        c.el.tabIndex = posto === 0 ? 0 : -1;
+      });
+      ricomincia.classList.toggle("visibile", rimaste.length === 0);
+    }
+
+    function scarta(c, verso) {
+      c.scartata = true;
+      c.el.style.transform = `translateX(${verso * 140}vw) rotate(${verso * 24}deg)`;
+      c.el.style.opacity = 0;
+      c.el.style.pointerEvents = "none";
+      disponi();
+    }
+
+    function crea() {
+      carte.forEach(c => c.el.remove());
+      carte = VERSIONI.map(v => {
+        const el = document.createElement("div");
+        el.className = "carta " + v.classe;
+        el.setAttribute("role", "button");
+        el.setAttribute("aria-label", `Versión ${v.numero}, ${v.data}. Intro para abrir, flechas para pasar a la siguiente`);
+        el.innerHTML = `
+          <div class="riga"><span class="marchio">HANDOVER</span><span class="data">${v.data}</span></div>
+          <div class="riga"><span class="grande">${v.numero}</span></div>`;
+        pila.append(el);
+        const c = { el, v, scartata: false };
+        trascinabile(c);
+        return c;
+      });
+      disponi();
+    }
+
+    // Trascina a sinistra o a destra per scartare; un tocco senza trascinare apre la versione.
+    function trascinabile(c) {
+      let inizio = null, dx = 0;
+      c.el.addEventListener("pointerdown", e => {
+        if (c.scartata || carte.find(x => !x.scartata) !== c) return;
+        inizio = { x: e.clientX, t: performance.now() };
+        dx = 0;
+        c.el.setPointerCapture(e.pointerId);
+        c.el.classList.add("trascina");
+      });
+      c.el.addEventListener("pointermove", e => {
+        if (!inizio) return;
+        dx = e.clientX - inizio.x;
+        c.el.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`;
+      });
+      c.el.addEventListener("pointerup", () => {
+        if (!inizio) return;
+        const veloce = Math.abs(dx) / Math.max(1, performance.now() - inizio.t) > .6;
+        c.el.classList.remove("trascina");
+        if (Math.abs(dx) > 120 || (veloce && Math.abs(dx) > 40)) scarta(c, Math.sign(dx));
+        else if (Math.abs(dx) < 6) location.href = c.v.link;
+        else disponi();
+        inizio = null;
+      });
+      c.el.addEventListener("pointercancel", () => { inizio = null; c.el.classList.remove("trascina"); disponi(); });
+    }
+
+    addEventListener("keydown", e => {
+      const cima = carte.find(c => !c.scartata);
+      if (!cima) return;
+      if (e.key === "ArrowLeft") scarta(cima, -1);
+      else if (e.key === "ArrowRight") scarta(cima, 1);
+      else if (e.key === "Enter" || e.key === " ") location.href = cima.v.link;
+    });
+    document.getElementById("rimetti").addEventListener("click", crea);
+    crea();
+  </script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+{
+  "nota": "Contenuti reali di Málaga con le loro fonti; orari, iscritti, eventi del gruppo e valori del terral sono di prova/esempio.",
+  "es-malaga": {
+    "semestre": {
+      "eventi": [
+        {
+          "nome": "Carnevale",
+          "dal": "2027-02-06",
+          "al": "2027-02-09",
+          "colore": "#7B5CD6",
+          "testo": "maschere e concorsi di cori in centro"
+        },
+        {
+          "nome": "Día de Andalucía",
+          "dal": "2027-02-28",
+          "al": "2027-02-28",
+          "colore": "#17803D",
+          "testo": "festa regionale, musei gratis"
+        },
+        {
+          "nome": "Semana Santa",
+          "dal": "2027-03-21",
+          "al": "2027-03-28",
+          "colore": "#FF7A1A",
+          "testo": "processioni con i «tronos», giovedì e venerdì festa"
+        },
+        {
+          "nome": "Noche de San Juan",
+          "dal": "2027-06-23",
+          "al": "2027-06-23",
+          "colore": "#E2241B",
+          "testo": "falò e bagno in spiaggia a mezzanotte"
+        }
+      ],
+      "fonte": "calendario 2027 · Semana Santa dal 21 al 28 marzo"
+    },
+    "giornata": {
+      "fasce": [
+        {
+          "ora": "9:00",
+          "da": 8.75,
+          "a": 9.75,
+          "testo": "colazione con «tostada con tomate»",
+          "colore": "#F2B705"
+        },
+        {
+          "ora": "14:30",
+          "da": 14.25,
+          "a": 16,
+          "testo": "pranzo",
+          "colore": "#FF7A1A"
+        },
+        {
+          "ora": "21:30",
+          "da": 21.25,
+          "a": 23,
+          "testo": "cena",
+          "colore": "#3B6FD8"
+        },
+        {
+          "ora": "00:30",
+          "da": 24.5,
+          "a": 27,
+          "testo": "si esce",
+          "colore": "#7B5CD6"
+        }
+      ],
+      "prova": true
+    },
+    "gratis": {
+      "luogo": "Museo Picasso Málaga",
+      "righe": [
+        [
+          "Studenti UMA",
+          "sempre"
+        ],
+        [
+          "Tutti",
+          "domenica, ultime 2 ore"
+        ]
+      ],
+      "nota": "Anche Centre Pompidou e Thyssen sono gratis la domenica dalle 16.",
+      "fonte": "Museo Picasso Málaga · Comune di Málaga"
+    },
+    "terral": {
+      "titolo": "Quando arriva, chiudi le finestre",
+      "massima": 40,
+      "minima": 29,
+      "testo": "In poche ore la temperatura sale di colpo. Non viene dall'Africa, come dicono in tanti.",
+      "esempio": true,
+      "fonte": "AEMET"
+    },
+    "parole": [
+      {
+        "parola": "quillo",
+        "tipo": "s. m.",
+        "definizione": "Amico, ragazzo. Da «chiquillo»; anche solo «illo».",
+        "esempio": "¿Qué pasa, quillo?"
+      },
+      {
+        "parola": "pechá, una",
+        "tipo": "loc.",
+        "definizione": "Un sacco, tantissimo. Soprattutto per cibo e bevande.",
+        "esempio": "Una pechá de gente."
+      },
+      {
+        "parola": "aliquindoi, estar",
+        "tipo": "loc. v.",
+        "definizione": "Stare attento.",
+        "esempio": "¡Estate aliquindoi!"
+      },
+      {
+        "parola": "guarnío",
+        "tipo": "agg.",
+        "definizione": "Stanco morto.",
+        "esempio": "Estoy guarnío."
+      },
+      {
+        "parola": "boquerón",
+        "tipo": "s. m.",
+        "definizione": "Chi è di Málaga, come le acciughe della città.",
+        "esempio": "Soy boquerón."
+      },
+      {
+        "parola": "perita",
+        "tipo": "agg.",
+        "definizione": "Figo, bellissimo: il «guay» di Málaga.",
+        "esempio": "¡Qué perita!"
+      }
+    ],
+    "parole_fonte": "espressioni malagueñe raccolte da Matador Network e Vozpópuli",
+    "menu": [
+      {
+        "sezione": "Dal mare",
+        "piatti": [
+          {
+            "nome": "Espeto de sardinas",
+            "descrizione": "Sardine infilzate su una canna e cotte sulla brace, in spiaggia.",
+            "quando": "da maggio a settembre",
+            "dove": "chiringuitos di El Palo e Pedregalejo",
+            "consigliato": true
+          },
+          {
+            "nome": "Pescaíto frito",
+            "descrizione": "Pesce piccolo fritto: boquerones, calamari, rosada.",
+            "quando": "tutto l'anno",
+            "dove": "locali sul mare di El Palo",
+            "consigliato": false
+          }
+        ]
+      },
+      {
+        "sezione": "Freddi",
+        "piatti": [
+          {
+            "nome": "Ajoblanco",
+            "descrizione": "Zuppa fredda di mandorle e aglio, con acini d'uva.",
+            "quando": "d'estate",
+            "dove": "bar del centro",
+            "consigliato": false
+          },
+          {
+            "nome": "Porra antequerana",
+            "descrizione": "Crema di pomodoro e pane, più densa del gazpacho, con uovo e prosciutto.",
+            "quando": "d'estate",
+            "dove": "ovunque, nata ad Antequera",
+            "consigliato": false
+          }
+        ]
+      },
+      {
+        "sezione": "Caldi",
+        "piatti": [
+          {
+            "nome": "Gazpachuelo",
+            "descrizione": "Zuppa di pesce e patate con la maionese, nata tra i pescatori di El Palo.",
+            "quando": "d'inverno",
+            "dove": "trattorie di quartiere",
+            "consigliato": false
+          }
+        ]
+      },
+      {
+        "sezione": "Al volo",
+        "piatti": [
+          {
+            "nome": "Campero",
+            "descrizione": "Il panino tondo di Málaga: prosciutto, formaggio, lattuga e maionese.",
+            "quando": "sempre",
+            "dove": "bar, per il pranzo veloce",
+            "consigliato": false
+          }
+        ]
+      },
+      {
+        "sezione": "Da bere",
+        "piatti": [
+          {
+            "nome": "Vino dulce de Málaga",
+            "descrizione": "Vino dolce servito dalla botte, in piedi al banco.",
+            "quando": "sempre",
+            "dove": "Antigua Casa de Guardia",
+            "consigliato": false
+          }
+        ]
+      }
+    ],
+    "agenda": [
+      {
+        "data": "2027-02-13",
+        "titolo": "Caminito del Rey",
+        "testo": "il sentiero sospeso nella gola",
+        "come": "pullman del gruppo alle 8:00 · circa 1 h",
+        "tipo": "gruppo",
+        "extra": "biglietti a 10 € · 31 iscritti"
+      },
+      {
+        "data": "2027-02-20",
+        "titolo": "Granada e l'Alhambra",
+        "testo": "giornata intera, pullman organizzato",
+        "come": "pullman ALSA · 1 h 30",
+        "tipo": "gruppo",
+        "extra": "posti limitati · 18 iscritti"
+      },
+      {
+        "data": "2027-02-27",
+        "titolo": "Córdoba",
+        "testo": "la Mezquita, la moschea diventata cattedrale",
+        "come": "treno veloce · 50 min · circa 9–15 €",
+        "tipo": "idea",
+        "extra": ""
+      },
+      {
+        "data": "2027-02-28",
+        "titolo": "Ronda",
+        "testo": "il ponte sopra la gola del Tajo, nel giorno del Día de Andalucía",
+        "come": "treno · 1 h 33",
+        "tipo": "idea",
+        "extra": ""
+      },
+      {
+        "data": "2027-03-06",
+        "titolo": "Nerja e Frigiliana",
+        "testo": "grotte, spiagge e un paese tutto bianco",
+        "come": "pullman · 1 h 20",
+        "tipo": "gruppo",
+        "extra": "in programma · iscrizioni da lunedì"
+      },
+      {
+        "data": "2027-03-21/2027-03-28",
+        "titolo": "Siviglia",
+        "testo": "Semana Santa: una settimana libera",
+        "come": "treno · circa 2 h",
+        "tipo": "idea",
+        "extra": ""
+      },
+      {
+        "data": "2027-04-17",
+        "titolo": "Antequera",
+        "testo": "la città antica sull'altopiano, a nord di Málaga",
+        "come": "treno · da 25 min a 1 h",
+        "tipo": "idea",
+        "extra": ""
+      },
+      {
+        "data": "2027-06-23",
+        "titolo": "San Juan in spiaggia",
+        "testo": "la notte dei falò, con il gruppo alla Malagueta",
+        "come": "a piedi dal centro",
+        "tipo": "gruppo",
+        "extra": "di prova"
+      }
+    ],
+    "agenda_nota": "Tempi dalla stazione María Zambrano o dalla stazione dei pullman · prezzi indicativi, da verificare quando prenoti"
+  }
+}

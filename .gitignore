@@ -1,14 +1,8 @@
 # File che NON vanno su GitHub (restano solo su questo computer)
 
-# Vecchie versioni, bozze e riferimenti: il sito non li usa
-/archivio/
-
-# Istruzioni di lavoro del progetto (non fanno parte del sito)
-/CLAUDE.md
+# Cartella dei file vecchi, da cancellare
+/_da_eliminare/
 
 # File nascosti del Mac e cartelle di strumenti
 .DS_Store
 node_modules/
-
-# Brief di lavoro (non fa parte del sito)
-/HANDOVER_brief_Fable.md

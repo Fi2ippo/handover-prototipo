@@ -1,0 +1,373 @@
+{
+  "es-malaga": {
+    "frase": "Il mare in città, il sole quasi tutto l'anno e una delle comunità Erasmus più grandi di Spagna.",
+    "regione": "Andalusia",
+    "notaMappa": "Andalusia · costa sud della Spagna",
+    "aeroporto": "12 min in treno",
+    "riferimenti": [
+      "es-madrid",
+      "es-barcelona",
+      "it-rome"
+    ],
+    "spese": [
+      {
+        "nome": "Spesa",
+        "valore": 200
+      },
+      {
+        "nome": "Uscite",
+        "valore": 200
+      },
+      {
+        "nome": "Altro",
+        "valore": 120
+      },
+      {
+        "nome": "Trasporti",
+        "valore": 30
+      }
+    ],
+    "zone": [
+      {
+        "nome": "Teatinos ★",
+        "nota": "vicino al campus",
+        "prezzo": "350–450 €"
+      },
+      {
+        "nome": "Centro",
+        "nota": "a piedi da tutto",
+        "prezzo": "450–600 €"
+      },
+      {
+        "nome": "El Palo",
+        "nota": "sul mare",
+        "prezzo": "400–500 €"
+      }
+    ],
+    "racconti": [
+      {
+        "id": "r1",
+        "uniPartenzaBreve": "IULM"
+      },
+      {
+        "id": "r2",
+        "uniPartenzaBreve": "IULM",
+        "frase": "Aspettate gli orari dell'UMA prima di chiudere il Learning Agreement."
+      },
+      {
+        "id": "malaga-primi-giorni",
+        "nome": "Luca",
+        "tema": "Primi giorni",
+        "uniPartenza": "Università di Padova",
+        "uniPartenzaBreve": "Padova",
+        "uniArrivo": "Universidad de Málaga",
+        "periodo": "Autunno 2025",
+        "frase": "Il gruppo WhatsApp è la prima cosa da cercare."
+      }
+    ],
+    "scene": [
+      {
+        "quando": "Mattina",
+        "titolo": "Lezione a Teatinos",
+        "sottotitolo": "il campus dell'università, in bus dal centro"
+      },
+      {
+        "quando": "Pomeriggio",
+        "titolo": "La Malagueta",
+        "sottotitolo": "la spiaggia di città, a piedi dal porto"
+      },
+      {
+        "quando": "Sera",
+        "titolo": "Tapas nel Centro",
+        "sottotitolo": "vicoli, piazze e prezzi da studenti"
+      }
+    ],
+    "uscite": [
+      {
+        "data": "Sab 11 set",
+        "titolo": "Welcome party ESN",
+        "luogo": "in centro · ore 21:00",
+        "sottotitolo": "gratis · 120 iscritti"
+      },
+      {
+        "data": "Sab 18 set",
+        "titolo": "Nerja e Frigiliana",
+        "luogo": "pullman del gruppo · 1 h 20",
+        "sottotitolo": "45 iscritti"
+      },
+      {
+        "data": "Sab 25 set",
+        "titolo": "Caminito del Rey",
+        "luogo": "pullman alle 8:00 · 1 h",
+        "sottotitolo": "31 iscritti"
+      }
+    ],
+    "studenti": 412
+  },
+  "pt-lisbon": {
+    "frase": "Tramonti dai belvedere, tram gialli che si arrampicano sulle colline e l'oceano a mezz'ora dal centro.",
+    "scene": [
+      {
+        "quando": "Mattina",
+        "titolo": "Lezione alla Cidade Universitária",
+        "sottotitolo": "il campus dell'università, in metro dal centro"
+      },
+      {
+        "quando": "Pomeriggio",
+        "titolo": "In tram per l'Alfama",
+        "sottotitolo": "il 28 tra i vicoli più vecchi della città"
+      },
+      {
+        "quando": "Sera",
+        "titolo": "Tramonto a Santa Catarina",
+        "sottotitolo": "il belvedere dove si ritrovano gli studenti"
+      }
+    ],
+    "uscite": [
+      {
+        "data": "sabato 11 settembre",
+        "titolo": "Gita a Sintra",
+        "sottotitolo": "palazzi colorati nel bosco, in treno con il gruppo"
+      },
+      {
+        "data": "venerdì 17 settembre",
+        "titolo": "Lezione di surf",
+        "sottotitolo": "onde vere a Costa da Caparica, tavola compresa"
+      },
+      {
+        "data": "ottobre",
+        "titolo": "Pomeriggio a Cascais",
+        "sottotitolo": "spiaggia e centro storico sul mare"
+      }
+    ],
+    "studenti": 468
+  },
+  "es-barcelona": {
+    "frase": "Spiaggia e grande città nello stesso giorno, quartieri pieni di vita e notti che finiscono all'alba.",
+    "scene": [
+      {
+        "quando": "Mattina",
+        "titolo": "Lezione all'Edifici Històric",
+        "sottotitolo": "i chiostri dell'università, in pieno centro"
+      },
+      {
+        "quando": "Pomeriggio",
+        "titolo": "La Barceloneta",
+        "sottotitolo": "la spiaggia di città, in metro dall'università"
+      },
+      {
+        "quando": "Sera",
+        "titolo": "Serata al Born",
+        "sottotitolo": "vicoli, piazzette e locali piccoli"
+      }
+    ],
+    "uscite": [
+      {
+        "data": "sabato 4 settembre",
+        "titolo": "Montserrat",
+        "sottotitolo": "la montagna del monastero, in treno con il gruppo"
+      },
+      {
+        "data": "venerdì 10 settembre",
+        "titolo": "Park Güell",
+        "sottotitolo": "Gaudí e la città dall'alto"
+      },
+      {
+        "data": "ottobre",
+        "titolo": "Giornata a Sitges",
+        "sottotitolo": "mare e paese bianco a mezz'ora di treno"
+      }
+    ],
+    "studenti": 541
+  },
+  "gr-athens": {
+    "frase": "Studi sotto l'Acropoli, mangi con pochi euro e il venerdì prendi il traghetto per un'isola.",
+    "scene": [
+      {
+        "quando": "Mattina",
+        "titolo": "Lezione ai Propilei",
+        "sottotitolo": "l'edificio storico dell'università, in centro"
+      },
+      {
+        "quando": "Pomeriggio",
+        "titolo": "Aperitivo a Monastiraki",
+        "sottotitolo": "una terrazza con l'Acropoli davanti"
+      },
+      {
+        "quando": "Sera",
+        "titolo": "Tramonto sul Licabetto",
+        "sottotitolo": "tutta la città ai tuoi piedi"
+      }
+    ],
+    "uscite": [
+      {
+        "data": "sabato 11 settembre",
+        "titolo": "Capo Sunio",
+        "sottotitolo": "il tempio di Poseidone sul mare, in pullman"
+      },
+      {
+        "data": "sabato 25 settembre",
+        "titolo": "Weekend a Egina",
+        "sottotitolo": "un'ora di traghetto e sei su un'isola"
+      },
+      {
+        "data": "ottobre",
+        "titolo": "Gita a Delfi",
+        "sottotitolo": "il santuario tra le montagne"
+      }
+    ],
+    "studenti": 287
+  },
+  "cz-prague": {
+    "frase": "Una città da fiaba che di sera si riempie di studenti, con prezzi che ti lasciano spazio per viaggiare.",
+    "scene": [
+      {
+        "quando": "Mattina",
+        "titolo": "Lezione al Carolinum",
+        "sottotitolo": "l'università più antica d'Europa centrale"
+      },
+      {
+        "quando": "Pomeriggio",
+        "titolo": "Sulla collina di Petřín",
+        "sottotitolo": "giardini e la città dall'alto"
+      },
+      {
+        "quando": "Sera",
+        "titolo": "Serata a Náplavka",
+        "sottotitolo": "il lungofiume con barche e bancarelle"
+      }
+    ],
+    "uscite": [
+      {
+        "data": "sabato 11 settembre",
+        "titolo": "Český Krumlov",
+        "sottotitolo": "il paese sul fiume, in pullman con il gruppo"
+      },
+      {
+        "data": "venerdì 17 settembre",
+        "titolo": "Kutná Hora",
+        "sottotitolo": "la cattedrale gotica e la città d'argento"
+      },
+      {
+        "data": "ottobre",
+        "titolo": "Castello di Karlštejn",
+        "sottotitolo": "un castello vero a un'ora di treno"
+      }
+    ],
+    "studenti": 356
+  },
+  "de-berlin": {
+    "frase": "Arte ovunque, parchi enormi e una vita notturna che non dorme mai: qui ognuno trova il suo posto.",
+    "scene": [
+      {
+        "quando": "Mattina",
+        "titolo": "Lezione sull'Unter den Linden",
+        "sottotitolo": "l'edificio storico della Humboldt"
+      },
+      {
+        "quando": "Pomeriggio",
+        "titolo": "Tempelhofer Feld",
+        "sottotitolo": "un vecchio aeroporto diventato parco"
+      },
+      {
+        "quando": "Sera",
+        "titolo": "Lungo la Spree",
+        "sottotitolo": "la East Side Gallery e i locali sul fiume"
+      }
+    ],
+    "uscite": [
+      {
+        "data": "sabato 11 settembre",
+        "titolo": "Potsdam e Sanssouci",
+        "sottotitolo": "palazzi e giardini, in S-Bahn con il gruppo"
+      },
+      {
+        "data": "domenica 19 settembre",
+        "titolo": "Karaoke al Mauerpark",
+        "sottotitolo": "il mercato della domenica e il karaoke all'aperto"
+      },
+      {
+        "data": "ottobre",
+        "titolo": "Teufelsberg",
+        "sottotitolo": "la vecchia stazione d'ascolto piena di murales"
+      }
+    ],
+    "studenti": 498
+  },
+  "dk-copenhagen": {
+    "frase": "Tutto in bici, case colorate sui canali e una città che funziona così bene da sembrare un'idea.",
+    "scene": [
+      {
+        "quando": "Mattina",
+        "titolo": "Lezione a Frue Plads",
+        "sottotitolo": "l'edificio storico dell'università, in centro"
+      },
+      {
+        "quando": "Pomeriggio",
+        "titolo": "In bici a Christianshavn",
+        "sottotitolo": "canali, barche e piste ciclabili ovunque"
+      },
+      {
+        "quando": "Sera",
+        "titolo": "Street food a Reffen",
+        "sottotitolo": "cibo da tutto il mondo sul porto"
+      }
+    ],
+    "uscite": [
+      {
+        "data": "sabato 11 settembre",
+        "titolo": "Louisiana Museum",
+        "sottotitolo": "arte moderna sul mare, in treno con il gruppo"
+      },
+      {
+        "data": "sabato 25 settembre",
+        "titolo": "Castello di Kronborg",
+        "sottotitolo": "il castello di Amleto a Helsingør"
+      },
+      {
+        "data": "ottobre",
+        "titolo": "Malmö oltre il ponte",
+        "sottotitolo": "in Svezia in mezz'ora, sul ponte dell'Øresund"
+      }
+    ],
+    "studenti": 214
+  },
+  "predefinita": {
+    "frase": "Un semestre a {citta} tra lezioni, nuovi amici e una città da scoprire.",
+    "scene": [
+      {
+        "titolo": "Lezione all'università",
+        "sottotitolo": "{universita} · una mattina di studio a {citta}"
+      },
+      {
+        "titolo": "In giro per {zona}",
+        "sottotitolo": "a piedi tra strade, piazze e caffè"
+      },
+      {
+        "titolo": "Una serata in centro",
+        "sottotitolo": "una cena con i compagni di corso a {citta}"
+      }
+    ],
+    "uscite": [
+      {
+        "data": "primo venerdì del semestre",
+        "titolo": "Aperitivo di benvenuto",
+        "sottotitolo": "Un primo incontro tra studenti a {citta}"
+      },
+      {
+        "data": "secondo sabato del semestre",
+        "titolo": "Giro del centro con il gruppo",
+        "sottotitolo": "Una passeggiata tra le piazze di {citta}"
+      },
+      {
+        "data": "a metà semestre",
+        "titolo": "Gita di un giorno",
+        "sottotitolo": "Una giornata insieme fuori città"
+      }
+    ],
+    "intervalloStudenti": [
+      80,
+      400
+    ]
+  }
+}

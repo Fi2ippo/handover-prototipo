@@ -1,0 +1,71 @@
+iso,paese,capitale,city_id,nell_inventario_studcasa,caso_speciale,erasmus_app,stato_ricerca
+AE,Emirati Arabi Uniti,Abu Dhabi,ae-abu-dhabi,no (aggiunta),,non controllata,da_analizzare
+AR,Argentina,Buenos Aires,ar-buenos-aires,sì,,non controllata,da_analizzare
+AT,Austria,Vienna,at-vienna,sì,,dati,livello_b_completato_parziale
+AU,Australia,Canberra,au-canberra,no (aggiunta),,non controllata,da_analizzare
+AZ,Azerbaigian,Baku,az-baku,sì,,non controllata,da_analizzare
+BA,Bosnia ed Erzegovina,Sarajevo,ba-sarajevo,sì,,non controllata,da_analizzare
+BE,Belgio,Brussels,be-brussels,sì,,dati,livello_b_completato_parziale
+BH,Bahrein,Manama,bh-manama,sì,,non controllata,da_analizzare
+BO,Bolivia,Sucre,bo-sucre,no (aggiunta),"Sucre è la capitale costituzionale; La Paz è la sede del governo (La Paz è nell'inventario, Sucre no).",non controllata,da_analizzare
+BR,Brasile,Brasília,br-brasilia,no (aggiunta),,non controllata,da_analizzare
+CA,Canada,Ottawa,ca-ottawa,sì,,non controllata,da_analizzare
+CH,Svizzera,Bern,ch-bern,sì,Berna è la 'città federale': la Svizzera non ha una capitale de iure.,assente,da_analizzare
+CL,Cile,Santiago,cl-santiago,sì,,non controllata,da_analizzare
+CM,Camerun,Yaoundé,cm-yaounde,sì,,non controllata,da_analizzare
+CN,Cina,Beijing,cn-beijing,sì,,non controllata,da_analizzare
+CO,Colombia,Bogotá,co-bogota,sì,,non controllata,da_analizzare
+CR,Costa Rica,San José,cr-san-jose,sì,,non controllata,da_analizzare
+CY,Cipro,Nicosia,cy-nicosia,sì,,presente senza dati,da_analizzare
+CZ,Cechia,Prague,cz-prague,sì,,dati,livello_b_completato_parziale
+DE,Germania,Berlin,de-berlin,sì,,dati,livello_b_completato_parziale
+DK,Danimarca,Copenhagen,dk-copenhagen,sì,,presente senza dati,livello_b_completato_parziale
+DO,Repubblica Dominicana,Santo Domingo,do-santo-domingo,sì,,non controllata,da_analizzare
+EC,Ecuador,Quito,ec-quito,sì,,non controllata,da_analizzare
+EE,Estonia,Tallinn,ee-tallinn,sì,,dati,livello_b_avviato_solo_app
+EG,Egitto,Cairo,eg-cairo,sì,,non controllata,da_analizzare
+ES,Spagna,Madrid,es-madrid,sì,,dati,livello_b_completato_parziale
+FI,Finlandia,Helsinki,fi-helsinki,sì,,presente senza dati,livello_b_completato_parziale
+FR,Francia,Paris,fr-paris,sì,,dati,livello_b_completato_parziale
+GB,Regno Unito,London,gb-london,sì,,presente senza dati,da_analizzare
+GH,Ghana,Accra,gh-accra,sì,,non controllata,da_analizzare
+GR,Grecia,Athens,gr-athens,sì,,dati,livello_b_avviato_solo_app
+HK,Hong Kong,Hong Kong,hk-hong-kong,sì,"Regione amministrativa speciale della Cina, trattata come paese da Studcasa.",non controllata,da_analizzare
+HR,Croazia,Zagreb,hr-zagreb,sì,,dati,livello_b_avviato_solo_app
+HU,Ungheria,Budapest,hu-budapest,sì,,dati,livello_b_completato_parziale
+ID,Indonesia,Jakarta,id-jakarta,sì,,non controllata,da_analizzare
+IE,Irlanda,Dublin,ie-dublin,sì,,dati,livello_b_completato_parziale
+IN,India,New Delhi,in-new-delhi,no (aggiunta),,non controllata,da_analizzare
+IS,Islanda,Reykjavík,is-reykjavik,sì,,dati,livello_b_avviato_solo_app
+IT,Italia,Rome,it-rome,sì,,dati,livello_b_completato_parziale
+JP,Giappone,Tokyo,jp-tokyo,sì,,non controllata,da_analizzare
+KR,Corea del Sud,Seoul,kr-seoul,sì,,non controllata,da_analizzare
+KZ,Kazakistan,Astana,kz-astana,no (aggiunta),Capitale: Astana. GeoNames countryInfo riporta ancora il vecchio nome Nur-Sultan (2019–2022).,non controllata,da_analizzare
+LT,Lituania,Vilnius,lt-vilnius,sì,,dati,livello_b_avviato_solo_app
+LV,Lettonia,Riga,lv-riga,sì,,dati,livello_b_avviato_solo_app
+MA,Marocco,Rabat,ma-rabat,sì,,non controllata,da_analizzare
+MO,Macao (RAS della Cina),Macau,cn-macau,sì,Regione amministrativa speciale della Cina; nell'inventario è sotto la Cina (cn-macau).,non controllata,da_analizzare
+MX,Messico,Mexico City,mx-mexico-city,sì,,non controllata,da_analizzare
+MY,Malesia,Kuala Lumpur,my-kuala-lumpur,sì,Kuala Lumpur è la capitale; molti uffici di governo sono a Putrajaya.,non controllata,da_analizzare
+NL,Paesi Bassi,Amsterdam,nl-amsterdam,sì,Amsterdam è la capitale; il governo ha sede all'Aia.,dati,livello_b_completato_parziale
+NO,Norvegia,Oslo,no-oslo,sì,,dati,livello_b_avviato_solo_app
+NZ,Nuova Zelanda,Wellington,nz-wellington,no (aggiunta),,non controllata,da_analizzare
+PE,Perù,Lima,pe-lima,sì,,non controllata,da_analizzare
+PH,Filippine,Manila,ph-manila,sì,,non controllata,da_analizzare
+PL,Polonia,Warsaw,pl-warsaw,sì,,dati,livello_b_completato_parziale
+PT,Portogallo,Lisbon,pt-lisbon,sì,,dati,livello_b_completato_parziale
+RO,Romania,Bucharest,ro-bucharest,sì,,dati,livello_b_avviato_solo_app
+SE,Svezia,Stockholm,se-stockholm,sì,,dati,livello_b_completato_parziale
+SG,Singapore,Singapore,sg-singapore,sì,,non controllata,da_analizzare
+SI,Slovenia,Ljubljana,si-ljubljana,sì,,dati,livello_b_avviato_solo_app
+SK,Slovacchia,Bratislava,sk-bratislava,sì,,dati,livello_b_avviato_solo_app
+SN,Senegal,Dakar,sn-dakar,sì,,non controllata,da_analizzare
+TH,Thailandia,Bangkok,th-bangkok,sì,,non controllata,da_analizzare
+TN,Tunisia,Tunis,tn-tunis,sì,,non controllata,da_analizzare
+TR,Turchia,Ankara,tr-ankara,sì,,dati,livello_b_avviato_solo_app
+TW,Taiwan,Taipei,tw-taipei,sì,Status politico conteso; trattato come voce a sé da Studcasa.,non controllata,da_analizzare
+US,Stati Uniti,Washington,us-washington,no (aggiunta),,non controllata,da_analizzare
+UY,Uruguay,Montevideo,uy-montevideo,sì,,non controllata,da_analizzare
+VN,Vietnam,Hanoi,vn-hanoi,sì,,non controllata,da_analizzare
+ZA,Sudafrica,Pretoria,za-pretoria,no (aggiunta),"Tre capitali: Pretoria (esecutivo), Città del Capo (legislativo, nell'inventario), Bloemfontein (giudiziario). Si usa Pretoria come in GeoNames.",non controllata,da_analizzare
+ES,Spagna,"Málaga (città di partenza, non capitale)",es-malaga,sì,Inclusa per richiesta del brief: città di riferimento del progetto (UMA).,dati,livello_b_completato_parziale

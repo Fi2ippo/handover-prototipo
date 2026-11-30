@@ -1,0 +1,179 @@
+{
+ "nota": "Unica fonte per ricerca, marcatori del globo e pagine destinazione. Nome, paese, coordinate, lingua e valuta sono fatti reali; non ci sono numeri di studenti, alloggi o gruppi: arriveranno solo con dati veri.",
+ "destinazioni": [
+  {
+   "id": "malaga",
+   "nome": "Málaga",
+   "paese": "Spagna",
+   "codicePaese": "ES",
+   "lat": 36.7213,
+   "lon": -4.4214,
+   "lingua": "Spagnolo",
+   "valuta": "Euro",
+   "alias": [
+    "Malaga",
+    "Málaga"
+   ],
+   "aliasPaese": [
+    "Spain",
+    "España",
+    "Espana"
+   ],
+   "universita": "Universidad de Málaga",
+   "fuso": "CET",
+   "filtri": {
+    "fasciaBudget": "media",
+    "clima": "mite",
+    "lingue": [
+     "Spagnolo"
+    ]
+   },
+   "anteprima": {
+    "descrizione": "Città di mare di medie dimensioni. L'università è grande e il campus principale, Teatinos, è fuori dal centro: dove abiti cambia molto la tua giornata.",
+    "affitto": {
+     "min": 350,
+     "max": 480,
+     "cosa": "Stanza singola in appartamento condiviso, al mese",
+     "stato": "dimostrativo",
+     "fonte": null,
+     "periodo": null
+    },
+    "budget": {
+     "min": 450,
+     "max": 650,
+     "cosa": "Al mese, affitto escluso: spesa, trasporti, telefono, uscite",
+     "stato": "dimostrativo",
+     "fonte": null,
+     "periodo": null
+    },
+    "corsiInglese": {
+     "testo": "Soprattutto spagnolo · in inglese da verificare",
+     "stato": "da_verificare"
+    },
+    "vita": {
+     "testo": "Città universitaria ma non caotica. Di giorno la vita è a Teatinos, dove c'è il campus; la sera ci si sposta in centro e verso il mare. Si vive molto all'aperto.",
+     "stato": "dimostrativo"
+    },
+    "clima": {
+     "testo": "Inverni miti, primavera già calda, estate calda e secca. Piove poco, soprattutto tra novembre e marzo.",
+     "stato": "da_verificare"
+    },
+    "valigia": {
+     "primavera": "Da febbraio: giacca leggera per la sera, un maglione per casa (molti appartamenti non hanno riscaldamento), costume già da maggio.",
+     "autunno": "Da settembre: vestiti estivi fino a ottobre, poi un ombrello e qualcosa di caldo per le sere d'inverno.",
+     "stato": "dimostrativo"
+    }
+   }
+  },
+  {
+   "id": "madrid",
+   "nome": "Madrid",
+   "paese": "Spagna",
+   "codicePaese": "ES",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "lingua": "Spagnolo",
+   "valuta": "Euro",
+   "alias": [
+    "Madrid"
+   ],
+   "aliasPaese": [
+    "Spain",
+    "España",
+    "Espana"
+   ],
+   "universita": "Universidad Complutense de Madrid",
+   "fuso": "CET",
+   "filtri": {
+    "fasciaBudget": null,
+    "clima": null,
+    "lingue": [
+     "Spagnolo"
+    ]
+   }
+  },
+  {
+   "id": "barcellona",
+   "nome": "Barcellona",
+   "paese": "Spagna",
+   "codicePaese": "ES",
+   "lat": 41.3874,
+   "lon": 2.1686,
+   "lingua": "Spagnolo e catalano",
+   "valuta": "Euro",
+   "alias": [
+    "Barcelona",
+    "BCN"
+   ],
+   "aliasPaese": [
+    "Spain",
+    "España",
+    "Espana"
+   ],
+   "universita": "Universitat de Barcelona",
+   "fuso": "CET",
+   "filtri": {
+    "fasciaBudget": null,
+    "clima": null,
+    "lingue": [
+     "Spagnolo e catalano"
+    ]
+   }
+  },
+  {
+   "id": "lisbona",
+   "nome": "Lisbona",
+   "paese": "Portogallo",
+   "codicePaese": "PT",
+   "lat": 38.7223,
+   "lon": -9.1393,
+   "lingua": "Portoghese",
+   "valuta": "Euro",
+   "alias": [
+    "Lisbon",
+    "Lisboa"
+   ],
+   "aliasPaese": [
+    "Portugal"
+   ],
+   "universita": "Universidade de Lisboa",
+   "fuso": "WET",
+   "filtri": {
+    "fasciaBudget": null,
+    "clima": null,
+    "lingue": [
+     "Portoghese"
+    ]
+   }
+  },
+  {
+   "id": "praga",
+   "nome": "Praga",
+   "paese": "Repubblica Ceca",
+   "codicePaese": "CZ",
+   "lat": 50.0755,
+   "lon": 14.4378,
+   "lingua": "Ceco",
+   "valuta": "Corona ceca",
+   "alias": [
+    "Prague",
+    "Praha"
+   ],
+   "aliasPaese": [
+    "Czechia",
+    "Czech Republic",
+    "Cechia"
+   ],
+   "universita": "Univerzita Karlova",
+   "fuso": "CET",
+   "filtri": {
+    "fasciaBudget": null,
+    "clima": null,
+    "lingue": [
+     "Ceco"
+    ]
+   }
+  }
+ ],
+ "nota_anteprima": "Ogni dato dell'anteprima ha uno 'stato': ufficiale (con fonte e periodo), stima, racconti, dimostrativo, da_verificare. Se un dato manca, la scheda lo dice invece di inventarlo. I campi 'filtri' preparano i filtri futuri (budget, clima, lingua) senza cambiare la ricerca."
+}

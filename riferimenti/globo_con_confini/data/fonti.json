@@ -1,0 +1,324 @@
+{
+  "fonti": [
+    {
+      "id": "amron_2026",
+      "nome": "AMRON – rapporto alloggi studenteschi 2026",
+      "ente": "AMRON / Związek Banków Polskich",
+      "url": "https://www.amron.pl/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "atac_2026",
+      "nome": "ATAC – titoli di viaggio",
+      "ente": "ATAC / Roma Mobilità",
+      "url": "https://www.atac.roma.it/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "bkk_2026",
+      "nome": "BKK – bérletek",
+      "ente": "Budapesti Közlekedési Központ",
+      "url": "https://bkk.hu/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "bolius_boligportal",
+      "nome": "Bolius su dati BoligPortal (stanze private, dati 2022)",
+      "ente": "Bolius / BoligPortal",
+      "url": "https://www.bolius.dk/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "bvg_dt_2026",
+      "nome": "BVG / Deutschlandticket e Deutschlandsemesterticket",
+      "ente": "BVG e Länder",
+      "url": "https://www.bvg.de/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "bx1_2026",
+      "nome": "BX1 – costo medio di un alloggio studentesco a Bruxelles",
+      "ente": "BX1 (emittente regionale)",
+      "url": "https://bx1.be/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "crtm_bocm_2026",
+      "nome": "CRTM – Abono Joven; BOCM 31/12/2025",
+      "ente": "Consorcio Regional de Transportes de Madrid",
+      "url": "https://www.crtm.es/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "cushman_cz_2026",
+      "nome": "Cushman & Wakefield – Student Accommodation 2026 (Repubblica Ceca)",
+      "ente": "Cushman & Wakefield",
+      "url": "https://www.cushmanwakefield.com/en/czech-republic/news/2026/09/student-housing-2026",
+      "consultata": "2026-11-19",
+      "licenza": "Dato citabile con fonte"
+    },
+    {
+      "id": "daft_q1_2026",
+      "nome": "Daft.ie Rental Report Q1 2026 (PDF pubblicato su rte.ie)",
+      "ente": "Daft.ie",
+      "url": "https://www.daft.ie/report",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "dot_dk_2026",
+      "nome": "DOT / Ungdomskort e rapporto Greenpeace sul Pendlerkort",
+      "ente": "Din Offentlige Transport; Greenpeace Danmark",
+      "url": "https://dinoffentligetransport.dk/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "eche_2026",
+      "nome": "Higher education institutions holding an ECHE 2021-2027 (elenco aggiornato al 24/09/2026)",
+      "ente": "Commissione europea – Erasmus+",
+      "url": "https://erasmus-plus.ec.europa.eu/resources-and-tools/documents-and-guidelines/higher-education-institutions-holding-an-eche-2021-2027",
+      "consultata": "2026-11-19",
+      "licenza": "Contenuti della Commissione: riuso consentito con citazione (Decisione 2011/833/UE)"
+    },
+    {
+      "id": "emt_malaga_2026",
+      "nome": "EMT Málaga e comunicati malaga.eu",
+      "ente": "Ayuntamiento de Málaga / EMT",
+      "url": "https://www.emtmalaga.es/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "geonames",
+      "nome": "GeoNames – cities15000, cities5000, countryInfo",
+      "ente": "GeoNames",
+      "url": "https://download.geonames.org/export/dump/",
+      "consultata": "2026-11-19",
+      "licenza": "CC BY 4.0 (citare GeoNames)"
+    },
+    {
+      "id": "gvb_2026",
+      "nome": "GVB – abbonamenti",
+      "ente": "GVB Amsterdam",
+      "url": "https://www.gvb.nl/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "ha_q3_2026",
+      "nome": "HousingAnywhere International Rent Index by City, Q3 2026 (versione italiana)",
+      "ente": "HousingAnywhere (piattaforma di affitti per studenti)",
+      "url": "https://housinganywhere.com/it/indice-dei-prezzi-per-citta",
+      "consultata": "2026-11-19",
+      "licenza": "Dato citabile con fonte"
+    },
+    {
+      "id": "ha_q4_2025",
+      "nome": "HousingAnywhere International Rent Index by City, Q4 2025",
+      "ente": "HousingAnywhere",
+      "url": "https://housinganywhere.com/rent-index-by-city",
+      "consultata": "2026-11-19",
+      "licenza": "Dato citabile con fonte"
+    },
+    {
+      "id": "handover_redazione",
+      "nome": "Redazione HANDOVER",
+      "ente": "Progetto HANDOVER",
+      "url": "https://github.com/Fi2ippo/handover-prototipo",
+      "consultata": "2026-11-19",
+      "licenza": "del progetto"
+    },
+    {
+      "id": "hoas_2026",
+      "nome": "HOAS – alloggi per studenti in scambio 2026",
+      "ente": "HOAS (fondazione per gli alloggi studenteschi di Helsinki)",
+      "url": "https://www.hoas.fi/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "hsl_2026",
+      "nome": "HSL – sconto studenti in scambio",
+      "ente": "Helsingin seudun liikenne",
+      "url": "https://www.hsl.fi/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "idealista_hab_1t2026",
+      "nome": "idealista – habitaciones, 1º trimestre 2026",
+      "ente": "idealista",
+      "url": "https://www.eldebate.com/economia/vivienda/20260413/precio-alquilar-habitacion-sigue-aumento-600-euros-ciudad-cara-cns_406040.html",
+      "consultata": "2026-11-19",
+      "licenza": "Dato citabile con fonte"
+    },
+    {
+      "id": "idealista_hab_2t2026",
+      "nome": "idealista – informe de precios de habitaciones, 2º trimestre 2026",
+      "ente": "idealista (portale immobiliare)",
+      "url": "https://www.mallorca.com/es/magazin/mallorca-noticias/habitaciones-compartidas-palma",
+      "consultata": "2026-11-19",
+      "licenza": "Dato citabile con fonte"
+    },
+    {
+      "id": "idealista_pt_2t2026",
+      "nome": "idealista Portugal – quartos, 2º trimestre 2026",
+      "ente": "idealista",
+      "url": "https://www.euronews.com/2026/09/22/renting-a-one-bedroom-flat-in-portugal-costs-200-euros-more-than-the-minimum-wage",
+      "consultata": "2026-11-19",
+      "licenza": "Dato citabile con fonte"
+    },
+    {
+      "id": "idfm_2026",
+      "nome": "Île-de-France Mobilités – Navigo e Imagine R",
+      "ente": "Île-de-France Mobilités",
+      "url": "https://www.iledefrance-mobilites.fr/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "immobiliare_europa_2025",
+      "nome": "Immobiliare.it Insights – confronto stanze in città europee, agosto 2025",
+      "ente": "Immobiliare.it Insights",
+      "url": "https://www.verbanonews.it/canali-tematici/economia-varese/2025/08/19/immobiliare-prezzi-in-crescita-per-le-stanze-singole-milano-supera-i-730-euro-mese-per-una-singola/1007440/?output=pdf",
+      "consultata": "2026-11-19",
+      "licenza": "Dato citabile con fonte"
+    },
+    {
+      "id": "immobiliare_stanze_2026",
+      "nome": "Immobiliare.it Insights – osservatorio stanze singole, agosto 2026",
+      "ente": "Immobiliare.it Insights",
+      "url": "https://www.lanazione.it/economia/affitti-studenti-ku3sb2w6",
+      "consultata": "2026-11-19",
+      "licenza": "Dato citabile con fonte"
+    },
+    {
+      "id": "immojeune_2026",
+      "nome": "ImmoJeune – Baromètre des loyers étudiants, giugno 2026",
+      "ente": "ImmoJeune",
+      "url": "https://www.immojeune.com/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "jeminforme_bxl",
+      "nome": "Jeminforme / Infor Jeunes – forbice degli affitti dei kot a Bruxelles",
+      "ente": "Infor Jeunes",
+      "url": "https://www.jeminforme.be/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "locservice_2026",
+      "nome": "LocService – Observatoire des loyers étudiants 2026",
+      "ente": "LocService",
+      "url": "https://www.locservice.fr/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "mlp_2026",
+      "nome": "MLP Studentenwohnreport 2026",
+      "ente": "MLP con Institut der deutschen Wirtschaft (IW)",
+      "url": "https://www.iwkoeln.de/studien/michael-voigtlaender-christian-oberst-philipp-deschermeier-mlp-studentenwohnreport-2026.html",
+      "consultata": "2026-11-19",
+      "licenza": "Dato citabile con fonte"
+    },
+    {
+      "id": "navegante_2026",
+      "nome": "Navegante – passes",
+      "ente": "Transportes Metropolitanos de Lisboa",
+      "url": "https://www.navegante.pt/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "otodom_2026",
+      "nome": "Otodom – analisi affitti Varsavia, aprile 2026",
+      "ente": "Otodom",
+      "url": "https://www.otodom.pl/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "pid_2026",
+      "nome": "PID – jízdné (tariffe)",
+      "ente": "Pražská integrovaná doprava",
+      "url": "https://pid.cz/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "sl_2026",
+      "nome": "SL – biljetter och priser",
+      "ente": "Storstockholms Lokaltrafik",
+      "url": "https://sl.se/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "sssb_2026",
+      "nome": "SSSB – affitti delle stanze in corridoio (luglio 2026)",
+      "ente": "Stiftelsen Stockholms Studentbostäder",
+      "url": "https://sssb.se/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "stib_2026",
+      "nome": "STIB-MIVB – abbonamenti",
+      "ente": "STIB-MIVB",
+      "url": "https://www.stib-mivb.be/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "tfi_2026",
+      "nome": "Transport for Ireland – tariffe Leap",
+      "ente": "National Transport Authority",
+      "url": "https://www.transportforireland.ie/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "wienerlinien_2026",
+      "nome": "Wiener Linien – Jahreskarte Jugend",
+      "ente": "Wiener Linien",
+      "url": "https://www.wienerlinien.at/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "wmo_normals_9120",
+      "nome": "WMO Climatological Normals 1991–2020 (archivio NOAA NCEI 0253808)",
+      "ente": "Organizzazione meteorologica mondiale, dati dei servizi meteo nazionali",
+      "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-6-WMO-Normals-9120/",
+      "consultata": "2026-11-19",
+      "licenza": "Dati WMO/NOAA di pubblico dominio negli USA; citare WMO e il servizio meteo nazionale"
+    },
+    {
+      "id": "zmarta_2026",
+      "nome": "Zmarta – affitti di seconda mano a Stoccolma",
+      "ente": "Zmarta",
+      "url": "https://www.zmarta.se/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    },
+    {
+      "id": "ztm_waw_2026",
+      "nome": "Warszawa 19115 / ZTM – bilety 30-dniowe",
+      "ente": "Comune di Varsavia",
+      "url": "https://warszawa19115.pl/",
+      "consultata": "2026-11-19",
+      "licenza": "Consultazione; citare la fonte, non riprodurre"
+    }
+  ]
+}

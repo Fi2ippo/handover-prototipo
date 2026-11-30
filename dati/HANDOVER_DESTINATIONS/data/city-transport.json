@@ -1,0 +1,435 @@
+{
+  "schema": "2.0",
+  "generato": "2026-11-19",
+  "descrizione": "Ente dei trasporti, abbonamento mensile ordinario e agevolazioni per studenti con i requisiti.",
+  "trasporti": [
+    {
+      "city_id": "at-vienna",
+      "ente": "Wiener Linien",
+      "abbonamento_mensile": null,
+      "agevolazione_studenti": {
+        "value": "Jahreskarte Jugend (sotto i 26 anni, dal 1/2/2026): 294 € l'anno in versione digitale; ha sostituito il Semesterticket.",
+        "unit": null,
+        "verification_status": "unverified",
+        "source_id": "wienerlinien_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.wienerlinien.at/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Meno di 26 anni.",
+      "valida_per_erasmus": "probabile (requisito di età)",
+      "nota": "unverified = dato trovato con ricerca web; riaprire la pagina tariffe dell'operatore prima di pubblicarlo"
+    },
+    {
+      "city_id": "be-brussels",
+      "ente": "STIB-MIVB",
+      "abbonamento_mensile": null,
+      "agevolazione_studenti": {
+        "value": "Abbonamento annuale 12 € per 12–24 anni (standard 499 € l'anno).",
+        "unit": null,
+        "verification_status": "unverified",
+        "source_id": "stib_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.stib-mivb.be/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Non residenti 18–24: certificato di iscrizione.",
+      "valida_per_erasmus": "probabile",
+      "nota": "unverified = dato trovato con ricerca web; riaprire la pagina tariffe dell'operatore prima di pubblicarlo"
+    },
+    {
+      "city_id": "cz-prague",
+      "ente": "Pražská integrovaná doprava (PID)",
+      "abbonamento_mensile": {
+        "value": 550,
+        "unit": "CZK/mese",
+        "verification_status": "official",
+        "source_id": "pid_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://pid.cz/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Abbonamento 30 giorni, tariffa piena"
+      },
+      "agevolazione_studenti": {
+        "value": "Studenti 18–26 a tempo pieno: 130 CZK al mese (metà prezzo).",
+        "unit": null,
+        "verification_status": "official",
+        "source_id": "pid_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://pid.cz/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Certificato di studio o ISIC.",
+      "valida_per_erasmus": "probabile con ISIC",
+      "nota": null
+    },
+    {
+      "city_id": "de-berlin",
+      "ente": "BVG / VBB",
+      "abbonamento_mensile": {
+        "value": 63.0,
+        "unit": "EUR/mese",
+        "verification_status": "unverified",
+        "source_id": "bvg_dt_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.bvg.de/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Deutschlandticket"
+      },
+      "agevolazione_studenti": {
+        "value": "Deutschlandsemesterticket 37,80 €/mese (226,80 € a semestre) dal WS 2026/27, compreso nella quota di iscrizione.",
+        "unit": null,
+        "verification_status": "unverified",
+        "source_id": "bvg_dt_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.bvg.de/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Iscrizione a un'università che aderisce.",
+      "valida_per_erasmus": "probabile se iscritti all'ateneo ospitante (da verificare)",
+      "nota": "unverified = dato trovato con ricerca web; riaprire la pagina tariffe dell'operatore prima di pubblicarlo"
+    },
+    {
+      "city_id": "dk-copenhagen",
+      "ente": "DOT / Movia / Metro",
+      "abbonamento_mensile": {
+        "value": 600,
+        "unit": "DKK/mese",
+        "verification_status": "unverified",
+        "source_id": "dot_dk_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://dinoffentligetransport.dk/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Pendlerkort 2 zone (da rapporto Greenpeace, fonte secondaria)"
+      },
+      "agevolazione_studenti": {
+        "value": "Ungdomskort solo per chi ha l'approvazione SU (borsa di studio danese).",
+        "unit": null,
+        "verification_status": "unverified",
+        "source_id": "dot_dk_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://dinoffentligetransport.dk/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Approvazione SU.",
+      "valida_per_erasmus": "probabilmente no",
+      "nota": "unverified = dato trovato con ricerca web; riaprire la pagina tariffe dell'operatore prima di pubblicarlo"
+    },
+    {
+      "city_id": "es-madrid",
+      "ente": "Consorcio Regional de Transportes de Madrid (CRTM)",
+      "abbonamento_mensile": {
+        "value": 32.7,
+        "unit": "EUR/mese",
+        "verification_status": "official",
+        "source_id": "crtm_bocm_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.crtm.es/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Abono 30 días Zona A"
+      },
+      "agevolazione_studenti": {
+        "value": "Abono Joven: 10 €/mese per tutte le zone fino a 25 anni, valido fino al 31/12/2026 (BOCM 31/12/2025).",
+        "unit": null,
+        "verification_status": "official",
+        "source_id": "crtm_bocm_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.crtm.es/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Età fino a 25 anni; tessera di trasporto pubblico personale.",
+      "valida_per_erasmus": "probabile: il requisito è l'età, non la residenza (da confermare)",
+      "nota": null
+    },
+    {
+      "city_id": "es-malaga",
+      "ente": "EMT Málaga (autobus urbani); Metro de Málaga",
+      "abbonamento_mensile": {
+        "value": 23.95,
+        "unit": "EUR/mese",
+        "verification_status": "official",
+        "source_id": "emt_malaga_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.emtmalaga.es/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Tarjeta mensual EMT"
+      },
+      "agevolazione_studenti": {
+        "value": "Tarjeta Estudiante: listino 27 €, ridotto dal Comune (13,50 € secondo i comunicati malaga.eu; proroga 2026 con sconto 50–40%). Corsa singola 1,50 €.",
+        "unit": null,
+        "verification_status": "official",
+        "source_id": "emt_malaga_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.emtmalaga.es/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Iscrizione a un centro di studi; requisiti precisi per Erasmus da verificare.",
+      "valida_per_erasmus": "da verificare",
+      "nota": null
+    },
+    {
+      "city_id": "fi-helsinki",
+      "ente": "Helsingin seudun liikenne (HSL)",
+      "abbonamento_mensile": {
+        "value": 70.6,
+        "unit": "EUR/mese",
+        "verification_status": "unverified",
+        "source_id": "hsl_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.hsl.fi/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Zone AB 30 giorni adulti (fonte secondaria)"
+      },
+      "agevolazione_studenti": {
+        "value": "Studenti in scambio: sconto del 40% sugli abbonamenti con tessera HSL.",
+        "unit": null,
+        "verification_status": "unverified",
+        "source_id": "hsl_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.hsl.fi/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Tessera HSL; diritto allo sconto da verificare.",
+      "valida_per_erasmus": "sì (sconto previsto per studenti in scambio)",
+      "nota": "unverified = dato trovato con ricerca web; riaprire la pagina tariffe dell'operatore prima di pubblicarlo"
+    },
+    {
+      "city_id": "fr-paris",
+      "ente": "Île-de-France Mobilités",
+      "abbonamento_mensile": {
+        "value": 90.8,
+        "unit": "EUR/mese",
+        "verification_status": "unverified",
+        "source_id": "idfm_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.iledefrance-mobilites.fr/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Navigo mois"
+      },
+      "agevolazione_studenti": {
+        "value": "Imagine R Étudiant: 401,30 € l'anno (2026-27).",
+        "unit": null,
+        "verification_status": "unverified",
+        "source_id": "idfm_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.iledefrance-mobilites.fr/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Meno di 26 anni e residenza in Île-de-France.",
+      "valida_per_erasmus": "probabile (residenza nella regione)",
+      "nota": "unverified = dato trovato con ricerca web; riaprire la pagina tariffe dell'operatore prima di pubblicarlo"
+    },
+    {
+      "city_id": "hu-budapest",
+      "ente": "Budapesti Közlekedési Központ (BKK)",
+      "abbonamento_mensile": {
+        "value": 8950,
+        "unit": "HUF/mese",
+        "verification_status": "unverified",
+        "source_id": "bkk_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://bkk.hu/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Abbonamento mensile Budapest"
+      },
+      "agevolazione_studenti": {
+        "value": "Mensile studenti 3.450 HUF.",
+        "unit": null,
+        "verification_status": "unverified",
+        "source_id": "bkk_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://bkk.hu/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Da giugno 2026: cittadinanza UE/SEE/CH, tessera studente UE e indirizzo in Ungheria.",
+      "valida_per_erasmus": "sì se cittadini UE con indirizzo ungherese",
+      "nota": "unverified = dato trovato con ricerca web; riaprire la pagina tariffe dell'operatore prima di pubblicarlo"
+    },
+    {
+      "city_id": "ie-dublin",
+      "ente": "Transport for Ireland (TFI)",
+      "abbonamento_mensile": {
+        "value": 96.0,
+        "unit": "EUR/mese",
+        "verification_status": "unverified",
+        "source_id": "tfi_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.transportforireland.ie/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Abbonamento mensile multimodale"
+      },
+      "agevolazione_studenti": {
+        "value": "Tariffa 90 minuti 1 € (adulti 2 €) con Leap young adult/student; tetto giornaliero 3 € (adulti 6 €).",
+        "unit": null,
+        "verification_status": "unverified",
+        "source_id": "tfi_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.transportforireland.ie/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Carta Leap per studenti.",
+      "valida_per_erasmus": "probabile",
+      "nota": "unverified = dato trovato con ricerca web; riaprire la pagina tariffe dell'operatore prima di pubblicarlo"
+    },
+    {
+      "city_id": "it-rome",
+      "ente": "ATAC / Roma Mobilità",
+      "abbonamento_mensile": {
+        "value": 35.0,
+        "unit": "EUR/mese",
+        "verification_status": "unverified",
+        "source_id": "atac_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.atac.roma.it/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Abbonamento mensile Metrebus Roma"
+      },
+      "agevolazione_studenti": {
+        "value": "Sconto sull'annuale solo per residenti a Roma o borsisti DiSCo con ISEE ≤ 20.000 €.",
+        "unit": null,
+        "verification_status": "unverified",
+        "source_id": "atac_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.atac.roma.it/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Residenza a Roma o borsa DiSCo.",
+      "valida_per_erasmus": "no (salvo residenza)",
+      "nota": "unverified = dato trovato con ricerca web; riaprire la pagina tariffe dell'operatore prima di pubblicarlo"
+    },
+    {
+      "city_id": "nl-amsterdam",
+      "ente": "GVB",
+      "abbonamento_mensile": {
+        "value": 129.0,
+        "unit": "EUR/mese",
+        "verification_status": "unverified",
+        "source_id": "gvb_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.gvb.nl/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Abbonamento mensile GVB (126 € dal 2027)"
+      },
+      "agevolazione_studenti": {
+        "value": "Nessuno sconto per studenti sugli abbonamenti GVB.",
+        "unit": null,
+        "verification_status": "unverified",
+        "source_id": "gvb_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.gvb.nl/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": null,
+      "valida_per_erasmus": "no",
+      "nota": "unverified = dato trovato con ricerca web; riaprire la pagina tariffe dell'operatore prima di pubblicarlo"
+    },
+    {
+      "city_id": "pl-warsaw",
+      "ente": "ZTM Warszawa",
+      "abbonamento_mensile": {
+        "value": 110,
+        "unit": "PLN/mese",
+        "verification_status": "official",
+        "source_id": "ztm_waw_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://warszawa19115.pl/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Biglietto 30 giorni personale, zona 1"
+      },
+      "agevolazione_studenti": {
+        "value": "Ridotto 55 zł (50%) per chi ha la tessera ISIC fino a 26 anni.",
+        "unit": null,
+        "verification_status": "official",
+        "source_id": "ztm_waw_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://warszawa19115.pl/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "ISIC, età fino a 26 anni.",
+      "valida_per_erasmus": "sì con ISIC",
+      "nota": null
+    },
+    {
+      "city_id": "pt-lisbon",
+      "ente": "Transportes Metropolitanos de Lisboa (Navegante)",
+      "abbonamento_mensile": {
+        "value": 40.0,
+        "unit": "EUR/mese",
+        "verification_status": "unverified",
+        "source_id": "navegante_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.navegante.pt/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Navegante Metropolitano (municipal 30 €)"
+      },
+      "agevolazione_studenti": {
+        "value": "Pass gratuito sub23 per giovani studenti fino a 23 anni.",
+        "unit": null,
+        "verification_status": "unverified",
+        "source_id": "navegante_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://www.navegante.pt/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Età fino a 23 anni e iscrizione; idoneità degli Erasmus non verificata.",
+      "valida_per_erasmus": "da verificare",
+      "nota": "unverified = dato trovato con ricerca web; riaprire la pagina tariffe dell'operatore prima di pubblicarlo"
+    },
+    {
+      "city_id": "se-stockholm",
+      "ente": "Storstockholms Lokaltrafik (SL)",
+      "abbonamento_mensile": {
+        "value": 1060,
+        "unit": "SEK/mese",
+        "verification_status": "unverified",
+        "source_id": "sl_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://sl.se/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "measure": "Abbonamento 30 giorni adulti (530 SEK durante il dimezzamento temporaneo luglio–dicembre 2026)"
+      },
+      "agevolazione_studenti": {
+        "value": "Tariffa ridotta 650 SEK.",
+        "unit": null,
+        "verification_status": "unverified",
+        "source_id": "sl_2026",
+        "source_nature": "operatore_trasporti",
+        "source_url": "https://sl.se/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19"
+      },
+      "requisiti": "Requisiti per gli studenti stranieri poco chiari.",
+      "valida_per_erasmus": "da verificare",
+      "nota": "unverified = dato trovato con ricerca web; riaprire la pagina tariffe dell'operatore prima di pubblicarlo"
+    }
+  ]
+}

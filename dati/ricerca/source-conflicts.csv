@@ -1,0 +1,10 @@
+city_id,campo,valori_per_fonte,fonte_scelta,valore_scelto,nota
+es-malaga,affitto_stanza,studcasa_citta=350–500; erasmusapp_living=386; idealista_hab_2t2026=450; idealista_hab_1t2026=437,idealista_hab_2t2026,450,"Erasmus+ App 386 € contro mercato 437–450 €: scarto del 15%, plausibile (studenti che trovano stanze più economiche, 7 risposte)."
+es-malaga,spesa_mensile_o_costo_di_vita,studcasa_citta=750–1250; erasmusapp_living=486; esn_overshoot=847.21,nessuno,,"Le tre fonti misurano cose diverse (paese, città con definizione incerta, Europa): non si fa una media."
+it-rome,spesa_mensile_o_costo_di_vita,studcasa_citta=750–1300; erasmusapp_living=695; esn_overshoot=847.21,nessuno,,"Le tre fonti misurano cose diverse (paese, città con definizione incerta, Europa): non si fa una media."
+pt-lisbon,affitto_stanza,studcasa_citta=600–800; erasmusapp_living=364; idealista_pt_2t2026=570; eurostat_colc_rents=n.d.,idealista_pt_2t2026,570,Erasmus+ App 364 € contro mercato 570 €: scarto del 36%. Campione piccolo (8) e periodo non dichiarato.
+pt-lisbon,spesa_mensile_o_costo_di_vita,studcasa_citta=750–1150; erasmusapp_living=558; esn_overshoot=847.21,nessuno,,"Le tre fonti misurano cose diverse (paese, città con definizione incerta, Europa): non si fa una media."
+cz-prague,affitto_stanza,erasmusapp_living=800; immobiliare_europa_2025=702; cushman_cz_2026=13800; cushman_cz_2026=6000; eurostat_colc_rents=n.d.,nessuno,,Nessuna misura recente e concorde del prezzo di una stanza in appartamento. Non si sceglie un valore.
+cz-prague,spesa_mensile_o_costo_di_vita,studcasa_citta=550–900; erasmusapp_living=690; esn_overshoot=847.21,nessuno,,"Le tre fonti misurano cose diverse (paese, città con definizione incerta, Europa): non si fa una media."
+de-berlin,affitto_stanza,erasmusapp_living=4254; mlp_2026=659; ha_q4_2025=633; eurostat_colc_rents=n.d.,mlp_2026,659,Erasmus+ App 4.254 € è un valore anomalo (circa 6 volte il mercato).
+de-berlin,spesa_mensile_o_costo_di_vita,studcasa_citta=850–1300; erasmusapp_living=4785; esn_overshoot=847.21,nessuno,,"Le tre fonti misurano cose diverse (paese, città con definizione incerta, Europa): non si fa una media."

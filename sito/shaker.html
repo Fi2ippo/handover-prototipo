@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="it" style="background: url(img/mondo/cielo-pagine.jpg) center top / 100% auto no-repeat, linear-gradient(#2868d6, #80b8f0)">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HANDOVER · Confronta le mete</title>
+  <link rel="stylesheet" href="css/passaggio.css">
+  <script src="js/passaggio.js"></script>
+  <link rel="preload" href="font/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="img/mondo/cielo-pagine.jpg" as="image">
+  <link rel="expect" href="#primo-schermo" blocking="render">
+  <link rel="icon" href="data:,">
+  <link rel="prefetch" href="destinazione.html">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/pagine.css">
+  <link rel="stylesheet" href="css/shaker.css">
+  <link rel="stylesheet" href="css/azzera.css">
+  <link rel="stylesheet" href="css/mondo.css">
+  <link rel="stylesheet" href="css/erasmo.css">
+  <link rel="stylesheet" href="css/account.css">
+</head>
+<body class="mondo mondo-shaker">
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <header class="testata" data-mondo>
+    <div class="barra">
+      <a class="marchio" href="index.html" data-marchio>HANDOVER</a>
+    </div>
+  </header>
+  <main id="contenuto" class="mondo-confronto" tabindex="-1">
+    <div class="sh-passi" id="sh-passi" hidden>
+      <button class="sh-tondo" id="sh-indietro" type="button" aria-label="Indietro">←</button>
+      <nav aria-label="Passi dello Shaker">
+        <ol class="selettore" id="sh-tappe"></ol>
+      </nav>
+      <a class="sh-tondo" href="index.html" aria-label="Esci dallo Shaker">×</a>
+    </div>
+
+    <section data-passo="2" aria-labelledby="sh-titolo" hidden>
+      <div class="mondo-eroe">
+        <div class="mondo-contenitore mondo-eroe-testo">
+          <p class="mondo-etichetta" id="sh-bando"></p>
+          <h1 class="mondo-grande" id="sh-titolo" tabindex="-1">Dove puoi andare?</h1>
+          <p class="mondo-intro" id="sh-intro"></p>
+          <div class="mondo-azioni" id="sh-azioni" hidden>
+            <button class="mondo-btn mondo-primario" type="button" data-vai="3">Personalizza con le tue preferenze →</button>
+            <button class="mondo-btn mondo-vetro-leggero" id="sh-apri-ricerca" type="button"
+              aria-expanded="false" aria-controls="sh-ricerca">+ Aggiungi una meta</button>
+          </div>
+          <form class="mondo-ricerca mondo-ricerca-evidenza" id="sh-ricerca" role="search">
+            <label class="nascosto" for="sh-campo">Aggiungi una città del bando</label>
+            <input id="sh-campo" type="text" autocomplete="off" placeholder="Scrivi una città, es. Málaga"
+              role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sh-suggerimenti">
+            <button class="mondo-btn mondo-primario" type="submit">Aggiungi</button>
+            <ul class="suggerimenti" id="sh-suggerimenti" role="listbox" aria-label="Città trovate" hidden></ul>
+          </form>
+          <p class="mondo-nota" id="sh-consiglio">Ne bastano 2 per vedere le differenze.</p>
+        </div>
+        <div class="mondo-mappa"><canvas id="sh-mappa" role="img" aria-label="Mappa delle mete"></canvas></div>
+      </div>
+      <div class="mondo-contenitore">
+        <div class="mondo-sezione-testa">
+          <h2 class="mondo-h2">Come sono diverse</h2>
+          <p class="mondo-nota" id="sh-didascalia"></p>
+        </div>
+        <div class="mondo-schede" id="sh-schede" aria-busy="true"></div>
+        <p class="mondo-nota mondo-fonti" id="sh-fonti" hidden>Costi: stime da fonti verificate · clima: medie delle massime 1991–2020</p>
+        <p class="nascosto" id="sh-conta" role="status"></p>
+      </div>
+    </section>
+
+    <section class="shaker sh-passo sh-priorita" data-passo="3" hidden>
+      <h1 class="sh-titolo" tabindex="-1">Cosa conta per te?</h1>
+      <p class="sh-intro">Quattro scelte veloci. Puoi cambiarle dalla classifica.</p>
+      <div class="sh-riquadro">
+        <div class="sh-budget">
+          <div class="sh-budget-testa">
+            <label class="sh-etichetta" for="sh-budget">Budget per la stanza</label>
+            <div class="sh-massimale">fino a <output for="sh-budget" id="sh-importo"></output> <small>/ mese</small></div>
+          </div>
+          <div class="sh-cursore">
+            <progress id="sh-progresso-budget" max="700" value="300" aria-hidden="true"></progress>
+            <input id="sh-budget" type="range" min="300" max="1000" step="25" value="600">
+          </div>
+          <div class="sh-estremi" aria-hidden="true"><span>300 €</span><span>1.000 €</span></div>
+        </div>
+        <div id="sh-preferenze"></div>
+        <div class="sh-lingue">
+          <div class="sh-etichetta">Lingue che conosci</div>
+          <div class="sh-lingue-lista" id="sh-lingue"></div>
+          <button class="sh-link" id="sh-aggiungi-lingua" type="button" aria-expanded="false" aria-controls="sh-nuova-lingua">+ Aggiungi una lingua</button>
+          <div id="sh-nuova-lingua" hidden>
+            <label class="nascosto" for="sh-lingua">Scegli una lingua</label>
+            <select id="sh-lingua"></select>
+          </div>
+        </div>
+      </div>
+      <button class="btn btn-pieno sh-continua" type="button" data-vai="4">Mostra la classifica</button>
+    </section>
+
+    <section class="shaker sh-classifica" data-passo="4" hidden></section>
+
+    <section class="shaker sh-passo sh-finale" data-passo="5" hidden>
+      <div class="sh-globo" id="sh-globo-finale"></div>
+      <h1 class="sh-titolo" id="sh-titolo-finale" tabindex="-1"></h1>
+      <p class="sh-intro">La tua checklist è pronta, già adattata al budget e alle lingue che hai indicato.</p>
+      <a class="btn btn-pieno" href="mio-erasmus.html">Vai al mio Erasmus</a>
+      <a class="sh-link" id="sh-torna" href="shaker.html">← Torna alla classifica</a>
+    </section>
+
+    <p class="dest-errore" id="sh-errore" hidden>Non riesco a leggere le destinazioni. <a href="index.html">Torna alla Home</a></p>
+  </main>
+  <footer class="piede mondo-piede">
+    <span>Prototipo universitario · Universidad de Málaga, 2026</span>
+    <a href="metodo.html">Come leggiamo i dati</a>
+  </footer>
+  <script src="js/marchio.js"></script>
+  <script src="js/contesto.js"></script>
+  <script src="js/dati.js"></script>
+  <script src="js/checklist.js"></script>
+  <script src="js/account.js"></script>
+  <script src="js/testata.js"></script>
+  <script src="js/zoom-citta.js"></script>
+  <script src="js/globo.js"></script>
+  <script src="js/ricerca.js"></script>
+  <script src="js/shaker.js"></script>
+  <script src="js/erasmo.js"></script>
+  <script id="primo-schermo" src="js/azzera.js"></script>
+</body>
+</html>

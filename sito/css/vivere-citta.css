@@ -1,0 +1,498 @@
+/* Gli strumenti per vivere la città. */
+.mondo-citta:has(.vivere-citta) { background-size: 100% 100%; }
+.vivere-citta {
+  --vivere-carta: #fffbf2;
+  --vivere-inchiostro: #2b2116;
+  --vivere-serif: Georgia, "Times New Roman", serif;
+  margin-top: clamp(56px, 5vw, 72px);
+}
+.vivere-sezione { scroll-margin-top: 24px; }
+.vivere-sezione + .vivere-sezione { margin-top: clamp(54px, 8vw, 115px); }
+.vivere-sezione + #nel-weekend { margin-top: clamp(54px, 7.8vw, 112px); }
+.vivere-sezione .mondo-h2 { font-stretch: 115%; }
+.vivere-destra {
+  margin-inline-start: auto;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 600;
+}
+a.vivere-destra:not(:hover) { text-decoration: none; }
+
+.vivere-local { display: grid; gap: 16px; }
+.vivere-card { display: flex; min-width: 0; flex-direction: column; gap: 12px; padding: 24px 26px 18px; border-radius: 30px; }
+.vivere-card-testa {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 6px 12px;
+  flex-wrap: wrap;
+}
+.vivere-azione {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: inherit;
+  font-weight: 700;
+  text-align: start;
+}
+.vivere-azione:hover { text-decoration: underline; }
+.vivere-card .mondo-etichetta { font-weight: 500; letter-spacing: .14em; }
+.vivere-card .vivere-strumento-titolo { font-size: 18px; line-height: 1.3; font-weight: 600; }
+.vivere-fonte { margin-top: auto; padding-top: 12px; color: #43536b; font-size: 11px; line-height: 1.35; }
+.vivere-nota { color: #43536b; font-size: 13px; line-height: 1.45; }
+.vivere-pallino {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--vivere-colore);
+}
+.vivere-bollino {
+  display: inline-block;
+  padding: 3px 9px;
+  border: 1px dashed rgba(15,30,58,.4);
+  border-radius: 999px;
+  font-size: 11px;
+  line-height: 1.2;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.vivere-semestre { gap: 14px; padding-inline: 28px; }
+.vivere-card-testa > p { color: #43536b; font-size: 13px; }
+.vivere-testa-semestre .vivere-azione { margin-inline-start: auto; color: #c2510a; font-size: 13px; }
+.vivere-feste {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.vivere-feste li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 0;
+  padding: 16px;
+  border-radius: 20px;
+  background: rgba(255,255,255,.6);
+}
+.vivere-festa-testo { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.vivere-festa-testo > b { font-size: 16px; line-height: 1.2; }
+.vivere-festa-quando { color: var(--vivere-colore); font-size: 13px; font-weight: 600; }
+.vivere-festa-testo .vivere-nota { line-height: 1.4; }
+.vivere-festa-tipo {
+  align-self: flex-start;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--vivere-colore) 12%, transparent);
+  color: var(--vivere-colore);
+  font-size: 11px;
+  font-weight: 700;
+}
+.vivere-foglietto {
+  flex: none;
+  width: 78px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 18px rgba(20,50,110,.12);
+  text-align: center;
+}
+.vivere-foglietto span {
+  display: block;
+  padding: 5px 0;
+  background: var(--vivere-colore);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.vivere-foglietto b { display: block; padding: 10px 0 9px; font-size: 30px; font-stretch: 115%; line-height: 1; }
+.vivere-foglietto .vivere-foglietto-intervallo { font-size: 22px; }
+
+.vivere-strumenti { display: grid; grid-template-columns: minmax(0, 1.15fr) repeat(2, minmax(0, 1fr)); gap: 16px; }
+.vivere-strumenti[data-parziale] { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+.vivere-giornata { display: flex; flex: 1; align-items: center; gap: 24px; }
+.vivere-orologio {
+  display: block;
+  flex: none;
+  width: min(240px, 59%);
+  height: auto;
+  filter: drop-shadow(0 10px 22px rgba(20,50,110,.12));
+}
+.vivere-orologio line { stroke: #0f1e3a; stroke-opacity: .22; stroke-width: 1.2; }
+.vivere-orologio line.vivere-ora-principale { stroke-opacity: .55; stroke-width: 2; }
+.vivere-orologio text {
+  fill: #0f1e3a;
+  fill-opacity: .35;
+  text-anchor: middle;
+  dominant-baseline: central;
+  font-size: 10px;
+  font-weight: 500;
+}
+.vivere-orologio text.vivere-ora-principale { fill-opacity: .75; font-size: 13px; font-weight: 700; }
+.vivere-giornata ul { flex: 1; min-width: 0; list-style: none; padding: 0; }
+.vivere-giornata li { display: flex; align-items: center; gap: 12px; padding: 10px 0; font-size: 14px; }
+.vivere-giornata li + li { border-top: 1px solid rgba(15,30,58,.08); }
+.vivere-giornata li::before {
+  content: "";
+  flex: 0 0 6px;
+  height: 28px;
+  border-radius: 4px;
+  background: var(--vivere-colore);
+}
+.vivere-giornata b { font-weight: 600; }
+.vivere-giornata li p { color: #43536b; font-size: 12px; }
+
+.vivere-biglietto {
+  --vivere-biglietto-striscia: 56px;
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 14px 30px rgba(20,50,110,.14);
+}
+.vivere-biglietto::before, .vivere-biglietto::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: calc(var(--vivere-biglietto-striscia) - 12px);
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #dfe9f7;
+}
+.vivere-biglietto::after { top: auto; bottom: -10px; }
+.vivere-biglietto-lato {
+  display: grid;
+  place-items: center;
+  flex: 0 0 var(--vivere-biglietto-striscia);
+  background: var(--mondo-testo);
+  color: #fff;
+}
+.vivere-biglietto-lato > span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .18em;
+}
+.vivere-biglietto-corpo { flex: 1; min-width: 0; padding: 16px 18px 10px; }
+.vivere-biglietto-corpo .mondo-etichetta { opacity: .6; font-weight: 700; }
+.vivere-biglietto-titolo { margin: 4px 0 8px; font: bold 24px/1.15 var(--vivere-serif); }
+.vivere-biglietto dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-top: 1px dashed rgba(15,30,58,.18);
+  font-size: 13px;
+}
+.vivere-biglietto dd { font-weight: 700; text-align: end; }
+.vivere-biglietto-timbro { display: flex; justify-content: flex-end; padding: 6px 4px 2px; }
+.vivere-biglietto-timbro span {
+  padding: 1px 10px;
+  transform: rotate(-6deg);
+  border: 2.5px solid var(--mondo-arancio);
+  border-radius: 9px;
+  color: #c45208;
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: .08em;
+}
+
+.vivere-terral {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 18px 14px;
+  border-radius: 24px;
+  background: linear-gradient(170deg, #ffa24a 0%, #f0642f 55%, #d8402a 100%);
+  box-shadow: 0 18px 40px rgba(226,70,43,.28);
+  color: #fff;
+  font-size: 13px;
+}
+.vivere-terral-testa { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.vivere-terral-testa b { font-weight: 600; }
+.vivere-terral-testa span { padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.22); font-size: 11px; font-weight: 700; }
+.vivere-temperatura { display: flex; align-items: baseline; gap: 10px; }
+.vivere-temperatura b { font-size: 58px; font-weight: 300; line-height: 1; }
+.vivere-temperatura span { opacity: .95; }
+.vivere-terral-ore {
+  display: flex;
+  gap: 6px;
+  padding: 6px 0 0;
+  border-top: 1px solid rgba(255,255,255,.3);
+  list-style: none;
+}
+.vivere-terral-ore li {
+  display: grid;
+  flex: 1;
+  grid-template-rows: auto 70px auto;
+  justify-items: center;
+  gap: 6px;
+  min-width: 0;
+  font-size: 12px;
+}
+.vivere-terral-barra {
+  align-self: end;
+  width: 100%;
+  height: var(--vivere-altezza);
+  border-radius: 8px;
+  background: rgba(255,255,255,.45);
+}
+.vivere-terral-caldo .vivere-terral-barra { background: #fff; }
+.vivere-terral-ore small { font-size: 11px; opacity: .85; }
+.vivere-esempio-terral { opacity: .8; }
+
+.vivere-dizionario { gap: 16px; padding-inline: 28px; }
+.vivere-parole { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; padding: 0; list-style: none; }
+.vivere-parole li { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.vivere-fumetto {
+  position: relative;
+  padding: 16px 20px;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(20,50,110,.12);
+}
+.vivere-fumetto::after {
+  content: "";
+  position: absolute;
+  bottom: -9px;
+  left: 26px;
+  width: 18px;
+  height: 18px;
+  border-radius: 3px;
+  transform: rotate(45deg);
+  background: #fff;
+}
+.vivere-fumetto-luogo { margin-bottom: 4px; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; opacity: .45; }
+.vivere-fumetto-frase { font-size: 20px; font-weight: 500; line-height: 1.3; }
+.vivere-fumetto-frase strong {
+  background: linear-gradient(transparent 62%, color-mix(in srgb, var(--vivere-colore) 15%, transparent) 62%);
+  color: var(--vivere-colore);
+  font-weight: 800;
+}
+.vivere-significato { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 4px 8px 0; font-size: 14px; }
+.vivere-significato b { color: var(--vivere-colore); font-size: 15px; }
+.vivere-parola-nota { padding-inline: 8px; color: #43536b; font-size: 12px; }
+
+.vivere-menu {
+  border-radius: 22px;
+  background: var(--vivere-carta);
+  box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 24px 60px rgba(20,50,110,.18);
+  color: var(--vivere-inchiostro);
+  font-family: var(--vivere-serif);
+}
+.vivere-menu { position: relative; border: 1px solid rgba(43,33,22,.08); padding: 34px 48px 26px; }
+.vivere-menu::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1.5px solid rgba(43,33,22,.25);
+  border-radius: 14px;
+  pointer-events: none;
+}
+.vivere-menu header { margin-bottom: 18px; text-align: center; }
+.vivere-menu header p:first-child { font-size: 13px; letter-spacing: .4em; text-transform: uppercase; opacity: .65; }
+.vivere-menu header b { font-size: 44px; line-height: 1.1; font-style: italic; }
+.vivere-menu header p:last-child { font-size: 15px; font-style: italic; opacity: .75; }
+.vivere-menu-colonne { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 56px; }
+.vivere-menu-gruppo { margin-bottom: 12px; }
+.vivere-menu-gruppo h3 {
+  margin-bottom: 4px;
+  color: #766556;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  text-align: center;
+}
+.vivere-menu-gruppo ul { padding: 0; list-style: none; }
+.vivere-menu-gruppo li { padding: 9px 0; }
+.vivere-piatto-testa { display: flex; align-items: baseline; gap: 8px; }
+.vivere-piatto-testa b { font-size: 20px; }
+.vivere-piatto-testa em { flex: none; font-size: 14px; }
+.vivere-piatto-testa i { min-width: 6px; flex: 1; border-bottom: 2px dotted rgba(43,33,22,.3); }
+.vivere-consigliato {
+  padding: 1px 6px;
+  margin-inline-start: 10px;
+  border: 1.5px solid var(--mondo-arancio);
+  border-radius: 5px;
+  transform: rotate(-4deg);
+  color: #a64200;
+  font: 800 10px/1.1 var(--font);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.vivere-menu-gruppo li p { margin-top: 2px; font-size: 14px; line-height: 1.45; letter-spacing: -.03em; }
+.vivere-menu-gruppo li p span { color: #766556; font-family: var(--font); font-size: 12px; }
+.vivere-menu-piede { margin-top: 12px; color: #766556; text-align: center; font-size: 13px; font-style: italic; }
+
+.vivere-agenda {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 26px minmax(0, 1fr);
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: 0 30px 70px rgba(20,50,110,.22);
+  color: var(--mondo-testo);
+  font-family: var(--font);
+}
+.vivere-pagina-agenda {
+  min-width: 0;
+  padding: 22px 28px 16px;
+  background: linear-gradient(90deg, #fff 88%, #eef3fa);
+}
+.vivere-pagina-agenda:last-child { background: linear-gradient(270deg, #fff 88%, #eef3fa); }
+.vivere-anelli {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  padding: 18px 0;
+  background: linear-gradient(90deg, #dce4f0, #f4f7fb, #dce4f0);
+}
+.vivere-anelli span {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #c9ced8;
+  box-shadow: inset 0 2px 3px rgba(0,0,0,.25);
+}
+.vivere-mese-testa {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--mondo-testo);
+}
+.vivere-mese-testa h3 { display: flex; align-items: baseline; gap: 10px; font-size: 28px; font-style: italic; font-weight: 700; line-height: 1.2; }
+.vivere-mese-testa h3 span { color: #52617a; font-size: 14px; font-style: normal; font-weight: 400; }
+.vivere-mese-testa > div { display: flex; gap: 12px; }
+.vivere-mese-testa button {
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: #52617a;
+  font-size: 12px;
+  font-weight: 700;
+}
+.vivere-mese-testa button:enabled:hover { text-decoration: underline; }
+.vivere-mese-testa button:disabled { opacity: .75; }
+.vivere-elenco-gite { list-style: none; padding: 0; }
+.vivere-gita {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 14px;
+  min-height: 64px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(15,30,58,.12);
+}
+.vivere-data-agenda { padding-top: 2px; text-align: center; }
+.vivere-data-agenda > span[aria-hidden] {
+  display: block;
+  color: #52617a;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.vivere-data-agenda > b { display: block; font-size: 30px; font-weight: 700; line-height: 1; }
+.vivere-data-agenda > .vivere-intervallo { font-size: 16px; line-height: 1.1; }
+.vivere-gita-testo { display: flex; flex-direction: column; justify-content: center; gap: 6px; min-width: 0; }
+.vivere-gita-festa { color: var(--vivere-colore); font-size: 10px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.vivere-gita-libera { color: #64728a; font-size: 14px; font-style: italic; }
+.vivere-gita-gruppo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 12px;
+  border: 1px solid rgba(37,211,102,.45);
+  border-radius: 12px;
+  background: #e9f8ef;
+}
+.vivere-gita-w {
+  display: grid;
+  flex: 0 0 28px;
+  height: 28px;
+  place-items: center;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 900;
+}
+.vivere-gita-gruppo > div { flex: 1; min-width: 0; }
+.vivere-gita-gruppo b { font-size: 15px; }
+.vivere-gita-gruppo p { color: #43536b; font-size: 12px; }
+.vivere-gita-partecipa {
+  flex: none;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: #25d366;
+  color: #0b3b1e;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.vivere-gita-partecipa:hover { text-decoration: underline; }
+.vivere-gita-idea { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.vivere-gita-idea > span { color: #39465b; font-size: 16px; }
+.vivere-gita-idea p { color: #52617a; font-size: 12px; }
+.vivere-gita-idea button { margin-inline-start: auto; color: #c2510a; font-size: 12px; white-space: nowrap; }
+.vivere-gita-idea button[aria-pressed="true"] { color: #17803d; }
+.vivere-agenda-piede { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; margin-top: 14px; color: #fff; font-size: 12px; }
+.vivere-agenda-piede .vivere-pallino { width: 10px; height: 10px; margin-inline-end: 3px; border-radius: 3px; }
+.vivere-agenda-piede .vivere-bollino { border-color: rgba(255,255,255,.6); }
+.vivere-agenda-nota { margin-inline-start: auto; opacity: .85; }
+
+@media (min-width: 1121px) {
+  .vivere-semestre { min-height: 252px; }
+  .vivere-strumenti:not([data-parziale]) { min-height: 456px; }
+  .vivere-dizionario { min-height: 408px; }
+  #come-un-local + #da-assaggiare { margin-top: 8px; }
+  .vivere-agenda { min-height: 424px; }
+}
+@media (max-width: 1120px) {
+  .vivere-feste { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vivere-giornata { flex-direction: column; gap: 12px; }
+  .vivere-orologio { width: min(100%, 240px); }
+  .vivere-giornata ul { align-self: stretch; }
+  .vivere-piatto-testa:has(.vivere-consigliato) { flex-wrap: wrap; }
+}
+@media (max-width: 760px) {
+  .vivere-card { border-radius: 24px; padding: 18px 16px; }
+  .vivere-destra, .vivere-testa-semestre .vivere-azione, .vivere-agenda-nota { margin-inline-start: 0; }
+  .vivere-feste, .vivere-strumenti, .vivere-strumenti[data-parziale], .vivere-parole { grid-template-columns: minmax(0, 1fr); }
+  .vivere-biglietto { --vivere-biglietto-striscia: 44px; }
+  .vivere-menu { padding: 24px; }
+  .vivere-menu::before { inset: 8px; }
+  .vivere-menu-colonne { grid-template-columns: minmax(0, 1fr); }
+  .vivere-piatto-testa { flex-wrap: wrap; }
+  .vivere-consigliato { margin-inline-start: 0; }
+  .vivere-agenda { grid-template-columns: minmax(0, 1fr); }
+  .vivere-pagina-agenda { padding: 16px 14px; background: linear-gradient(#eef3fa, #fff 10%); }
+  .vivere-anelli {
+    order: -1;
+    flex-direction: row;
+    padding: 8px 10px;
+    background: linear-gradient(#dce4f0, #f4f7fb, #dce4f0);
+  }
+  .vivere-mese-testa > div { flex-wrap: wrap; }
+  .vivere-mese-testa button { min-height: 44px; }
+  .vivere-gita { grid-template-columns: 46px minmax(0, 1fr); gap: 8px; }
+  .vivere-data-agenda > b { font-size: 26px; }
+}
+@media (max-width: 460px) {
+  .vivere-gita-gruppo { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 5px 8px; }
+  .vivere-gita-partecipa { grid-column: 2; justify-self: start; }
+}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HANDOVER · Il mio Erasmus</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/pagine.css">
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <header class="testata">
+    <div class="barra">
+      <a class="marchio" href="index.html" data-marchio>HANDOVER</a>
+      <nav class="menu" aria-label="Principale" hidden><a href="index.html">Destinazioni</a><a href="casa.html">Casa</a><a href="racconti.html">Racconti</a></nav>
+      <a class="contesto" id="contesto" href="index.html#ricerca" hidden></a>
+    </div>
+  </header>
+  <main id="contenuto" class="pagina" tabindex="-1">
+
+    <div class="testa-pag">
+      <div>
+        <p class="kicker">Il mio Erasmus</p>
+        <h1 class="h1" id="titolo-mio">Il mio Erasmus</h1>
+        <div class="pillole" id="pillole-mio"></div>
+      </div>
+    </div>
+
+    <section class="scheda sezione" id="compiti-mio" aria-labelledby="t-adesso" hidden>
+      <h2 class="h2" id="t-adesso">Da fare adesso</h2>
+      <div class="checklist" id="checklist"></div>
+    </section>
+  </main>
+  <footer class="piede">
+    <span>Prototipo universitario · Universidad de Málaga, 2026</span>
+    <span>I tuoi progressi sono salvati su questo dispositivo. <a href="metodo.html">Come leggiamo i dati</a></span>
+  </footer>
+
+  <script src="js/marchio.js"></script>
+  <script src="js/contesto.js"></script>
+  <script src="js/checklist.js"></script>
+  <script>
+  Contesto.destinazioni().then(lista => {
+    const c = Contesto.leggi();
+    const d = lista.find(x => x.id === c.citta);
+    const titolo = document.getElementById("titolo-mio");
+    const pillole = document.getElementById("pillole-mio");
+    Contesto.mostra(document.getElementById("contesto"), lista);
+    if (!d) {
+      titolo.textContent = "Scegli prima una città";
+      pillole.innerHTML = '<a class="pillola nera" href="index.html">Vai alle destinazioni</a>';
+      return;
+    }
+    titolo.textContent = d.nome + (c.periodo ? ", " + c.periodo.toLowerCase() : "");
+    for (const testo of [(c.origine || "").replace(" — ", " · "), c.casa]) {
+      if (!testo) continue;
+      const pillola = document.createElement("span");
+      pillola.className = "pillola";
+      pillola.textContent = testo;
+      pillole.append(pillola);
+    }
+    const modifica = document.createElement("a");
+    modifica.className = "pillola linea";
+    modifica.href = "index.html?citta=" + encodeURIComponent(d.id) + "&percorso=1";
+    modifica.textContent = "Modifica";
+    pillole.append(modifica);
+    Checklist.disegna(document.getElementById("checklist"), d.nome, { titolo: "Avanzamento" });
+    document.getElementById("compiti-mio").hidden = false;
+  }).catch(() => { document.getElementById("titolo-mio").textContent = "Al momento le destinazioni non si caricano."; });
+  </script>
+</body>
+</html>

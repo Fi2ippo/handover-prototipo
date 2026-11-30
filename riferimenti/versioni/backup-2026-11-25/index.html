@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HANDOVER · La tua guida all’Erasmus</title>
+  <meta name="description" content="Dal bando al ritorno: cerca la tua destinazione o confronta le mete Erasmus.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/azzera.css">
+  <link rel="stylesheet" href="css/mondo.css">
+</head>
+<body class="mondo mondo-home">
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <header class="testata" data-mondo>
+    <div class="barra"><a class="marchio" href="index.html" data-marchio>HANDOVER</a></div>
+  </header>
+
+  <main id="contenuto" class="mondo-scena" tabindex="-1">
+    <div class="mondo-titolo-home">
+      <p>La tua guida all'Erasmus, dal bando al ritorno</p>
+      <h1 class="mondo-grande">Erasmus</h1>
+    </div>
+    <div class="mondo-sfera">
+      <canvas id="globo" class="globo" tabindex="0" role="img"
+        aria-label="Globo delle destinazioni. Trascina o usa le frecce per ruotare. Puoi cercare le città anche dal pannello."></canvas>
+      <p id="globo-nota" class="mondo-nota" hidden>Il globo non è disponibile. Puoi cercare una città dal pannello.</p>
+    </div>
+    <div class="mondo-note-home">
+      <aside class="mondo-lato mondo-lato-orario">
+        <p class="mondo-etichetta">Il mondo adesso</p>
+        <p id="luce-globo">La luce sul globo segue l'ora del giorno.</p>
+      </aside>
+      <aside class="mondo-lato mondo-lato-bando">
+        <p class="mondo-etichetta">Prima volta qui?</p>
+        <p><strong>Parti dal tuo bando</strong><br>ti mostriamo solo le mete che puoi scegliere davvero</p>
+      </aside>
+    </div>
+
+    <div class="mondo-home-controlli">
+      <section class="mondo-vetro mondo-pannello mondo-bandi" id="pannello-bando" aria-label="Scegli il bando" hidden>
+        <div class="mondo-riga">
+          <label class="mondo-etichetta" for="cerca-bando">Il tuo bando</label>
+          <p id="bando-esempio" class="mondo-nota">Bandi di esempio</p>
+        </div>
+        <input class="mondo-campo" id="cerca-bando" type="search" autocomplete="off" placeholder="Cerca università o corso">
+        <ul id="elenco-bandi" class="mondo-bandi-lista"></ul>
+        <p class="mondo-nota" id="bando-vuoto" hidden>Nessun bando trovato.</p>
+        <p class="mondo-nota">Non trovi la tua università? <button type="button" class="mondo-link" id="scrivi-bando"
+          aria-expanded="false" aria-controls="bando-personale">Scrivi il corso, lo aggiungiamo.</button></p>
+        <form class="mondo-modifica" id="bando-personale" hidden>
+          <label>Università <input name="universita" required maxlength="120" autocomplete="organization"></label>
+          <label>Corso <input name="corso" required maxlength="100"></label>
+          <label>Città di partenza <input name="partenza" list="citta-partenza" maxlength="100"></label>
+          <datalist id="citta-partenza"></datalist>
+          <label>Anno accademico <input name="anno" value="2027/28" required pattern="[0-9]{4}/[0-9]{2}"></label>
+          <p class="mondo-nota">Il bando resta su questo dispositivo.</p>
+          <button class="mondo-btn mondo-primario" type="submit">Salva il bando</button>
+        </form>
+      </section>
+
+      <section class="mondo-vetro mondo-pannello mondo-meta" id="pannello-meta" aria-labelledby="titolo-meta" hidden>
+        <h2 class="mondo-h2" id="titolo-meta" tabindex="-1">Hai già una meta?</h2>
+        <div class="mondo-scelte">
+          <div>
+            <svg class="mondo-scelta-icona mondo-scelta-pin" aria-hidden="true" viewBox="0 0 32 32"><path d="M16 28S7 19 7 13a9 9 0 0 1 18 0c0 6-9 15-9 15Z"/><circle cx="16" cy="13" r="3"/></svg>
+            <h3>Sì, so dove vado</h3>
+            <form class="mondo-ricerca" id="ricerca" role="search">
+              <label class="nascosto" for="campo">Scrivi la tua città</label>
+              <input id="campo" type="text" autocomplete="off" placeholder="Scrivi la tua città" role="combobox" disabled
+                aria-autocomplete="list" aria-expanded="false" aria-controls="suggerimenti">
+              <button class="mondo-btn mondo-primario" id="vai-meta" type="submit" disabled>Vai →</button>
+              <ul class="suggerimenti" id="suggerimenti" role="listbox" aria-label="Città trovate" hidden></ul>
+            </form>
+          </div>
+          <div>
+            <svg class="mondo-scelta-icona" aria-hidden="true" viewBox="0 0 32 32"><rect x="5" y="6" width="9" height="20" rx="2"/><rect x="18" y="6" width="9" height="20" rx="2"/></svg>
+            <h3>No, devo ancora scegliere</h3>
+            <p>Metti le mete del tuo bando: te le confrontiamo subito, senza questionari.</p>
+            <a class="mondo-link" href="shaker.html?confronto=1">Confronta le mete →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="mondo-vetro mondo-pannello mondo-bandi" id="pannello-paese" aria-labelledby="paese-nome" hidden>
+        <div class="mondo-riga">
+          <h2 class="mondo-h2" id="paese-nome" tabindex="-1"></h2>
+          <button class="mondo-tondo" id="paese-chiudi" type="button" aria-label="Chiudi l’elenco delle città">×</button>
+        </div>
+        <ul class="mondo-bandi-lista" id="paese-citta"></ul>
+      </section>
+
+      <section class="mondo-vetro mondo-pannello mondo-bandi" id="pannello-preparativi" aria-labelledby="titolo-preparativi" hidden>
+        <h2 class="mondo-h2" id="titolo-preparativi"></h2>
+        <form class="mondo-modifica" id="modifica-preparativi">
+          <label>Quando parti? <select name="periodo"></select></label>
+          <label>Da dove parti? <input name="origine"></label>
+          <label>Hai già una casa? <select name="casa"></select></label>
+          <button class="mondo-btn mondo-primario" type="submit">Salva i preparativi</button>
+        </form>
+      </section>
+
+      <div class="mondo-vetro-leggero mondo-barra">
+        <button type="button" class="mondo-barra-campo" id="apri-bando" aria-controls="pannello-bando" aria-expanded="false">
+          <span class="mondo-etichetta">Il tuo bando<span id="bando-stato"></span></span>
+          <span id="riepilogo-bando">Scegli università e corso ▾</span>
+        </button>
+        <button type="button" class="mondo-barra-campo" id="apri-meta" aria-controls="pannello-meta" aria-expanded="false" disabled>
+          <span class="mondo-etichetta">Dove vuoi andare?</span>
+          <span id="riepilogo-meta">Prima scegli il tuo bando</span>
+        </button>
+        <button type="button" class="mondo-btn mondo-primario" id="cerca" disabled>Cerca</button>
+      </div>
+      <p class="mondo-nota mondo-errore" id="home-errore" role="status" hidden></p>
+    </div>
+  </main>
+
+  <footer class="piede mondo-piede">
+    <span>Prototipo universitario · Universidad de Málaga, 2026</span>
+    <a href="metodo.html">Come leggiamo i dati</a>
+  </footer>
+
+  <script src="js/marchio.js"></script>
+  <script src="js/contesto.js"></script>
+  <script src="js/testata.js"></script>
+  <script src="js/dati.js"></script>
+  <script src="js/globo.js"></script>
+  <script src="js/ricerca.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/azzera.js"></script>
+</body>
+</html>

@@ -1,0 +1,539 @@
+{
+  "aggiornato": "2026-11-24",
+  "cambi": "BCE 17/11/2026: 1 € = 24,387 CZK = 7,4749 DKK",
+  "nota": "Valori medi o stimati. affitto e spese_studente vanno mostrati come stima; spese_numbeo è il riferimento per una persona adulta qualsiasi.",
+  "citta": {
+    "es-malaga": {
+      "nome": "Málaga",
+      "universita": "Universidad de Málaga",
+      "lingua": "spagnolo",
+      "affitto": {
+        "valore": 450,
+        "valuta_originale": "EUR",
+        "fonte": "idealista, stanze in appartamento condiviso",
+        "periodo": "2º trim. 2026",
+        "stato": "stima da annunci"
+      },
+      "spese_studente": {
+        "valore": 550,
+        "forbice": [
+          350,
+          750
+        ],
+        "fonte": "idealista, guida per studenti internazionali in Spagna: 800–1.200 € al mese affitto compreso, meno l'affitto di Málaga",
+        "stato": "stima"
+      },
+      "spese_numbeo": 724.9,
+      "trasporti": {
+        "intero": 23.95,
+        "studenti": "Tarjeta Estudiante EMT (sconto per studenti)",
+        "fonte": "EMT Málaga 2026"
+      },
+      "clima": {
+        "stazione": "Málaga Aeropuerto",
+        "periodo": "1991–2020",
+        "fonte": "Normali OMM 1991–2020 (AEMET)",
+        "stato": "ufficiale",
+        "temperatura_massima_c": {
+          "gen": 17.4,
+          "feb": 18.1,
+          "mar": 19.9,
+          "apr": 21.9,
+          "mag": 24.8,
+          "giu": 28.5,
+          "lug": 30.9,
+          "ago": 31.4,
+          "set": 28.4,
+          "ott": 24.4,
+          "nov": 20.4,
+          "dic": 18.0
+        },
+        "temperatura_minima_c": {
+          "gen": 8.1,
+          "feb": 8.6,
+          "mar": 10.3,
+          "apr": 12.0,
+          "mag": 14.9,
+          "giu": 18.6,
+          "lug": 21.1,
+          "ago": 21.8,
+          "set": 19.2,
+          "ott": 15.5,
+          "nov": 11.5,
+          "dic": 9.2
+        },
+        "precipitazione_mm": {
+          "gen": 62.3,
+          "feb": 58.9,
+          "mar": 66.1,
+          "apr": 41.4,
+          "mag": 23.1,
+          "giu": 4.4,
+          "lug": 0.1,
+          "ago": 2.7,
+          "set": 25.2,
+          "ott": 60.8,
+          "nov": 79.3,
+          "dic": 87.9
+        }
+      },
+      "totale_mese": 1000
+    },
+    "pt-lisbon": {
+      "nome": "Lisbona",
+      "universita": "Universidade de Lisboa",
+      "lingua": "portoghese",
+      "affitto": {
+        "valore": 570,
+        "valuta_originale": "EUR",
+        "fonte": "idealista Portogallo",
+        "periodo": "2º trim. 2026",
+        "stato": "stima da annunci"
+      },
+      "spese_studente": {
+        "valore": 330,
+        "forbice": [
+          290,
+          360
+        ],
+        "fonte": "Universidade Católica Portuguesa: in media 860 € al mese, alloggio da 500 €",
+        "stato": "stima"
+      },
+      "spese_numbeo": 757.8,
+      "trasporti": {
+        "intero": 40,
+        "studenti": "Gratis fino a 23 anni (Navegante sub23; da dicembre 2024 anche per chi non studia). Serve un profilo Navegante con documento d'identità; per gli Erasmus con dichiarazione di iscrizione dell'università di Lisbona. Sopra i 23 anni: 40 € (30 € solo città)",
+        "fonte": "Governo portoghese e Metro de Lisboa"
+      },
+      "clima": {
+        "stazione": "Lisboa / Gago Coutinho",
+        "periodo": "1991–2020",
+        "fonte": "IPMA, Normal Climatológica 1991–2020",
+        "stato": "ufficiale",
+        "temperatura_massima_c": {
+          "gen": 14.4,
+          "feb": 15.7,
+          "mar": 18.4,
+          "apr": 19.9,
+          "mag": 22.8,
+          "giu": 26.1,
+          "lug": 28.3,
+          "ago": 29.0,
+          "set": 26.8,
+          "ott": 22.6,
+          "nov": 17.6,
+          "dic": 14.9
+        },
+        "temperatura_minima_c": {
+          "gen": 7.8,
+          "feb": 8.4,
+          "mar": 10.3,
+          "apr": 11.8,
+          "mag": 14.1,
+          "giu": 16.5,
+          "lug": 18.0,
+          "ago": 18.5,
+          "set": 17.4,
+          "ott": 14.9,
+          "nov": 11.2,
+          "dic": 8.7
+        },
+        "precipitazione_mm": {
+          "gen": 95.9,
+          "feb": 71.2,
+          "mar": 66.7,
+          "apr": 63.4,
+          "mag": 50.7,
+          "giu": 13.4,
+          "lug": 2.9,
+          "ago": 5.0,
+          "set": 35.9,
+          "ott": 102.9,
+          "nov": 114.6,
+          "dic": 100.0
+        }
+      },
+      "totale_mese": 900
+    },
+    "es-barcelona": {
+      "nome": "Barcellona",
+      "universita": "Universitat de Barcelona",
+      "lingua": "spagnolo e catalano",
+      "affitto": {
+        "valore": 600,
+        "valuta_originale": "EUR",
+        "fonte": "idealista, rapporto stanze",
+        "periodo": "1º–2º trim. 2026",
+        "stato": "stima da annunci"
+      },
+      "spese_studente": {
+        "valore": 650,
+        "forbice": [
+          550,
+          750
+        ],
+        "fonte": "UPC (Universitat Politècnica de Catalunya): almeno 1.200 € al mese, stanza 450–650 €",
+        "stato": "stima"
+      },
+      "spese_numbeo": 833.7,
+      "trasporti": {
+        "intero": 22.8,
+        "studenti": "T-jove: 45,50 € per 90 giorni (circa 15 € al mese), sotto i 30 anni, tutte le zone",
+        "fonte": "TMB/ATM, tariffe 2026"
+      },
+      "clima": {
+        "stazione": "Barcelona Aeropuerto",
+        "periodo": "1991–2020",
+        "fonte": "AEMET 1991–2020 (tabella riportata da Wikipedia)",
+        "stato": "verificato",
+        "temperatura_massima_c": {
+          "gen": 14.0,
+          "feb": 14.5,
+          "mar": 16.4,
+          "apr": 18.5,
+          "mag": 21.7,
+          "giu": 25.5,
+          "lug": 28.3,
+          "ago": 28.9,
+          "set": 26.0,
+          "ott": 22.3,
+          "nov": 17.6,
+          "dic": 14.5
+        },
+        "temperatura_minima_c": {
+          "gen": 5.5,
+          "feb": 5.9,
+          "mar": 8.1,
+          "apr": 10.4,
+          "mag": 13.8,
+          "giu": 17.9,
+          "lug": 20.8,
+          "ago": 21.3,
+          "set": 18.0,
+          "ott": 14.3,
+          "nov": 9.1,
+          "dic": 6.2
+        },
+        "precipitazione_mm": {
+          "gen": 41.3,
+          "feb": 30.1,
+          "mar": 41.7,
+          "apr": 47.3,
+          "mag": 41.9,
+          "giu": 26.3,
+          "lug": 27.3,
+          "ago": 51.2,
+          "set": 86.1,
+          "ott": 82.1,
+          "nov": 45.5,
+          "dic": 37.3
+        }
+      },
+      "totale_mese": 1250
+    },
+    "gr-athens": {
+      "nome": "Atene",
+      "universita": "Università Nazionale Kapodistriaca di Atene",
+      "lingua": "greco",
+      "affitto": {
+        "valore": 415,
+        "valuta_originale": "EUR",
+        "fonte": "HousingAnywhere, International Rent Index",
+        "periodo": "3º trim. 2026",
+        "stato": "stima da annunci"
+      },
+      "spese_studente": {
+        "valore": 535,
+        "forbice": [
+          285,
+          785
+        ],
+        "fonte": "Commissione europea, profilo Grecia: 700–1.200 € al mese in tutto, meno l'affitto",
+        "stato": "stima"
+      },
+      "spese_numbeo": 838.8,
+      "trasporti": {
+        "intero": 30,
+        "studenti": "Metà prezzo (15 € al mese) con la tessera universitaria greca, Erasmus compresi; prima del rilascio vale la tessera dell'università di casa sotto i 25 anni",
+        "fonte": "OASA; Università di Atene"
+      },
+      "clima": {
+        "stazione": "Atene centro",
+        "periodo": "1991–2020",
+        "fonte": "Tabella 1991–2020 riportata da Wikipedia, coerente con la serie dell'Osservatorio nazionale di Atene (Thissio)",
+        "stato": "verificato",
+        "temperatura_massima_c": {
+          "gen": 13.3,
+          "feb": 14.2,
+          "mar": 17.0,
+          "apr": 21.1,
+          "mag": 26.5,
+          "giu": 31.6,
+          "lug": 34.3,
+          "ago": 34.3,
+          "set": 29.6,
+          "ott": 24.4,
+          "nov": 18.9,
+          "dic": 14.4
+        },
+        "temperatura_minima_c": {
+          "gen": 7.1,
+          "feb": 7.3,
+          "mar": 9.2,
+          "apr": 12.3,
+          "mag": 17.0,
+          "giu": 21.6,
+          "lug": 24.2,
+          "ago": 24.4,
+          "set": 20.4,
+          "ott": 16.2,
+          "nov": 12.2,
+          "dic": 8.7
+        },
+        "precipitazione_mm": {
+          "gen": 55.6,
+          "feb": 44.4,
+          "mar": 45.6,
+          "apr": 27.6,
+          "mag": 20.7,
+          "giu": 11.6,
+          "lug": 10.7,
+          "ago": 5.4,
+          "set": 25.8,
+          "ott": 38.6,
+          "nov": 70.8,
+          "dic": 76.3
+        }
+      },
+      "totale_mese": 950
+    },
+    "cz-prague": {
+      "nome": "Praga",
+      "universita": "Univerzita Karlova",
+      "lingua": "ceco",
+      "affitto": {
+        "valore": 490,
+        "valuta_originale": "11.950 CZK",
+        "fonte": "Sreality.cz (Seznam.cz), valore mediano stanze, via ČTK 17/08/2026",
+        "periodo": "estate 2026",
+        "stato": "stima da annunci"
+      },
+      "spese_studente": {
+        "valore": 350,
+        "forbice": [
+          250,
+          455
+        ],
+        "fonte": "UCT Prague (VŠCHT): cibo 4.000–7.000 CZK, trasporti 130 CZK, altro 2.000–4.000 CZK al mese",
+        "stato": "stima"
+      },
+      "spese_numbeo": 791.9,
+      "trasporti": {
+        "intero": 22.55,
+        "studenti": "Sconto per studenti 18–26 anni",
+        "fonte": "PID 2026 (550 CZK)"
+      },
+      "clima": {
+        "stazione": "Praha Libuš",
+        "periodo": "1991–2020",
+        "fonte": "Normali OMM 1991–2020 (ČHMÚ)",
+        "stato": "ufficiale",
+        "temperatura_massima_c": {
+          "gen": 2.7,
+          "feb": 4.7,
+          "mar": 9.3,
+          "apr": 15.4,
+          "mag": 20.1,
+          "giu": 23.5,
+          "lug": 25.7,
+          "ago": 25.7,
+          "set": 20.1,
+          "ott": 13.9,
+          "nov": 7.4,
+          "dic": 3.5
+        },
+        "temperatura_minima_c": {
+          "gen": -2.4,
+          "feb": -1.9,
+          "mar": 0.9,
+          "apr": 4.6,
+          "mag": 8.9,
+          "giu": 12.5,
+          "lug": 14.2,
+          "ago": 13.8,
+          "set": 9.9,
+          "ott": 5.8,
+          "nov": 2.0,
+          "dic": -1.2
+        },
+        "precipitazione_mm": {
+          "gen": 25.4,
+          "feb": 21.5,
+          "mar": 31.0,
+          "apr": 26.8,
+          "mag": 67.0,
+          "giu": 77.7,
+          "lug": 74.9,
+          "ago": 76.2,
+          "set": 41.8,
+          "ott": 36.0,
+          "nov": 30.2,
+          "dic": 28.1
+        }
+      },
+      "totale_mese": 840
+    },
+    "de-berlin": {
+      "nome": "Berlino",
+      "universita": "Humboldt-Universität zu Berlin",
+      "lingua": "tedesco",
+      "affitto": {
+        "valore": 659,
+        "valuta_originale": "EUR",
+        "fonte": "MLP, stanze in appartamento condiviso",
+        "periodo": "2026",
+        "stato": "stima"
+      },
+      "spese_studente": {
+        "valore": 400,
+        "forbice": [
+          300,
+          500
+        ],
+        "fonte": "Humboldt-Universität: altre spese (cibo, telefono, internet, tempo libero) 300–500 € al mese",
+        "stato": "stima"
+      },
+      "spese_numbeo": 1046.9,
+      "trasporti": {
+        "intero": 63,
+        "studenti": "Deutschlandsemesterticket: 37,80 € al mese (nella quota d'iscrizione)",
+        "fonte": "BVG 2026"
+      },
+      "clima": {
+        "stazione": "Berlin-Tempelhof",
+        "periodo": "1991–2020",
+        "fonte": "Normali OMM 1991–2020 (DWD)",
+        "stato": "ufficiale",
+        "temperatura_massima_c": {
+          "gen": 3.6,
+          "feb": 5.1,
+          "mar": 9.0,
+          "apr": 15.1,
+          "mag": 19.6,
+          "giu": 23.1,
+          "lug": 25.2,
+          "ago": 24.9,
+          "set": 19.9,
+          "ott": 14.0,
+          "nov": 8.0,
+          "dic": 4.4
+        },
+        "temperatura_minima_c": {
+          "gen": -1.4,
+          "feb": -0.8,
+          "mar": 1.4,
+          "apr": 5.2,
+          "mag": 9.3,
+          "giu": 12.8,
+          "lug": 15.1,
+          "ago": 14.7,
+          "set": 10.9,
+          "ott": 6.6,
+          "nov": 2.7,
+          "dic": -0.1
+        },
+        "precipitazione_mm": {
+          "gen": 47.7,
+          "feb": 36.0,
+          "mar": 40.5,
+          "apr": 29.3,
+          "mag": 52.3,
+          "giu": 58.2,
+          "lug": 71.7,
+          "ago": 58.1,
+          "set": 46.6,
+          "ott": 43.9,
+          "nov": 41.7,
+          "dic": 44.2
+        }
+      },
+      "totale_mese": 1059
+    },
+    "dk-copenhagen": {
+      "nome": "Copenaghen",
+      "universita": "Københavns Universitet",
+      "lingua": "danese",
+      "affitto": {
+        "valore": 800,
+        "valuta_originale": "6.000 DKK",
+        "fonte": "Università di Copenaghen: la maggior parte delle stanze costa 4.000–8.000 DKK; nessuna fonte affidabile pubblica una media",
+        "periodo": "2026",
+        "stato": "stima (valore centrale)"
+      },
+      "spese_studente": {
+        "valore": 740,
+        "forbice": [
+          730,
+          745
+        ],
+        "fonte": "Università di Copenaghen: 1.280–1.800 € al mese in tutto, meno la stanza",
+        "stato": "stima"
+      },
+      "spese_numbeo": 1200.0,
+      "trasporti": {
+        "intero": 80,
+        "studenti": "Ungdomskort per studenti",
+        "fonte": "DOT (fonte secondaria, 600 DKK)"
+      },
+      "clima": {
+        "stazione": "Copenaghen",
+        "periodo": "1991–2020",
+        "fonte": "Temperature: climatestotravel.com 1991–2020 (minime invernali sotto zero confermate); pioggia: DMI, København Landbohøjskolen 1991–2020",
+        "stato": "verificato",
+        "temperatura_massima_c": {
+          "gen": 3.4,
+          "feb": 3.7,
+          "mar": 6.5,
+          "apr": 11.5,
+          "mag": 16.2,
+          "giu": 19.6,
+          "lug": 22.1,
+          "ago": 21.8,
+          "set": 17.6,
+          "ott": 12.4,
+          "nov": 7.7,
+          "dic": 4.6
+        },
+        "temperatura_minima_c": {
+          "gen": -0.7,
+          "feb": -0.9,
+          "mar": 0.3,
+          "apr": 3.5,
+          "mag": 7.7,
+          "giu": 11.4,
+          "lug": 13.9,
+          "ago": 14.0,
+          "set": 11.1,
+          "ott": 7.0,
+          "nov": 3.7,
+          "dic": 0.7
+        },
+        "precipitazione_mm": {
+          "gen": 54.1,
+          "feb": 39.9,
+          "mar": 38.5,
+          "apr": 34.3,
+          "mag": 43.4,
+          "giu": 63.7,
+          "lug": 66.1,
+          "ago": 75.7,
+          "set": 62.6,
+          "ott": 67.7,
+          "nov": 57.5,
+          "dic": 58.4
+        }
+      },
+      "totale_mese": 1540
+    }
+  }
+}

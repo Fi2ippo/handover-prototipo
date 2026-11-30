@@ -1,0 +1,2054 @@
+{
+  "schema": "2.0",
+  "generato": "2026-11-19",
+  "descrizione": "68 paesi presenti nell'inventario. Statuto Erasmus+ e gruppo di costo dalla Guida 2026; lingue, valuta e capitale da GeoNames.",
+  "paesi": [
+    {
+      "iso": "AE",
+      "nome_it": "Emirati Arabi Uniti",
+      "regione": "Medio Oriente",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "AED",
+      "fuso_unico": "Asia/Dubai",
+      "lingue": [
+        "ar-AE",
+        "fa",
+        "en",
+        "hi",
+        "ur"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Abu Dhabi",
+      "capitale_city_id": "ae-abu-dhabi",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "AL",
+      "nome_it": "Albania",
+      "regione": "Balcani occidentali",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "ALL",
+      "fuso_unico": "Europe/Tirane",
+      "lingue": [
+        "sq",
+        "el"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Tirana",
+      "capitale_city_id": "al-tirana",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026",
+        "eche_2026"
+      ],
+      "origine": "eche_2026-09-24"
+    },
+    {
+      "iso": "AR",
+      "nome_it": "Argentina",
+      "regione": "America meridionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "ARS",
+      "fuso_unico": null,
+      "lingue": [
+        "es-AR",
+        "en",
+        "it",
+        "de",
+        "fr",
+        "gn"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Buenos Aires",
+      "capitale_city_id": "ar-buenos-aires",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "AT",
+      "nome_it": "Austria",
+      "regione": "Europa centrale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Vienna",
+      "lingue": [
+        "de-AT",
+        "hr",
+        "hu",
+        "sl"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Vienna",
+      "capitale_city_id": "at-vienna",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "AU",
+      "nome_it": "Australia",
+      "regione": "Oceania",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "AUD",
+      "fuso_unico": null,
+      "lingue": [
+        "en-AU"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Canberra",
+      "capitale_city_id": "au-canberra",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "AZ",
+      "nome_it": "Azerbaigian",
+      "regione": "Caucaso",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "AZN",
+      "fuso_unico": "Asia/Baku",
+      "lingue": [
+        "az",
+        "ru",
+        "hy"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Baku",
+      "capitale_city_id": "az-baku",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "BA",
+      "nome_it": "Bosnia ed Erzegovina",
+      "regione": "Balcani occidentali",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "BAM",
+      "fuso_unico": "Europe/Sarajevo",
+      "lingue": [
+        "bs",
+        "hr-BA",
+        "sr-BA"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Sarajevo",
+      "capitale_city_id": "ba-sarajevo",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "BE",
+      "nome_it": "Belgio",
+      "regione": "Europa occidentale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Brussels",
+      "lingue": [
+        "nl-BE",
+        "fr-BE",
+        "de-BE"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Brussels",
+      "capitale_city_id": "be-brussels",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "BG",
+      "nome_it": "Bulgaria",
+      "regione": "Europa sud-orientale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 3,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Sofia",
+      "lingue": [
+        "bg",
+        "tr-BG",
+        "rom"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Sofia",
+      "capitale_city_id": "bg-sofia",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": "Euro dal 1° gennaio 2026: GeoNames riporta ancora BGN.",
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026",
+        "eche_2026"
+      ],
+      "origine": "eche_2026-09-24"
+    },
+    {
+      "iso": "BH",
+      "nome_it": "Bahrein",
+      "regione": "Medio Oriente",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "BHD",
+      "fuso_unico": "Asia/Bahrain",
+      "lingue": [
+        "ar-BH",
+        "en",
+        "fa",
+        "ur"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Manama",
+      "capitale_city_id": "bh-manama",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "BO",
+      "nome_it": "Bolivia",
+      "regione": "America meridionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "BOB",
+      "fuso_unico": "America/La_Paz",
+      "lingue": [
+        "es-BO",
+        "qu",
+        "ay"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Sucre",
+      "capitale_city_id": "bo-sucre",
+      "capitale_in_inventario": false,
+      "capitale_nota": "Sucre è la capitale costituzionale; La Paz è la sede del governo (La Paz è nell'inventario, Sucre no).",
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "BR",
+      "nome_it": "Brasile",
+      "regione": "America meridionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "BRL",
+      "fuso_unico": null,
+      "lingue": [
+        "pt-BR",
+        "es",
+        "en",
+        "fr"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Brasília",
+      "capitale_city_id": "br-brasilia",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "CA",
+      "nome_it": "Canada",
+      "regione": "America settentrionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "CAD",
+      "fuso_unico": null,
+      "lingue": [
+        "en-CA",
+        "fr-CA",
+        "iu"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Ottawa",
+      "capitale_city_id": "ca-ottawa",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "CH",
+      "nome_it": "Svizzera",
+      "regione": "Europa centrale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "CHF",
+      "fuso_unico": "Europe/Zurich",
+      "lingue": [
+        "de-CH",
+        "fr-CH",
+        "it-CH",
+        "rm"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Bern",
+      "capitale_city_id": "ch-bern",
+      "capitale_in_inventario": true,
+      "capitale_nota": "Berna è la 'città federale': la Svizzera non ha una capitale de iure.",
+      "nota": "Non associata a Erasmus+ nel 2026: gli scambi passano dallo Swiss-European Mobility Programme. Una futura associazione è stata annunciata: da verificare sulla fonte ufficiale prima di usarla.",
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "CL",
+      "nome_it": "Cile",
+      "regione": "America meridionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "CLP",
+      "fuso_unico": null,
+      "lingue": [
+        "es-CL"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Santiago",
+      "capitale_city_id": "cl-santiago",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "CM",
+      "nome_it": "Camerun",
+      "regione": "Africa subsahariana",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "XAF",
+      "fuso_unico": "Africa/Douala",
+      "lingue": [
+        "en-CM",
+        "fr-CM"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Yaoundé",
+      "capitale_city_id": "cm-yaounde",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "CN",
+      "nome_it": "Cina",
+      "regione": "Asia orientale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "CNY",
+      "fuso_unico": null,
+      "lingue": [
+        "zh-CN",
+        "yue",
+        "wuu",
+        "dta",
+        "ug",
+        "za"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Beijing",
+      "capitale_city_id": "cn-beijing",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": "Studcasa elenca Macao sotto la Cina. Macao è una regione amministrativa speciale con codice ISO proprio (MO), valuta propria (MOP) e fuso Asia/Macau.",
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "CO",
+      "nome_it": "Colombia",
+      "regione": "America meridionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "COP",
+      "fuso_unico": "America/Bogota",
+      "lingue": [
+        "es-CO"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Bogotá",
+      "capitale_city_id": "co-bogota",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "CR",
+      "nome_it": "Costa Rica",
+      "regione": "America centrale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "CRC",
+      "fuso_unico": "America/Costa_Rica",
+      "lingue": [
+        "es-CR",
+        "en"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "San José",
+      "capitale_city_id": "cr-san-jose",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "CY",
+      "nome_it": "Cipro",
+      "regione": "Europa meridionale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 2,
+      "valuta": "EUR",
+      "fuso_unico": "Asia/Nicosia",
+      "lingue": [
+        "el-CY",
+        "tr-CY",
+        "en"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Nicosia",
+      "capitale_city_id": "cy-nicosia",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "CZ",
+      "nome_it": "Cechia",
+      "regione": "Europa centrale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 2,
+      "valuta": "CZK",
+      "fuso_unico": "Europe/Prague",
+      "lingue": [
+        "cs",
+        "sk"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Prague",
+      "capitale_city_id": "cz-prague",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "DE",
+      "nome_it": "Germania",
+      "regione": "Europa centrale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Berlin",
+      "lingue": [
+        "de"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Berlin",
+      "capitale_city_id": "de-berlin",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "DK",
+      "nome_it": "Danimarca",
+      "regione": "Europa settentrionale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "DKK",
+      "fuso_unico": "Europe/Copenhagen",
+      "lingue": [
+        "da-DK",
+        "en",
+        "fo",
+        "de-DK"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Copenhagen",
+      "capitale_city_id": "dk-copenhagen",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "DO",
+      "nome_it": "Repubblica Dominicana",
+      "regione": "Caraibi",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "DOP",
+      "fuso_unico": "America/Santo_Domingo",
+      "lingue": [
+        "es-DO"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Santo Domingo",
+      "capitale_city_id": "do-santo-domingo",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "EC",
+      "nome_it": "Ecuador",
+      "regione": "America meridionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "USD",
+      "fuso_unico": null,
+      "lingue": [
+        "es-EC"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Quito",
+      "capitale_city_id": "ec-quito",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "EE",
+      "nome_it": "Estonia",
+      "regione": "Europa settentrionale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 2,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Tallinn",
+      "lingue": [
+        "et",
+        "ru"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Tallinn",
+      "capitale_city_id": "ee-tallinn",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "EG",
+      "nome_it": "Egitto",
+      "regione": "Africa settentrionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "EGP",
+      "fuso_unico": "Africa/Cairo",
+      "lingue": [
+        "ar-EG",
+        "en",
+        "fr"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Cairo",
+      "capitale_city_id": "eg-cairo",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "ES",
+      "nome_it": "Spagna",
+      "regione": "Europa meridionale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 2,
+      "valuta": "EUR",
+      "fuso_unico": null,
+      "lingue": [
+        "es-ES",
+        "ca",
+        "gl",
+        "eu",
+        "oc"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Madrid",
+      "capitale_city_id": "es-madrid",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "FI",
+      "nome_it": "Finlandia",
+      "regione": "Europa settentrionale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Helsinki",
+      "lingue": [
+        "fi-FI",
+        "sv-FI",
+        "smn"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Helsinki",
+      "capitale_city_id": "fi-helsinki",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "FR",
+      "nome_it": "Francia",
+      "regione": "Europa occidentale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Paris",
+      "lingue": [
+        "fr-FR",
+        "frp",
+        "br",
+        "co",
+        "ca",
+        "eu",
+        "oc"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Paris",
+      "capitale_city_id": "fr-paris",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "GB",
+      "nome_it": "Regno Unito",
+      "regione": "Europa occidentale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "GBP",
+      "fuso_unico": "Europe/London",
+      "lingue": [
+        "en-GB",
+        "cy-GB",
+        "gd"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "London",
+      "capitale_city_id": "gb-london",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": "Non associato a Erasmus+ nel 2026 (uscito nel 2021). Un ritorno al programma è stato annunciato per gli anni successivi: da verificare sulla fonte ufficiale prima di usarlo.",
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "GH",
+      "nome_it": "Ghana",
+      "regione": "Africa subsahariana",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "GHS",
+      "fuso_unico": "Africa/Accra",
+      "lingue": [
+        "en-GH",
+        "ak",
+        "ee",
+        "tw"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Accra",
+      "capitale_city_id": "gh-accra",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "GR",
+      "nome_it": "Grecia",
+      "regione": "Europa meridionale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 2,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Athens",
+      "lingue": [
+        "el-GR",
+        "en",
+        "fr"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Athens",
+      "capitale_city_id": "gr-athens",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "HK",
+      "nome_it": "Hong Kong",
+      "regione": "Asia orientale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "HKD",
+      "fuso_unico": "Asia/Hong_Kong",
+      "lingue": [
+        "zh-HK",
+        "yue",
+        "zh",
+        "en"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Hong Kong",
+      "capitale_city_id": "hk-hong-kong",
+      "capitale_in_inventario": true,
+      "capitale_nota": "Regione amministrativa speciale della Cina, trattata come paese da Studcasa.",
+      "nota": "Regione amministrativa speciale della Cina; Studcasa la tratta come paese a sé.",
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "HR",
+      "nome_it": "Croazia",
+      "regione": "Europa sud-orientale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 3,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Zagreb",
+      "lingue": [
+        "hr-HR",
+        "sr"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Zagreb",
+      "capitale_city_id": "hr-zagreb",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "HU",
+      "nome_it": "Ungheria",
+      "regione": "Europa centrale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 3,
+      "valuta": "HUF",
+      "fuso_unico": "Europe/Budapest",
+      "lingue": [
+        "hu-HU"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Budapest",
+      "capitale_city_id": "hu-budapest",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "ID",
+      "nome_it": "Indonesia",
+      "regione": "Asia sud-orientale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "IDR",
+      "fuso_unico": null,
+      "lingue": [
+        "id",
+        "en",
+        "nl",
+        "jv"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Jakarta",
+      "capitale_city_id": "id-jakarta",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "IE",
+      "nome_it": "Irlanda",
+      "regione": "Europa occidentale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Dublin",
+      "lingue": [
+        "en-IE",
+        "ga-IE"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Dublin",
+      "capitale_city_id": "ie-dublin",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "IN",
+      "nome_it": "India",
+      "regione": "Asia meridionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "INR",
+      "fuso_unico": "Asia/Kolkata",
+      "lingue": [
+        "en-IN",
+        "hi",
+        "bn",
+        "te",
+        "mr",
+        "ta",
+        "ur",
+        "gu",
+        "kn",
+        "ml"
+      ],
+      "lingue_troncate": true,
+      "lingue_source": "geonames",
+      "capitale": "New Delhi",
+      "capitale_city_id": "in-new-delhi",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "IS",
+      "nome_it": "Islanda",
+      "regione": "Europa settentrionale",
+      "erasmus_statuto": "associato",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "ISK",
+      "fuso_unico": "Atlantic/Reykjavik",
+      "lingue": [
+        "is",
+        "en",
+        "de",
+        "da",
+        "sv",
+        "no"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Reykjavík",
+      "capitale_city_id": "is-reykjavik",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "IT",
+      "nome_it": "Italia",
+      "regione": "Europa meridionale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Rome",
+      "lingue": [
+        "it-IT",
+        "de-IT",
+        "fr-IT",
+        "sc",
+        "ca",
+        "co",
+        "sl"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Rome",
+      "capitale_city_id": "it-rome",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "JP",
+      "nome_it": "Giappone",
+      "regione": "Asia orientale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "JPY",
+      "fuso_unico": "Asia/Tokyo",
+      "lingue": [
+        "ja"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Tokyo",
+      "capitale_city_id": "jp-tokyo",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "KR",
+      "nome_it": "Corea del Sud",
+      "regione": "Asia orientale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "KRW",
+      "fuso_unico": "Asia/Seoul",
+      "lingue": [
+        "ko-KR",
+        "en"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Seoul",
+      "capitale_city_id": "kr-seoul",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "KZ",
+      "nome_it": "Kazakistan",
+      "regione": "Asia centrale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "KZT",
+      "fuso_unico": null,
+      "lingue": [
+        "kk",
+        "ru"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Astana",
+      "capitale_city_id": "kz-astana",
+      "capitale_in_inventario": false,
+      "capitale_nota": "Capitale: Astana. GeoNames countryInfo riporta ancora il vecchio nome Nur-Sultan (2019–2022).",
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "LI",
+      "nome_it": "Liechtenstein",
+      "regione": "Europa centrale",
+      "erasmus_statuto": "associato",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "CHF",
+      "fuso_unico": "Europe/Vaduz",
+      "lingue": [
+        "de-LI"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Vaduz",
+      "capitale_city_id": "li-vaduz",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026",
+        "eche_2026"
+      ],
+      "origine": "eche_2026-09-24"
+    },
+    {
+      "iso": "LT",
+      "nome_it": "Lituania",
+      "regione": "Europa settentrionale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 3,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Vilnius",
+      "lingue": [
+        "lt",
+        "ru",
+        "pl"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Vilnius",
+      "capitale_city_id": "lt-vilnius",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "LU",
+      "nome_it": "Lussemburgo",
+      "regione": "Europa occidentale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Luxembourg",
+      "lingue": [
+        "lb",
+        "de-LU",
+        "fr-LU"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Luxembourg",
+      "capitale_city_id": "lu-luxembourg",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026",
+        "eche_2026"
+      ],
+      "origine": "eche_2026-09-24"
+    },
+    {
+      "iso": "LV",
+      "nome_it": "Lettonia",
+      "regione": "Europa settentrionale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 2,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Riga",
+      "lingue": [
+        "lv",
+        "ru",
+        "lt"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Riga",
+      "capitale_city_id": "lv-riga",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "MA",
+      "nome_it": "Marocco",
+      "regione": "Africa settentrionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "MAD",
+      "fuso_unico": "Africa/Casablanca",
+      "lingue": [
+        "ar-MA",
+        "ber",
+        "fr"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Rabat",
+      "capitale_city_id": "ma-rabat",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "ME",
+      "nome_it": "Montenegro",
+      "regione": "Balcani occidentali",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Podgorica",
+      "lingue": [
+        "sr",
+        "hu",
+        "bs",
+        "sq",
+        "hr",
+        "rom"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Podgorica",
+      "capitale_city_id": "me-podgorica",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026",
+        "eche_2026"
+      ],
+      "origine": "eche_2026-09-24"
+    },
+    {
+      "iso": "MK",
+      "nome_it": "Macedonia del Nord",
+      "regione": "Balcani occidentali",
+      "erasmus_statuto": "associato",
+      "gruppo_costo_erasmus": 3,
+      "valuta": "MKD",
+      "fuso_unico": "Europe/Skopje",
+      "lingue": [
+        "mk",
+        "sq",
+        "tr",
+        "rmm",
+        "sr"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Skopje",
+      "capitale_city_id": "mk-skopje",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026",
+        "eche_2026"
+      ],
+      "origine": "eche_2026-09-24"
+    },
+    {
+      "iso": "MT",
+      "nome_it": "Malta",
+      "regione": "Europa meridionale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 2,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Malta",
+      "lingue": [
+        "mt",
+        "en-MT"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Valletta",
+      "capitale_city_id": "mt-valletta",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026",
+        "eche_2026"
+      ],
+      "origine": "eche_2026-09-24"
+    },
+    {
+      "iso": "MX",
+      "nome_it": "Messico",
+      "regione": "America settentrionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "MXN",
+      "fuso_unico": null,
+      "lingue": [
+        "es-MX"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Mexico City",
+      "capitale_city_id": "mx-mexico-city",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "MY",
+      "nome_it": "Malesia",
+      "regione": "Asia sud-orientale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "MYR",
+      "fuso_unico": null,
+      "lingue": [
+        "ms-MY",
+        "en",
+        "zh",
+        "ta",
+        "te",
+        "ml",
+        "pa",
+        "th"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Kuala Lumpur",
+      "capitale_city_id": "my-kuala-lumpur",
+      "capitale_in_inventario": true,
+      "capitale_nota": "Kuala Lumpur è la capitale; molti uffici di governo sono a Putrajaya.",
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "NL",
+      "nome_it": "Paesi Bassi",
+      "regione": "Europa occidentale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Amsterdam",
+      "lingue": [
+        "nl-NL",
+        "fy-NL"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Amsterdam",
+      "capitale_city_id": "nl-amsterdam",
+      "capitale_in_inventario": true,
+      "capitale_nota": "Amsterdam è la capitale; il governo ha sede all'Aia.",
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "NO",
+      "nome_it": "Norvegia",
+      "regione": "Europa settentrionale",
+      "erasmus_statuto": "associato",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "NOK",
+      "fuso_unico": "Europe/Oslo",
+      "lingue": [
+        "no",
+        "nb",
+        "nn",
+        "se",
+        "fi"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Oslo",
+      "capitale_city_id": "no-oslo",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "NZ",
+      "nome_it": "Nuova Zelanda",
+      "regione": "Oceania",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "NZD",
+      "fuso_unico": null,
+      "lingue": [
+        "en-NZ",
+        "mi"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Wellington",
+      "capitale_city_id": "nz-wellington",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "PE",
+      "nome_it": "Perù",
+      "regione": "America meridionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "PEN",
+      "fuso_unico": "America/Lima",
+      "lingue": [
+        "es-PE",
+        "qu",
+        "ay"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Lima",
+      "capitale_city_id": "pe-lima",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "PH",
+      "nome_it": "Filippine",
+      "regione": "Asia sud-orientale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "PHP",
+      "fuso_unico": "Asia/Manila",
+      "lingue": [
+        "tl",
+        "en-PH",
+        "fil",
+        "ceb",
+        "ilo"
+      ],
+      "lingue_troncate": true,
+      "lingue_source": "geonames",
+      "capitale": "Manila",
+      "capitale_city_id": "ph-manila",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "PL",
+      "nome_it": "Polonia",
+      "regione": "Europa centrale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 3,
+      "valuta": "PLN",
+      "fuso_unico": "Europe/Warsaw",
+      "lingue": [
+        "pl"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Warsaw",
+      "capitale_city_id": "pl-warsaw",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "PT",
+      "nome_it": "Portogallo",
+      "regione": "Europa meridionale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 2,
+      "valuta": "EUR",
+      "fuso_unico": null,
+      "lingue": [
+        "pt-PT",
+        "mwl"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Lisbon",
+      "capitale_city_id": "pt-lisbon",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "RO",
+      "nome_it": "Romania",
+      "regione": "Europa sud-orientale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 3,
+      "valuta": "RON",
+      "fuso_unico": "Europe/Bucharest",
+      "lingue": [
+        "ro",
+        "hu",
+        "rom"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Bucharest",
+      "capitale_city_id": "ro-bucharest",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "RS",
+      "nome_it": "Serbia",
+      "regione": "Balcani occidentali",
+      "erasmus_statuto": "associato",
+      "gruppo_costo_erasmus": 3,
+      "valuta": "RSD",
+      "fuso_unico": "Europe/Belgrade",
+      "lingue": [
+        "sr",
+        "hu",
+        "bs",
+        "rom"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Belgrade",
+      "capitale_city_id": "rs-belgrade",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026",
+        "eche_2026"
+      ],
+      "origine": "eche_2026-09-24"
+    },
+    {
+      "iso": "SE",
+      "nome_it": "Svezia",
+      "regione": "Europa settentrionale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 1,
+      "valuta": "SEK",
+      "fuso_unico": "Europe/Stockholm",
+      "lingue": [
+        "sv-SE",
+        "se",
+        "sma",
+        "fi-SE"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Stockholm",
+      "capitale_city_id": "se-stockholm",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "SG",
+      "nome_it": "Singapore",
+      "regione": "Asia sud-orientale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "SGD",
+      "fuso_unico": "Asia/Singapore",
+      "lingue": [
+        "cmn",
+        "en-SG",
+        "ms-SG",
+        "ta-SG",
+        "zh-SG"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Singapore",
+      "capitale_city_id": "sg-singapore",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "SI",
+      "nome_it": "Slovenia",
+      "regione": "Europa centrale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 2,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Ljubljana",
+      "lingue": [
+        "sl",
+        "sh"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Ljubljana",
+      "capitale_city_id": "si-ljubljana",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "SK",
+      "nome_it": "Slovacchia",
+      "regione": "Europa centrale",
+      "erasmus_statuto": "membro_ue",
+      "gruppo_costo_erasmus": 2,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Bratislava",
+      "lingue": [
+        "sk",
+        "hu"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Bratislava",
+      "capitale_city_id": "sk-bratislava",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "SN",
+      "nome_it": "Senegal",
+      "regione": "Africa subsahariana",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "XOF",
+      "fuso_unico": "Africa/Dakar",
+      "lingue": [
+        "fr-SN",
+        "wo",
+        "fuc",
+        "mnk"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Dakar",
+      "capitale_city_id": "sn-dakar",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "TH",
+      "nome_it": "Thailandia",
+      "regione": "Asia sud-orientale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "THB",
+      "fuso_unico": "Asia/Bangkok",
+      "lingue": [
+        "th",
+        "en"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Bangkok",
+      "capitale_city_id": "th-bangkok",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "TN",
+      "nome_it": "Tunisia",
+      "regione": "Africa settentrionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "TND",
+      "fuso_unico": "Africa/Tunis",
+      "lingue": [
+        "ar-TN",
+        "fr"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Tunis",
+      "capitale_city_id": "tn-tunis",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "TR",
+      "nome_it": "Turchia",
+      "regione": "Europa sud-orientale / Asia occidentale",
+      "erasmus_statuto": "associato",
+      "gruppo_costo_erasmus": 3,
+      "valuta": "TRY",
+      "fuso_unico": "Europe/Istanbul",
+      "lingue": [
+        "tr-TR",
+        "ku",
+        "diq",
+        "az",
+        "av"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Ankara",
+      "capitale_city_id": "tr-ankara",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": "Paese terzo associato al programma.",
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "TW",
+      "nome_it": "Taiwan",
+      "regione": "Asia orientale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "TWD",
+      "fuso_unico": "Asia/Taipei",
+      "lingue": [
+        "zh-TW",
+        "zh",
+        "nan",
+        "hak"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Taipei",
+      "capitale_city_id": "tw-taipei",
+      "capitale_in_inventario": true,
+      "capitale_nota": "Status politico conteso; trattato come voce a sé da Studcasa.",
+      "nota": "Studcasa la tratta come paese a sé.",
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "US",
+      "nome_it": "Stati Uniti",
+      "regione": "America settentrionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "USD",
+      "fuso_unico": null,
+      "lingue": [
+        "en-US",
+        "es-US",
+        "haw",
+        "fr"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Washington",
+      "capitale_city_id": "us-washington",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "UY",
+      "nome_it": "Uruguay",
+      "regione": "America meridionale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "UYU",
+      "fuso_unico": "America/Montevideo",
+      "lingue": [
+        "es-UY"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Montevideo",
+      "capitale_city_id": "uy-montevideo",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "VN",
+      "nome_it": "Vietnam",
+      "regione": "Asia sud-orientale",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "VND",
+      "fuso_unico": "Asia/Ho_Chi_Minh",
+      "lingue": [
+        "vi",
+        "en",
+        "fr",
+        "zh",
+        "km"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Hanoi",
+      "capitale_city_id": "vn-hanoi",
+      "capitale_in_inventario": true,
+      "capitale_nota": null,
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    },
+    {
+      "iso": "XK",
+      "nome_it": "Kosovo",
+      "regione": "Balcani occidentali",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "EUR",
+      "fuso_unico": "Europe/Belgrade",
+      "lingue": [
+        "sq",
+        "sr"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Pristina",
+      "capitale_city_id": "xk-pristina",
+      "capitale_in_inventario": false,
+      "capitale_nota": null,
+      "nota": "Codice XK usato da GeoNames e dalla Commissione (non è un codice ISO ufficiale).",
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026",
+        "eche_2026"
+      ],
+      "origine": "eche_2026-09-24"
+    },
+    {
+      "iso": "ZA",
+      "nome_it": "Sudafrica",
+      "regione": "Africa subsahariana",
+      "erasmus_statuto": "non_associato",
+      "gruppo_costo_erasmus": null,
+      "valuta": "ZAR",
+      "fuso_unico": "Africa/Johannesburg",
+      "lingue": [
+        "zu",
+        "xh",
+        "af",
+        "nso",
+        "en-ZA",
+        "tn",
+        "st",
+        "ts",
+        "ss",
+        "ve",
+        "nr"
+      ],
+      "lingue_troncate": false,
+      "lingue_source": "geonames",
+      "capitale": "Pretoria",
+      "capitale_city_id": "za-pretoria",
+      "capitale_in_inventario": false,
+      "capitale_nota": "Tre capitali: Pretoria (esecutivo), Città del Capo (legislativo, nell'inventario), Bloemfontein (giudiziario). Si usa Pretoria come in GeoNames.",
+      "nota": null,
+      "verification_status": "verified",
+      "source_ids": [
+        "geonames",
+        "guida2026"
+      ]
+    }
+  ]
+}

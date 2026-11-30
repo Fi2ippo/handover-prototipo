@@ -1,0 +1,351 @@
+{
+  "fonte": "Unsplash (licenza Unsplash: uso libero, anche senza citare; citiamo comunque l'autore)",
+  "direzione": "vedi PROMPT_CODEX_IMMAGINI.md, sezione Direzione fotografica",
+  "citta": {
+    "es-malaga": {
+      "nome": "Málaga",
+      "frase": "Sole quasi tutto l'anno, il mare a due passi dal centro e un campus dove metà dei tuoi compagni viene da fuori.",
+      "studenti": 312,
+      "copertina": {
+        "unsplash": "7vKP5BAm8wg",
+        "nota": "Il tramonto dal castello di Gibralfaro"
+      },
+      "giorno": [
+        {
+          "quando": "Mattina",
+          "titolo": "Lezione a Teatinos",
+          "sottotitolo": "il campus dell'università, in bus dal centro",
+          "cerca": "students walking sunny university campus Spain palm trees"
+        },
+        {
+          "quando": "Pomeriggio",
+          "titolo": "La Malagueta",
+          "sottotitolo": "la spiaggia di città, a piedi dal porto",
+          "cerca": "Malaga beach sunset people Malagueta"
+        },
+        {
+          "quando": "Sera",
+          "titolo": "Tapas nel Centro",
+          "sottotitolo": "vicoli, piazze e prezzi da studenti",
+          "cerca": "tapas bar friends evening Spain"
+        }
+      ],
+      "uscite": [
+        {
+          "data": "sabato 6 febbraio",
+          "titolo": "Caminito del Rey",
+          "descrizione": "il sentiero sospeso sulla gola, in pullman con il gruppo",
+          "cerca": "Caminito del Rey gorge walkway"
+        },
+        {
+          "data": "venerdì 12 febbraio",
+          "titolo": "Tapas di benvenuto",
+          "descrizione": "la prima sera tutti insieme nel Centro",
+          "cerca": "Spanish tapas table friends"
+        },
+        {
+          "data": "marzo",
+          "titolo": "Weekend a Granada",
+          "descrizione": "l'Alhambra e una notte in ostello",
+          "cerca": "Alhambra Granada sunset"
+        }
+      ]
+    },
+    "pt-lisbon": {
+      "nome": "Lisbona",
+      "frase": "Tramonti dai belvedere, tram gialli che si arrampicano sulle colline e l'oceano a mezz'ora dal centro.",
+      "studenti": 468,
+      "copertina": {
+        "unsplash": "m-7qmB3dehs",
+        "nota": "Tramonto dal Miradouro da Senhora do Monte"
+      },
+      "giorno": [
+        {
+          "quando": "Mattina",
+          "titolo": "Lezione alla Cidade Universitária",
+          "sottotitolo": "il campus dell'università, in metro dal centro",
+          "cerca": "students university Lisbon sunny"
+        },
+        {
+          "quando": "Pomeriggio",
+          "titolo": "In tram per l'Alfama",
+          "sottotitolo": "il 28 tra i vicoli più vecchi della città",
+          "cerca": "Lisbon yellow tram golden hour Alfama"
+        },
+        {
+          "quando": "Sera",
+          "titolo": "Tramonto a Santa Catarina",
+          "sottotitolo": "il belvedere dove si ritrovano gli studenti",
+          "unsplash": "n96gnRav4Ww",
+          "nota": "Amici che si abbracciano al tramonto a Santa Catarina"
+        }
+      ],
+      "uscite": [
+        {
+          "data": "sabato 13 febbraio",
+          "titolo": "Gita a Sintra",
+          "descrizione": "palazzi colorati nel bosco, in treno con il gruppo",
+          "cerca": "Pena Palace Sintra"
+        },
+        {
+          "data": "venerdì 19 febbraio",
+          "titolo": "Lezione di surf",
+          "descrizione": "onde vere a Costa da Caparica, tavola compresa",
+          "cerca": "surfing Portugal sunset Costa da Caparica"
+        },
+        {
+          "data": "marzo",
+          "titolo": "Pomeriggio a Cascais",
+          "descrizione": "spiaggia e centro storico sul mare",
+          "cerca": "Cascais beach summer"
+        }
+      ]
+    },
+    "es-barcelona": {
+      "nome": "Barcellona",
+      "frase": "Spiaggia e grande città nello stesso giorno, quartieri pieni di vita e notti che finiscono all'alba.",
+      "studenti": 541,
+      "copertina": {
+        "unsplash": "ZzcJZhjtMAc",
+        "nota": "Ragazzi seduti sui Bunkers del Carmel sopra la città"
+      },
+      "giorno": [
+        {
+          "quando": "Mattina",
+          "titolo": "Lezione all'Edifici Històric",
+          "sottotitolo": "i chiostri dell'università, in pieno centro",
+          "cerca": "Universitat de Barcelona courtyard cloister"
+        },
+        {
+          "quando": "Pomeriggio",
+          "titolo": "La Barceloneta",
+          "sottotitolo": "la spiaggia di città, in metro dall'università",
+          "cerca": "Barceloneta beach people sunset"
+        },
+        {
+          "quando": "Sera",
+          "titolo": "Serata al Born",
+          "sottotitolo": "vicoli, piazzette e locali piccoli",
+          "cerca": "El Born Barcelona street night people"
+        }
+      ],
+      "uscite": [
+        {
+          "data": "sabato 6 febbraio",
+          "titolo": "Montserrat",
+          "descrizione": "la montagna del monastero, in treno con il gruppo",
+          "cerca": "Montserrat mountains monastery"
+        },
+        {
+          "data": "venerdì 12 febbraio",
+          "titolo": "Park Güell",
+          "descrizione": "Gaudí e la città dall'alto",
+          "cerca": "Park Guell sunset Barcelona view"
+        },
+        {
+          "data": "marzo",
+          "titolo": "Giornata a Sitges",
+          "descrizione": "mare e paese bianco a mezz'ora di treno",
+          "cerca": "Sitges beach sunset"
+        }
+      ]
+    },
+    "gr-athens": {
+      "nome": "Atene",
+      "frase": "Studi sotto l'Acropoli, mangi con pochi euro e il venerdì prendi il traghetto per un'isola.",
+      "studenti": 287,
+      "copertina": {
+        "unsplash": "9jPm8rKaxXA",
+        "nota": "L'Acropoli sopra Atene al tramonto"
+      },
+      "giorno": [
+        {
+          "quando": "Mattina",
+          "titolo": "Lezione ai Propilei",
+          "sottotitolo": "l'edificio storico dell'università, in centro",
+          "cerca": "students campus Athens sunny"
+        },
+        {
+          "quando": "Pomeriggio",
+          "titolo": "Aperitivo a Monastiraki",
+          "sottotitolo": "una terrazza con l'Acropoli davanti",
+          "unsplash": "a-lN07O_ZNI",
+          "nota": "Piazza Monastiraki piena di vita, con l'Acropoli sopra"
+        },
+        {
+          "quando": "Sera",
+          "titolo": "Tramonto sul Licabetto",
+          "sottotitolo": "tutta la città ai tuoi piedi",
+          "cerca": "Lycabettus sunset Athens people"
+        }
+      ],
+      "uscite": [
+        {
+          "data": "sabato 13 febbraio",
+          "titolo": "Capo Sunio",
+          "descrizione": "il tempio di Poseidone sul mare, in pullman",
+          "cerca": "Temple of Poseidon Sounion sunset"
+        },
+        {
+          "data": "sabato 27 febbraio",
+          "titolo": "Weekend a Egina",
+          "descrizione": "un'ora di traghetto e sei su un'isola",
+          "cerca": "Aegina island harbour Greece"
+        },
+        {
+          "data": "marzo",
+          "titolo": "Gita a Delfi",
+          "descrizione": "il santuario tra le montagne",
+          "cerca": "Delphi Greece ruins mountains"
+        }
+      ]
+    },
+    "cz-prague": {
+      "nome": "Praga",
+      "frase": "Una città da fiaba che di sera si riempie di studenti, con prezzi che ti lasciano spazio per viaggiare.",
+      "studenti": 356,
+      "copertina": {
+        "unsplash": "6En4WYsNYXM",
+        "nota": "Ponte Carlo e Castello all'ora d'oro"
+      },
+      "giorno": [
+        {
+          "quando": "Mattina",
+          "titolo": "Lezione al Carolinum",
+          "sottotitolo": "l'università più antica d'Europa centrale",
+          "cerca": "Prague Old Town students autumn golden"
+        },
+        {
+          "quando": "Pomeriggio",
+          "titolo": "Sulla collina di Petřín",
+          "sottotitolo": "giardini e la città dall'alto",
+          "cerca": "Petrin hill view Prague sunset"
+        },
+        {
+          "quando": "Sera",
+          "titolo": "Serata a Náplavka",
+          "sottotitolo": "il lungofiume con barche e bancarelle",
+          "cerca": "Naplavka riverside Prague evening"
+        }
+      ],
+      "uscite": [
+        {
+          "data": "sabato 13 febbraio",
+          "titolo": "Český Krumlov",
+          "descrizione": "il paese sul fiume, in pullman con il gruppo",
+          "cerca": "Cesky Krumlov panorama"
+        },
+        {
+          "data": "venerdì 19 febbraio",
+          "titolo": "Kutná Hora",
+          "descrizione": "la cattedrale gotica e la città d'argento",
+          "cerca": "Kutna Hora St Barbara cathedral"
+        },
+        {
+          "data": "marzo",
+          "titolo": "Castello di Karlštejn",
+          "descrizione": "un castello vero a un'ora di treno",
+          "cerca": "Karlstejn castle autumn"
+        }
+      ]
+    },
+    "de-berlin": {
+      "nome": "Berlino",
+      "frase": "Arte ovunque, parchi enormi e una vita notturna che non dorme mai: qui ognuno trova il suo posto.",
+      "studenti": 498,
+      "copertina": {
+        "unsplash": "KBksjC79P_4",
+        "nota": "Oberbaumbrücke sulla Spree al tramonto"
+      },
+      "giorno": [
+        {
+          "quando": "Mattina",
+          "titolo": "Lezione sull'Unter den Linden",
+          "sottotitolo": "l'edificio storico della Humboldt",
+          "cerca": "Humboldt University Berlin Unter den Linden"
+        },
+        {
+          "quando": "Pomeriggio",
+          "titolo": "Tempelhofer Feld",
+          "sottotitolo": "un vecchio aeroporto diventato parco",
+          "cerca": "Tempelhofer Feld sunset people"
+        },
+        {
+          "quando": "Sera",
+          "titolo": "Lungo la Spree",
+          "sottotitolo": "la East Side Gallery e i locali sul fiume",
+          "cerca": "Spree river Berlin evening friends"
+        }
+      ],
+      "uscite": [
+        {
+          "data": "sabato 13 febbraio",
+          "titolo": "Potsdam e Sanssouci",
+          "descrizione": "palazzi e giardini, in S-Bahn con il gruppo",
+          "cerca": "Sanssouci Potsdam palace gardens"
+        },
+        {
+          "data": "domenica 21 febbraio",
+          "titolo": "Karaoke al Mauerpark",
+          "descrizione": "il mercato della domenica e il karaoke all'aperto",
+          "cerca": "Mauerpark Berlin Sunday karaoke crowd"
+        },
+        {
+          "data": "marzo",
+          "titolo": "Teufelsberg",
+          "descrizione": "la vecchia stazione d'ascolto piena di murales",
+          "cerca": "Teufelsberg Berlin graffiti"
+        }
+      ]
+    },
+    "dk-copenhagen": {
+      "nome": "Copenaghen",
+      "frase": "Tutto in bici, case colorate sui canali e una città che funziona così bene da sembrare un'idea.",
+      "studenti": 214,
+      "copertina": {
+        "unsplash": "-hwDGRQzAeM",
+        "nota": "Ragazzi in bici a Nyhavn"
+      },
+      "giorno": [
+        {
+          "quando": "Mattina",
+          "titolo": "Lezione a Frue Plads",
+          "sottotitolo": "l'edificio storico dell'università, in centro",
+          "cerca": "University of Copenhagen students"
+        },
+        {
+          "quando": "Pomeriggio",
+          "titolo": "In bici a Christianshavn",
+          "sottotitolo": "canali, barche e piste ciclabili ovunque",
+          "cerca": "Copenhagen canal bikes summer Christianshavn"
+        },
+        {
+          "quando": "Sera",
+          "titolo": "Street food a Reffen",
+          "sottotitolo": "cibo da tutto il mondo sul porto",
+          "cerca": "Reffen street food Copenhagen evening"
+        }
+      ],
+      "uscite": [
+        {
+          "data": "sabato 13 febbraio",
+          "titolo": "Louisiana Museum",
+          "descrizione": "arte moderna sul mare, in treno con il gruppo",
+          "cerca": "Louisiana Museum of Modern Art sea"
+        },
+        {
+          "data": "sabato 27 febbraio",
+          "titolo": "Castello di Kronborg",
+          "descrizione": "il castello di Amleto a Helsingør",
+          "cerca": "Kronborg castle Helsingor"
+        },
+        {
+          "data": "marzo",
+          "titolo": "Malmö oltre il ponte",
+          "descrizione": "in Svezia in mezz'ora, sul ponte dell'Øresund",
+          "cerca": "Oresund bridge sunset"
+        }
+      ]
+    }
+  }
+}

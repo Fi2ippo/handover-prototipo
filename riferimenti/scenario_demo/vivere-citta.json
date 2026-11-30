@@ -1,0 +1,378 @@
+{
+  "nota": "Contenuti reali di Málaga con le loro fonti; orari, iscritti, eventi del gruppo e valori del terral sono di prova/esempio. · scenario demo: 1° semestre 2027/28",
+  "es-malaga": {
+    "semestre": {
+      "titolo_destra": "le date da segnare, da settembre 2027 a gennaio 2028",
+      "eventi": [
+        {
+          "nome": "Ponte di Ognissanti",
+          "dal": "2027-10-30",
+          "al": "2027-11-01",
+          "quando": "dal 30 ottobre al 1° novembre",
+          "etichetta": "1 nov festivo",
+          "colore": "#7B5CD6",
+          "testo": "tre giorni liberi per la prima gita lunga"
+        },
+        {
+          "nome": "Luci di calle Larios",
+          "dal": "2027-11-26",
+          "al": "2027-11-26",
+          "quando": "venerdì 26 novembre (data indicativa)",
+          "etichetta": "",
+          "colore": "#F2B705",
+          "testo": "si accendono le luci di Natale in centro"
+        },
+        {
+          "nome": "Ponte di dicembre",
+          "dal": "2027-12-04",
+          "al": "2027-12-08",
+          "quando": "dal 4 all'8 dicembre",
+          "etichetta": "6 e 8 festivi",
+          "colore": "#17803D",
+          "testo": "Costituzione e Immacolata: cinque giorni quasi liberi"
+        },
+        {
+          "nome": "Natale e Reyes",
+          "dal": "2027-12-18",
+          "al": "2028-01-06",
+          "quando": "dal 18 dicembre al 6 gennaio",
+          "etichetta": "vacanze",
+          "colore": "#E2241B",
+          "testo": "niente lezioni; il 5 gennaio la sfilata dei Re Magi"
+        }
+      ],
+      "fonte": "calendario festivo di Málaga 2027 · vacanze stimate sul calendario UMA 2026/27"
+    },
+    "giornata": {
+      "titolo": "Si mangia tardi, si esce tardissimo",
+      "fasce": [
+        {
+          "nome": "Colazione",
+          "da": 9,
+          "a": 10,
+          "orario": "9:00 – 10:00",
+          "colore": "#F2B705"
+        },
+        {
+          "nome": "Pranzo",
+          "da": 14.5,
+          "a": 16,
+          "orario": "14:30 – 16:00",
+          "colore": "#FF7A1A"
+        },
+        {
+          "nome": "Cena",
+          "da": 21.5,
+          "a": 23,
+          "orario": "21:30 – 23:00",
+          "colore": "#3B6FD8"
+        },
+        {
+          "nome": "Si esce",
+          "da": 24.5,
+          "a": 27,
+          "orario": "00:30 – 3:00",
+          "colore": "#7B5CD6"
+        }
+      ],
+      "nota": "Orari tipici, non regole",
+      "prova": true
+    },
+    "gratis": {
+      "luogo": "Museo Picasso Málaga",
+      "righe": [
+        [
+          "Studenti UMA",
+          "sempre"
+        ],
+        [
+          "Tutti",
+          "domenica, ultime 2 ore"
+        ]
+      ],
+      "nota": "Anche Centre Pompidou e Thyssen sono gratis la domenica dalle 16.",
+      "fonte": "Museo Picasso Málaga · Comune di Málaga"
+    },
+    "terral": {
+      "titolo": "Quando arriva, chiudi le finestre",
+      "citta": "Málaga",
+      "massima": 40,
+      "salita": "+16° in sei ore",
+      "ore": [
+        {
+          "ora": "10",
+          "gradi": 24
+        },
+        {
+          "ora": "12",
+          "gradi": 29
+        },
+        {
+          "ora": "14",
+          "gradi": 36
+        },
+        {
+          "ora": "16",
+          "gradi": 40
+        },
+        {
+          "ora": "18",
+          "gradi": 38
+        },
+        {
+          "ora": "20",
+          "gradi": 33
+        }
+      ],
+      "testo": "Vento caldo e secco che scende dalle montagne: la temperatura sale di colpo. Non viene dall'Africa.",
+      "esempio": true,
+      "fonte": "AEMET"
+    },
+    "parole": [
+      {
+        "dove": "al bar",
+        "prima": "¿Qué pasa, ",
+        "parola": "quillo",
+        "dopo": "?",
+        "significato": "amico, ragazzo",
+        "nota": "da «chiquillo»; anche solo «illo»",
+        "colore": "#3B6FD8"
+      },
+      {
+        "dove": "in coda",
+        "prima": "Había una ",
+        "parola": "pechá",
+        "dopo": " de gente.",
+        "significato": "un sacco, tantissimo",
+        "nota": "soprattutto per cibo e bevande",
+        "colore": "#FF7A1A"
+      },
+      {
+        "dove": "al mercato",
+        "prima": "¡Estate ",
+        "parola": "aliquindoi",
+        "dopo": "!",
+        "significato": "stai attento",
+        "nota": "lo senti per strada e al mercato",
+        "colore": "#17803D"
+      },
+      {
+        "dove": "dopo la serata",
+        "prima": "Estoy ",
+        "parola": "guarnío",
+        "dopo": ".",
+        "significato": "stanco morto",
+        "nota": "dopo una notte in giro",
+        "colore": "#7B5CD6"
+      },
+      {
+        "dove": "alle presentazioni",
+        "prima": "Soy ",
+        "parola": "boquerón",
+        "dopo": ".",
+        "significato": "sono di Málaga",
+        "nota": "come le acciughe della città",
+        "colore": "#00507A"
+      },
+      {
+        "dove": "davanti al tramonto",
+        "prima": "¡Qué ",
+        "parola": "perita",
+        "dopo": "!",
+        "significato": "che figo, bellissimo",
+        "nota": "il «guay» di Málaga",
+        "colore": "#E2241B"
+      }
+    ],
+    "parole_fonte": "espressioni malagueñe raccolte da Matador Network e Vozpópuli",
+    "menu": [
+      {
+        "sezione": "Dal mare",
+        "piatti": [
+          {
+            "nome": "Espeto de sardinas",
+            "descrizione": "Sardine infilzate su una canna e cotte sulla brace, in spiaggia.",
+            "quando": "da maggio a settembre",
+            "dove": "chiringuitos di El Palo e Pedregalejo",
+            "consigliato": true
+          },
+          {
+            "nome": "Pescaíto frito",
+            "descrizione": "Pesce piccolo fritto: boquerones, calamari, rosada.",
+            "quando": "tutto l'anno",
+            "dove": "locali sul mare di El Palo",
+            "consigliato": false
+          }
+        ]
+      },
+      {
+        "sezione": "Freddi",
+        "piatti": [
+          {
+            "nome": "Ajoblanco",
+            "descrizione": "Zuppa fredda di mandorle e aglio, con acini d'uva.",
+            "quando": "d'estate",
+            "dove": "bar del centro",
+            "consigliato": false
+          },
+          {
+            "nome": "Porra antequerana",
+            "descrizione": "Crema di pomodoro e pane, più densa del gazpacho, con uovo e prosciutto.",
+            "quando": "d'estate",
+            "dove": "ovunque, nata ad Antequera",
+            "consigliato": false
+          }
+        ]
+      },
+      {
+        "sezione": "Caldi",
+        "piatti": [
+          {
+            "nome": "Gazpachuelo",
+            "descrizione": "Zuppa di pesce e patate con la maionese, nata tra i pescatori di El Palo.",
+            "quando": "d'inverno",
+            "dove": "trattorie di quartiere",
+            "consigliato": false
+          }
+        ]
+      },
+      {
+        "sezione": "Al volo",
+        "piatti": [
+          {
+            "nome": "Campero",
+            "descrizione": "Il panino tondo di Málaga: prosciutto, formaggio, lattuga e maionese.",
+            "quando": "sempre",
+            "dove": "bar, per il pranzo veloce",
+            "consigliato": false
+          }
+        ]
+      },
+      {
+        "sezione": "Da bere",
+        "piatti": [
+          {
+            "nome": "Vino dulce de Málaga",
+            "descrizione": "Vino dolce servito dalla botte, in piedi al banco.",
+            "quando": "sempre",
+            "dove": "Antigua Casa de Guardia",
+            "consigliato": false
+          }
+        ]
+      }
+    ],
+    "agenda": [
+      {
+        "data": "2027-09-11",
+        "titolo": "Welcome party ESN",
+        "testo": "la prima sera con tutto il gruppo",
+        "come": "in centro · ore 21:00",
+        "tipo": "gruppo",
+        "extra": "gratis · 120 iscritti"
+      },
+      {
+        "data": "2027-09-18",
+        "titolo": "Nerja e Frigiliana",
+        "testo": "grotte, spiagge e un paese tutto bianco",
+        "come": "pullman del gruppo · 1 h 20",
+        "tipo": "gruppo",
+        "extra": "45 iscritti"
+      },
+      {
+        "data": "2027-09-25",
+        "titolo": "Caminito del Rey",
+        "testo": "il sentiero sospeso nella gola",
+        "come": "pullman alle 8:00 · 1 h",
+        "tipo": "gruppo",
+        "extra": "31 iscritti"
+      },
+      {
+        "data": "2027-10-02",
+        "titolo": "Ronda",
+        "testo": "il ponte sopra la gola del Tajo",
+        "come": "treno · 1 h 45",
+        "tipo": "idea",
+        "extra": ""
+      },
+      {
+        "data": "2027-10-09/2027-10-12",
+        "titolo": "Siviglia",
+        "testo": "ponte del 12 ottobre, Fiesta Nacional: quattro giorni",
+        "come": "treno · circa 2 h",
+        "tipo": "idea",
+        "extra": ""
+      },
+      {
+        "data": "2027-10-16",
+        "titolo": "Granada e l'Alhambra",
+        "testo": "giornata intera, pullman organizzato",
+        "come": "pullman · 1 h 30",
+        "tipo": "gruppo",
+        "extra": "posti limitati · 18 iscritti"
+      },
+      {
+        "data": "2027-10-23",
+        "titolo": "Córdoba",
+        "testo": "la Mezquita, la moschea diventata cattedrale",
+        "come": "treno veloce · 50 min · 9–15 €",
+        "tipo": "idea",
+        "extra": ""
+      },
+      {
+        "data": "2027-10-30/2027-11-01",
+        "titolo": "Marocco: Tangeri e Chefchaouen",
+        "testo": "il viaggio lungo del semestre",
+        "come": "pullman e traghetto · 3 giorni",
+        "tipo": "gruppo",
+        "extra": "iscrizioni da settembre",
+        "festa": "Ponte di Ognissanti"
+      },
+      {
+        "data": "2027-11-06",
+        "titolo": "Antequera",
+        "testo": "la città antica sull'altopiano, a nord di Málaga",
+        "come": "treno · da 25 min a 1 h",
+        "tipo": "idea",
+        "extra": ""
+      },
+      {
+        "data": "2027-11-20",
+        "titolo": "Cádiz",
+        "testo": "la città sul mare più antica d'Europa",
+        "come": "pullman · 3 h 30",
+        "tipo": "idea",
+        "extra": ""
+      },
+      {
+        "data": "2027-11-26",
+        "titolo": "Accensione delle luci di Natale",
+        "testo": "tutti in calle Larios alle 19",
+        "come": "a piedi dal centro",
+        "tipo": "idea",
+        "extra": "",
+        "festa": "Luci di calle Larios"
+      },
+      {
+        "data": "2027-12-04/2027-12-08",
+        "titolo": "Gibilterra e Tarifa",
+        "testo": "le scimmie sulla Rocca e il vento dello Stretto",
+        "come": "pullman · 2 h",
+        "tipo": "idea",
+        "extra": "",
+        "festa": "Ponte di dicembre"
+      },
+      {
+        "data": "2027-12-11",
+        "titolo": "Cena di Natale Erasmus",
+        "testo": "l'ultima grande serata prima delle vacanze",
+        "come": "in centro · ore 21:00",
+        "tipo": "gruppo",
+        "extra": "di prova"
+      }
+    ],
+    "agenda_nota": "tempi dalla stazione María Zambrano o dei pullman · prezzi indicativi",
+    "parole_sottotitolo": "6 parole che a lezione non ti insegnano, come le sentirai per strada",
+    "agenda_sottotitolo": "l'agenda delle gite da Málaga, da settembre a gennaio",
+    "agenda_mese_iniziale": "2027-09"
+  }
+}

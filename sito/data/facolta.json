@@ -1,0 +1,132 @@
+[
+  {
+    "nome": "Ingegneria e architettura",
+    "corsi": [
+      "Ingegneria civile",
+      "Ingegneria edile",
+      "Ingegneria meccanica",
+      "Ingegneria elettronica",
+      "Ingegneria elettrica",
+      "Ingegneria informatica",
+      "Ingegneria gestionale",
+      "Ingegneria biomedica",
+      "Ingegneria chimica",
+      "Ingegneria aerospaziale",
+      "Ingegneria energetica",
+      "Ingegneria per l'ambiente e il territorio",
+      "Ingegneria delle telecomunicazioni",
+      "Architettura",
+      "Pianificazione e urbanistica",
+      "Design"
+    ]
+  },
+  {
+    "nome": "Scienze",
+    "corsi": [
+      "Matematica",
+      "Fisica",
+      "Chimica",
+      "Informatica",
+      "Biologia",
+      "Biotecnologie",
+      "Scienze naturali",
+      "Scienze geologiche",
+      "Scienze ambientali",
+      "Astronomia",
+      "Statistica"
+    ]
+  },
+  {
+    "nome": "Salute e medicina",
+    "corsi": [
+      "Medicina e chirurgia",
+      "Odontoiatria",
+      "Farmacia",
+      "Chimica e tecnologia farmaceutiche",
+      "Infermieristica",
+      "Ostetricia",
+      "Fisioterapia",
+      "Logopedia",
+      "Dietistica e scienze della nutrizione",
+      "Tecniche di laboratorio biomedico",
+      "Scienze motorie",
+      "Medicina veterinaria"
+    ]
+  },
+  {
+    "nome": "Economia e management",
+    "corsi": [
+      "Economia",
+      "Economia aziendale",
+      "Management",
+      "Finanza",
+      "Marketing",
+      "Economia del turismo"
+    ]
+  },
+  {
+    "nome": "Giurisprudenza",
+    "corsi": [
+      "Giurisprudenza",
+      "Scienze dei servizi giuridici",
+      "Criminologia"
+    ]
+  },
+  {
+    "nome": "Scienze politiche e sociali",
+    "corsi": [
+      "Scienze politiche",
+      "Relazioni internazionali",
+      "Sociologia",
+      "Servizio sociale",
+      "Scienze della comunicazione",
+      "Giornalismo ed editoria",
+      "Scienze del turismo"
+    ]
+  },
+  {
+    "nome": "Lettere, lingue e filosofia",
+    "corsi": [
+      "Lettere",
+      "Filosofia",
+      "Storia",
+      "Beni culturali",
+      "Archeologia",
+      "Lingue e letterature straniere",
+      "Mediazione linguistica e traduzione",
+      "Scienze religiose"
+    ]
+  },
+  {
+    "nome": "Psicologia e formazione",
+    "corsi": [
+      "Psicologia",
+      "Scienze della formazione primaria",
+      "Scienze dell'educazione",
+      "Pedagogia"
+    ]
+  },
+  {
+    "nome": "Agraria e alimentazione",
+    "corsi": [
+      "Scienze agrarie",
+      "Scienze e tecnologie alimentari",
+      "Scienze forestali",
+      "Viticoltura ed enologia",
+      "Scienze zootecniche"
+    ]
+  },
+  {
+    "nome": "Arte, musica e spettacolo",
+    "corsi": [
+      "Belle arti",
+      "Moda",
+      "DAMS (arte, musica e spettacolo)",
+      "Cinema e audiovisivi",
+      "Musica (Conservatorio)",
+      "Danza",
+      "Teatro",
+      "Restauro"
+    ]
+  }
+]

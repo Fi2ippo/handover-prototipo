@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="it" style="background: url(img/mondo/cielo-pagine.jpg) center top / 100% auto no-repeat, linear-gradient(#2868d6, #80b8f0)">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HANDOVER · Torna</title>
+  <link rel="stylesheet" href="css/passaggio.css">
+  <script src="js/passaggio.js"></script>
+  <link rel="preload" href="font/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="img/mondo/cielo-pagine.jpg" as="image">
+  <link rel="preload" href="data/citta.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/percorso-prova.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/demo-aula.json" as="fetch" crossorigin>
+  <link rel="preload" href="img/citta/es-malaga/copertina.jpg" as="image">
+  <link rel="prefetch" href="vivi.html">
+  <link rel="prefetch" href="preparati.html">
+  <link rel="expect" href="#primo-schermo" blocking="render">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/azzera.css">
+  <link rel="stylesheet" href="css/mondo.css">
+  <link rel="stylesheet" href="css/erasmo.css">
+  <link rel="stylesheet" href="css/account.css">
+</head>
+<body class="mondo mondo-percorso percorso-torna" data-pagina="torna">
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <header class="testata" data-mondo data-tappa="torna">
+    <div class="barra"><a class="marchio" href="index.html" data-marchio>HANDOVER</a></div>
+  </header>
+  <main id="contenuto" tabindex="-1">
+    <p class="mondo-contenitore mondo-errore" role="status" data-passaggio-segnaposto>Caricamento…</p>
+  </main>
+  <footer class="mondo-contenitore percorso-piede"></footer>
+  <script src="js/marchio.js"></script>
+  <script src="js/contesto.js"></script>
+  <script src="js/dati.js"></script>
+  <script src="js/checklist.js"></script>
+  <script src="js/account.js"></script>
+  <script src="js/testata.js"></script>
+  <script src="js/percorso.js"></script>
+  <script src="js/erasmo.js"></script>
+  <script id="primo-schermo" src="js/azzera.js"></script>
+</body>
+</html>

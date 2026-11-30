@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="it" style="background: url(img/mondo/cielo-pagine.jpg) center top / 100% auto no-repeat, linear-gradient(#2868d6, #80b8f0)">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HANDOVER · Destinazione</title>
+  <link rel="stylesheet" href="css/passaggio.css">
+  <script src="js/passaggio.js"></script>
+  <link rel="preload" href="font/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="img/mondo/cielo-pagine.jpg" as="image">
+  <link rel="prefetch" href="preparati.html">
+  <link rel="prefetch" href="vivi.html">
+  <link rel="expect" href="#primo-schermo" blocking="render">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="data/citta.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/confini-paesi.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/codici-paesi.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/pagine.css">
+  <link rel="stylesheet" href="css/azzera.css">
+  <link rel="stylesheet" href="css/mondo.css">
+  <link rel="stylesheet" href="css/vivere-citta.css">
+  <link rel="stylesheet" href="css/erasmo.css">
+  <link rel="stylesheet" href="css/account.css">
+</head>
+<body class="mondo mondo-citta">
+  <div class="mondo-ponte" id="mondo-ponte" aria-hidden="true" hidden><img alt=""></div>
+  <script src="js/zoom-citta.js"></script>
+  <script>ZoomCitta.preparaArrivo();</script>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <header class="testata" data-mondo data-tappa="scegli">
+    <div class="barra"><a class="marchio" href="index.html" data-marchio>HANDOVER</a></div>
+  </header>
+  <main id="contenuto" tabindex="-1">
+    <p class="mondo-contenitore mondo-errore" role="status" data-passaggio-segnaposto>Caricamento…</p>
+  </main>
+  <footer class="piede mondo-piede">
+    <span>Prototipo universitario · Universidad de Málaga, 2026</span>
+    <a href="metodo.html">Come leggiamo i dati</a>
+  </footer>
+
+  <script src="js/marchio.js"></script>
+  <script src="js/contesto.js"></script>
+  <script src="js/dati.js"></script>
+  <script src="js/checklist.js"></script>
+  <script src="js/account.js"></script>
+  <script src="js/testata.js"></script>
+  <script src="js/globo.js"></script>
+  <script src="js/citta-comune.js"></script>
+  <script src="js/racconti.js"></script>
+  <script src="js/vivere-citta.js"></script>
+  <script src="js/destinazione.js"></script>
+  <script src="js/erasmo.js"></script>
+  <script id="primo-schermo" src="js/azzera.js"></script>
+</body>
+</html>

@@ -1,0 +1,1320 @@
+{
+  "schema": "2.0",
+  "generato": "2026-11-19",
+  "descrizione": "Normali climatiche 1991–2020 (WMO, dati dei servizi meteo nazionali). I consigli per la valigia sono testi originali della redazione, separati dai dati.",
+  "clima": [
+    {
+      "city_id": "at-vienna",
+      "stazione": "Wien Hohe Warte",
+      "codice_wmo": "11035",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": 1.1,
+        "feb": 2.8,
+        "mar": 6.9,
+        "apr": 11.9,
+        "mag": 16.3,
+        "giu": 20.0,
+        "lug": 21.9,
+        "ago": 21.6,
+        "set": 16.6,
+        "ott": 11.2,
+        "nov": 6.2,
+        "dic": 1.8
+      },
+      "temperatura_massima_c": {
+        "gen": 3.5,
+        "feb": 6.5,
+        "mar": 10.7,
+        "apr": 17.2,
+        "mag": 20.7,
+        "giu": 25.1,
+        "lug": 26.4,
+        "ago": 26.1,
+        "set": 21.1,
+        "ott": 14.3,
+        "nov": 8.8,
+        "dic": 4.0
+      },
+      "temperatura_minima_c": {
+        "gen": -1.3,
+        "feb": -0.5,
+        "mar": 2.6,
+        "apr": 6.7,
+        "mag": 10.7,
+        "giu": 14.7,
+        "lug": 15.9,
+        "ago": 15.6,
+        "set": 12.0,
+        "ott": 7.3,
+        "nov": 3.7,
+        "dic": -0.4
+      },
+      "precipitazione_mm": {
+        "gen": 42.1,
+        "feb": 38.1,
+        "mar": 51.6,
+        "apr": 41.8,
+        "mag": 78.9,
+        "giu": 70.0,
+        "lug": 77.7,
+        "ago": 69.1,
+        "set": 64.1,
+        "ott": 46.9,
+        "nov": 46.0,
+        "dic": 46.8
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": 1.9,
+        "primavera_mar_mag": 11.7,
+        "estate_giu_ago": 21.2,
+        "autunno_set_nov": 11.3
+      },
+      "mese_piu_caldo": "lug",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 673.1,
+      "variabili_mancanti": [],
+      "altre_stazioni_disponibili": [],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno sotto zero o quasi: giaccone imbottito, guanti, berretto e scarpe chiuse che reggono il bagnato.",
+          "Mesi più piovosi (mag, giu, lug): ombrello e giacca impermeabile."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "be-brussels",
+      "stazione": "Uccle",
+      "codice_wmo": "06447",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": 3.7,
+        "feb": 4.2,
+        "mar": 7.1,
+        "apr": 10.4,
+        "mag": 13.9,
+        "giu": 16.7,
+        "lug": 18.7,
+        "ago": 18.4,
+        "set": 15.2,
+        "ott": 11.3,
+        "nov": 7.2,
+        "dic": 4.3
+      },
+      "temperatura_massima_c": {
+        "gen": 6.1,
+        "feb": 7.1,
+        "mar": 10.9,
+        "apr": 15,
+        "mag": 18.4,
+        "giu": 21.2,
+        "lug": 23.2,
+        "ago": 23,
+        "set": 19.5,
+        "ott": 14.9,
+        "nov": 9.9,
+        "dic": 6.6
+      },
+      "temperatura_minima_c": {
+        "gen": 1.4,
+        "feb": 1.5,
+        "mar": 3.5,
+        "apr": 6,
+        "mag": 9.2,
+        "giu": 12,
+        "lug": 14.1,
+        "ago": 13.9,
+        "set": 11.3,
+        "ott": 8.1,
+        "nov": 4.6,
+        "dic": 2.1
+      },
+      "precipitazione_mm": {
+        "gen": 75.5,
+        "feb": 65.1,
+        "mar": 59.3,
+        "apr": 46.7,
+        "mag": 59.7,
+        "giu": 70.8,
+        "lug": 76.9,
+        "ago": 86.5,
+        "set": 65.3,
+        "ott": 67.8,
+        "nov": 76.2,
+        "dic": 87.4
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": 4.1,
+        "primavera_mar_mag": 10.5,
+        "estate_giu_ago": 17.9,
+        "autunno_set_nov": 11.2
+      },
+      "mese_piu_caldo": "lug",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 837.2,
+      "variabili_mancanti": [],
+      "altre_stazioni_disponibili": [
+        "Brussels National Airport"
+      ],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno freddo ma raramente gelido: cappotto caldo e strati da togliere al chiuso.",
+          "Mesi più piovosi (gen, giu, lug, ago, nov, dic): ombrello e giacca impermeabile."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "cz-prague",
+      "stazione": "Praha Libuš",
+      "codice_wmo": "11520",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": 0.2,
+        "feb": 1.3,
+        "mar": 4.9,
+        "apr": 10.1,
+        "mag": 14.7,
+        "giu": 18.2,
+        "lug": 20.1,
+        "ago": 19.6,
+        "set": 14.7,
+        "ott": 9.5,
+        "nov": 4.6,
+        "dic": 1.2
+      },
+      "temperatura_massima_c": {
+        "gen": 2.7,
+        "feb": 4.7,
+        "mar": 9.3,
+        "apr": 15.4,
+        "mag": 20.1,
+        "giu": 23.5,
+        "lug": 25.7,
+        "ago": 25.7,
+        "set": 20.1,
+        "ott": 13.9,
+        "nov": 7.4,
+        "dic": 3.5
+      },
+      "temperatura_minima_c": {
+        "gen": -2.4,
+        "feb": -1.9,
+        "mar": 0.9,
+        "apr": 4.6,
+        "mag": 8.9,
+        "giu": 12.5,
+        "lug": 14.2,
+        "ago": 13.8,
+        "set": 9.9,
+        "ott": 5.8,
+        "nov": 2.0,
+        "dic": -1.2
+      },
+      "precipitazione_mm": {
+        "gen": 25.4,
+        "feb": 21.5,
+        "mar": 31,
+        "apr": 26.8,
+        "mag": 67,
+        "giu": 77.7,
+        "lug": 74.9,
+        "ago": 76.2,
+        "set": 41.8,
+        "ott": 36,
+        "nov": 30.2,
+        "dic": 28.1
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": 0.9,
+        "primavera_mar_mag": 9.9,
+        "estate_giu_ago": 19.3,
+        "autunno_set_nov": 9.6
+      },
+      "mese_piu_caldo": "lug",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 536.6,
+      "variabili_mancanti": [],
+      "altre_stazioni_disponibili": [],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno sotto zero o quasi: giaccone imbottito, guanti, berretto e scarpe chiuse che reggono il bagnato.",
+          "Mesi più piovosi (giu, lug, ago): ombrello e giacca impermeabile."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "de-berlin",
+      "stazione": "Berlin-Tempelhof",
+      "codice_wmo": "10384",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": 1.2,
+        "feb": 2.1,
+        "mar": 5.2,
+        "apr": 10.3,
+        "mag": 14.7,
+        "giu": 18,
+        "lug": 20.2,
+        "ago": 19.7,
+        "set": 15.2,
+        "ott": 10.2,
+        "nov": 5.4,
+        "dic": 2.2
+      },
+      "temperatura_massima_c": {
+        "gen": 3.6,
+        "feb": 5.1,
+        "mar": 9,
+        "apr": 15.1,
+        "mag": 19.6,
+        "giu": 23.1,
+        "lug": 25.2,
+        "ago": 24.9,
+        "set": 19.9,
+        "ott": 14,
+        "nov": 8,
+        "dic": 4.4
+      },
+      "temperatura_minima_c": {
+        "gen": -1.4,
+        "feb": -0.8,
+        "mar": 1.4,
+        "apr": 5.2,
+        "mag": 9.3,
+        "giu": 12.8,
+        "lug": 15.1,
+        "ago": 14.7,
+        "set": 10.9,
+        "ott": 6.6,
+        "nov": 2.7,
+        "dic": -0.1
+      },
+      "precipitazione_mm": {
+        "gen": 47.7,
+        "feb": 36,
+        "mar": 40.5,
+        "apr": 29.3,
+        "mag": 52.3,
+        "giu": 58.2,
+        "lug": 71.7,
+        "ago": 58.1,
+        "set": 46.6,
+        "ott": 43.9,
+        "nov": 41.7,
+        "dic": 44.2
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": 1.8,
+        "primavera_mar_mag": 10.1,
+        "estate_giu_ago": 19.3,
+        "autunno_set_nov": 10.3
+      },
+      "mese_piu_caldo": "lug",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 570.2,
+      "variabili_mancanti": [],
+      "altre_stazioni_disponibili": [
+        "Berlin-Brandenburg",
+        "Berlin-Dahlem"
+      ],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno sotto zero o quasi: giaccone imbottito, guanti, berretto e scarpe chiuse che reggono il bagnato.",
+          "Mesi più piovosi (lug): ombrello e giacca impermeabile."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "dk-copenhagen",
+      "stazione": "København Landbohøjskolen",
+      "codice_wmo": "06186",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": null,
+      "temperatura_massima_c": null,
+      "temperatura_minima_c": null,
+      "precipitazione_mm": {
+        "gen": 54.1,
+        "feb": 39.9,
+        "mar": 38.5,
+        "apr": 34.3,
+        "mag": 43.4,
+        "giu": 63.7,
+        "lug": 66.1,
+        "ago": 75.7,
+        "set": 62.6,
+        "ott": 67.7,
+        "nov": 57.5,
+        "dic": 58.4
+      },
+      "medie_stagionali_c": null,
+      "mese_piu_caldo": null,
+      "mese_piu_freddo": null,
+      "precipitazione_annua_mm": 661.9,
+      "variabili_mancanti": [
+        "media",
+        "massima",
+        "minima"
+      ],
+      "altre_stazioni_disponibili": [],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Mesi più piovosi (ago): ombrello e giacca impermeabile."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "es-madrid",
+      "stazione": "Madrid Retiro",
+      "codice_wmo": "08222",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": 6.6,
+        "feb": 8.0,
+        "mar": 11.4,
+        "apr": 13.7,
+        "mag": 17.7,
+        "giu": 23.0,
+        "lug": 26.4,
+        "ago": 25.9,
+        "set": 21.2,
+        "ott": 15.5,
+        "nov": 10.0,
+        "dic": 7.1
+      },
+      "temperatura_massima_c": null,
+      "temperatura_minima_c": null,
+      "precipitazione_mm": {
+        "gen": 32.0,
+        "feb": 33.5,
+        "mar": 35.3,
+        "apr": 46.1,
+        "mag": 48.3,
+        "giu": 19.6,
+        "lug": 9.2,
+        "ago": 10.4,
+        "set": 23.6,
+        "ott": 64.2,
+        "nov": 52.2,
+        "dic": 42.4
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": 7.2,
+        "primavera_mar_mag": 14.3,
+        "estate_giu_ago": 25.1,
+        "autunno_set_nov": 15.6
+      },
+      "mese_piu_caldo": "lug",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 416.8,
+      "variabili_mancanti": [
+        "massima",
+        "minima"
+      ],
+      "altre_stazioni_disponibili": [
+        "Madrid Barajas"
+      ],
+      "nota": "Massima di luglio 33,3 °C; media annua delle massime 20,6 °C; media annua delle minime 10,4 °C (WMO 08222).",
+      "consigli_valigia": {
+        "testi": [
+          "Inverno freddo ma raramente gelido: cappotto caldo e strati da togliere al chiuso.",
+          "Mesi quasi senza pioggia: lug."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "es-malaga",
+      "stazione": "Málaga Aeropuerto",
+      "codice_wmo": "08482",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": 12.7,
+        "feb": 13.4,
+        "mar": 15.1,
+        "apr": 16.9,
+        "mag": 19.9,
+        "giu": 23.5,
+        "lug": 26.0,
+        "ago": 26.6,
+        "set": 23.8,
+        "ott": 19.9,
+        "nov": 15.9,
+        "dic": 13.6
+      },
+      "temperatura_massima_c": {
+        "gen": 17.4,
+        "feb": 18.1,
+        "mar": 19.9,
+        "apr": 21.9,
+        "mag": 24.8,
+        "giu": 28.5,
+        "lug": 30.9,
+        "ago": 31.4,
+        "set": 28.4,
+        "ott": 24.4,
+        "nov": 20.4,
+        "dic": 18.0
+      },
+      "temperatura_minima_c": {
+        "gen": 8.1,
+        "feb": 8.6,
+        "mar": 10.3,
+        "apr": 12.0,
+        "mag": 14.9,
+        "giu": 18.6,
+        "lug": 21.1,
+        "ago": 21.8,
+        "set": 19.2,
+        "ott": 15.5,
+        "nov": 11.5,
+        "dic": 9.2
+      },
+      "precipitazione_mm": {
+        "gen": 62.3,
+        "feb": 58.9,
+        "mar": 66.1,
+        "apr": 41.4,
+        "mag": 23.1,
+        "giu": 4.4,
+        "lug": 0.1,
+        "ago": 2.7,
+        "set": 25.2,
+        "ott": 60.8,
+        "nov": 79.3,
+        "dic": 87.9
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": 13.2,
+        "primavera_mar_mag": 17.3,
+        "estate_giu_ago": 25.4,
+        "autunno_set_nov": 19.9
+      },
+      "mese_piu_caldo": "ago",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 512.2,
+      "variabili_mancanti": [],
+      "altre_stazioni_disponibili": [],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno mite: basta una giacca di media pesantezza e un maglione per la sera.",
+          "Estate molto calda: vestiti leggeri, borraccia e protezione solare.",
+          "Mesi più piovosi (nov, dic): ombrello e giacca impermeabile.",
+          "Mesi quasi senza pioggia: giu, lug, ago."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "fi-helsinki",
+      "stazione": "Helsinki Kaisaniemi",
+      "codice_wmo": "02978",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": -3.1,
+        "feb": -3.8,
+        "mar": -0.7,
+        "apr": 4.4,
+        "mag": 10.4,
+        "giu": 14.9,
+        "lug": 18.1,
+        "ago": 16.9,
+        "set": 12.3,
+        "ott": 6.6,
+        "nov": 2.4,
+        "dic": -0.7
+      },
+      "temperatura_massima_c": {
+        "gen": -0.7,
+        "feb": -1.3,
+        "mar": 2.3,
+        "apr": 8.1,
+        "mag": 14.6,
+        "giu": 18.8,
+        "lug": 21.9,
+        "ago": 20.5,
+        "set": 15.4,
+        "ott": 9.2,
+        "nov": 4.4,
+        "dic": 1.4
+      },
+      "temperatura_minima_c": {
+        "gen": -5.6,
+        "feb": -6.3,
+        "mar": -3.6,
+        "apr": 1.1,
+        "mag": 6.4,
+        "giu": 11.2,
+        "lug": 14.5,
+        "ago": 13.5,
+        "set": 9.3,
+        "ott": 4.2,
+        "nov": 0.4,
+        "dic": -2.9
+      },
+      "precipitazione_mm": {
+        "gen": 52.8,
+        "feb": 38.3,
+        "mar": 34.4,
+        "apr": 34.1,
+        "mag": 37.9,
+        "giu": 60.1,
+        "lug": 57.1,
+        "ago": 81.4,
+        "set": 55.7,
+        "ott": 73.3,
+        "nov": 69.3,
+        "dic": 58.3
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": -2.5,
+        "primavera_mar_mag": 4.7,
+        "estate_giu_ago": 16.6,
+        "autunno_set_nov": 7.1
+      },
+      "mese_piu_caldo": "lug",
+      "mese_piu_freddo": "feb",
+      "precipitazione_annua_mm": 652.7,
+      "variabili_mancanti": [],
+      "altre_stazioni_disponibili": [
+        "Helsinki Kumpula"
+      ],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno sotto zero o quasi: giaccone imbottito, guanti, berretto e scarpe chiuse che reggono il bagnato.",
+          "Estate fresca: anche a luglio porta una felpa o una giacca leggera.",
+          "Mesi più piovosi (ago, ott): ombrello e giacca impermeabile."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "fr-paris",
+      "stazione": "Paris-Montsouris",
+      "codice_wmo": "07156",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": 5.4,
+        "feb": 6.0,
+        "mar": 9.2,
+        "apr": 12.2,
+        "mag": 15.6,
+        "giu": 18.8,
+        "lug": 20.9,
+        "ago": 20.8,
+        "set": 17.2,
+        "ott": 13.2,
+        "nov": 8.7,
+        "dic": 5.9
+      },
+      "temperatura_massima_c": {
+        "gen": 7.6,
+        "feb": 8.8,
+        "mar": 12.8,
+        "apr": 16.6,
+        "mag": 20.2,
+        "giu": 23.4,
+        "lug": 25.7,
+        "ago": 25.6,
+        "set": 21.5,
+        "ott": 16.5,
+        "nov": 11.1,
+        "dic": 8.0
+      },
+      "temperatura_minima_c": {
+        "gen": 3.2,
+        "feb": 3.3,
+        "mar": 5.6,
+        "apr": 7.9,
+        "mag": 11.1,
+        "giu": 14.2,
+        "lug": 16.2,
+        "ago": 16.0,
+        "set": 13.0,
+        "ott": 9.9,
+        "nov": 6.2,
+        "dic": 3.8
+      },
+      "precipitazione_mm": {
+        "gen": 47.6,
+        "feb": 41.8,
+        "mar": 45.2,
+        "apr": 45.8,
+        "mag": 69.0,
+        "giu": 51.3,
+        "lug": 59.4,
+        "ago": 58.0,
+        "set": 44.7,
+        "ott": 55.2,
+        "nov": 54.3,
+        "dic": 62.0
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": 5.8,
+        "primavera_mar_mag": 12.3,
+        "estate_giu_ago": 20.2,
+        "autunno_set_nov": 13.0
+      },
+      "mese_piu_caldo": "lug",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 634.3,
+      "variabili_mancanti": [],
+      "altre_stazioni_disponibili": [],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno freddo ma raramente gelido: cappotto caldo e strati da togliere al chiuso."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "hu-budapest",
+      "stazione": "Budapest Belterület",
+      "codice_wmo": "12840",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": 1.3,
+        "feb": 3.1,
+        "mar": 7.5,
+        "apr": 13.3,
+        "mag": 17.6,
+        "giu": 21.5,
+        "lug": 23.3,
+        "ago": 22.9,
+        "set": 17.8,
+        "ott": 12.3,
+        "nov": 7.2,
+        "dic": 2.1
+      },
+      "temperatura_massima_c": {
+        "gen": 4.7,
+        "feb": 7.1,
+        "mar": 12.3,
+        "apr": 18.8,
+        "mag": 23.1,
+        "giu": 26.8,
+        "lug": 28.8,
+        "ago": 28.9,
+        "set": 23.1,
+        "ott": 17.2,
+        "nov": 10.6,
+        "dic": 5.1
+      },
+      "temperatura_minima_c": {
+        "gen": -1.2,
+        "feb": 0.1,
+        "mar": 3.9,
+        "apr": 9.1,
+        "mag": 12.8,
+        "giu": 16.3,
+        "lug": 18,
+        "ago": 17.7,
+        "set": 13.3,
+        "ott": 8.7,
+        "nov": 4.3,
+        "dic": -0.2
+      },
+      "precipitazione_mm": {
+        "gen": 33,
+        "feb": 30.2,
+        "mar": 31.2,
+        "apr": 32.5,
+        "mag": 57.3,
+        "giu": 60,
+        "lug": 53.7,
+        "ago": 54.2,
+        "set": 46.1,
+        "ott": 44.1,
+        "nov": 46.2,
+        "dic": 37.7
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": 2.2,
+        "primavera_mar_mag": 12.8,
+        "estate_giu_ago": 22.6,
+        "autunno_set_nov": 12.4
+      },
+      "mese_piu_caldo": "lug",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 526.2,
+      "variabili_mancanti": [],
+      "altre_stazioni_disponibili": [
+        "Budapest Pestszentlőrinc"
+      ],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno sotto zero o quasi: giaccone imbottito, guanti, berretto e scarpe chiuse che reggono il bagnato."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "ie-dublin",
+      "stazione": "Dublin Airport",
+      "codice_wmo": "03969",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": 5.2,
+        "feb": 5.3,
+        "mar": 6.6,
+        "apr": 8.2,
+        "mag": 10.7,
+        "giu": 13.3,
+        "lug": 15.4,
+        "ago": 15.1,
+        "set": 13.2,
+        "ott": 10.4,
+        "nov": 7.3,
+        "dic": 5.5
+      },
+      "temperatura_massima_c": {
+        "gen": 8.0,
+        "feb": 8.5,
+        "mar": 10.1,
+        "apr": 12.3,
+        "mag": 14.8,
+        "giu": 17.7,
+        "lug": 19.5,
+        "ago": 19.1,
+        "set": 16.9,
+        "ott": 13.6,
+        "nov": 10.3,
+        "dic": 8.3
+      },
+      "temperatura_minima_c": {
+        "gen": 2.3,
+        "feb": 2.2,
+        "mar": 3.0,
+        "apr": 4.0,
+        "mag": 6.6,
+        "giu": 9.0,
+        "lug": 11.3,
+        "ago": 11.2,
+        "set": 9.5,
+        "ott": 7.1,
+        "nov": 4.3,
+        "dic": 2.6
+      },
+      "precipitazione_mm": {
+        "gen": 61.8,
+        "feb": 52.4,
+        "mar": 51.4,
+        "apr": 55.0,
+        "mag": 57.0,
+        "giu": 64.0,
+        "lug": 61.0,
+        "ago": 73.4,
+        "set": 63.3,
+        "ott": 78.4,
+        "nov": 82.7,
+        "dic": 72.1
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": 5.3,
+        "primavera_mar_mag": 8.5,
+        "estate_giu_ago": 14.6,
+        "autunno_set_nov": 10.3
+      },
+      "mese_piu_caldo": "lug",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 772.5,
+      "variabili_mancanti": [],
+      "altre_stazioni_disponibili": [
+        "Casement"
+      ],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno freddo ma raramente gelido: cappotto caldo e strati da togliere al chiuso.",
+          "Estate fresca: anche a luglio porta una felpa o una giacca leggera.",
+          "Mesi più piovosi (ago, ott, nov, dic): ombrello e giacca impermeabile."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "it-rome",
+      "stazione": "Roma Ciampino",
+      "codice_wmo": "16239",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": 7.47,
+        "feb": 8.0,
+        "mar": 10.7,
+        "apr": 13.6,
+        "mag": 17.96,
+        "giu": 22.48,
+        "lug": 25.11,
+        "ago": 25.43,
+        "set": 21.02,
+        "ott": 16.97,
+        "nov": 12.42,
+        "dic": 8.52
+      },
+      "temperatura_massima_c": {
+        "gen": 12.0,
+        "feb": 12.95,
+        "mar": 15.75,
+        "apr": 18.81,
+        "mag": 23.33,
+        "giu": 28.1,
+        "lug": 31.02,
+        "ago": 31.55,
+        "set": 26.69,
+        "ott": 22.16,
+        "nov": 16.87,
+        "dic": 12.73
+      },
+      "temperatura_minima_c": {
+        "gen": 3.42,
+        "feb": 3.37,
+        "mar": 5.86,
+        "apr": 8.63,
+        "mag": 12.56,
+        "giu": 16.74,
+        "lug": 19.26,
+        "ago": 19.77,
+        "set": 15.99,
+        "ott": 12.4,
+        "nov": 8.47,
+        "dic": 4.67
+      },
+      "precipitazione_mm": {
+        "gen": 65.62,
+        "feb": 62.76,
+        "mar": 58.58,
+        "apr": 68.63,
+        "mag": 56.85,
+        "giu": 30.08,
+        "lug": 19.79,
+        "ago": 30.2,
+        "set": 64.86,
+        "ott": 88.11,
+        "nov": 108.24,
+        "dic": 98.31
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": 8.0,
+        "primavera_mar_mag": 14.1,
+        "estate_giu_ago": 24.3,
+        "autunno_set_nov": 16.8
+      },
+      "mese_piu_caldo": "ago",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 752.0,
+      "variabili_mancanti": [],
+      "altre_stazioni_disponibili": [],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno freddo ma raramente gelido: cappotto caldo e strati da togliere al chiuso.",
+          "Estate molto calda: vestiti leggeri, borraccia e protezione solare.",
+          "Mesi più piovosi (ott, nov, dic): ombrello e giacca impermeabile."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "nl-amsterdam",
+      "stazione": "Amsterdam Schiphol",
+      "codice_wmo": "06240",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": 3.8,
+        "feb": 4.1,
+        "mar": 6.5,
+        "apr": 9.8,
+        "mag": 13.3,
+        "giu": 16.0,
+        "lug": 18.1,
+        "ago": 18.0,
+        "set": 15.1,
+        "ott": 11.3,
+        "nov": 7.4,
+        "dic": 4.6
+      },
+      "temperatura_massima_c": {
+        "gen": 6.2,
+        "feb": 6.9,
+        "mar": 10.1,
+        "apr": 14.3,
+        "mag": 17.8,
+        "giu": 20.3,
+        "lug": 22.5,
+        "ago": 22.4,
+        "set": 19.2,
+        "ott": 14.7,
+        "nov": 10.0,
+        "dic": 6.9
+      },
+      "temperatura_minima_c": {
+        "gen": 1.2,
+        "feb": 1.0,
+        "mar": 2.8,
+        "apr": 5.2,
+        "mag": 8.6,
+        "giu": 11.3,
+        "lug": 13.5,
+        "ago": 13.4,
+        "set": 11.0,
+        "ott": 7.7,
+        "nov": 4.5,
+        "dic": 1.9
+      },
+      "precipitazione_mm": {
+        "gen": 66.5,
+        "feb": 54.7,
+        "mar": 51.8,
+        "apr": 39.6,
+        "mag": 53.9,
+        "giu": 64.8,
+        "lug": 82.3,
+        "ago": 98.6,
+        "set": 84.4,
+        "ott": 86.7,
+        "nov": 85.3,
+        "dic": 81.7
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": 4.2,
+        "primavera_mar_mag": 9.9,
+        "estate_giu_ago": 17.4,
+        "autunno_set_nov": 11.3
+      },
+      "mese_piu_caldo": "lug",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 850.3,
+      "variabili_mancanti": [],
+      "altre_stazioni_disponibili": [],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno freddo ma raramente gelido: cappotto caldo e strati da togliere al chiuso.",
+          "Mesi più piovosi (lug, ago, set, ott, nov, dic): ombrello e giacca impermeabile."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "pl-warsaw",
+      "stazione": "Warszawa-Okęcie",
+      "codice_wmo": "12375",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": -1.5,
+        "feb": -0.4,
+        "mar": 3.2,
+        "apr": 9.2,
+        "mag": 14.3,
+        "giu": 17.7,
+        "lug": 19.7,
+        "ago": 19.1,
+        "set": 14.0,
+        "ott": 8.7,
+        "nov": 3.8,
+        "dic": -0.1
+      },
+      "temperatura_massima_c": {
+        "gen": 1.0,
+        "feb": 2.6,
+        "mar": 7.4,
+        "apr": 14.5,
+        "mag": 19.8,
+        "giu": 23.1,
+        "lug": 25.2,
+        "ago": 24.7,
+        "set": 19.1,
+        "ott": 12.9,
+        "nov": 6.5,
+        "dic": 2.3
+      },
+      "temperatura_minima_c": {
+        "gen": -4.0,
+        "feb": -3.3,
+        "mar": -0.6,
+        "apr": 4.0,
+        "mag": 8.8,
+        "giu": 12.4,
+        "lug": 14.5,
+        "ago": 13.8,
+        "set": 9.5,
+        "ott": 5.0,
+        "nov": 1.3,
+        "dic": -2.5
+      },
+      "precipitazione_mm": {
+        "gen": 31.0,
+        "feb": 29.8,
+        "mar": 29.0,
+        "apr": 35.1,
+        "mag": 55.5,
+        "giu": 63.9,
+        "lug": 82.2,
+        "ago": 60.6,
+        "set": 50.4,
+        "ott": 40.2,
+        "nov": 36.0,
+        "dic": 36.1
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": -0.7,
+        "primavera_mar_mag": 8.9,
+        "estate_giu_ago": 18.8,
+        "autunno_set_nov": 8.8
+      },
+      "mese_piu_caldo": "lug",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 549.8,
+      "variabili_mancanti": [],
+      "altre_stazioni_disponibili": [],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno sotto zero o quasi: giaccone imbottito, guanti, berretto e scarpe chiuse che reggono il bagnato.",
+          "Mesi più piovosi (lug): ombrello e giacca impermeabile."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "pt-lisbon",
+      "stazione": "Lisboa (IPMA, tabella riportata da Wikipedia)",
+      "codice_wmo": null,
+      "periodo": "1991–2020",
+      "source_id": "wiki_clima",
+      "verification_status": "unverified",
+      "source_nature": "secondaria",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": 11.8,
+        "feb": 12.8,
+        "mar": 14.9,
+        "apr": 16.3,
+        "mag": 18.8,
+        "giu": 21.5,
+        "lug": 23.2,
+        "ago": 23.8,
+        "set": 22.1,
+        "ott": 19.1,
+        "nov": 15.0,
+        "dic": 12.4
+      },
+      "temperatura_massima_c": null,
+      "temperatura_minima_c": null,
+      "precipitazione_mm": {
+        "gen": 103.8,
+        "feb": 77.8,
+        "mar": 68.7,
+        "apr": 71.8,
+        "mag": 57.8,
+        "giu": 14.1,
+        "lug": 2.6,
+        "ago": 5.4,
+        "set": 38.6,
+        "ott": 110.6,
+        "nov": 133.9,
+        "dic": 108.5
+      },
+      "medie_stagionali_c": {
+        "inverno_dic_feb": 12.3,
+        "primavera_mar_mag": 16.7,
+        "estate_giu_ago": 22.8,
+        "autunno_set_nov": 18.7
+      },
+      "mese_piu_caldo": "ago",
+      "mese_piu_freddo": "gen",
+      "precipitazione_annua_mm": 793.6,
+      "variabili_mancanti": [
+        "massima",
+        "minima"
+      ],
+      "altre_stazioni_disponibili": [],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno mite: basta una giacca di media pesantezza e un maglione per la sera.",
+          "Mesi più piovosi (gen, feb, apr, ott, nov, dic): ombrello e giacca impermeabile.",
+          "Mesi quasi senza pioggia: lug, ago."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    },
+    {
+      "city_id": "se-stockholm",
+      "stazione": "Stockholm Observatoriekullen A",
+      "codice_wmo": "02484",
+      "periodo": "1991–2020",
+      "source_id": "wmo_normals_9120",
+      "verification_status": "official",
+      "source_nature": "servizio_meteo",
+      "retrieved_at": "2026-11-19",
+      "temperatura_media_c": {
+        "gen": -0.9,
+        "feb": -1.0,
+        "mar": 1.7,
+        "apr": 6.3,
+        "mag": 11.4,
+        "giu": 15.7,
+        "lug": 18.6,
+        "ago": 17.7,
+        "set": 13.1,
+        "ott": 7.7,
+        "nov": 3.6,
+        "dic": 0.6
+      },
+      "temperatura_massima_c": {
+        "gen": 1.0,
+        "feb": 1.3,
+        "mar": 4.7,
+        "apr": 10.6,
+        "mag": 16.4,
+        "giu": 20.5,
+        "lug": 23.5,
+        "ago": 22.0,
+        "set": 16.6,
+        "ott": 10.1,
+        "nov": 5.4,
+        "dic": 2.4
+      },
+      "temperatura_minima_c": {
+        "gen": -2.7,
+        "feb": -3.0,
+        "mar": -0.9,
+        "apr": 2.6,
+        "mag": 7.1,
+        "giu": 11.6,
+        "lug": 14.7,
+        "ago": 14.1,
+        "set": 10.1,
+        "ott": 5.6,
+        "nov": 2.0,
+        "dic": -1.2
+      },
+      "precipitazione_mm": null,
+      "medie_stagionali_c": {
+        "inverno_dic_feb": -0.4,
+        "primavera_mar_mag": 6.5,
+        "estate_giu_ago": 17.3,
+        "autunno_set_nov": 8.1
+      },
+      "mese_piu_caldo": "lug",
+      "mese_piu_freddo": "feb",
+      "precipitazione_annua_mm": null,
+      "variabili_mancanti": [
+        "precipitazione"
+      ],
+      "altre_stazioni_disponibili": [
+        "Stockholm Bromma",
+        "Stockholm Arlanda"
+      ],
+      "nota": null,
+      "consigli_valigia": {
+        "testi": [
+          "Inverno sotto zero o quasi: giaccone imbottito, guanti, berretto e scarpe chiuse che reggono il bagnato."
+        ],
+        "tipo": "consiglio redazionale HANDOVER, derivato dai dati con regole fisse",
+        "source_id": "handover_redazione",
+        "verification_status": "estimated"
+      }
+    }
+  ]
+}

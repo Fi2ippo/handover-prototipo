@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HANDOVER · Il mio Erasmus</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/pagine.css">
+  <link rel="stylesheet" href="css/azzera.css">
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <header class="testata" data-contesto-salvato>
+    <div class="barra">
+      <a class="marchio" href="index.html" data-marchio>HANDOVER</a>
+    </div>
+  </header>
+  <main id="contenuto" class="pagina" tabindex="-1">
+
+    <div class="testa-pag">
+      <div>
+        <p class="kicker">Il mio Erasmus</p>
+        <h1 class="h1" id="titolo-mio">Il mio Erasmus</h1>
+        <div class="pillole" id="pillole-mio"></div>
+      </div>
+      <div id="partenza-mio" style="text-align:right" hidden>
+        <div class="etichetta">Partenza</div>
+        <div class="numero">tra 74 giorni</div>
+        <div class="grigio" style="font-size:14px;margin-top:8px">1 febbraio 2027 · <span class="prova">data di esempio</span></div>
+      </div>
+    </div>
+
+    <div class="fasi" id="fasi-mio" hidden>
+      <span class="riempi"></span>
+      <div class="fase ora"><b>Adesso</b><span id="fase-ora">5 cose da fare</span></div>
+      <div class="fase"><b>Prima di partire</b><span>da gennaio · 6 cose</span></div>
+      <div class="fase"><b>Primi giorni a Málaga</b><span>febbraio · 7 cose</span></div>
+      <div class="fase"><b>Rientro e racconto</b><span>luglio · 3 cose</span></div>
+    </div>
+
+    <div class="griglia-3" id="quadro-mio" hidden>
+      <section class="scheda" aria-labelledby="t-adesso">
+        <h2 class="h2" id="t-adesso" style="margin-bottom:16px">Da fare adesso</h2>
+        <div class="checklist" id="checklist"></div>
+      </section>
+      <div class="colonna">
+        <section class="scheda nera">
+          <div class="etichetta" style="color:#B9B9C0">Quanto ti serve al mese</div>
+          <div class="numero" style="margin-top:10px">780–1.050 €</div>
+          <p class="grigio" style="font-size:14px;line-height:1.5;margin:12px 0 18px">Spesa dichiarata da 12 studenti a Málaga, affitto compreso. <span class="prova" style="color:#B9B9C0;border-color:#77777F">dati di prova</span></p>
+          <a class="btn btn-linea" style="background:none;color:#fff;border-color:#fff" href="#">Calcola il tuo budget</a>
+        </section>
+        <section class="scheda">
+          <div class="etichetta">Esami da IULM a Málaga</div>
+          <div class="numero" style="margin-top:10px">9 su 12</div>
+          <p class="grigio" style="font-size:14px;line-height:1.5;margin:12px 0 0">studenti hanno visto convalidati tutti gli esami del Learning Agreement. <span class="prova">dati di prova</span></p>
+        </section>
+        <section class="scheda">
+          <div class="etichetta">Dopo</div>
+          <p style="margin:8px 0 0;font-size:16px;font-weight:700">Primi giorni a Málaga</p>
+          <p class="grigio" style="font-size:14px;margin:4px 0 0">Empadronamiento, abbonamento dei bus, conto e SIM: si sbloccano a gennaio.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="piede">
+    <span>Prototipo universitario · Universidad de Málaga, 2026</span>
+    <span>Le città sono reali; numeri e racconti di questa pagina sono di prova. <a href="metodo.html">Come leggiamo i dati</a></span>
+  </footer>
+
+  <script src="js/marchio.js"></script>
+  <script src="js/contesto.js"></script>
+  <script src="js/testata.js"></script>
+  <script src="js/dati.js"></script>
+  <script src="js/checklist.js"></script>
+  <script>
+  (async () => {
+    const $ = id => document.getElementById(id);
+    const { esc } = Dati;
+    const [lista, fonti] = await Promise.all([
+      Contesto.destinazioni().catch(() => []), Contesto.fonti().catch(() => null)
+    ]);
+    function mostra() {
+      const c = Contesto.leggi(), d = lista.find(x => x.id === c.citta);
+      for (const id of ["partenza-mio", "fasi-mio", "quadro-mio"]) $(id).hidden = !d;
+      if (!d) {
+        $("titolo-mio").textContent = "Scegli prima una città";
+        $("pillole-mio").innerHTML = '<a class="pillola nera" href="index.html">Vai alle destinazioni</a>';
+        $("checklist").replaceChildren();
+        return;
+      }
+      $("titolo-mio").textContent = d.nome + (c.periodo ? ", " + c.periodo.toLowerCase() : "");
+      const universita = '<span class="pillola">Università con Carta Erasmus · ' + Dati.conteggio(d, fonti) + '</span>';
+      const risposte = [(c.origine || "").replace(" — ", " · "), c.casa === "No, devo trovarla" ? "Cerco casa" : ""];
+      $("pillole-mio").innerHTML = universita + risposte.filter(Boolean).map(x => '<span class="pillola">' + esc(x) + '</span>').join("") +
+        '<a class="pillola linea" href="index.html?citta=' + encodeURIComponent(d.id) + '&percorso=1">Modifica</a>';
+      const aggiornaFase = () => {
+        const { totale, fatte } = Checklist.stato(Contesto.leggi(), d.nome);
+        const n = totale - fatte;
+        $("fase-ora").textContent = n === 0 ? "tutto fatto" : n === 1 ? "1 cosa da fare" : n + " cose da fare";
+      };
+      Checklist.disegna($("checklist"), d.nome, { titolo: "Avanzamento", dopo: aggiornaFase });
+      aggiornaFase();
+    }
+    window.addEventListener("handover:scelta", mostra);
+    window.addEventListener("pageshow", e => { if (e.persisted) mostra(); });
+    mostra();
+  })();
+  </script>
+  <script>if (location.search.indexOf("apri=") < 0) document.querySelectorAll(".velo").forEach(v => v.hidden = true);
+  else document.querySelectorAll(".velo").forEach(v => v.hidden = v.dataset.finestra !== new URLSearchParams(location.search).get("apri"));</script>
+  <script src="js/azzera.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+name: Pubblica HANDOVER
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pubblicazione.outputs.page_url }}
+    steps:
+      - name: Leggi il repository
+        uses: actions/checkout@v6
+      - name: Configura GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Prepara i file statici
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: sito
+      - name: Pubblica su GitHub Pages
+        id: pubblicazione
+        uses: actions/deploy-pages@v4

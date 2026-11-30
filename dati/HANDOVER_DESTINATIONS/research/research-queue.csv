@@ -1,0 +1,478 @@
+ordine,city_id,citta,paese,universita,stato
+1,hu-budapest,Budapest,HU,24,analizzata (blocchi 0–1)
+2,ro-bucharest,Bucharest,RO,22,da analizzare
+3,fr-paris,Paris,FR,20,analizzata (blocchi 0–1)
+4,it-rome,Rome,IT,20,analizzata (blocchi 0–1)
+5,es-madrid,Madrid,ES,19,analizzata (blocchi 0–1)
+6,pl-warsaw,Warsaw,PL,15,analizzata (blocchi 0–1)
+7,es-barcelona,Barcelona,ES,14,da analizzare
+8,at-vienna,Vienna,AT,13,analizzata (blocchi 0–1)
+9,bg-sofia,Sofia,BG,10,da analizzare
+10,pt-lisbon,Lisbon,PT,10,analizzata (blocchi 0–1)
+11,gr-athens,Athens,GR,9,da analizzare
+12,lv-riga,Riga,LV,8,da analizzare
+13,cz-prague,Prague,CZ,8,analizzata (blocchi 0–1)
+14,it-milan,Milan,IT,8,da analizzare
+15,pl-krakow,Kraków,PL,8,da analizzare
+16,pl-wroclaw,Wrocław,PL,8,da analizzare
+17,de-berlin,Berlin,DE,7,analizzata (blocchi 0–1)
+18,pl-poznan,Poznań,PL,7,da analizzare
+19,ro-cluj-napoca,Cluj-Napoca,RO,7,da analizzare
+20,es-seville,Sevilla,ES,6,da analizzare
+21,es-valencia,Valencia,ES,6,da analizzare
+22,hr-zagreb,Zagreb,HR,6,da analizzare
+23,lt-vilnius,Vilnius,LT,6,da analizzare
+24,ro-iasi,Iaşi,RO,6,da analizzare
+25,ro-timisoara,Timişoara,RO,6,da analizzare
+26,fr-toulouse,Toulouse,FR,5,da analizzare
+27,cy-nicosia,Nicosia,CY,5,da analizzare
+28,de-hamburg,Hamburg,DE,5,da analizzare
+29,pt-porto,Porto,PT,5,da analizzare
+30,it-naples,Naples,IT,5,da analizzare
+31,cz-brno,Brno,CZ,5,da analizzare
+32,pl-lublin,Lublin,PL,5,da analizzare
+33,at-linz,Linz,AT,5,da analizzare
+34,gr-thessaloniki,Thessaloníki,GR,5,da analizzare
+35,fr-lyon,Lyon,FR,4,da analizzare
+36,pl-gdansk,Gdańsk,PL,4,da analizzare
+37,pl-lodz,Łódź,PL,4,da analizzare
+38,sk-bratislava,Bratislava,SK,4,da analizzare
+39,at-graz,Graz,AT,4,da analizzare
+40,lt-kaunas,Kaunas,LT,4,da analizzare
+41,nl-utrecht,Utrecht,NL,4,da analizzare
+42,bg-plovdiv,Plovdiv,BG,4,da analizzare
+43,pl-szczecin,Szczecin,PL,4,da analizzare
+44,bg-varna,Varna,BG,4,da analizzare
+45,pl-biaystok,Białystok,PL,4,da analizzare
+46,es-zaragoza,Zaragoza,ES,3,da analizzare
+47,es-las-palmas-de-gran-canaria,Las Palmas de Gran Canaria,ES,3,da analizzare
+48,es-valladolid,Valladolid,ES,3,da analizzare
+49,fr-rennes,Rennes,FR,3,da analizzare
+50,es-vigo,Vigo,ES,3,da analizzare
+51,de-munich,Munich,DE,3,da analizzare
+52,es-pamplona,Pamplona,ES,3,da analizzare
+53,ie-dublin,Dublin,IE,3,analizzata (blocchi 0–1)
+54,es-murcia,Murcia,ES,3,da analizzare
+55,es-burgos,Burgos,ES,3,da analizzare
+56,fr-saint-etienne,Saint-Étienne,FR,3,da analizzare
+57,pl-katowice,Katowice,PL,3,da analizzare
+58,it-florence,Florence,IT,3,da analizzare
+59,dk-copenhagen,Copenhagen,DK,3,analizzata (blocchi 0–1)
+60,de-bremen,Bremen,DE,3,da analizzare
+61,at-krems-an-der-donau,Krems an der Donau,AT,3,da analizzare
+62,at-salzburg,Salzburg,AT,3,da analizzare
+63,cz-ostrava,Ostrava,CZ,3,da analizzare
+64,ro-constanta,Constanţa,RO,3,da analizzare
+65,sk-kosice,Košice,SK,3,da analizzare
+66,it-pisa,Pisa,IT,3,da analizzare
+67,ro-oradea,Oradea,RO,3,da analizzare
+68,ro-targu-mures,Târgu Mureş,RO,3,da analizzare
+69,es-malaga,Málaga,ES,2,analizzata (blocchi 0–1)
+70,es-bilbao,Bilbao,ES,2,da analizzare
+71,fr-nantes,Nantes,FR,2,da analizzare
+72,si-ljubljana,Ljubljana,SI,2,da analizzare
+73,fr-bordeaux,Bordeaux,FR,2,da analizzare
+74,fr-lille,Lille,FR,2,da analizzare
+75,fr-montpellier,Montpellier,FR,2,da analizzare
+76,be-brussels,Brussels,BE,2,analizzata (blocchi 0–1)
+77,es-salamanca,Salamanca,ES,2,da analizzare
+78,fr-nice,Nice,FR,2,da analizzare
+79,fr-strasbourg,Strasbourg,FR,2,da analizzare
+80,es-santander,Santander,ES,2,da analizzare
+81,fr-dijon,Dijon,FR,2,da analizzare
+82,se-stockholm,Stockholm,SE,2,analizzata (blocchi 0–1)
+83,es-logrono,Logroño,ES,2,da analizzare
+84,fr-angers,Angers,FR,2,da analizzare
+85,fr-nancy,Nancy,FR,2,da analizzare
+86,fr-brest,Brest,FR,2,da analizzare
+87,de-stuttgart,Stuttgart,DE,2,da analizzare
+88,ee-tallinn,Tallinn,EE,2,da analizzare
+89,es-santiago-de-compostela,Santiago de Compostela,ES,2,da analizzare
+90,fr-clermont-ferrand,Clermont-Ferrand,FR,2,da analizzare
+91,fr-tours,Tours,FR,2,da analizzare
+92,it-turin,Turin,IT,2,da analizzare
+93,si-maribor,Maribor,SI,2,da analizzare
+94,fr-caen,Caen,FR,2,da analizzare
+95,de-frankfurt,Frankfurt am Main,DE,2,da analizzare
+96,de-potsdam,Potsdam,DE,2,da analizzare
+97,fi-helsinki,Helsinki,FI,2,analizzata (blocchi 0–1)
+98,fr-reims,Reims,FR,2,da analizzare
+99,de-dresden,Dresden,DE,2,da analizzare
+100,it-perugia,Perugia,IT,2,da analizzare
+101,at-innsbruck,Innsbruck,AT,2,da analizzare
+102,dk-arhus,Århus,DK,2,da analizzare
+103,ee-tartu,Tartu,EE,2,da analizzare
+104,it-bari,Bari,IT,2,da analizzare
+105,it-bergamo,Bergamo,IT,2,da analizzare
+106,pl-bydgoszcz,Bydgoszcz,PL,2,da analizzare
+107,it-venice,Venice,IT,2,da analizzare
+108,lt-klaipeda,Klaipėda,LT,2,da analizzare
+109,pl-czestochowa,Częstochowa,PL,2,da analizzare
+110,pl-kielce,Kielce,PL,2,da analizzare
+111,pl-radom,Radom,PL,2,da analizzare
+112,de-essen,Essen,DE,2,da analizzare
+113,it-benevento,Benevento,IT,2,da analizzare
+114,it-reggio-calabria,Reggio Calabria,IT,2,da analizzare
+115,it-siena,Siena,IT,2,da analizzare
+116,pl-opole,Opole,PL,2,da analizzare
+117,pl-rzeszow,Rzeszów,PL,2,da analizzare
+118,pl-torun,Toruń,PL,2,da analizzare
+119,pt-coimbra,Coimbra,PT,2,da analizzare
+120,se-uppsala,Uppsala,SE,2,da analizzare
+121,at-klagenfurt-am-worthersee,Klagenfurt am Wörthersee,AT,2,da analizzare
+122,at-sankt-polten,Sankt Pölten,AT,2,da analizzare
+123,bg-blagoevgrad,Blagoevgrad,BG,2,da analizzare
+124,ie-limerick,Limerick,IE,2,da analizzare
+125,it-campobasso,Campobasso,IT,2,da analizzare
+126,it-pavia,Pavia,IT,2,da analizzare
+127,bg-burgas,Burgas,BG,2,da analizzare
+128,bg-veliko-turnovo,Veliko Tŭrnovo,BG,2,da analizzare
+129,de-erlangen,Erlangen,DE,2,da analizzare
+130,dk-aalborg,Aalborg,DK,2,da analizzare
+131,es-a-coruna,A Coruña,ES,2,da analizzare
+132,gr-irakleion,Irákleion,GR,2,da analizzare
+133,gr-patra,Pátra,GR,2,da analizzare
+134,hr-pula,Pula,HR,2,da analizzare
+135,hu-debrecen,Debrecen,HU,2,da analizzare
+136,hu-sarospatak,Sárospatak,HU,2,da analizzare
+137,hu-szeged,Szeged,HU,2,da analizzare
+138,ie-cork,Cork,IE,2,da analizzare
+139,ie-maynooth,Maynooth,IE,2,da analizzare
+140,it-ancona,Ancona,IT,2,da analizzare
+141,nl-maastricht,Maastricht,NL,2,da analizzare
+142,ro-arad,Arad,RO,2,da analizzare
+143,ro-bacau,Bacău,RO,2,da analizzare
+144,ro-craiova,Craiova,RO,2,da analizzare
+145,ro-galati,Galaţi,RO,2,da analizzare
+146,se-malmo,Malmö,SE,2,da analizzare
+147,si-koper,Koper,SI,2,da analizzare
+148,sk-nitra,Nitra,SK,2,da analizzare
+149,sk-trnava,Trnava,SK,2,da analizzare
+150,fr-marseille,Marseille,FR,1,da analizzare
+151,es-cordoba,Córdoba,ES,1,da analizzare
+152,es-granada,Granada,ES,1,da analizzare
+153,es-badajoz,Badajoz,ES,1,da analizzare
+154,es-alicante,Alicante,ES,1,da analizzare
+155,es-almeria,Almería,ES,1,da analizzare
+156,es-cadiz,Cadiz,ES,1,da analizzare
+157,es-leon,León,ES,1,da analizzare
+158,fr-le-mans,Le Mans,FR,1,da analizzare
+159,es-huelva,Huelva,ES,1,da analizzare
+160,es-lleida,Lleida,ES,1,da analizzare
+161,es-palma,Palma,ES,1,da analizzare
+162,fr-grenoble,Grenoble,FR,1,da analizzare
+163,fr-poitiers,Poitiers,FR,1,da analizzare
+164,fr-le-havre,Le Havre,FR,1,da analizzare
+165,es-avila,Ávila,ES,1,da analizzare
+166,es-cartagena,Cartagena,ES,1,da analizzare
+167,es-girona,Girona,ES,1,da analizzare
+168,es-oviedo,Oviedo,ES,1,da analizzare
+169,es-segovia,Segovia,ES,1,da analizzare
+170,fr-avignon,Avignon,FR,1,da analizzare
+171,fr-besancon,Besançon,FR,1,da analizzare
+172,fr-limoges,Limoges,FR,1,da analizzare
+173,fr-valenciennes,Valenciennes,FR,1,da analizzare
+174,be-liege,Liège,BE,1,da analizzare
+175,de-cologne,Köln,DE,1,da analizzare
+176,es-ciudad-real,Ciudad Real,ES,1,da analizzare
+177,es-elche,Elche,ES,1,da analizzare
+178,es-jaen,Jaén,ES,1,da analizzare
+179,fr-perpignan,Perpignan,FR,1,da analizzare
+180,nl-amsterdam,Amsterdam,NL,1,analizzata (blocchi 0–1)
+181,si-novo-mesto,Novo Mesto,SI,1,da analizzare
+182,de-hannover,Hannover,DE,1,da analizzare
+183,de-mannheim,Mannheim,DE,1,da analizzare
+184,es-castellon-de-la-plana,Castelló de la Plana,ES,1,da analizzare
+185,es-tarragona,Tarragona,ES,1,da analizzare
+186,fr-amiens,Amiens,FR,1,da analizzare
+187,fr-la-rochelle,La Rochelle,FR,1,da analizzare
+188,fr-orleans,Orléans,FR,1,da analizzare
+189,be-gent,Gent,BE,1,da analizzare
+190,es-la-laguna,La Laguna,ES,1,da analizzare
+191,fr-albi,Albi,FR,1,da analizzare
+192,fr-chambery,Chambéry,FR,1,da analizzare
+193,fr-lorient,Lorient,FR,1,da analizzare
+194,fr-pau,Pau,FR,1,da analizzare
+195,it-padova,Padua,IT,1,da analizzare
+196,be-antwerpen,Antwerp,BE,1,da analizzare
+197,be-mons,Mons,BE,1,da analizzare
+198,be-namur,Namur,BE,1,da analizzare
+199,de-bochum,Bochum,DE,1,da analizzare
+200,de-freiburg,Freiburg,DE,1,da analizzare
+201,de-leipzig,Leipzig,DE,1,da analizzare
+202,es-manresa,Manresa,ES,1,da analizzare
+203,fr-tarbes,Tarbes,FR,1,da analizzare
+204,fr-troyes,Troyes,FR,1,da analizzare
+205,it-bologna,Bologna,IT,1,da analizzare
+206,it-brescia,Brescia,IT,1,da analizzare
+207,it-catania,Catania,IT,1,da analizzare
+208,it-genoa,Genoa,IT,1,da analizzare
+209,it-l-aquila,L'Aquila,IT,1,da analizzare
+210,it-lecce,Lecce,IT,1,da analizzare
+211,it-palermo,Palermo,IT,1,da analizzare
+212,it-trieste,Trieste,IT,1,da analizzare
+213,it-verona,Verona,IT,1,da analizzare
+214,nl-rotterdam,Rotterdam,NL,1,da analizzare
+215,cz-olomouc,Olomouc,CZ,1,da analizzare
+216,de-darmstadt,Darmstadt,DE,1,da analizzare
+217,de-dusseldorf,Düsseldorf,DE,1,da analizzare
+218,de-heidelberg,Heidelberg,DE,1,da analizzare
+219,de-kiel,Kiel,DE,1,da analizzare
+220,de-saarbrucken,Saarbrücken,DE,1,da analizzare
+221,fr-arras,Arras,FR,1,da analizzare
+222,fr-rouen,Rouen,FR,1,da analizzare
+223,it-cagliari,Cagliari,IT,1,da analizzare
+224,it-foggia,Foggia,IT,1,da analizzare
+225,it-sassari,Sassari,IT,1,da analizzare
+226,it-udine,Udine,IT,1,da analizzare
+227,mt-imsida,Imsida,MT,1,da analizzare
+228,si-kranj,Kranj,SI,1,da analizzare
+229,si-nova-gorica,Nova Gorica,SI,1,da analizzare
+230,cy-larnaca,Larnaca,CY,1,da analizzare
+231,cy-limassol,Limassol,CY,1,da analizzare
+232,cz-ceske-budejovice,České Budějovice,CZ,1,da analizzare
+233,de-bielefeld,Bielefeld,DE,1,da analizzare
+234,de-dortmund,Dortmund,DE,1,da analizzare
+235,de-erfurt,Erfurt,DE,1,da analizzare
+236,de-gieen,Gießen,DE,1,da analizzare
+237,de-halle-saale,Halle (Saale),DE,1,da analizzare
+238,de-koblenz,Koblenz,DE,1,da analizzare
+239,de-lubeck,Lübeck,DE,1,da analizzare
+240,de-mainz,Mainz,DE,1,da analizzare
+241,de-paderborn,Paderborn,DE,1,da analizzare
+242,de-regensburg,Regensburg,DE,1,da analizzare
+243,de-trier,Trier,DE,1,da analizzare
+244,de-wiesbaden,Wiesbaden,DE,1,da analizzare
+245,es-alcala-de-henares,Alcalá de Henares,ES,1,da analizzare
+246,es-marin,Marín,ES,1,da analizzare
+247,fi-tampere,Tampere,FI,1,da analizzare
+248,fr-dunkerque,Dunkerque,FR,1,da analizzare
+249,fr-mulhouse,Mulhouse,FR,1,da analizzare
+250,hr-rijeka,Rijeka,HR,1,da analizzare
+251,hr-split,Split,HR,1,da analizzare
+252,it-ferrara,Ferrara,IT,1,da analizzare
+253,it-mantua,Mantua,IT,1,da analizzare
+254,it-messina,Messina,IT,1,da analizzare
+255,it-potenza,Potenza,IT,1,da analizzare
+256,it-teramo,Teramo,IT,1,da analizzare
+257,it-trento,Trento,IT,1,da analizzare
+258,it-urbino,Urbino,IT,1,da analizzare
+259,nl-apeldoorn,Apeldoorn,NL,1,da analizzare
+260,nl-eindhoven,Eindhoven,NL,1,da analizzare
+261,pl-gdynia,Gdynia,PL,1,da analizzare
+262,pl-koszalin,Koszalin,PL,1,da analizzare
+263,pl-olsztyn,Olsztyn,PL,1,da analizzare
+264,be-hasselt,Hasselt,BE,1,da analizzare
+265,be-leuven,Leuven,BE,1,da analizzare
+266,be-louvain-la-neuve,Louvain-la-Neuve,BE,1,da analizzare
+267,cy-paphos,Paphos,CY,1,da analizzare
+268,de-aachen,Aachen,DE,1,da analizzare
+269,de-augsburg,Augsburg,DE,1,da analizzare
+270,de-braunschweig,Braunschweig,DE,1,da analizzare
+271,de-flensburg,Flensburg,DE,1,da analizzare
+272,de-gottingen,Göttingen,DE,1,da analizzare
+273,de-hildesheim,Hildesheim,DE,1,da analizzare
+274,de-jena,Jena,DE,1,da analizzare
+275,de-kaiserslautern,Kaiserslautern,DE,1,da analizzare
+276,de-kassel,Kassel,DE,1,da analizzare
+277,de-konstanz,Konstanz,DE,1,da analizzare
+278,de-magdeburg,Magdeburg,DE,1,da analizzare
+279,de-marburg-an-der-lahn,Marburg an der Lahn,DE,1,da analizzare
+280,de-munster,Münster,DE,1,da analizzare
+281,de-rostock,Rostock,DE,1,da analizzare
+282,de-tubingen,Tübingen,DE,1,da analizzare
+283,de-ulm,Ulm,DE,1,da analizzare
+284,de-vechta,Vechta,DE,1,da analizzare
+285,de-weimar,Weimar,DE,1,da analizzare
+286,de-wuppertal,Wuppertal,DE,1,da analizzare
+287,dk-esbjerg,Esbjerg,DK,1,da analizzare
+288,es-la-orotava,La Orotava,ES,1,da analizzare
+289,es-tudela,Tudela,ES,1,da analizzare
+290,fi-jyvaskyla,Jyväskylä,FI,1,da analizzare
+291,fi-kuopio,Kuopio,FI,1,da analizzare
+292,fi-lappeenranta,Lappeenranta,FI,1,da analizzare
+293,fi-oulu,Oulu,FI,1,da analizzare
+294,fi-rovaniemi,Rovaniemi,FI,1,da analizzare
+295,fi-turku,Turku,FI,1,da analizzare
+296,fi-vaasa,Vaasa,FI,1,da analizzare
+297,fr-compiegne,Compiègne,FR,1,da analizzare
+298,fr-la-garde,La Garde,FR,1,da analizzare
+299,hr-dubrovnik,Dubrovnik,HR,1,da analizzare
+300,hr-osijek,Osijek,HR,1,da analizzare
+301,hu-pecs,Pécs,HU,1,da analizzare
+302,hu-veszprem,Veszprém,HU,1,da analizzare
+303,ie-galway,Galway,IE,1,da analizzare
+304,it-aosta,Aosta,IT,1,da analizzare
+305,it-bolzano,Bolzano,IT,1,da analizzare
+306,it-castellanza,Castellanza,IT,1,da analizzare
+307,it-catanzaro,Catanzaro,IT,1,da analizzare
+308,it-macerata,Macerata,IT,1,da analizzare
+309,it-modena,Modena,IT,1,da analizzare
+310,it-parma,Parma,IT,1,da analizzare
+311,it-varese,Varese,IT,1,da analizzare
+312,lv-daugavpils,Daugavpils,LV,1,da analizzare
+313,lv-jurmala,Jūrmala,LV,1,da analizzare
+314,nl-delft,Delft,NL,1,da analizzare
+315,nl-enschede,Enschede,NL,1,da analizzare
+316,nl-groningen,Groningen,NL,1,da analizzare
+317,nl-heerlen,Heerlen,NL,1,da analizzare
+318,nl-leiden,Leiden,NL,1,da analizzare
+319,nl-tilburg,Tilburg,NL,1,da analizzare
+320,pl-nowy-sacz,Nowy Sącz,PL,1,da analizzare
+321,pl-pock,Płock,PL,1,da analizzare
+322,pl-siedlce,Siedlce,PL,1,da analizzare
+323,pt-aveiro,Aveiro,PT,1,da analizzare
+324,pt-funchal,Funchal,PT,1,da analizzare
+325,pt-santarem,Santarém,PT,1,da analizzare
+326,ro-brasov,Braşov,RO,1,da analizzare
+327,ro-sibiu,Sibiu,RO,1,da analizzare
+328,se-orebro,Örebro,SE,1,da analizzare
+329,sk-banska-bystrica,Banská Bystrica,SK,1,da analizzare
+330,sk-presov,Prešov,SK,1,da analizzare
+331,at-hall-in-tirol,Hall in Tirol,AT,1,da analizzare
+332,at-leoben,Leoben,AT,1,da analizzare
+333,at-seekirchen-am-wallersee,Seekirchen am Wallersee,AT,1,da analizzare
+334,bg-gabrovo,Gabrovo,BG,1,da analizzare
+335,bg-pernik,Pernik,BG,1,da analizzare
+336,bg-pleven,Pleven,BG,1,da analizzare
+337,bg-ruse,Ruse,BG,1,da analizzare
+338,bg-shumen,Shumen,BG,1,da analizzare
+339,bg-stara-zagora,Stara Zagora,BG,1,da analizzare
+340,cz-hradec-kralove,Hradec Králové,CZ,1,da analizzare
+341,cz-liberec,Liberec,CZ,1,da analizzare
+342,cz-opava,Opava,CZ,1,da analizzare
+343,cz-pardubice,Pardubice,CZ,1,da analizzare
+344,cz-pilsen,Pilsen,CZ,1,da analizzare
+345,cz-usti-nad-labem,Ústí nad Labem,CZ,1,da analizzare
+346,cz-zlin,Zlín,CZ,1,da analizzare
+347,de-bamberg,Bamberg,DE,1,da analizzare
+348,de-bayreuth,Bayreuth,DE,1,da analizzare
+349,de-bonn,Bonn,DE,1,da analizzare
+350,de-chemnitz,Chemnitz,DE,1,da analizzare
+351,de-clausthal-zellerfeld,Clausthal-Zellerfeld,DE,1,da analizzare
+352,de-cottbus,Cottbus,DE,1,da analizzare
+353,de-eichstatt,Eichstätt,DE,1,da analizzare
+354,de-freiberg,Freiberg,DE,1,da analizzare
+355,de-friedrichshafen,Friedrichshafen,DE,1,da analizzare
+356,de-greifswald,Greifswald,DE,1,da analizzare
+357,de-hagen,Hagen,DE,1,da analizzare
+358,de-ilmenau,Ilmenau,DE,1,da analizzare
+359,de-luneburg,Lüneburg,DE,1,da analizzare
+360,de-nuremberg,Nuremberg,DE,1,da analizzare
+361,de-oldenburg,Oldenburg,DE,1,da analizzare
+362,de-osnabruck,Osnabrück,DE,1,da analizzare
+363,de-passau,Passau,DE,1,da analizzare
+364,de-riedlingen,Riedlingen,DE,1,da analizzare
+365,de-siegen,Siegen,DE,1,da analizzare
+366,de-speyer,Speyer,DE,1,da analizzare
+367,de-witten,Witten,DE,1,da analizzare
+368,de-wurzburg,Würzburg,DE,1,da analizzare
+369,dk-odense,Odense,DK,1,da analizzare
+370,dk-roskilde,Roskilde,DK,1,da analizzare
+371,es-elizondo,Elizondo,ES,1,da analizzare
+372,es-estella-lizarra,Estella-Lizarra,ES,1,da analizzare
+373,es-guadalupe,Guadalupe,ES,1,da analizzare
+374,es-santiago-de-la-ribera,Santiago de la Ribera,ES,1,da analizzare
+375,es-tafalla,Tafalla,ES,1,da analizzare
+376,es-vic,Vic,ES,1,da analizzare
+377,es-villaviciosa,Villaviciosa,ES,1,da analizzare
+378,fr-belfort,Belfort,FR,1,da analizzare
+379,fr-chasseneuil-du-poitou,Chasseneuil-du-Poitou,FR,1,da analizzare
+380,fr-corte,Corte,FR,1,da analizzare
+381,gr-corfu,Corfu,GR,1,da analizzare
+382,gr-ioannina,Ioánnina,GR,1,da analizzare
+383,gr-komotini,Komotiní,GR,1,da analizzare
+384,gr-kozani,Kozáni,GR,1,da analizzare
+385,gr-mytilene,Mytilene,GR,1,da analizzare
+386,gr-rethymno,Rethymno,GR,1,da analizzare
+387,gr-tripoli,Trípoli,GR,1,da analizzare
+388,gr-volos,Volos,GR,1,da analizzare
+389,hr-koprivnica,Koprivnica,HR,1,da analizzare
+390,hr-slavonski-brod,Slavonski Brod,HR,1,da analizzare
+391,hr-zadar,Zadar,HR,1,da analizzare
+392,hu-dunaujvaros,Dunaújváros,HU,1,da analizzare
+393,hu-eger,Eger,HU,1,da analizzare
+394,hu-godollo,Gödöllő,HU,1,da analizzare
+395,hu-gyor,Győr,HU,1,da analizzare
+396,hu-kaposvar,Kaposvár,HU,1,da analizzare
+397,hu-kecskemet,Kecskemét,HU,1,da analizzare
+398,hu-miskolc,Miskolc,HU,1,da analizzare
+399,hu-nyiregyhaza,Nyíregyháza,HU,1,da analizzare
+400,hu-sopron,Sopron,HU,1,da analizzare
+401,hu-szekesfehervar,Székesfehérvár,HU,1,da analizzare
+402,hu-tatabanya,Tatabánya,HU,1,da analizzare
+403,ie-letterkenny,Letterkenny,IE,1,da analizzare
+404,ie-waterford,Waterford,IE,1,da analizzare
+405,it-arcavacata,Arcavacata,IT,1,da analizzare
+406,it-borgomanero,Borgomanero,IT,1,da analizzare
+407,it-bra,Bra,IT,1,da analizzare
+408,it-camerino,Camerino,IT,1,da analizzare
+409,it-caserta,Caserta,IT,1,da analizzare
+410,it-cassino,Cassino,IT,1,da analizzare
+411,it-chieti,Chieti,IT,1,da analizzare
+412,it-enna,Enna,IT,1,da analizzare
+413,it-fisciano,Fisciano,IT,1,da analizzare
+414,it-novedrate,Novedrate,IT,1,da analizzare
+415,it-torrevecchia-teatina,Torrevecchia Teatina,IT,1,da analizzare
+416,it-vercelli,Vercelli,IT,1,da analizzare
+417,it-viterbo,Viterbo,IT,1,da analizzare
+418,lu-esch-sur-alzette,Esch-sur-Alzette,LU,1,da analizzare
+419,lv-jelgava,Jelgava,LV,1,da analizzare
+420,lv-liepaja,Liepāja,LV,1,da analizzare
+421,nl-breukelen,Breukelen,NL,1,da analizzare
+422,nl-middelburg,Middelburg,NL,1,da analizzare
+423,nl-nijmegen,Nijmegen,NL,1,da analizzare
+424,nl-wageningen,Wageningen,NL,1,da analizzare
+425,pl-bielsko-biala,Bielsko-Biala,PL,1,da analizzare
+426,pl-deblin,Dęblin,PL,1,da analizzare
+427,pl-gliwice,Gliwice,PL,1,da analizzare
+428,pl-grudziadz,Grudziądz,PL,1,da analizzare
+429,pl-kalisz,Kalisz,PL,1,da analizzare
+430,pl-legnica,Legnica,PL,1,da analizzare
+431,pl-omza,Łomża,PL,1,da analizzare
+432,pl-oswiecim,Oświęcim,PL,1,da analizzare
+433,pl-polkowice,Polkowice,PL,1,da analizzare
+434,pl-przasnysz,Przasnysz,PL,1,da analizzare
+435,pl-sanok,Sanok,PL,1,da analizzare
+436,pl-supsk,Słupsk,PL,1,da analizzare
+437,pl-zielona-gora,Zielona Góra,PL,1,da analizzare
+438,pt-barcelos,Barcelos,PT,1,da analizzare
+439,pt-beja,Beja,PT,1,da analizzare
+440,pt-braga,Braga,PT,1,da analizzare
+441,pt-braganca,Bragança,PT,1,da analizzare
+442,pt-castelo-branco,Castelo Branco,PT,1,da analizzare
+443,pt-covilha,Covilhã,PT,1,da analizzare
+444,pt-evora,Évora,PT,1,da analizzare
+445,pt-faro,Faro,PT,1,da analizzare
+446,pt-gandra,Gandra,PT,1,da analizzare
+447,pt-guarda,Guarda,PT,1,da analizzare
+448,pt-leiria,Leiria,PT,1,da analizzare
+449,pt-ponta-delgada,Ponta Delgada,PT,1,da analizzare
+450,pt-portalegre,Portalegre,PT,1,da analizzare
+451,pt-setubal,Setúbal,PT,1,da analizzare
+452,pt-tomar,Tomar,PT,1,da analizzare
+453,pt-viana-do-castelo,Viana do Castelo,PT,1,da analizzare
+454,pt-vila-real,Vila Real,PT,1,da analizzare
+455,pt-viseu,Viseu,PT,1,da analizzare
+456,ro-alba-iulia,Alba Iulia,RO,1,da analizzare
+457,ro-lugoj,Lugoj,RO,1,da analizzare
+458,ro-petrosani,Petroşani,RO,1,da analizzare
+459,ro-pitesti,Piteşti,RO,1,da analizzare
+460,ro-ploiesti,Ploieşti,RO,1,da analizzare
+461,ro-suceava,Suceava,RO,1,da analizzare
+462,ro-targoviste,Târgovişte,RO,1,da analizzare
+463,ro-targu-jiu,Târgu Jiu,RO,1,da analizzare
+464,se-gothenburg,Gothenburg,SE,1,da analizzare
+465,se-karlstad,Karlstad,SE,1,da analizzare
+466,se-linkoping,Linköping,SE,1,da analizzare
+467,se-lulea,Luleå,SE,1,da analizzare
+468,se-lund,Lund,SE,1,da analizzare
+469,se-sundsvall,Sundsvall,SE,1,da analizzare
+470,se-umea,Umeå,SE,1,da analizzare
+471,se-vasteras,Västerås,SE,1,da analizzare
+472,se-vaxjo,Växjö,SE,1,da analizzare
+473,sk-komarno,Komárno,SK,1,da analizzare
+474,sk-ruzomberok,Ružomberok,SK,1,da analizzare
+475,sk-trencin,Trenčín,SK,1,da analizzare
+476,sk-zilina,Žilina,SK,1,da analizzare
+477,sk-zvolen,Zvolen,SK,1,da analizzare

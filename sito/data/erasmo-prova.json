@@ -1,0 +1,918 @@
+{
+  "nota": "risposte di prova",
+  "ufficio": "mailto:incoming@uma.es",
+  "suggerimenti": {
+    "index": [
+      "mare",
+      "lisbona",
+      "valigia"
+    ],
+    "shaker": [
+      "praga",
+      "mare",
+      "lisbona"
+    ],
+    "destinazione": [
+      "sera",
+      "teatinos",
+      "trasporti"
+    ],
+    "preparati": [
+      "learning-agreement",
+      "valigia",
+      "assicurazione"
+    ],
+    "casa": [
+      "teatinos",
+      "spesa",
+      "trasporti"
+    ],
+    "vivi": [
+      "arrivo",
+      "whatsapp",
+      "spesa"
+    ],
+    "torna": [
+      "bozza",
+      "riconoscimento",
+      "learning-agreement"
+    ]
+  },
+  "risposte": [
+    {
+      "id": "mare",
+      "pagine": [
+        "index",
+        "shaker"
+      ],
+      "parole": [
+        "mare",
+        "spendere poco",
+        "costa poco",
+        "economica",
+        "economiche",
+        "spiaggia",
+        "dove posso andare"
+      ],
+      "domandaSuggerita": "Studio Ingegneria a Padova. Voglio il mare e spendere poco: dove posso andare?",
+      "testo": "Tra le mete di esempio per {facolta} a {sede}, queste tre hanno il mare. La più economica è **Lisbona**, circa 900 € al mese [1]. Málaga ha le massime più miti a gennaio [2].",
+      "fonti": [
+        {
+          "tipo": "dati",
+          "titolo": "Costi delle città · stime",
+          "dettaglio": "stanza + spese al mese · di prova",
+          "link": "destinazione.html?id=pt-lisbon#soldi"
+        },
+        {
+          "tipo": "dati",
+          "titolo": "Clima da settembre a gennaio",
+          "dettaglio": "medie delle massime · di prova",
+          "link": "destinazione.html?id=es-malaga#clima"
+        }
+      ],
+      "azioni": [],
+      "mete": [
+        {
+          "id": "pt-lisbon",
+          "nome": "Lisbona",
+          "paese": "Portogallo",
+          "prezzo": "900 €",
+          "temperature": "14–27°",
+          "etichetta": "la meno cara"
+        },
+        {
+          "id": "es-malaga",
+          "nome": "Málaga",
+          "paese": "Spagna",
+          "prezzo": "1.000 €",
+          "temperature": "17–28°",
+          "etichetta": "la più mite a gennaio"
+        },
+        {
+          "id": "gr-athens",
+          "nome": "Atene",
+          "paese": "Grecia",
+          "prezzo": "950 €",
+          "temperature": "13–30°",
+          "etichetta": "stanza economica"
+        }
+      ],
+      "cerca": {
+        "fonti": 2,
+        "racconti": 0
+      }
+    },
+    {
+      "id": "lisbona",
+      "pagine": [
+        "index",
+        "shaker"
+      ],
+      "parole": [
+        "lisbona",
+        "lisboa",
+        "com e lisbona",
+        "vita a lisbona",
+        "a lisbona per uno studente",
+        "vivere a lisbona"
+      ],
+      "domandaSuggerita": "E com'è la vita a Lisbona per uno studente?",
+      "testo": "Molto vissuta: tanti Erasmus, uscite la sera e trasporti comodi [1]. Te ne parlo meglio dopo il prossimo passo.",
+      "fonti": [
+        {
+          "tipo": "racconto",
+          "titolo": "Andrea · Padova · Primavera 2026",
+          "dettaglio": "«Il tram 28 di sera…» · di prova",
+          "link": "destinazione.html?id=pt-lisbon&fonte-erasmo=lisbona&numero=1#racconti",
+          "racconto": {
+            "citta": "pt-lisbon",
+            "nome": "Andrea",
+            "uniPartenza": "Padova",
+            "uniArrivo": "Lisbona",
+            "periodo": "Primavera 2026",
+            "frase": "Il tram 28 di sera era il nostro modo di tornare a casa dopo le uscite."
+          }
+        }
+      ],
+      "azioni": [],
+      "cerca": {
+        "fonti": 0,
+        "racconti": 1
+      }
+    },
+    {
+      "id": "praga",
+      "pagine": [
+        "shaker"
+      ],
+      "parole": [
+        "praga costa meno",
+        "praga",
+        "costo totale",
+        "praga e malaga",
+        "stanza costa di piu"
+      ],
+      "domandaSuggerita": "Perché Praga costa meno di Málaga se la stanza costa di più?",
+      "testo": "Perché a Praga **il resto costa molto meno**: spesa, trasporti e uscite fanno 350 € al mese, contro 550 € a Málaga [1]. La stanza costa 40 € in più, ma alla fine risparmi circa **160 € al mese** [1].\n\nDa sapere: a gennaio le massime medie sono circa 3° a Praga e 17° a Málaga [2].",
+      "fonti": [
+        {
+          "tipo": "dati",
+          "titolo": "Costi delle città · stime",
+          "dettaglio": "Praga 490 + 350 · Málaga 450 + 550 · di prova",
+          "link": "shaker.html?confronto=1#sh-schede"
+        },
+        {
+          "tipo": "dati",
+          "titolo": "Clima da settembre a gennaio",
+          "dettaglio": "medie delle massime · di prova",
+          "link": "destinazione.html?id=cz-prague#clima"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Ordina per costo totale",
+          "tipo": "ordina",
+          "valore": "costo"
+        },
+        {
+          "testo": "Cosa dicono gli studenti di Praga?",
+          "tipo": "apri",
+          "valore": "destinazione.html?id=cz-prague#racconti"
+        }
+      ],
+      "cerca": {
+        "fonti": 2,
+        "racconti": 0
+      }
+    },
+    {
+      "id": "sera",
+      "meta": "es-malaga",
+      "pagine": [
+        "destinazione"
+      ],
+      "escludi": [
+        "lisbona",
+        "lisboa",
+        "sicurezza",
+        "pericolosa",
+        "pericoloso"
+      ],
+      "parole": [
+        "malaga la sera",
+        "uscire la sera a malaga",
+        "sera",
+        "arrivando da soli",
+        "intercambio di lingua",
+        "malagueta"
+      ],
+      "domandaSuggerita": "Com'è Málaga la sera? Ci si trova bene anche arrivando da soli?",
+      "testo": "Sì, quasi tutti arrivano da soli. Il gruppo Erasmus organizza qualcosa quasi ogni sera, e il martedì c'è lo scambio di lingua [1]. La sera si sta in centro e alla Malagueta, d'estate fino a tardi [2].",
+      "fonti": [
+        {
+          "tipo": "racconto",
+          "titolo": "Giulia · IULM · Autunno 2025",
+          "dettaglio": "«È lì che ho conosciuto i miei amici spagnoli» · di prova",
+          "link": "destinazione.html?id=es-malaga&fonte-erasmo=sera&numero=1#racconti",
+          "racconto": {
+            "citta": "es-malaga",
+            "nome": "Giulia",
+            "uniPartenza": "IULM",
+            "uniArrivo": "UMA",
+            "periodo": "Autunno 2025",
+            "frase": "Il martedì il gruppo va a fare intercambio di lingua: è lì che ho conosciuto i miei amici spagnoli."
+          }
+        },
+        {
+          "tipo": "racconto",
+          "titolo": "Luca · Padova · Autunno 2025",
+          "dettaglio": "«Il centro di sera è pieno di gente» · di prova",
+          "link": "destinazione.html?id=es-malaga&fonte-erasmo=sera&numero=2#racconti",
+          "racconto": {
+            "citta": "es-malaga",
+            "nome": "Luca",
+            "uniPartenza": "Padova",
+            "uniArrivo": "UMA",
+            "periodo": "Autunno 2025",
+            "frase": "Il centro di sera è pieno di gente."
+          }
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Leggi i racconti su Málaga →",
+          "tipo": "apri",
+          "valore": "destinazione.html?id=es-malaga#racconti"
+        },
+        {
+          "testo": "E la sicurezza la sera?",
+          "tipo": "domanda",
+          "valore": "E la sicurezza la sera?"
+        }
+      ],
+      "cerca": {
+        "fonti": 0,
+        "racconti": 2
+      }
+    },
+    {
+      "id": "learning-agreement",
+      "pagine": [
+        "preparati",
+        "torna"
+      ],
+      "parole": [
+        "learning agreement",
+        "compilare il la",
+        "compila il la",
+        "equivalenze",
+        "esami uma",
+        "accordo di apprendimento"
+      ],
+      "domandaSuggerita": "Come si compila il Learning Agreement?",
+      "testo": "In tre mosse:\n1. Guarda gli esami della UMA in inglese o spagnolo per il tuo semestre [1].\n2. Per ognuno trova l'esame IULM che gli somiglia: il tuo coordinatore ti dice se va bene [2].\n3. Aspetta gli orari prima di firmare: due esami possono sovrapporsi [3].",
+      "fonti": [
+        {
+          "tipo": "UMA",
+          "titolo": "Universidad de Málaga · esami per Erasmus",
+          "dettaglio": "elenco dei corsi · di prova",
+          "link": "https://www.uma.es/relaciones-internacionales/cms/menu/erasmus/incoming-students/"
+        },
+        {
+          "tipo": "IULM",
+          "titolo": "Bando Erasmus IULM",
+          "dettaglio": "riconoscimento degli esami · di prova",
+          "link": "https://www2.iulm.it/wps/wcm/connect/iulm/2990ea7d-a3bc-46ab-93e5-29b969c7d4b6/Bando%2B2026%2BErasmus.pdf?MOD=AJPERES"
+        },
+        {
+          "tipo": "racconto",
+          "titolo": "Marta · IULM · Autunno 2025",
+          "dettaglio": "«a me due esami si sovrapponevano» · di prova",
+          "link": "destinazione.html?id=es-malaga&racconto=r2#racconti"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Apri la guida →",
+          "tipo": "apri",
+          "valore": "https://www.uma.es/relaciones-internacionales/cms/menu/incoming-students/incoming-learning-agreement/"
+        },
+        {
+          "testo": "Segna come fatto ✓",
+          "tipo": "completa",
+          "valore": "learning-agreement"
+        }
+      ],
+      "cerca": {
+        "fonti": 2,
+        "racconti": 1
+      }
+    },
+    {
+      "id": "arrivo",
+      "meta": "es-malaga",
+      "pagine": [
+        "vivi"
+      ],
+      "parole": [
+        "registrarmi",
+        "registrazione",
+        "registrarsi",
+        "certificato di arrivo",
+        "registro dei cittadini ue",
+        "quando arrivo",
+        "iscrivermi appena arrivo",
+        "primi giorni"
+      ],
+      "domandaSuggerita": "Devo registrarmi da qualche parte quando arrivo?",
+      "testo": "Sì, due cose. **Il certificato di arrivo** all'ufficio UMA, nei primi giorni [1]. E **il registro dei cittadini UE**, obbligatorio se resti più di 3 mesi [2]. Lo aggiungo ai tuoi primi giorni?",
+      "fonti": [
+        {
+          "tipo": "UMA",
+          "titolo": "Universidad de Málaga",
+          "dettaglio": "studenti in arrivo · di prova",
+          "link": "https://www.uma.es/relaciones-internacionales/cms/menu/erasmus/incoming-students/"
+        },
+        {
+          "tipo": "ufficiale",
+          "titolo": "Governo di Spagna",
+          "dettaglio": "cittadini UE · di prova",
+          "link": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/ciudadanos-de-la-union-europea/estancia-y-residencia/"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Sì, aggiungilo",
+          "tipo": "aggiungi",
+          "valore": {
+            "id": "erasmo-registro-ue",
+            "tappa": "vivi",
+            "titolo": "Registro dei cittadini UE",
+            "descrizione": "Controlla documenti e appuntamento per l'iscrizione · di prova",
+            "fonte": "UE",
+            "sezione": "I primi giorni"
+          }
+        }
+      ],
+      "cerca": {
+        "fonti": 3,
+        "racconti": 14
+      }
+    },
+    {
+      "id": "bozza",
+      "pagine": [
+        "torna"
+      ],
+      "parole": [
+        "mio racconto",
+        "scrivere il mio racconto",
+        "scrivere un racconto",
+        "scrivi un racconto",
+        "bozza",
+        "racconto sulla casa"
+      ],
+      "domandaSuggerita": "Aiutami a scrivere il mio racconto sulla casa",
+      "testo": "Ecco una bozza fatta con quello che mi hai raccontato in questi mesi. Cambiala come vuoi: deve sembrare tua. [1]",
+      "bozze": {
+        "originale": "Cercate casa a Teatinos e firmate sempre un contratto scritto: io l'avevo solo a voce e la caparra me l'hanno resa a metà. Le stanze vedetele dal vivo, non solo in videochiamata.",
+        "corta": "Cercate a Teatinos, vedete le stanze dal vivo e firmate un contratto scritto. Io non l'ho fatto e ho perso metà della caparra.",
+        "ironica": "A Teatinos ho imparato che «fidati» non è un contratto: mi è costato metà caparra. Visitate la stanza dal vivo e fate mettere tutto per iscritto."
+      },
+      "fonti": [
+        {
+          "tipo": "guida",
+          "titolo": "Málaga · la casa",
+          "dettaglio": "visite, contratto e caparra · di prova",
+          "link": "casa.html#titolo-come"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Usa questo testo ↓",
+          "tipo": "incolla",
+          "valore": "bozza"
+        },
+        {
+          "testo": "Più corto",
+          "tipo": "riscrivi",
+          "valore": "corta"
+        },
+        {
+          "testo": "Più ironico",
+          "tipo": "riscrivi",
+          "valore": "ironica"
+        }
+      ],
+      "cerca": {
+        "fonti": 1,
+        "racconti": 0
+      }
+    },
+    {
+      "id": "teatinos",
+      "meta": "es-malaga",
+      "pagine": [
+        "casa",
+        "destinazione"
+      ],
+      "parole": [
+        "teatinos",
+        "stanza a teatinos",
+        "stanze a teatinos",
+        "casa a teatinos",
+        "quanto costa una stanza",
+        "affitto a malaga"
+      ],
+      "domandaSuggerita": "Quanto costa una stanza a Teatinos? E conviene?",
+      "testo": "Una stanza a Teatinos costa di solito **350–450 € al mese** [1]. Conviene se studi alla UMA: il campus è lì [2].",
+      "fonti": [
+        {
+          "tipo": "dati",
+          "titolo": "Málaga · la casa",
+          "dettaglio": "prezzi · di prova",
+          "link": "casa.html#titolo-zone"
+        },
+        {
+          "tipo": "racconto",
+          "titolo": "Giulia · IULM · Autunno 2025",
+          "dettaglio": "«Cercate a Teatinos…» · di prova",
+          "link": "destinazione.html?id=es-malaga&racconto=r1#racconti"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Apri la guida casa →",
+          "tipo": "apri",
+          "valore": "casa.html"
+        },
+        {
+          "testo": "Altre zone",
+          "tipo": "apri",
+          "valore": "casa.html#titolo-zone"
+        }
+      ],
+      "cerca": {
+        "fonti": 1,
+        "racconti": 1
+      }
+    },
+    {
+      "id": "valigia",
+      "meta": "es-malaga",
+      "pagine": [
+        "index",
+        "preparati"
+      ],
+      "parole": [
+        "valigia",
+        "bagaglio",
+        "cosa mettere in valigia",
+        "cosa portare"
+      ],
+      "domandaSuggerita": "Cosa metto in valigia per Málaga?",
+      "testo": "Per Málaga porterei **una giacca leggera, un ombrello e il costume** [1]. Per la partenza a settembre, porta anche qualcosa di caldo per le sere di dicembre [2].",
+      "fonti": [
+        {
+          "tipo": "guida",
+          "titolo": "Preparati · La valigia",
+          "dettaglio": "lista prima della partenza · di prova",
+          "link": "preparati.html#compito-valigia"
+        },
+        {
+          "tipo": "racconto",
+          "titolo": "Marta · IULM · Autunno 2025",
+          "dettaglio": "«portatevi un pigiama pesante» · di prova",
+          "link": "destinazione.html?id=es-malaga&fonte-erasmo=valigia&numero=2#racconti",
+          "racconto": {
+            "citta": "es-malaga",
+            "nome": "Marta",
+            "uniPartenza": "IULM",
+            "uniArrivo": "UMA",
+            "periodo": "Autunno 2025",
+            "frase": "A dicembre di sera fa freddo in casa: portatevi un pigiama pesante."
+          }
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Apri la lista →",
+          "tipo": "apri",
+          "valore": "preparati.html#compito-valigia"
+        }
+      ],
+      "cerca": {
+        "fonti": 1,
+        "racconti": 1
+      }
+    },
+    {
+      "id": "assicurazione",
+      "pagine": [
+        "preparati"
+      ],
+      "parole": [
+        "assicurazione",
+        "tessera sanitaria",
+        "copertura sanitaria",
+        "responsabilita civile",
+        "infortuni"
+      ],
+      "domandaSuggerita": "Mi serve un'assicurazione per partire?",
+      "testo": "Prima controlla di avere la **tessera sanitaria europea** [1]. Poi chiedi a {universita} se serve aggiungere una copertura per infortuni e responsabilità civile [2].",
+      "fonti": [
+        {
+          "tipo": "guida",
+          "titolo": "Preparati · Documenti",
+          "dettaglio": "tessera sanitaria europea · di prova",
+          "link": "preparati.html#compito-documenti"
+        },
+        {
+          "tipo": "guida",
+          "titolo": "Preparati · Assicurazione",
+          "dettaglio": "infortuni e responsabilità civile · di prova",
+          "link": "preparati.html#compito-assicurazione"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Apri la lista →",
+          "tipo": "apri",
+          "valore": "preparati.html#compito-assicurazione"
+        }
+      ],
+      "cerca": {
+        "fonti": 2,
+        "racconti": 0
+      }
+    },
+    {
+      "id": "whatsapp",
+      "meta": "es-malaga",
+      "pagine": [
+        "vivi"
+      ],
+      "parole": [
+        "whatsapp",
+        "gruppo erasmus",
+        "chat erasmus",
+        "gruppo studenti"
+      ],
+      "domandaSuggerita": "Come entro nel gruppo WhatsApp?",
+      "testo": "Il gruppo Erasmus di **Málaga** è il punto di partenza per organizzare uscite e conoscere gli altri [1]. In Vivi trovi la scheda del gruppo: controlla lì come entrare.",
+      "fonti": [
+        {
+          "tipo": "guida",
+          "titolo": "Vivi · Il gruppo Erasmus",
+          "dettaglio": "gruppo e uscite · di prova",
+          "link": "vivi.html#gruppo"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Vai al gruppo →",
+          "tipo": "apri",
+          "valore": "vivi.html#gruppo"
+        }
+      ],
+      "cerca": {
+        "fonti": 1,
+        "racconti": 0
+      }
+    },
+    {
+      "id": "trasporti",
+      "meta": "es-malaga",
+      "pagine": [
+        "destinazione",
+        "casa"
+      ],
+      "parole": [
+        "trasporti",
+        "autobus",
+        "tessera dei bus",
+        "tessera bus",
+        "come mi sposto",
+        "mezzi pubblici",
+        "abbonamento bus"
+      ],
+      "domandaSuggerita": "Come mi sposto a Málaga?",
+      "testo": "Se pensi di prendere spesso il bus, guarda la **tessera ricaricabile** nella lista dei primi giorni [1]. Sul sito EMT trovi percorsi e tariffe da controllare prima di partire [2].",
+      "fonti": [
+        {
+          "tipo": "guida",
+          "titolo": "Vivi · La tessera dei bus",
+          "dettaglio": "una delle cose da fare all'arrivo · di prova",
+          "link": "vivi.html#compito-tessera-bus"
+        },
+        {
+          "tipo": "ufficiale",
+          "titolo": "EMT Málaga",
+          "dettaglio": "rete e tariffe · fonte per la risposta di prova",
+          "link": "https://www.emtmalaga.es/"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Apri EMT Málaga →",
+          "tipo": "apri",
+          "valore": "https://www.emtmalaga.es/"
+        }
+      ],
+      "cerca": {
+        "fonti": 2,
+        "racconti": 0
+      }
+    },
+    {
+      "id": "spesa",
+      "meta": "es-malaga",
+      "pagine": [
+        "casa",
+        "vivi"
+      ],
+      "parole": [
+        "fare la spesa",
+        "spesa",
+        "supermercato",
+        "atarazanas",
+        "mercato di malaga"
+      ],
+      "domandaSuggerita": "Dove conviene fare la spesa a Málaga?",
+      "testo": "Luca dice che per la spesa ha risparmiato al **mercato di Atarazanas** [1]. Prova a confrontare il prezzo al chilo con quello del supermercato vicino a casa.",
+      "fonti": [
+        {
+          "tipo": "racconto",
+          "titolo": "Luca · Padova · Autunno 2025",
+          "dettaglio": "«La spesa costa meno al mercato…» · di prova",
+          "link": "destinazione.html?id=es-malaga&fonte-erasmo=spesa&numero=1#racconti",
+          "racconto": {
+            "citta": "es-malaga",
+            "nome": "Luca",
+            "uniPartenza": "Padova",
+            "uniArrivo": "UMA",
+            "periodo": "Autunno 2025",
+            "frase": "La spesa costa meno al mercato di Atarazanas che al supermercato."
+          }
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Leggi i consigli →",
+          "tipo": "apri",
+          "valore": "vivi.html#titolo-studenti"
+        }
+      ],
+      "cerca": {
+        "fonti": 0,
+        "racconti": 1
+      }
+    },
+    {
+      "id": "riconoscimento",
+      "pagine": [
+        "torna"
+      ],
+      "parole": [
+        "riconoscimento degli esami",
+        "riconoscono gli esami",
+        "riconoscere gli esami",
+        "convalidano gli esami",
+        "transcript of records",
+        "conversione dei voti"
+      ],
+      "domandaSuggerita": "Come mi riconoscono gli esami al ritorno?",
+      "testo": "Controlla che gli esami concordati nel Learning Agreement compaiano nel **Transcript of Records** [1]. In Torna trovi un esempio di come {universita} abbina esami, crediti e voti [2].",
+      "fonti": [
+        {
+          "tipo": "IULM",
+          "titolo": "IULM · Studiare all'estero",
+          "dettaglio": "riconoscimento delle attività · di prova",
+          "link": "https://www.iulm.it/it/internazionale/mobilita-internazionale/"
+        },
+        {
+          "tipo": "guida",
+          "titolo": "Torna · I tuoi esami",
+          "dettaglio": "tabella dei riconoscimenti · di prova",
+          "link": "torna.html#titolo-esami"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Vai ai tuoi esami →",
+          "tipo": "apri",
+          "valore": "torna.html#titolo-esami"
+        }
+      ],
+      "cerca": {
+        "fonti": 2,
+        "racconti": 0
+      }
+    },
+    {
+      "id": "partenza-aula",
+      "meta": "es-malaga",
+      "scenario": "aula",
+      "pagine": [
+        "index",
+        "destinazione",
+        "preparati",
+        "vivi",
+        "torna"
+      ],
+      "parole": [
+        "quando parto",
+        "quando si parte",
+        "quando partiamo",
+        "data di partenza",
+        "che giorno parto",
+        "orario del volo",
+        "volo",
+        "voli",
+        "bergamo",
+        "malpensa",
+        "aeroporto"
+      ],
+      "testo": "Nella demo parti **{partenzaAula}**: {compagnia}, {aeroportoPartenza} **{oraPartenza} → Málaga {oraArrivo}**, {durataVolo} · esempio [1]. {alternativa}. Dall’aeroporto: {dallaeroporto}. Il rientro è il **{fineAula}** · esempio.",
+      "fonti": [
+        {
+          "tipo": "demo",
+          "titolo": "Scenario IULM–Málaga 2027/28",
+          "dettaglio": "volo e date del soggiorno · esempio",
+          "link": "data/demo-aula.json"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Apri Il volo →",
+          "tipo": "apri",
+          "valore": "preparati.html#compito-volo"
+        }
+      ],
+      "cerca": {
+        "fonti": 1,
+        "racconti": 0
+      }
+    },
+    {
+      "id": "esami-aula",
+      "meta": "es-malaga",
+      "scenario": "aula",
+      "pagine": [
+        "index",
+        "destinazione",
+        "preparati",
+        "vivi",
+        "torna"
+      ],
+      "parole": [
+        "quando ho gli esami",
+        "quando sono gli esami",
+        "quando si fanno gli esami",
+        "date degli esami",
+        "sessione degli esami",
+        "sessione di gennaio",
+        "esami di gennaio",
+        "esami"
+      ],
+      "testo": "Per il 1° semestre 2027/28 a Málaga, gli esami si tengono **dal {esamiDal} al {esamiAl}** · stima [1]. Le lezioni finiscono il {ultimaLezione} · stima.",
+      "fonti": [
+        {
+          "tipo": "demo",
+          "titolo": "Scenario IULM–Málaga 2027/28",
+          "dettaglio": "calendario UMA 2027/28 · stima",
+          "link": "data/demo-aula.json"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Vai ai tuoi esami →",
+          "tipo": "apri",
+          "valore": "torna.html#titolo-esami"
+        }
+      ],
+      "cerca": {
+        "fonti": 1,
+        "racconti": 0
+      }
+    },
+    {
+      "id": "borsa-aula",
+      "meta": "es-malaga",
+      "scenario": "aula",
+      "pagine": [
+        "index",
+        "destinazione",
+        "preparati",
+        "vivi",
+        "torna"
+      ],
+      "parole": [
+        "borsa",
+        "quanto prendo di borsa",
+        "quant e la borsa",
+        "quanto vale la borsa",
+        "importo della borsa"
+      ],
+      "testo": "Per il soggiorno della demo, **circa {mensileBorsa} al mese, circa {totaleBorsa} in tutto** · stima [1]. La cifra usa l’importo 2026/27 per la Spagna; quella del 2027/28 esce con il bando.",
+      "fonti": [
+        {
+          "tipo": "demo",
+          "titolo": "Scenario IULM–Málaga 2027/28",
+          "dettaglio": "importi INDIRE 2026/27 · stima per il 2027/28",
+          "link": "data/demo-aula.json"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Apri La borsa →",
+          "tipo": "apri",
+          "valore": "preparati.html#compito-borsa"
+        }
+      ],
+      "cerca": {
+        "fonti": 1,
+        "racconti": 0
+      }
+    },
+    {
+      "id": "scadenze-aula",
+      "meta": "es-malaga",
+      "scenario": "aula",
+      "pagine": [
+        "index",
+        "destinazione",
+        "preparati",
+        "vivi",
+        "torna"
+      ],
+      "parole": [
+        "scadenze",
+        "quando scade la candidatura",
+        "quando esce il bando",
+        "test di lingua iulm",
+        "scadenza del bando",
+        "graduatoria"
+      ],
+      "testo": "Per lo scenario IULM 2027/28, prenota il test di lingua entro il **{testLingua}**. Il bando è previsto a **{meseBando}** [1]. Candidatura entro il **{candidatura}** e graduatoria entro il **{graduatoria}** · stime.",
+      "fonti": [
+        {
+          "tipo": "demo",
+          "titolo": "Scenario IULM–Málaga 2027/28",
+          "dettaglio": "scadenze IULM e stime della demo",
+          "link": "data/demo-aula.json"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Vai alle scadenze →",
+          "tipo": "apri",
+          "valore": "preparati.html#compito-test-lingua-iulm"
+        }
+      ],
+      "cerca": {
+        "fonti": 1,
+        "racconti": 0
+      }
+    },
+    {
+      "id": "lezioni-aula",
+      "meta": "es-malaga",
+      "scenario": "aula",
+      "pagine": [
+        "index",
+        "destinazione",
+        "preparati",
+        "vivi",
+        "torna"
+      ],
+      "parole": [
+        "quando iniziano le lezioni",
+        "quando iniziano i corsi",
+        "primo giorno di lezione",
+        "inizio delle lezioni",
+        "fine delle lezioni"
+      ],
+      "testo": "Nella demo le lezioni alla UMA vanno dal **{primaLezione}** al **{ultimaLezione}** · stima [1].",
+      "fonti": [
+        {
+          "tipo": "demo",
+          "titolo": "Scenario IULM–Málaga 2027/28",
+          "dettaglio": "calendario UMA 2027/28 · stima",
+          "link": "data/demo-aula.json"
+        }
+      ],
+      "azioni": [
+        {
+          "testo": "Vai ai primi giorni →",
+          "tipo": "apri",
+          "valore": "vivi.html#compito-inizio-lezioni"
+        }
+      ],
+      "cerca": {
+        "fonti": 1,
+        "racconti": 0
+      }
+    }
+  ]
+}

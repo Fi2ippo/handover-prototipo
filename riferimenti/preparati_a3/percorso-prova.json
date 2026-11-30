@@ -1,0 +1,456 @@
+{
+  "nota": "dati di esempio · scenario demo: IULM (Milano) → Universidad de Málaga, 1° semestre 2027/28",
+  "preparati": [
+    {
+      "titolo": "Prima del bando",
+      "periodo": "autunno 2026 · inverno 2027",
+      "compiti": [
+        {
+          "id": "test-lingua-iulm",
+          "titolo": "Iscriviti al test di lingua IULM",
+          "descrizione": "serve se non hai già un certificato di spagnolo",
+          "fonte": "IULM",
+          "scadenza": "2026-10-31",
+          "mostraScadenza": true,
+          "passi": [
+            "Prenota il test sul sito della IULM",
+            "Ripassa lo spagnolo di base",
+            "Fai il test e salva il risultato"
+          ]
+        },
+        {
+          "id": "bando",
+          "titolo": "Leggi il bando Erasmus 2027/28",
+          "descrizione": "regole e mete escono a gennaio 2027",
+          "fonte": "IULM",
+          "scadenza": "2027-01-29",
+          "passi": [
+            "Apri il bando sul sito della IULM",
+            "Cerca Málaga nell'elenco delle mete",
+            "Segna la scadenza della candidatura"
+          ]
+        },
+        {
+          "id": "candidatura",
+          "titolo": "Invia la candidatura",
+          "descrizione": "scegli le mete in ordine di preferenza, Málaga per prima",
+          "fonte": "IULM",
+          "scadenza": "2027-02-26",
+          "mostraScadenza": true,
+          "passi": [
+            "Scegli fino a tre mete, Málaga per prima",
+            "Allega il risultato del test di lingua",
+            "Invia la domanda e salva la ricevuta"
+          ]
+        },
+        {
+          "id": "graduatoria",
+          "titolo": "Controlla la graduatoria",
+          "descrizione": "scopri se Málaga è tua",
+          "fonte": "IULM",
+          "scadenza": "2027-03-31",
+          "passi": [
+            "Controlla l'email e il sito della IULM",
+            "Cerca il tuo nome e la meta assegnata",
+            "Se Málaga è tua, preparati ad accettare"
+          ]
+        }
+      ],
+      "fase": "Il bando",
+      "mesi": "ottobre – marzo"
+    },
+    {
+      "titolo": "Hai la meta",
+      "periodo": "da aprile a luglio 2027",
+      "compiti": [
+        {
+          "id": "borsa",
+          "titolo": "Accetta la borsa Erasmus",
+          "descrizione": "firmi l'accordo con IULM: circa 350 € al mese per la Spagna",
+          "fonte": "IULM",
+          "scadenza": "2027-04-16",
+          "mostraScadenza": true,
+          "passi": [
+            "Leggi l'accordo con la IULM",
+            "Controlla l'importo: circa 350 € al mese",
+            "Firma e conserva una copia"
+          ]
+        },
+        {
+          "id": "nomina",
+          "titolo": "IULM ti segnala alla UMA",
+          "descrizione": "la «nomination»: la fa l'ufficio, tu controlli l'email",
+          "fonte": "IULM · UMA",
+          "scadenza": "2027-06-15",
+          "passi": [
+            "Controlla che la IULM ti abbia segnalato",
+            "Aspetta l'email della UMA",
+            "Salva le credenziali che ricevi"
+          ]
+        },
+        {
+          "id": "iscrizione",
+          "titolo": "Iscriviti alla Universidad de Málaga",
+          "descrizione": "il modulo online per gli studenti in arrivo (EMI)",
+          "fonte": "UMA",
+          "scadenza": "2027-06-30",
+          "mostraScadenza": true,
+          "passi": [
+            "Entra nel modulo online della UMA",
+            "Carica documento e foto",
+            "Invia e salva la conferma"
+          ]
+        },
+        {
+          "id": "volo",
+          "titolo": "Prenota il volo",
+          "descrizione": "Bergamo o Malpensa → Málaga, 2 ore e 40 senza scali",
+          "fonte": "ESN",
+          "scadenza": "2027-07-09",
+          "mostraFonte": false,
+          "passi": [
+            "Confronta Bergamo e Malpensa",
+            "Prenota con almeno 2 mesi di anticipo",
+            "Salva la carta d'imbarco"
+          ]
+        },
+        {
+          "id": "learning-agreement",
+          "titolo": "Firma il Learning Agreement",
+          "descrizione": "gli esami che farai, approvati da IULM e UMA",
+          "fonte": "IULM · UMA",
+          "scadenza": "2027-07-15",
+          "mostraScadenza": true,
+          "guida": "destinazione.html#racconti",
+          "approfondimento": "È il patto su quali esami farai a Málaga e come verranno riconosciuti a Milano. Lo firmate in tre: tu, IULM e UMA. Gli esami si scelgono sulla piattaforma della UMA da fine giugno.",
+          "punti": [
+            "l'elenco degli esami della Facultad de Ciencias de la Comunicación",
+            "le equivalenze con i tuoi esami IULM",
+            "la firma del tuo coordinatore"
+          ],
+          "passi": [
+            "Scegli gli esami della UMA",
+            "Trova le equivalenze con i tuoi esami IULM",
+            "Fallo firmare al tuo coordinatore"
+          ]
+        },
+        {
+          "id": "test-ols",
+          "titolo": "Fai il test di lingua online",
+          "descrizione": "il test di spagnolo sulla piattaforma UE",
+          "fonte": "UE",
+          "scadenza": "2027-07-30",
+          "passi": [
+            "Apri l'email della piattaforma UE",
+            "Fai il test di spagnolo",
+            "Conserva il risultato"
+          ]
+        }
+      ],
+      "fase": "La meta",
+      "mesi": "aprile – luglio"
+    },
+    {
+      "titolo": "Prima di partire",
+      "periodo": "agosto 2027",
+      "compiti": [
+        {
+          "id": "documenti",
+          "titolo": "Controlla i documenti",
+          "descrizione": "carta d'identità valida e tessera sanitaria europea",
+          "scadenza": "2027-08-02",
+          "fonte": "UE",
+          "mostraFonte": false,
+          "passi": [
+            "Controlla la scadenza della carta d'identità",
+            "Porta la tessera sanitaria europea",
+            "Fai una copia digitale di tutto"
+          ]
+        },
+        {
+          "id": "casa",
+          "titolo": "Trova casa",
+          "descrizione": "il passo più difficile, dicono gli studenti",
+          "fonte": "ESN",
+          "credito": "studenti",
+          "scadenza": "2027-08-06",
+          "guida": "casa.html",
+          "punti": [
+            "scegli la zona: Teatinos o il Centro",
+            "fissa le visite prima di pagare",
+            "chiedi un contratto scritto"
+          ],
+          "passi": [
+            "Scegli la zona: Teatinos o il Centro",
+            "Fissa le visite prima di pagare",
+            "Chiedi un contratto scritto"
+          ]
+        },
+        {
+          "id": "assicurazione",
+          "titolo": "Pensa a un'assicurazione in più",
+          "descrizione": "infortuni e responsabilità civile",
+          "scadenza": "2027-08-20",
+          "fonte": "IULM",
+          "mostraFonte": false,
+          "passi": [
+            "Controlla cosa copre già la IULM",
+            "Scegli una polizza per infortuni e responsabilità civile",
+            "Salva il numero da chiamare"
+          ]
+        },
+        {
+          "id": "whatsapp",
+          "titolo": "Entra nel gruppo WhatsApp",
+          "descrizione": "le uscite si organizzano lì",
+          "fonte": "ESN",
+          "scadenza": "2027-08-25",
+          "guida": "vivi.html#gruppo",
+          "passi": [
+            "Apri il link del gruppo ESN Málaga",
+            "Presentati in due righe",
+            "Segna la prima uscita"
+          ]
+        },
+        {
+          "id": "pagamenti",
+          "titolo": "Scegli come pagare",
+          "descrizione": "una carta senza commissioni all'estero",
+          "scadenza": "2027-08-27",
+          "fonte": "ESN",
+          "mostraFonte": false,
+          "passi": [
+            "Scegli una carta senza commissioni all'estero",
+            "Attivala prima di partire",
+            "Tieni una seconda carta di riserva"
+          ]
+        },
+        {
+          "id": "valigia",
+          "titolo": "Prepara la valigia",
+          "descrizione": "a settembre fa ancora caldo: costume e crema solare, poi una giacca per dicembre",
+          "scadenza": "2027-09-03",
+          "fonte": "ESN",
+          "mostraFonte": false,
+          "passi": [
+            "Costume e crema solare per settembre",
+            "Una giacca per dicembre",
+            "Adattatore e documenti nel bagaglio a mano"
+          ]
+        }
+      ],
+      "fase": "La partenza",
+      "mesi": "agosto – settembre"
+    }
+  ],
+  "vivi": [
+    {
+      "id": "certificato-arrivo",
+      "titolo": "Certificato di arrivo",
+      "descrizione": "fallo firmare all'ufficio per gli studenti in arrivo della UMA, a Teatinos",
+      "fonte": "UMA",
+      "scadenza": "2027-09-10"
+    },
+    {
+      "id": "tessera-bus",
+      "titolo": "La tessera dei bus",
+      "descrizione": "la ricarichi e paghi meno a viaggio",
+      "fonte": "ESN",
+      "scadenza": "2027-09-13"
+    },
+    {
+      "id": "inizio-lezioni",
+      "titolo": "Primo giorno di lezione",
+      "descrizione": "Facultad de Ciencias de la Comunicación, Teatinos (data stimata)",
+      "fonte": "UMA",
+      "scadenza": "2027-09-20"
+    },
+    {
+      "id": "comune",
+      "titolo": "Iscriviti al comune",
+      "descrizione": "l'«empadronamiento»: serve per alcune pratiche e sconti",
+      "fonte": "UMA",
+      "scadenza": "2027-10-01",
+      "approfondimento": "Chiedi all'ufficio per gli studenti in arrivo quali documenti portare e come prenotare l'appuntamento al comune."
+    },
+    {
+      "id": "controlla-learning-agreement",
+      "titolo": "Controlla il Learning Agreement",
+      "descrizione": "se gli orari non tornano, cambialo nelle prime settimane",
+      "fonte": "IULM · UMA",
+      "scadenza": "2027-10-08"
+    },
+    {
+      "id": "registrazione-ue",
+      "titolo": "Registrati come cittadino UE",
+      "descrizione": "obbligatorio se resti più di 3 mesi in Spagna",
+      "fonte": "UE",
+      "scadenza": "2027-12-03"
+    },
+    {
+      "id": "esami",
+      "titolo": "Esami di gennaio",
+      "descrizione": "prima sessione del 1° semestre (date stimate)",
+      "fonte": "UMA",
+      "scadenza": "2028-01-21"
+    }
+  ],
+  "torna": [
+    {
+      "id": "certificato-fine",
+      "titolo": "Certificato di fine periodo",
+      "descrizione": "le date vere del tuo Erasmus, firmate dalla UMA",
+      "fonte": "UMA",
+      "scadenza": "2028-01-28"
+    },
+    {
+      "id": "riconsegna-casa",
+      "titolo": "Riconsegna la casa",
+      "descrizione": "foto delle stanze e caparra restituita",
+      "fonte": "ESN",
+      "scadenza": "2028-01-31"
+    },
+    {
+      "id": "questionario-ue",
+      "titolo": "Questionario finale dell'UE",
+      "descrizione": "arriva per email, serve per chiudere la borsa",
+      "fonte": "UE",
+      "scadenza": "2028-02-15"
+    },
+    {
+      "id": "transcript",
+      "titolo": "Transcript of Records",
+      "descrizione": "i voti degli esami: lo manda la UMA alla IULM, di solito da metà marzo",
+      "fonte": "UMA",
+      "scadenza": "2028-03-15"
+    },
+    {
+      "id": "riconoscimento",
+      "titolo": "Riconoscimento degli esami",
+      "descrizione": "IULM converte i voti e li mette nel tuo libretto",
+      "fonte": "IULM",
+      "scadenza": "2028-04-14"
+    }
+  ],
+  "esami": [
+    {
+      "aMalaga": "Creatividad Publicitaria",
+      "aMilano": "Linguaggi della pubblicità",
+      "crediti": 6,
+      "voto": "9 → 28",
+      "riconosciuto": true
+    },
+    {
+      "aMalaga": "Comunicación Audiovisual",
+      "aMilano": "Linguaggi audiovisivi",
+      "crediti": 6,
+      "voto": "8 → 27",
+      "riconosciuto": true
+    },
+    {
+      "aMalaga": "Fotografía Publicitaria",
+      "aMilano": "Laboratorio di fotografia",
+      "crediti": 6,
+      "voto": "9,5 → 30",
+      "riconosciuto": true
+    },
+    {
+      "aMalaga": "Español B1",
+      "aMilano": "Lingua spagnola",
+      "crediti": 4,
+      "voto": "—",
+      "riconosciuto": false
+    }
+  ],
+  "fonti": [
+    {
+      "sigla": "IULM",
+      "titolo": "Il bando della tua università",
+      "descrizione": "scadenze e documenti"
+    },
+    {
+      "sigla": "UMA",
+      "titolo": "Universidad de Málaga",
+      "descrizione": "ufficio per gli studenti in arrivo"
+    },
+    {
+      "sigla": "ESN",
+      "titolo": "ESN Málaga",
+      "descrizione": "gruppo, eventi e primi giorni"
+    },
+    {
+      "sigla": "UE",
+      "titolo": "Erasmus+ · Commissione europea",
+      "descrizione": "regole della borsa"
+    }
+  ],
+  "racconti": {
+    "preparati": [
+      {
+        "frase": "Aspettate gli orari della UMA prima di chiudere il Learning Agreement: a me due esami si sovrapponevano.",
+        "nome": "Marta",
+        "universita": "IULM",
+        "periodo": "Autunno 2025"
+      },
+      {
+        "frase": "Ho preso il volo a maggio e l'ho pagato un terzo rispetto ai miei amici.",
+        "nome": "Luca",
+        "universita": "Padova",
+        "periodo": "Autunno 2025"
+      }
+    ],
+    "casa": [
+      {
+        "frase": "Cercate a Teatinos, non in centro: risparmi e vai a lezione a piedi.",
+        "nome": "Giulia",
+        "universita": "IULM",
+        "periodo": "Autunno 2025"
+      },
+      {
+        "frase": "Ho visto 5 stanze in due giorni e ho scelto quella con il terrazzo. Da lontano non l'avrei mai trovata.",
+        "nome": "Sara",
+        "universita": "Bologna",
+        "periodo": "Autunno 2025"
+      }
+    ],
+    "vivi": [
+      {
+        "tema": "Amici",
+        "frase": "Il martedì il gruppo va a fare intercambio di lingua: è lì che ho conosciuto i miei amici spagnoli.",
+        "nome": "Giulia",
+        "universita": "IULM",
+        "periodo": "Autunno 2025"
+      },
+      {
+        "tema": "Soldi",
+        "frase": "La spesa costa meno al mercato di Atarazanas che al supermercato.",
+        "nome": "Luca",
+        "universita": "Padova",
+        "periodo": "Autunno 2025"
+      },
+      {
+        "tema": "Casa",
+        "frase": "A dicembre di sera fa freddo in casa: portatevi un pigiama pesante.",
+        "nome": "Marta",
+        "universita": "IULM",
+        "periodo": "Autunno 2025"
+      }
+    ]
+  },
+  "uscite": [
+    {
+      "foto": "uscita-1.jpg",
+      "credito": "Maksim Shutov · Unsplash",
+      "tipo": "gita di un giorno",
+      "titolo": "Caminito del Rey",
+      "descrizione": "Il sentiero sospeso nella gola, a un'ora da Málaga. Si prenota prima."
+    },
+    {
+      "foto": "uscita-3.jpg",
+      "credito": "Susie Mullen · Unsplash",
+      "tipo": "weekend",
+      "titolo": "Granada e l'Alhambra",
+      "descrizione": "Due ore di pullman. Il gruppo la organizza ogni semestre."
+    }
+  ]
+}

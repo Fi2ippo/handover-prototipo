@@ -1,0 +1,2942 @@
+{
+ "fonte": "Elenco ufficiale ECHE della Commissione europea, 24/09/2026 (solo Italia)",
+ "nota": "Tutti gli istituti italiani con la Carta Erasmus per l'istruzione superiore.",
+ "istituti": [
+  {
+   "codice": "I BOLOGNA01",
+   "nome": "Alma Mater Studiorum - Università di Bologna",
+   "breve": "Università di Bologna",
+   "citta": "Bologna",
+   "partenza": "it-bologna",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA48",
+   "nome": "European Law and Governance University",
+   "breve": "European Law and Governance University",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I FIESOLE01",
+   "nome": "European University Institute",
+   "breve": "European University Institute",
+   "citta": "Fiesole",
+   "partenza": null,
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA49",
+   "nome": "International Campus University srl",
+   "breve": "International Campus University srl",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I BORGOM01",
+   "nome": "Istituto Ad Ordinamento Universitario \"Scuola Europea\" Salvo d'Acquisto",
+   "breve": "Istituto Ad Ordinamento Universitario \"Scuola Europea\" Salvo d'Acquisto",
+   "citta": "Borgomanero",
+   "partenza": "it-borgomanero",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I PAVIA03",
+   "nome": "Istituto Universitario di Studi Superiori ( I.u.s.s.) di Pavia",
+   "breve": "Istituto Universitario di Studi Superiori ( I.u.s.s.) di Pavia",
+   "citta": "Pavia",
+   "partenza": "it-pavia",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ENNA01",
+   "nome": "Libera Università degli Studi di Enna Kore",
+   "breve": "Libera Università degli Studi di Enna Kore",
+   "citta": "Enna",
+   "partenza": "it-enna",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I BOLZANO01",
+   "nome": "Libera Università di Bolzano",
+   "breve": "Libera Università di Bolzano",
+   "citta": "Bolzano",
+   "partenza": "it-bolzano",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I MILANO05",
+   "nome": "Libera Università di Lingue e Comunicazione IULM",
+   "breve": "Libera Università di Lingue e Comunicazione IULM",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA04",
+   "nome": "Libera Università Maria Santissimaassunta",
+   "breve": "Libera Università Maria Santissimaassunta",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA26",
+   "nome": "Link Campus University",
+   "breve": "Link Campus University",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA03",
+   "nome": "LUISS Libera Università Internazionale degli Studi Sociali Guido Carli",
+   "breve": "LUISS Libera Università Internazionale degli Studi Sociali Guido Carli",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ANCONA02",
+   "nome": "Poliarte Politecnico delle arti SRL",
+   "breve": "Poliarte Politecnico delle arti SRL",
+   "citta": "Ancona",
+   "partenza": "it-ancona",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I BERGAMO03",
+   "nome": "Politecnico delle Arti di Bergamo",
+   "breve": "Politecnico delle Arti di Bergamo",
+   "citta": "Bergamo",
+   "partenza": "it-bergamo",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I BARI05",
+   "nome": "Politecnico di Bari",
+   "breve": "Politecnico di Bari",
+   "citta": "Bari",
+   "partenza": "it-bari",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I MILANO02",
+   "nome": "Politecnico di Milano",
+   "breve": "Politecnico di Milano",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I TORINO02",
+   "nome": "Politecnico di Torino",
+   "breve": "Politecnico di Torino",
+   "citta": "Torino",
+   "partenza": "it-turin",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA25",
+   "nome": "Rome University of Fine Arts",
+   "breve": "Rome University of Fine Arts",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I LUCCA04",
+   "nome": "Scuola IMT (Istituzioni, Mercati, Tecnologie) Alti Studi di Lucca",
+   "breve": "Scuola IMT (Istituzioni, Mercati, Tecnologie) Alti Studi di Lucca",
+   "citta": "Lucca",
+   "partenza": null,
+   "tipo": "universita"
+  },
+  {
+   "codice": "I PISA02",
+   "nome": "Scuola Normale Superiore",
+   "breve": "Scuola Normale Superiore",
+   "citta": "Pisa",
+   "partenza": "it-pisa",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I PISA03",
+   "nome": "Scuola Superiore di Studi Universitari e di Perfezionamento S Anna",
+   "breve": "Scuola Superiore di Studi Universitari e di Perfezionamento S Anna",
+   "citta": "Pisa",
+   "partenza": "it-pisa",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I CAMPOBA05",
+   "nome": "Scuola Superiore Universitaria per Mediatori Linguistici del Molise SRL",
+   "breve": "Scuola Superiore Universitaria per Mediatori Linguistici del Molise SRL",
+   "citta": "Campobasso",
+   "partenza": "it-campobasso",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA40",
+   "nome": "Unicamillus - Saint Camillus International University Of Health And Medical Sciences",
+   "breve": "Saint Camillus International University Of Health And Medical Sciences",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I VENEZIA01",
+   "nome": "Università Ca' Foscari Venezia",
+   "breve": "Università Ca' Foscari Venezia",
+   "citta": "Venezia",
+   "partenza": "it-venice",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA14",
+   "nome": "Università Campus Bio Medico di Roma",
+   "breve": "Università Campus Bio Medico di Roma",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I CASTELL01",
+   "nome": "Università Carlo Cattaneo - Liuc",
+   "breve": "Università Carlo Cattaneo",
+   "citta": "Castellanza",
+   "partenza": "it-castellanza",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I MILANO03",
+   "nome": "Università Cattolica del Sacro Cuore",
+   "breve": "Università Cattolica del Sacro Cuore",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I MILANO04",
+   "nome": "Università Commerciale Luigi Bocconi",
+   "breve": "Università Commerciale Luigi Bocconi",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I CAMPOBA01",
+   "nome": "Università degli Studi del Molise",
+   "breve": "Università del Molise",
+   "citta": "Campobasso",
+   "partenza": "it-campobasso",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I VERCELL01",
+   "nome": "Università degli Studi del Piemonte Orientale Amedeo Avogadro",
+   "breve": "Università del Piemonte Orientale Amedeo Avogadro",
+   "citta": "Vercelli",
+   "partenza": "it-vercelli",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I BENEVEN02",
+   "nome": "Università degli Studi del Sannio",
+   "breve": "Università del Sannio",
+   "citta": "Benevento",
+   "partenza": "it-benevento",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I L-AQUIL01",
+   "nome": "Università degli Studi dell'Aquila",
+   "breve": "Università dell'Aquila",
+   "citta": "L Aquila",
+   "partenza": null,
+   "tipo": "universita"
+  },
+  {
+   "codice": "I VARESE02",
+   "nome": "Università degli Studi dell'Insubria",
+   "breve": "Università dell'Insubria",
+   "citta": "Varese",
+   "partenza": "it-varese",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I POTENZA01",
+   "nome": "Università degli Studi della Basilicata",
+   "breve": "Università della Basilicata",
+   "citta": "Potenza",
+   "partenza": "it-potenza",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I NAPOLI09",
+   "nome": "Università degli Studi della Campania Luigi Vanvitelli",
+   "breve": "Università della Campania Luigi Vanvitelli",
+   "citta": "Caserta",
+   "partenza": "it-caserta",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I SAN-MAR01",
+   "nome": "Università degli Studi della Repubblica di San Marino",
+   "breve": "Università della Repubblica di San Marino",
+   "citta": "San Marino",
+   "partenza": null,
+   "tipo": "universita"
+  },
+  {
+   "codice": "I VITERBO01",
+   "nome": "Università degli Studi della Tuscia",
+   "breve": "Università della Tuscia",
+   "citta": "Viterbo",
+   "partenza": "it-viterbo",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I BARI01",
+   "nome": "Università degli Studi di Bari Aldo Moro",
+   "breve": "Università di Bari Aldo Moro",
+   "citta": "Bari",
+   "partenza": "it-bari",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I BRESCIA01",
+   "nome": "Università degli Studi di Brescia",
+   "breve": "Università di Brescia",
+   "citta": "Brescia",
+   "partenza": "it-brescia",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I CAGLIAR01",
+   "nome": "Università degli Studi di Cagliari",
+   "breve": "Università di Cagliari",
+   "citta": "Cagliari",
+   "partenza": "it-cagliari",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I CAMERIN01",
+   "nome": "Università degli Studi di Camerino",
+   "breve": "Università di Camerino",
+   "citta": "Camerino",
+   "partenza": "it-camerino",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I CASSINO01",
+   "nome": "Università degli Studi di Cassino e del Lazio Meridionale",
+   "breve": "Università di Cassino e del Lazio Meridionale",
+   "citta": "Cassino",
+   "partenza": "it-cassino",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I CATANIA01",
+   "nome": "Università degli Studi di Catania",
+   "breve": "Università di Catania",
+   "citta": "Catania",
+   "partenza": "it-catania",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I FERRARA01",
+   "nome": "Università degli Studi di Ferrara",
+   "breve": "Università di Ferrara",
+   "citta": "Ferrara",
+   "partenza": "it-ferrara",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I FIRENZE01",
+   "nome": "Università degli Studi di Firenze",
+   "breve": "Università di Firenze",
+   "citta": "Firenze",
+   "partenza": "it-florence",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I FOGGIA03",
+   "nome": "Università degli Studi di Foggia",
+   "breve": "Università di Foggia",
+   "citta": "Foggia",
+   "partenza": "it-foggia",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I GENOVA01",
+   "nome": "Università degli Studi di Genova",
+   "breve": "Università di Genova",
+   "citta": "Genova",
+   "partenza": "it-genoa",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I MACERAT01",
+   "nome": "Università degli Studi di Macerata",
+   "breve": "Università di Macerata",
+   "citta": "Macerata",
+   "partenza": "it-macerata",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I MESSINA01",
+   "nome": "Università degli Studi di Messina",
+   "breve": "Università di Messina",
+   "citta": "Messina",
+   "partenza": "it-messina",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I MILANO01",
+   "nome": "Università degli Studi di Milano",
+   "breve": "Università di Milano",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I MODENA01",
+   "nome": "Università degli Studi di Modena e Reggio Emilia",
+   "breve": "Università di Modena e Reggio Emilia",
+   "citta": "Modena",
+   "partenza": "it-modena",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I NAPOLI01",
+   "nome": "Università degli Studi di Napoli Federico Ii",
+   "breve": "Università di Napoli Federico Ii",
+   "citta": "Napoli",
+   "partenza": "it-naples",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I NAPOLI02",
+   "nome": "Università degli Studi di Napoli l'Orientale",
+   "breve": "Università di Napoli l'Orientale",
+   "citta": "Napoli",
+   "partenza": "it-naples",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I NAPOLI03",
+   "nome": "Università degli Studi di Napoli Parthenope",
+   "breve": "Università di Napoli Parthenope",
+   "citta": "Napoli",
+   "partenza": "it-naples",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I PADOVA01",
+   "nome": "Università degli Studi di Padova",
+   "breve": "Università di Padova",
+   "citta": "Padova",
+   "partenza": "it-padova",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I PALERMO01",
+   "nome": "Università degli Studi di Palermo",
+   "breve": "Università di Palermo",
+   "citta": "Palermo",
+   "partenza": "it-palermo",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I PARMA01",
+   "nome": "Università degli Studi di Parma",
+   "breve": "Università di Parma",
+   "citta": "Parma",
+   "partenza": "it-parma",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I PAVIA01",
+   "nome": "Università degli Studi di Pavia",
+   "breve": "Università di Pavia",
+   "citta": "Pavia",
+   "partenza": "it-pavia",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I PERUGIA01",
+   "nome": "Università degli Studi di Perugia",
+   "breve": "Università di Perugia",
+   "citta": "Perugia",
+   "partenza": "it-perugia",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA05",
+   "nome": "Università degli Studi di Roma Foro Italico",
+   "breve": "Università di Roma Foro Italico",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA01",
+   "nome": "Università degli Studi di Roma la Sapienza",
+   "breve": "Università di Roma la Sapienza",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA02",
+   "nome": "Università degli Studi di Roma Tor Vergata",
+   "breve": "Università di Roma Tor Vergata",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA27",
+   "nome": "Università degli Studi di Roma Unitelma Sapienza",
+   "breve": "Università di Roma Unitelma Sapienza",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I SALERNO01",
+   "nome": "Università degli Studi di Salerno",
+   "breve": "Università di Salerno",
+   "citta": "Fisciano Sa",
+   "partenza": null,
+   "tipo": "universita"
+  },
+  {
+   "codice": "I SASSARI01",
+   "nome": "Università degli Studi di Sassari",
+   "breve": "Università di Sassari",
+   "citta": "Sassari",
+   "partenza": "it-sassari",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I BRA01",
+   "nome": "Università degli Studi di Scienze Gastronomiche",
+   "breve": "Università di Scienze Gastronomiche",
+   "citta": "Bra",
+   "partenza": "it-bra",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I SIENA01",
+   "nome": "Università degli Studi di Siena",
+   "breve": "Università di Siena",
+   "citta": "Siena",
+   "partenza": "it-siena",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I TERAMO01",
+   "nome": "Università degli Studi di Teramo",
+   "breve": "Università di Teramo",
+   "citta": "Teramo",
+   "partenza": "it-teramo",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I TORINO01",
+   "nome": "Università degli Studi di Torino",
+   "breve": "Università di Torino",
+   "citta": "Torino",
+   "partenza": "it-turin",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I TRENTO01",
+   "nome": "Università degli Studi di Trento",
+   "breve": "Università di Trento",
+   "citta": "Trento",
+   "partenza": "it-trento",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I TRIESTE01",
+   "nome": "Università degli Studi di Trieste",
+   "breve": "Università di Trieste",
+   "citta": "Trieste",
+   "partenza": "it-trieste",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I UDINE01",
+   "nome": "Università degli Studi di Udine",
+   "breve": "Università di Udine",
+   "citta": "Udine",
+   "partenza": "it-udine",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I URBINO01",
+   "nome": "Università degli Studi di Urbino Carlo Bo",
+   "breve": "Università di Urbino Carlo Bo",
+   "citta": "Urbino",
+   "partenza": "it-urbino",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I VERONA01",
+   "nome": "Università degli Studi di Verona",
+   "breve": "Università di Verona",
+   "citta": "Verona",
+   "partenza": "it-verona",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I CHIETI01",
+   "nome": "Università degli Studi Gabriele d'Annunzio di Chieti-pescara",
+   "breve": "Università Gabriele d'Annunzio di Chieti-pescara",
+   "citta": "Chieti",
+   "partenza": "it-chieti",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I BENEVEN04",
+   "nome": "Università degli studi Giustino Fortunato",
+   "breve": "Università degli studi Giustino Fortunato",
+   "citta": "Benevento",
+   "partenza": "it-benevento",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA21",
+   "nome": "Università degli Studi Guglielmo Marconi - Telematica",
+   "breve": "Università Guglielmo Marconi",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA20",
+   "nome": "Università degli Studi Internazionali di Roma",
+   "breve": "Università Internazionali di Roma",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I CATANZA02",
+   "nome": "Università degli Studi Magna Graecia di Catanzaro",
+   "breve": "Università Magna Graecia di Catanzaro",
+   "citta": "Catanzaro",
+   "partenza": "it-catanzaro",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I REGGIO01",
+   "nome": "Università degli Studi Mediterranea di Reggio Calabria",
+   "breve": "Università Mediterranea di Reggio Calabria",
+   "citta": "Reggio Calabria",
+   "partenza": "it-reggio-calabria",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA31",
+   "nome": "Università degli Studi Niccolo Cusano Telematica Roma",
+   "breve": "Università Niccolo Cusano Telematica Roma",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA16",
+   "nome": "Università degli Studi Roma Tre",
+   "breve": "Università Roma Tre",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I NAPOLI04",
+   "nome": "Università degli Studi Suor Orsola Benincasa",
+   "breve": "Università Suor Orsola Benincasa",
+   "citta": "Napoli",
+   "partenza": "it-naples",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I LECCE01",
+   "nome": "Università del Salento",
+   "breve": "Università del Salento",
+   "citta": "Lecce",
+   "partenza": "it-lecce",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I COSENZA01",
+   "nome": "Università della Calabria",
+   "breve": "Università della Calabria",
+   "citta": "Arcavacata di Rende",
+   "partenza": null,
+   "tipo": "universita"
+  },
+  {
+   "codice": "I AOSTA02",
+   "nome": "Università della Valle d'Aosta",
+   "breve": "Università della Valle d'Aosta",
+   "citta": "Aosta",
+   "partenza": "it-aosta",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I PISA01",
+   "nome": "Università di Pisa",
+   "breve": "Università di Pisa",
+   "citta": "Pisa",
+   "partenza": "it-pisa",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I MILANO21",
+   "nome": "Università Humanitas",
+   "breve": "Università Humanitas",
+   "citta": "Pieve Emanuele",
+   "partenza": null,
+   "tipo": "universita"
+  },
+  {
+   "codice": "I VENEZIA02",
+   "nome": "Università Iuav di Venezia",
+   "breve": "Università Iuav di Venezia",
+   "citta": "Venezia",
+   "partenza": "it-venice",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I PERUGIA06",
+   "nome": "Università per Stranieri di Perugia",
+   "breve": "Università per Stranieri di Perugia",
+   "citta": "Perugia",
+   "partenza": "it-perugia",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I SIENA02",
+   "nome": "Università per Stranieri di Siena",
+   "breve": "Università per Stranieri di Siena",
+   "citta": "Siena",
+   "partenza": "it-siena",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ANCONA01",
+   "nome": "Università Politecnica delle Marche",
+   "breve": "Università Politecnica delle Marche",
+   "citta": "Ancona",
+   "partenza": "it-ancona",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I FIRENZE09",
+   "nome": "Università Telematica degli Studi Iul",
+   "breve": "Università Telematica degli Studi Iul",
+   "citta": "Firenze",
+   "partenza": "it-florence",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I COMO05",
+   "nome": "Università Telematica E-campus",
+   "breve": "Università Telematica E-campus",
+   "citta": "Novedrate Co",
+   "partenza": null,
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA24",
+   "nome": "Università Telematica Internazionale UNINETTUNO",
+   "breve": "Università Telematica Internazionale UNINETTUNO",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I CHIETI02",
+   "nome": "Università Telematica Leonardo Da Vinci",
+   "breve": "Università Telematica Leonardo Da Vinci",
+   "citta": "Torrevecchia Teatina",
+   "partenza": "it-torrevecchia-teatina",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I NAPOLI11",
+   "nome": "Università Telematica Pegaso S.R.L.",
+   "breve": "Università Telematica Pegaso S.R.L.",
+   "citta": "Napoli",
+   "partenza": "it-naples",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA35",
+   "nome": "Università Telematica San Raffaele Roma SRL",
+   "breve": "Università Telematica San Raffaele Roma SRL",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA34",
+   "nome": "Università Telematica Universitas Mercatorum",
+   "breve": "Università Telematica Universitas Mercatorum",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I MILANO15",
+   "nome": "Università Vita-salute San Raffaele",
+   "breve": "Università Vita-salute San Raffaele",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I BERGAMO01",
+   "nome": "Università' degli Studi di Bergamo",
+   "breve": "Università' degli Studi di Bergamo",
+   "citta": "Bergamo",
+   "partenza": "it-bergamo",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I MILANO16",
+   "nome": "Università' degli Studi di Milano-bicocca",
+   "breve": "Università' degli Studi di Milano-bicocca",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I ROMA23",
+   "nome": "Università' Europea di Roma",
+   "breve": "Università' Europea di Roma",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I REGGIO06",
+   "nome": "Università' per Stranieri Dante Alighieri",
+   "breve": "Università' per Stranieri Dante Alighieri",
+   "citta": "Reggio Calabria",
+   "partenza": "it-reggio-calabria",
+   "tipo": "universita"
+  },
+  {
+   "codice": "I CATANIA08",
+   "nome": "Accademia Abadir (ente gestore R.AR.A. SRL)",
+   "breve": "Accademia Abadir (ente gestore R.AR.A. SRL)",
+   "citta": "Catania",
+   "partenza": "it-catania",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TORINO04",
+   "nome": "Accademia Albertina delle Belle Arti",
+   "breve": "Accademia Albertina delle Belle Arti",
+   "citta": "Torino",
+   "partenza": "it-turin",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I NAPOLI13",
+   "nome": "Accademia della Moda",
+   "breve": "Accademia della Moda",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SASSARI03",
+   "nome": "Accademia di Belle Arti \"Mario Sironi",
+   "breve": "Accademia di Belle Arti \"Mario Sironi",
+   "citta": "Sassari",
+   "partenza": "it-sassari",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PERUGIA04",
+   "nome": "Accademia di Belle Arti \"Pietro Vannucci",
+   "breve": "Accademia di Belle Arti \"Pietro Vannucci",
+   "citta": "Perugia",
+   "partenza": "it-perugia",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MACERAT02",
+   "nome": "Accademia di Belle Arti - Macerata",
+   "breve": "Accademia di Belle Arti - Macerata",
+   "citta": "Macerata",
+   "partenza": "it-macerata",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA06",
+   "nome": "Accademia di Belle Arti De Roma",
+   "breve": "Accademia di Belle Arti De Roma",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BARI02",
+   "nome": "Accademia di Belle Arti di Bari",
+   "breve": "Accademia di Belle Arti di Bari",
+   "citta": "Bari",
+   "partenza": "it-bari",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BOLOGNA03",
+   "nome": "Accademia di Belle Arti di Bologna",
+   "breve": "Accademia di Belle Arti di Bologna",
+   "citta": "Bologna",
+   "partenza": "it-bologna",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO08",
+   "nome": "Accademia di Belle Arti di Brera",
+   "breve": "Accademia di Belle Arti di Brera",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CARRARA01",
+   "nome": "Accademia di Belle Arti di Carrara",
+   "breve": "Accademia di Belle Arti di Carrara",
+   "citta": "Carrara",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CATANZA03",
+   "nome": "Accademia di Belle Arti di Catanzaro",
+   "breve": "Accademia di Belle Arti di Catanzaro",
+   "citta": "Catanzaro",
+   "partenza": "it-catanzaro",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FIRENZE03",
+   "nome": "Accademia di Belle Arti di Firenze",
+   "breve": "Accademia di Belle Arti di Firenze",
+   "citta": "Firenze",
+   "partenza": "it-florence",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FOGGIA01",
+   "nome": "Accademia di Belle Arti di Foggia",
+   "breve": "Accademia di Belle Arti di Foggia",
+   "citta": "Foggia",
+   "partenza": "it-foggia",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FROSINO01",
+   "nome": "Accademia di Belle Arti di Frosinone",
+   "breve": "Accademia di Belle Arti di Frosinone",
+   "citta": "Frosinone",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I LECCE02",
+   "nome": "Accademia di Belle Arti di Lecce",
+   "breve": "Accademia di Belle Arti di Lecce",
+   "citta": "Lecce",
+   "partenza": "it-lecce",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I NAPOLI06",
+   "nome": "Accademia di Belle Arti di Napoli",
+   "breve": "Accademia di Belle Arti di Napoli",
+   "citta": "Napoli",
+   "partenza": "it-naples",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PALERMO03",
+   "nome": "Accademia di Belle Arti di Palermo",
+   "breve": "Accademia di Belle Arti di Palermo",
+   "citta": "Palermo",
+   "partenza": "it-palermo",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I RAVENNA01",
+   "nome": "Accademia Di Belle Arti Di Ravenna",
+   "breve": "Accademia Di Belle Arti Di Ravenna",
+   "citta": "Ravenna",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I GENOVA06",
+   "nome": "Accademia di Belle Arti di Sanremo",
+   "breve": "Accademia di Belle Arti di Sanremo",
+   "citta": "San Remo",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I URBINO03",
+   "nome": "Accademia di Belle Arti di Urbino",
+   "breve": "Accademia di Belle Arti di Urbino",
+   "citta": "Urbino",
+   "partenza": "it-urbino",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I L-AQUIL03",
+   "nome": "Accademia di Belle Arti l'Aquila",
+   "breve": "Accademia di Belle Arti l'Aquila",
+   "citta": "L'Aquila",
+   "partenza": "it-l-aquila",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I REGGIO07",
+   "nome": "Accademia di Belle Arti Reggio Calabria",
+   "breve": "Accademia di Belle Arti Reggio Calabria",
+   "citta": "Reggio Calabria",
+   "partenza": "it-reggio-calabria",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I GENOVA03",
+   "nome": "Accademia di Belle Arti Statale \"Ligustica",
+   "breve": "Accademia di Belle Arti Statale \"Ligustica",
+   "citta": "Genova",
+   "partenza": "it-genoa",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VERONA03",
+   "nome": "Accademia di Belle Arti Statale di Verona",
+   "breve": "Accademia di Belle Arti Statale di Verona",
+   "citta": "Verona",
+   "partenza": "it-verona",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FIRENZE10",
+   "nome": "Accademia Italiana - Arte, moda, design",
+   "breve": "Accademia Italiana - Arte, moda, design",
+   "citta": "Firenze",
+   "partenza": "it-florence",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA29",
+   "nome": "Accademia Nazionale d'Arte Drammatica \"Silvio d'Amico",
+   "breve": "Accademia Nazionale d'Arte Drammatica \"Silvio d'Amico",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA08",
+   "nome": "Accademia Nazionale di Danza",
+   "breve": "Accademia Nazionale di Danza",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I UDINE05",
+   "nome": "Accademia Tiepolo SRL",
+   "breve": "Accademia Tiepolo SRL",
+   "citta": "Udine",
+   "partenza": "it-udine",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CATANIA03",
+   "nome": "Accademiadi Belle Arti di Catania",
+   "breve": "Accademiadi Belle Arti di Catania",
+   "citta": "Catania",
+   "partenza": "it-catania",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO31",
+   "nome": "ADLM s.r.l. a socio unico",
+   "breve": "ADLM s.r.l. a socio unico",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA46",
+   "nome": "Centri Alti Studi Difesa Casd",
+   "breve": "Centri Alti Studi Difesa Casd",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I AGRIGEN02",
+   "nome": "Conservatorio \"Arturo Toscanini\" di Ribera",
+   "breve": "Conservatorio \"Arturo Toscanini\" di Ribera",
+   "citta": "Ribera",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ADRIA01",
+   "nome": "Conservatorio di Adria",
+   "breve": "Conservatorio di Adria",
+   "citta": "Adria",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I COMO04",
+   "nome": "Conservatorio di Como",
+   "breve": "Conservatorio di Como",
+   "citta": "Como",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MESSINA04",
+   "nome": "Conservatorio di Musica \"A. Corelli\" Messina",
+   "breve": "Conservatorio di Musica \"A. Corelli\" Messina",
+   "citta": "Messina",
+   "partenza": "it-messina",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ALESSAN01",
+   "nome": "Conservatorio di Musica \"A. Vivaldi",
+   "breve": "Conservatorio di Musica \"A. Vivaldi",
+   "citta": "Alessandria",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VICENZA03",
+   "nome": "Conservatorio di Musica \"Arrigo Pedrollo\" di Vicenza",
+   "breve": "Conservatorio di Musica \"Arrigo Pedrollo\" di Vicenza",
+   "citta": "Vicenza",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BOLZANO02",
+   "nome": "Conservatorio di musica \"Claudio Monteverdi\" Musik-Konservatorium Bolzano-Bozen",
+   "breve": "Conservatorio di musica \"Claudio Monteverdi\" Musik-Konservatorium Bolzano-Bozen",
+   "citta": "Bolzano",
+   "partenza": "it-bolzano",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MATERA01",
+   "nome": "Conservatorio di Musica \"Egidio Romualdo Duni\" di Matera",
+   "breve": "Conservatorio di Musica \"Egidio Romualdo Duni\" di Matera",
+   "citta": "Matera",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I REGGIO03",
+   "nome": "Conservatorio di Musica \"F. Cilea",
+   "breve": "Conservatorio di Musica \"F. Cilea",
+   "citta": "Reggio di Calabria",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TRENTO02",
+   "nome": "Conservatorio di musica \"F.A. Bonporti\" di Trento",
+   "breve": "Conservatorio di musica \"F.A. Bonporti\" di Trento",
+   "citta": "Trento",
+   "partenza": "it-trento",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VIBO-VA01",
+   "nome": "Conservatorio di Musica \"F.torrefranca\" Vibo Valentia",
+   "breve": "Conservatorio di Musica \"F.torrefranca\" Vibo Valentia",
+   "citta": "Vibo Valentia",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO09",
+   "nome": "Conservatorio di Musica \"G.verdi\" di Milano",
+   "breve": "Conservatorio di Musica \"G.verdi\" di Milano",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I POTENZA03",
+   "nome": "Conservatorio di musica \"Gesualdo da Venosa",
+   "breve": "Conservatorio di musica \"Gesualdo da Venosa",
+   "citta": "Potenza",
+   "partenza": "it-potenza",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PIACENZ01",
+   "nome": "Conservatorio di Musica \"Giuseppe Nicolini",
+   "breve": "Conservatorio di Musica \"Giuseppe Nicolini",
+   "citta": "Piacenza",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FROSINO02",
+   "nome": "Conservatorio di Musica \"L. Refice",
+   "breve": "Conservatorio di Musica \"L. Refice",
+   "citta": "Frosinone",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MANTOVA01",
+   "nome": "Conservatorio di Musica \"Lucio Campiani\" Mantova",
+   "breve": "Conservatorio di Musica \"Lucio Campiani\" Mantova",
+   "citta": "Mantova",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I LUCCA03",
+   "nome": "Conservatorio di musica \"Luigi Boccherini",
+   "breve": "Conservatorio di musica \"Luigi Boccherini",
+   "citta": "Lucca",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FIRENZE04",
+   "nome": "Conservatorio di Musica \"Luigi Cherubini",
+   "breve": "Conservatorio di Musica \"Luigi Cherubini",
+   "citta": "Firenze",
+   "partenza": "it-florence",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BARI03",
+   "nome": "Conservatorio di musica \"Niccolò Piccinni\" - Bari",
+   "breve": "Conservatorio di musica \"Niccolò Piccinni\" - Bari",
+   "citta": "Bari",
+   "partenza": "it-bari",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MONOPOL02",
+   "nome": "Conservatorio di Musica \"Nino Rota",
+   "breve": "Conservatorio di Musica \"Nino Rota",
+   "citta": "Monopoli",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA09",
+   "nome": "Conservatorio di Musica \"Santa Cecilia",
+   "breve": "Conservatorio di Musica \"Santa Cecilia",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I COSENZA03",
+   "nome": "Conservatorio di Musica \"Stanislao Giacomantonio",
+   "breve": "Conservatorio di Musica \"Stanislao Giacomantonio",
+   "citta": "Cosenza",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CREMONA01",
+   "nome": "Conservatorio di Musica 'Claudio Monteverdi' di Cremona",
+   "breve": "Conservatorio di Musica 'Claudio Monteverdi' di Cremona",
+   "citta": "Cremona",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I L-AQUIL04",
+   "nome": "Conservatorio di Musica Alfredo Casella",
+   "breve": "Conservatorio di Musica Alfredo Casella",
+   "citta": "L Aquila",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PARMA02",
+   "nome": "Conservatorio di Musica Arrigo Boito",
+   "breve": "Conservatorio di Musica Arrigo Boito",
+   "citta": "Parma",
+   "partenza": "it-parma",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VENEZIA04",
+   "nome": "Conservatorio di Musica Benedetto Marcello di Venezia",
+   "breve": "Conservatorio di Musica Benedetto Marcello di Venezia",
+   "citta": "Venezia",
+   "partenza": "it-venice",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I LATINA02",
+   "nome": "Conservatorio di Musica di Latina - Ottorino Respighi",
+   "breve": "Conservatorio di Musica di Latina - Ottorino Respighi",
+   "citta": "Latina",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I LECCE03",
+   "nome": "Conservatorio di Musica di Lecce - Tito Schipa",
+   "breve": "Conservatorio di Musica di Lecce - Tito Schipa",
+   "citta": "Lecce",
+   "partenza": "it-lecce",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PERUGIA03",
+   "nome": "Conservatorio di Musica di Perugia",
+   "breve": "Conservatorio di Musica di Perugia",
+   "citta": "Perugia",
+   "partenza": "it-perugia",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TRAPANI02",
+   "nome": "Conservatorio di Musica di Stato \"Antonio Scontrino\" - Trapani",
+   "breve": "Conservatorio di Musica di Stato \"Antonio Scontrino\" - Trapani",
+   "citta": "Trapani",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PALERMO04",
+   "nome": "Conservatorio di Musica di Stato Alessandro Scarlatti Palermo",
+   "breve": "Conservatorio di Musica di Stato Alessandro Scarlatti Palermo",
+   "citta": "Palermo",
+   "partenza": "it-palermo",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROVIGO01",
+   "nome": "Conservatorio di Musica Francesco Venezze",
+   "breve": "Conservatorio di Musica Francesco Venezze",
+   "citta": "Rovigo",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PAVIA02",
+   "nome": "Conservatorio di Musica Franco Vittadini",
+   "breve": "Conservatorio di Musica Franco Vittadini",
+   "citta": "Pavia",
+   "partenza": "it-pavia",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BOLOGNA04",
+   "nome": "Conservatorio di Musica G.B.Martini",
+   "breve": "Conservatorio di Musica G.B.Martini",
+   "citta": "Bologna",
+   "partenza": "it-bologna",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I LA-SPEZ01",
+   "nome": "Conservatorio di Musica Giacomo Puccini - la Spezia",
+   "breve": "Conservatorio di Musica Giacomo Puccini - la Spezia",
+   "citta": "la Spezia",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SALERNO02",
+   "nome": "Conservatorio di Musica Giuseppe Martucci Salerno",
+   "breve": "Conservatorio di Musica Giuseppe Martucci Salerno",
+   "citta": "Salerno",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TRIESTE02",
+   "nome": "Conservatorio di Musica Giuseppe Tartini",
+   "breve": "Conservatorio di Musica Giuseppe Tartini",
+   "citta": "Trieste",
+   "partenza": "it-trieste",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BRESCIA06",
+   "nome": "Conservatorio di Musica Luca Marenzio",
+   "breve": "Conservatorio di Musica Luca Marenzio",
+   "citta": "Brescia",
+   "partenza": "it-brescia",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I REGGIO05",
+   "nome": "Conservatorio di Musica Reggio Emilia e Castelnovo ne' Monti",
+   "breve": "Conservatorio di Musica Reggio Emilia e Castelnovo ne' Monti",
+   "citta": "Reggio Emilia",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MODENA05",
+   "nome": "Conservatorio di Musica Vecchi Tonelli",
+   "breve": "Conservatorio di Musica Vecchi Tonelli",
+   "citta": "Modena",
+   "partenza": "it-modena",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SIENA04",
+   "nome": "Conservatorio di Siena \"Rinaldo Franci",
+   "breve": "Conservatorio di Siena \"Rinaldo Franci",
+   "citta": "Siena",
+   "partenza": "it-siena",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CESENA03",
+   "nome": "Conservatorio Madernalettimi",
+   "breve": "Conservatorio Madernalettimi",
+   "citta": "Cesena",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I NAPOLI07",
+   "nome": "Conservatorio San Pietro a Majella",
+   "breve": "Conservatorio San Pietro a Majella",
+   "citta": "Napoli",
+   "partenza": "it-naples",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I LIVORNO01",
+   "nome": "Conservatorio statale \"Pietro Mascagni",
+   "breve": "Conservatorio statale \"Pietro Mascagni",
+   "citta": "Livorno",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VERONA02",
+   "nome": "Conservatorio Statale di Musica \"E. F. Dall'Abaco",
+   "breve": "Conservatorio Statale di Musica \"E. F. Dall'Abaco",
+   "citta": "Verona",
+   "partenza": "it-verona",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FERRARA02",
+   "nome": "Conservatorio Statale di Musica \"G. Frescobaldi\" Ferrara",
+   "breve": "Conservatorio Statale di Musica \"G. Frescobaldi\" Ferrara",
+   "citta": "Ferrara",
+   "partenza": "it-ferrara",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FERMO01",
+   "nome": "Conservatorio Statale di Musica \"G.b. Pergolesi\" - Fermo",
+   "breve": "Conservatorio Statale di Musica \"G.b. Pergolesi\" - Fermo",
+   "citta": "Fermo",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PESARO01",
+   "nome": "Conservatorio Statale di Musica \"G.Rossini",
+   "breve": "Conservatorio Statale di Musica \"G.Rossini",
+   "citta": "Pesaro",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TERNI01",
+   "nome": "Conservatorio Statale di Musica \"Giulio Briccialdi\" - Terni",
+   "breve": "Conservatorio Statale di Musica \"Giulio Briccialdi\" - Terni",
+   "citta": "Terni",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TORINO05",
+   "nome": "Conservatorio Statale di Musica \"Giuseppe Verdi\" Torino",
+   "breve": "Conservatorio Statale di Musica \"Giuseppe Verdi\" Torino",
+   "citta": "Torino",
+   "partenza": "it-turin",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I UDINE02",
+   "nome": "Conservatorio Statale di Musica \"Jacopo Tomadini",
+   "breve": "Conservatorio Statale di Musica \"Jacopo Tomadini",
+   "citta": "Udine",
+   "partenza": "it-udine",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SASSARI02",
+   "nome": "Conservatorio Statale di Musica \"L. Canepa",
+   "breve": "Conservatorio Statale di Musica \"L. Canepa",
+   "citta": "Sassari",
+   "partenza": "it-sassari",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CAMPOBA03",
+   "nome": "Conservatorio Statale di Musica \"L. Perosi\" Campobasso",
+   "breve": "Conservatorio Statale di Musica \"L. Perosi\" Campobasso",
+   "citta": "Campobasso",
+   "partenza": "it-campobasso",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FOGGIA02",
+   "nome": "Conservatorio Statale di Musica \"Umberto Giordano",
+   "breve": "Conservatorio Statale di Musica \"Umberto Giordano",
+   "citta": "Foggia",
+   "partenza": "it-foggia",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CASTELF01",
+   "nome": "Conservatorio Statale di Musica A.steffani",
+   "breve": "Conservatorio Statale di Musica A.steffani",
+   "citta": "Castelfranco Veneto",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PADOVA02",
+   "nome": "Conservatorio Statale di Musica C. Pollini - Padova",
+   "breve": "Conservatorio Statale di Musica C. Pollini - Padova",
+   "citta": "Padova",
+   "partenza": "it-padova",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I AVELLIN01",
+   "nome": "Conservatorio Statale di Musica Domenico Cimarosa di Avellino",
+   "breve": "Conservatorio Statale di Musica Domenico Cimarosa di Avellino",
+   "citta": "Avellino",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VARESE05",
+   "nome": "Conservatorio Statale di Musica Giacomo Puccini",
+   "breve": "Conservatorio Statale di Musica Giacomo Puccini",
+   "citta": "Gallarate",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TARANTO02",
+   "nome": "Conservatorio Statale di Musica Giovanni Paisiello",
+   "breve": "Conservatorio Statale di Musica Giovanni Paisiello",
+   "citta": "Taranto",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CAGLIAR02",
+   "nome": "Conservatorio Statale di Musica Giovanni Pierluigi da Palestrina di Cagliari",
+   "breve": "Conservatorio Statale di Musica Giovanni Pierluigi da Palestrina di Cagliari",
+   "citta": "Cagliari",
+   "partenza": "it-cagliari",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I NOVARA01",
+   "nome": "Conservatorio Statale di Musica Guido Cantelli",
+   "breve": "Conservatorio Statale di Musica Guido Cantelli",
+   "citta": "Novara",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PESCARA01",
+   "nome": "Conservatorio Statale di Musica Luisa D'Annunzio",
+   "breve": "Conservatorio Statale di Musica Luisa D'Annunzio",
+   "citta": "Pescara",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I GENOVA02",
+   "nome": "Conservatorio Statale di Musica Niccolò Paganini",
+   "breve": "Conservatorio Statale di Musica Niccolò Paganini",
+   "citta": "Genova",
+   "partenza": "it-genoa",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BENEVEN03",
+   "nome": "Conservatorio Statale di Musica Nicola Sala",
+   "breve": "Conservatorio Statale di Musica Nicola Sala",
+   "citta": "Benevento",
+   "partenza": "it-benevento",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CATANZA04",
+   "nome": "Conservatorio Statale di Musica P.I. Tchaikovsky",
+   "breve": "Conservatorio Statale di Musica P.I. Tchaikovsky",
+   "citta": "Nocera Terinese",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CALTANI01",
+   "nome": "Conservatorio Statale di Musica Vincenzo Bellini di Caltanissetta",
+   "breve": "Conservatorio Statale di Musica Vincenzo Bellini di Caltanissetta",
+   "citta": "Caltanissetta",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA39",
+   "nome": "DuofinArt srl",
+   "breve": "DuofinArt srl",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA28",
+   "nome": "Facoltà valdese di teologia",
+   "breve": "Facoltà valdese di teologia",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VENEZIA03",
+   "nome": "Fine Arts Academy of Venice",
+   "breve": "Fine Arts Academy of Venice",
+   "citta": "Venezia",
+   "partenza": "it-venice",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FIRENZE08",
+   "nome": "Flores SRL",
+   "breve": "Flores SRL",
+   "citta": "Firenze",
+   "partenza": "it-florence",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO29",
+   "nome": "Fondazione Accademia d'Arti e Mestieri Dello Spettacolo Teatro alla Scala",
+   "breve": "Fondazione Accademia d'Arti e Mestieri Dello Spettacolo Teatro alla Scala",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TRIESTE04",
+   "nome": "Fondazione Accademia Nautica dell'Adriatico",
+   "breve": "Fondazione Accademia Nautica dell'Adriatico",
+   "citta": "Trieste",
+   "partenza": "it-trieste",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA47",
+   "nome": "Fondazione Accademia S.R.L.",
+   "breve": "Fondazione Accademia S.R.L.",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I LATINA04",
+   "nome": "Fondazione Biocampus Istituto Tecnico Superiore per le Nuove Tecnologie per il Made in Italy",
+   "breve": "Fondazione Biocampus Istituto Tecnico Superiore per le Nuove Tecnologie per il Made in Italy",
+   "citta": "Latina",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I LECCE05",
+   "nome": "Fondazione Biotech for Life ITS Academy",
+   "breve": "Fondazione Biotech for Life ITS Academy",
+   "citta": "Lecce",
+   "partenza": "it-lecce",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA45",
+   "nome": "Fondazione Centro Sperimentale di Cinematografia",
+   "breve": "Fondazione Centro Sperimentale di Cinematografia",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CUNEO03",
+   "nome": "Fondazione Cirko Vertigo Ets",
+   "breve": "Fondazione Cirko Vertigo Ets",
+   "citta": "Mondovi",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VERONA04",
+   "nome": "Fondazione di Partecipazione dell' Istituto Tecnico Superiore \"Area Tecnologica della Mobilità Sostenibile - Logistica e Sistemi e Servizi Innovativi per la Mobilità di Persone e Merci",
+   "breve": "Fondazione di Partecipazione dell' Istituto Tecnico Superiore \"Area Tecnologica della Mobilità Sostenibile - Logistica e Sistemi e Servizi Innovativi per la Mobilità di Persone e Merci",
+   "citta": "Verona",
+   "partenza": "it-verona",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SASSARI04",
+   "nome": "Fondazione di partecipazione Istituto Tecnico Superiore Sardegna",
+   "breve": "Fondazione di partecipazione Istituto Tecnico Superiore Sardegna",
+   "citta": "Macomer",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TORINO15",
+   "nome": "Fondazione “European School of Management Italia”",
+   "breve": "Fondazione “European School of Management Italia”",
+   "citta": "Torino",
+   "partenza": "it-turin",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I GENOVA05",
+   "nome": "Fondazione Istituto Tecnico per l'Efficienza Energetica",
+   "breve": "Fondazione Istituto Tecnico per l'Efficienza Energetica",
+   "citta": "Savona",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TORINO16",
+   "nome": "Fondazione Istituto Tecnico Superiore Biotecnologie e Nuove Scienze della Vita",
+   "breve": "Fondazione Istituto Tecnico Superiore Biotecnologie e Nuove Scienze della Vita",
+   "citta": "Colleretto Giacosa",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SIENA06",
+   "nome": "Fondazione Istituto Tecnico Superiore Energia e Ambiente",
+   "breve": "Fondazione Istituto Tecnico Superiore Energia e Ambiente",
+   "citta": "Colle di Val d Elsa Si",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO23",
+   "nome": "Fondazione Istituto Tecnico Superiore Lombardo per Le Nuove Tecnologie Meccaniche e Meccatroniche",
+   "breve": "Fondazione Istituto Tecnico Superiore Lombardo per Le Nuove Tecnologie Meccaniche e Meccatroniche",
+   "citta": "Sesto San Giovanni",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BOLOGNA05",
+   "nome": "Fondazione Istituto Tecnico Superiore Meccanica, Meccatronica, Motoristica, Packaging",
+   "breve": "Fondazione Istituto Tecnico Superiore Meccanica, Meccatronica, Motoristica, Packaging",
+   "citta": "Bologna",
+   "partenza": "it-bologna",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FROSINONE03",
+   "nome": "Fondazione Istituto Tecnico Superiore Meccatronico del Lazio",
+   "breve": "Fondazione Istituto Tecnico Superiore Meccatronico del Lazio",
+   "citta": "Frosinone",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MIRANDOLA01",
+   "nome": "Fondazione Istituto Tecnico Superiore Nuove Tecnologie della Vita",
+   "breve": "Fondazione Istituto Tecnico Superiore Nuove Tecnologie della Vita",
+   "citta": "Mirandola",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TREVISO01",
+   "nome": "Fondazione Istituto Tecnico Superiore Nuove tecnologie per il made in Italy comparto agroalimentare e vitivinicolo",
+   "breve": "Fondazione Istituto Tecnico Superiore Nuove tecnologie per il made in Italy comparto agroalimentare e vitivinicolo",
+   "citta": "Conegliano",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MANTOVA03",
+   "nome": "Fondazione Istituto Tecnico Superiore per l'Agroalimentare Sostenibile - Territorio Mantova",
+   "breve": "Fondazione Istituto Tecnico Superiore per l'Agroalimentare Sostenibile - Territorio Mantova",
+   "citta": "Mantova",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VARESE04",
+   "nome": "Fondazione Istituto Tecnico Superiore per la filiera dei trasporti e della logistica intermodale",
+   "breve": "Fondazione Istituto Tecnico Superiore per la filiera dei trasporti e della logistica intermodale",
+   "citta": "Case Nuove di Somma Lombardo",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA43",
+   "nome": "Fondazione Istituto Tecnico Superiore per le Nuove Tecnologie della Vita",
+   "breve": "Fondazione Istituto Tecnico Superiore per le Nuove Tecnologie della Vita",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BERGAMO05",
+   "nome": "Fondazione Istituto Tecnico Superiore per le nuove tecnologie per il made in Italy - Jobsacademy",
+   "breve": "Fondazione Istituto Tecnico Superiore per le nuove tecnologie per il made in Italy - Jobsacademy",
+   "citta": "Bergamo",
+   "partenza": "it-bergamo",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO26",
+   "nome": "Fondazione Istituto Tecnico Superiore per Le Nuove Tecnologie per il Made in Italy la Filiera Agroalimentare: Risorsa per lo Sviluppo della Lombardia",
+   "breve": "Fondazione Istituto Tecnico Superiore per Le Nuove Tecnologie per il Made in Italy la Filiera Agroalimentare: Risorsa per lo Sviluppo della Lombardia",
+   "citta": "Lodi",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BIELLA01",
+   "nome": "Fondazione Istituto Tecnico Superiore per Le Nuove Tecnologie per il Made in Italy Sistema Moda - Tessile, Abbigliamento e Moda",
+   "breve": "Fondazione Istituto Tecnico Superiore per Le Nuove Tecnologie per il Made in Italy Sistema Moda - Tessile, Abbigliamento e Moda",
+   "citta": "Biella",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I COMO06",
+   "nome": "Fondazione Istituto Tecnico Superiore per lo sviluppo del Sistema Casa nel Made in Italy Rosario Messina",
+   "breve": "Fondazione Istituto Tecnico Superiore per lo sviluppo del Sistema Casa nel Made in Italy Rosario Messina",
+   "citta": "Lentate sul Seveso",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SALERNO03",
+   "nome": "Fondazione Istituto Tecnico Superiore per Tecnologie Innovative per I Beni e Le Attività Culturali e Turistiche",
+   "breve": "Fondazione Istituto Tecnico Superiore per Tecnologie Innovative per I Beni e Le Attività Culturali e Turistiche",
+   "citta": "Napoli",
+   "partenza": "it-naples",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I LIVORNO02",
+   "nome": "Fondazione Istituto Tecnico Superiore PRIME",
+   "breve": "Fondazione Istituto Tecnico Superiore PRIME",
+   "citta": "Firenze",
+   "partenza": "it-florence",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CATANIA07",
+   "nome": "FONDAZIONE ISTITUTO TECNICO SUPERIORE STEVE JOBS per le tecnologie dell'informazione e della comunicazione",
+   "breve": "FONDAZIONE ISTITUTO TECNICO SUPERIORE STEVE JOBS per le tecnologie dell'informazione e della comunicazione",
+   "citta": "Caltagirone",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO34",
+   "nome": "Fondazione Istituto Tecnico Superiore Technologies Talent Factory",
+   "breve": "Fondazione Istituto Tecnico Superiore Technologies Talent Factory",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TORINO13",
+   "nome": "Fondazione Istituto Tecnico Superiore Turismo e Attività Culturali",
+   "breve": "Fondazione Istituto Tecnico Superiore Turismo e Attività Culturali",
+   "citta": "Torino",
+   "partenza": "it-turin",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FERRARA03",
+   "nome": "Fondazione Istituto Tecnico superiore, territorio, energia, costruire",
+   "breve": "Fondazione Istituto Tecnico superiore, territorio, energia, costruire",
+   "citta": "Ferrara",
+   "partenza": "it-ferrara",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I UDINE03",
+   "nome": "Fondazione Istituto Tecnologico Superiore - Academy Udine",
+   "breve": "Fondazione Istituto Tecnologico Superiore - Academy Udine",
+   "citta": "Udine",
+   "partenza": "it-udine",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TERAMO03",
+   "nome": "Fondazione ITS - Istituto Tecnico Superiore Nuove Tecnologie per il Made in Italy - Sistema Agroalimentare e Sistema Moda",
+   "breve": "Fondazione ITS - Istituto Tecnico Superiore Nuove Tecnologie per il Made in Italy - Sistema Agroalimentare e Sistema Moda",
+   "citta": "Teramo",
+   "partenza": "it-teramo",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I GENOVA07",
+   "nome": "Fondazione ITS Academy - Accademia Italiana della Marina Mercantile",
+   "breve": "Fondazione ITS Academy - Accademia Italiana della Marina Mercantile",
+   "citta": "Genova",
+   "partenza": "it-genoa",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I NAPOLI15",
+   "nome": "Fondazione ITS ACADEMY CASA CAMPANIA",
+   "breve": "Fondazione ITS ACADEMY CASA CAMPANIA",
+   "citta": "Napoli",
+   "partenza": "it-naples",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PADOVA06",
+   "nome": "Fondazione ITS ACADEMY COSMO - SISTEMA MODA",
+   "breve": "Fondazione ITS ACADEMY COSMO - SISTEMA MODA",
+   "citta": "Padova",
+   "partenza": "it-padova",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MONZA01",
+   "nome": "Fondazione ITS Academy Of Management For Made in Italy (Ammi)",
+   "breve": "Fondazione ITS Academy Of Management For Made in Italy (Ammi)",
+   "citta": "Monza",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ADRIA02",
+   "nome": "Fondazione ITS Academy Puglia Marketing & Design",
+   "breve": "Fondazione ITS Academy Puglia Marketing & Design",
+   "citta": "Andria",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PADOVA08",
+   "nome": "Fondazione ITS Digital Academy \"Mario Volpato",
+   "breve": "Fondazione ITS Digital Academy \"Mario Volpato",
+   "citta": "Noventa Padovana",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VIMERCA01",
+   "nome": "Fondazione ITS Energia Ambiente ed Edilizia Sostenibile",
+   "breve": "Fondazione ITS Energia Ambiente ed Edilizia Sostenibile",
+   "citta": "Vimercate",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO36",
+   "nome": "Fondazione ITS Innovaprofessioni",
+   "breve": "Fondazione ITS Innovaprofessioni",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I LUCCA05",
+   "nome": "Fondazione ITS ISYL - Italian Super Yacht Life",
+   "breve": "Fondazione ITS ISYL - Italian Super Yacht Life",
+   "citta": "Viareggio",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BERGAMO09",
+   "nome": "Fondazione ITS Leonardo Academy Istituto Tecnico per il Made in Italy",
+   "breve": "Fondazione ITS Leonardo Academy Istituto Tecnico per il Made in Italy",
+   "citta": "Bergamo",
+   "partenza": "it-bergamo",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I NAPOLI16",
+   "nome": "Fondazione ITS Ma.De. - Manifattura e Design - Academy",
+   "breve": "Fondazione ITS Ma.De. - Manifattura e Design - Academy",
+   "citta": "Napoli",
+   "partenza": "it-naples",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VICENZA04",
+   "nome": "Fondazione ITS meccatronico Vicenza",
+   "breve": "Fondazione ITS meccatronico Vicenza",
+   "citta": "Vicenza",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CAGLIAR03",
+   "nome": "Fondazione ITS MO.SO.S",
+   "breve": "Fondazione ITS MO.SO.S",
+   "citta": "Cagliari",
+   "partenza": "it-cagliari",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I NAPOLI12",
+   "nome": "Fondazione ITS Mobilità Sostenibile Ferroviario",
+   "breve": "Fondazione ITS Mobilità Sostenibile Ferroviario",
+   "citta": "Maddaloni",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BERGAMO08",
+   "nome": "Fondazione ITS Mobilita' Sostenibile",
+   "breve": "Fondazione ITS Mobilita' Sostenibile",
+   "citta": "Bergamo",
+   "partenza": "it-bergamo",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PALERMO07",
+   "nome": "Fondazione ITS Nuove Tecnologie della Vita A. Volta di Palermo",
+   "breve": "Fondazione ITS Nuove Tecnologie della Vita A. Volta di Palermo",
+   "citta": "Palermo",
+   "partenza": "it-palermo",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SALERNO04",
+   "nome": "Fondazione ITS Nuove Tecnologie per il Made in Italy, Servizi alle Imprese, ITS Academy NewtechSI",
+   "breve": "Fondazione ITS Nuove Tecnologie per il Made in Italy, Servizi alle Imprese, ITS Academy NewtechSI",
+   "citta": "Salerno",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I REGGIO08",
+   "nome": "Fondazione ITS per l'Efficienza Energetica di Reggio Calabria",
+   "breve": "Fondazione ITS per l'Efficienza Energetica di Reggio Calabria",
+   "citta": "Reggio Calabria",
+   "partenza": "it-reggio-calabria",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PIACENZ02",
+   "nome": "Fondazione ITS per la Mobilità Sostenibile Logistica e Mobilità delle Persone e delle Merci",
+   "breve": "Fondazione ITS per la Mobilità Sostenibile Logistica e Mobilità delle Persone e delle Merci",
+   "citta": "Piacenza",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PALERMO06",
+   "nome": "Fondazione ITS per Le Nuove Tecnologie per il Made in Italy Emporium del Golfo",
+   "breve": "Fondazione ITS per Le Nuove Tecnologie per il Made in Italy Emporium del Golfo",
+   "citta": "Alcamo",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TORINO14",
+   "nome": "Fondazione ITS Professionalità per lo sviluppo dei sistemi energetici ecosostenibili",
+   "breve": "Fondazione ITS Professionalità per lo sviluppo dei sistemi energetici ecosostenibili",
+   "citta": "Pinerolo",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA37",
+   "nome": "Fondazione ITS Roberto Rossellini",
+   "breve": "Fondazione ITS Roberto Rossellini",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SASSARI05",
+   "nome": "FONDAZIONE ITS TAGSS-Istituto Tecnico Superiore Filiera Agroalimentare della Sardegna",
+   "breve": "FONDAZIONE ITS TAGSS-Istituto Tecnico Superiore Filiera Agroalimentare della Sardegna",
+   "citta": "Sassari",
+   "partenza": "it-sassari",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CESENA02",
+   "nome": "Fondazione ITS Tecnologie Industrie Creative",
+   "breve": "Fondazione ITS Tecnologie Industrie Creative",
+   "citta": "Cesena",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I COSENZA04",
+   "nome": "Fondazione ITS Tirreno Nuove Tecnologie della Vita",
+   "breve": "Fondazione ITS Tirreno Nuove Tecnologie della Vita",
+   "citta": "Fuscaldo",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FIRENZE07",
+   "nome": "Fondazione Scuola di Musica di Fiesole Onlus",
+   "breve": "Fondazione Scuola di Musica di Fiesole Onlus",
+   "citta": "San Domenico di Fiesole Fi",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO14",
+   "nome": "Fondazione Scuole Civiche di Milano",
+   "breve": "Fondazione Scuole Civiche di Milano",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MANTOVA02",
+   "nome": "Fondazione Univermantova",
+   "breve": "Fondazione Univermantova",
+   "citta": "Mantova",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FORLI01",
+   "nome": "Fusp S.R.L.",
+   "breve": "Fusp S.R.L.",
+   "citta": "Rimini",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I L-AQUIL02",
+   "nome": "Gran Sasso Science Institute",
+   "breve": "Gran Sasso Science Institute",
+   "citta": "L'Aquila",
+   "partenza": "it-l-aquila",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TORINO17",
+   "nome": "Holden SRL",
+   "breve": "Holden SRL",
+   "citta": "Torino",
+   "partenza": "it-turin",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO33",
+   "nome": "I-CREA Academy - Fondazione ITS per le imprese culturali e il territorio",
+   "breve": "I-CREA Academy - Fondazione ITS per le imprese culturali e il territorio",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I COMO03",
+   "nome": "I.l.e.m. SRL",
+   "breve": "I.l.e.m. SRL",
+   "citta": "Como",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VARESE03",
+   "nome": "I.L.S.I.T. srl",
+   "breve": "I.L.S.I.T. srl",
+   "citta": "Varese",
+   "partenza": "it-varese",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BARI07",
+   "nome": "I.t.s. Antonio Cuccovillo Sistema Meccanico-meccatronico",
+   "breve": "I.t.s. Antonio Cuccovillo Sistema Meccanico-meccatronico",
+   "citta": "Bari",
+   "partenza": "it-bari",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TARANTO01",
+   "nome": "I.T.S. GE. IN. LOGISTIC\"- Istituto Tecnico superiore per la Mobilita' Sostenibile-Ambito Gestione Infomobilità e Infrastrutture logistiche",
+   "breve": "I.T.S. GE. IN. LOGISTIC\"- Istituto Tecnico superiore per la Mobilita' Sostenibile-Ambito Gestione Infomobilità e Infrastrutture logistiche",
+   "citta": "Taranto",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PERUGIA07",
+   "nome": "I.T.S. Umbria Made in Italy-Innovazione, Tecnologia e Sviluppo",
+   "breve": "I.T.S. Umbria Made in Italy-Innovazione, Tecnologia e Sviluppo",
+   "citta": "Perugia",
+   "partenza": "it-perugia",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TORINO09",
+   "nome": "Iada SRL Istituto Arte e Design Applicati",
+   "breve": "Iada SRL Istituto Arte e Design Applicati",
+   "citta": "Torino",
+   "partenza": "it-turin",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO18",
+   "nome": "IED Istituto Europeo di Design Societa' per Azioni - Societa' Benefit",
+   "breve": "IED Istituto Europeo di Design Societa' per Azioni - Societa' Benefit",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BOLOGNA06",
+   "nome": "Iformed Istituto per la Formazione e la Mediazione SRL",
+   "breve": "Iformed Istituto per la Formazione e la Mediazione SRL",
+   "citta": "Bologna",
+   "partenza": "it-bologna",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CUNEO01",
+   "nome": "Instituto Superiore di Stdudi Musicali - Conservatorio di Musica Giorgio Federico Ghedini di Cuneo",
+   "breve": "Instituto Superiore di Stdudi Musicali - Conservatorio di Musica Giorgio Federico Ghedini di Cuneo",
+   "citta": "Cuneo",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA32",
+   "nome": "International Campus Srl",
+   "breve": "International Campus Srl",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA42",
+   "nome": "IRR - Istituto Restauro Roma",
+   "breve": "IRR - Istituto Restauro Roma",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO37",
+   "nome": "Istituto Carlo Secoli S.r.l.",
+   "breve": "Istituto Carlo Secoli S.r.l.",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA38",
+   "nome": "Istituto di Cultura Pantheon S.r.l.",
+   "breve": "Istituto di Cultura Pantheon S.r.l.",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I QUARTUS01",
+   "nome": "Istituto Generale Istruzione Superiore S.R.L.",
+   "breve": "Istituto Generale Istruzione Superiore S.R.L.",
+   "citta": "Cagliari",
+   "partenza": "it-cagliari",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PERUGIA08",
+   "nome": "Istituto Italiano di Design SRL",
+   "breve": "Istituto Italiano di Design SRL",
+   "citta": "Perugia",
+   "partenza": "it-perugia",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PISA04",
+   "nome": "Istituto Modartech",
+   "breve": "Istituto Modartech",
+   "citta": "Pontedera - Pisa",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I AOSTA03",
+   "nome": "Istituto Musicale Pareggiato della Valle d'Aosta",
+   "breve": "Istituto Musicale Pareggiato della Valle d'Aosta",
+   "citta": "Aosta",
+   "partenza": "it-aosta",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TRENTO04",
+   "nome": "Istituto Pavoniano Artigianelli per le Arti Grafiche",
+   "breve": "Istituto Pavoniano Artigianelli per le Arti Grafiche",
+   "citta": "Trento",
+   "partenza": "it-trento",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TERAMO02",
+   "nome": "Istituto Statale Superiore di Studi Musicali e Coreutici \"G. Braga",
+   "breve": "Istituto Statale Superiore di Studi Musicali e Coreutici \"G. Braga",
+   "citta": "Teramo",
+   "partenza": "it-teramo",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I RAVENNA02",
+   "nome": "Istituto Superiore Di Studi Musicali \"Giuseppe Verdi",
+   "breve": "Istituto Superiore Di Studi Musicali \"Giuseppe Verdi",
+   "citta": "Ravenna",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CATANIA06",
+   "nome": "Istituto Superiore di Studi Musicali \"Vincenzo Bellini\" Catania",
+   "breve": "Istituto Superiore di Studi Musicali \"Vincenzo Bellini\" Catania",
+   "citta": "Catania",
+   "partenza": "it-catania",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I URBINO05",
+   "nome": "Istituto Superiore Industrie Artistiche Urbino",
+   "breve": "Istituto Superiore Industrie Artistiche Urbino",
+   "citta": "Urbino",
+   "partenza": "it-urbino",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FIRENZE05",
+   "nome": "Istituto Superiore per le Industrie Artistiche",
+   "breve": "Istituto Superiore per le Industrie Artistiche",
+   "citta": "Firenze",
+   "partenza": "it-florence",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA12",
+   "nome": "Istituto Superiore per le Industrie Artistiche - I.S.I.A.",
+   "breve": "Istituto Superiore per le Industrie Artistiche - I.S.I.A.",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FAENZA01",
+   "nome": "Istituto Superiore per le Industrie Artistiche Faenza",
+   "breve": "Istituto Superiore per le Industrie Artistiche Faenza",
+   "citta": "Faenza",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PESCARA03",
+   "nome": "Istituto Superiore per le Industrie Artistiche-ISIA di Pescara",
+   "breve": "Istituto Superiore per le Industrie Artistiche-ISIA di Pescara",
+   "citta": "Pescara",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PARMA03",
+   "nome": "Istituto Tecnico Superiore - Area Tecnologica Nuove Tecnologie per il Made in Italy - Ambito Settoriale Regionale Agroalimentare",
+   "breve": "Istituto Tecnico Superiore - Area Tecnologica Nuove Tecnologie per il Made in Italy - Ambito Settoriale Regionale Agroalimentare",
+   "citta": "San Secondo Parmense",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PESCARA04",
+   "nome": "Istituto Tecnico Superiore - Sistema Moda",
+   "breve": "Istituto Tecnico Superiore - Sistema Moda",
+   "citta": "Pescara",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CUNEO02",
+   "nome": "Istituto Tecnico Superiore Agroalimentare per il Piemonte",
+   "breve": "Istituto Tecnico Superiore Agroalimentare per il Piemonte",
+   "citta": "Cuneo",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MESSINA05",
+   "nome": "Istituto Tecnico Superiore Albatros",
+   "breve": "Istituto Tecnico Superiore Albatros",
+   "citta": "Messina",
+   "partenza": "it-messina",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO19",
+   "nome": "Istituto Tecnico Superiore Angelo Rizzoli per le Tecnologie dell'Informazione e della Comunicazione",
+   "breve": "Istituto Tecnico Superiore Angelo Rizzoli per le Tecnologie dell'Informazione e della Comunicazione",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CERNOB01",
+   "nome": "Istituto Tecnico Superiore del Turismo e dell'Ospitalita",
+   "breve": "Istituto Tecnico Superiore del Turismo e dell'Ospitalita",
+   "citta": "Cernobbio Co",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I L-AQUIL05",
+   "nome": "Istituto Tecnico Superiore Efficienza Energetica-L'Aquila",
+   "breve": "Istituto Tecnico Superiore Efficienza Energetica-L'Aquila",
+   "citta": "L'Aquila",
+   "partenza": "it-l-aquila",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BERGAMO06",
+   "nome": "Istituto Tecnico Superiore per la Chimica e Le Nuove Tecnologie della Vita",
+   "breve": "Istituto Tecnico Superiore per la Chimica e Le Nuove Tecnologie della Vita",
+   "citta": "Bergamo",
+   "partenza": "it-bergamo",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SARONNO01",
+   "nome": "Istituto Tecnico Superiore per le nuove tecnologie per il Made in Italy - ITS Academy Leading Generation",
+   "breve": "Istituto Tecnico Superiore per le nuove tecnologie per il Made in Italy - ITS Academy Leading Generation",
+   "citta": "Saronno",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BRESCIA08",
+   "nome": "Istituto Tecnico Superiore per le nuove tecnologie per il Made in Italy Agrolimentare Symposium",
+   "breve": "Istituto Tecnico Superiore per le nuove tecnologie per il Made in Italy Agrolimentare Symposium",
+   "citta": "Rodengo Saiano",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA33",
+   "nome": "Istituto Tecnico Superiore per le Tecnologie Innovative i Beni e le Attività Culturali-Turismo",
+   "breve": "Istituto Tecnico Superiore per le Tecnologie Innovative i Beni e le Attività Culturali-Turismo",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO32",
+   "nome": "Istituto tecnico superiore per le tecnologie innovative per i beni e le attività culturali - I Cantieri Dell'Arte",
+   "breve": "Istituto tecnico superiore per le tecnologie innovative per i beni e le attività culturali - I Cantieri Dell'Arte",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PESARO02",
+   "nome": "Istituto Tecnico Superiore per Le Tecnologie Innovative per I Beni e Le Attivita' Culturali - Turismo - Marche",
+   "breve": "Istituto Tecnico Superiore per Le Tecnologie Innovative per I Beni e Le Attivita' Culturali - Turismo - Marche",
+   "citta": "Fano",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TORTOL01",
+   "nome": "Istituto Tecnico Superiore Tecnologie dell'Informazione e della Comunicazione Sardegna - Novitas 4.0",
+   "breve": "Istituto Tecnico Superiore Tecnologie dell'Informazione e della Comunicazione Sardegna - Novitas 4.0",
+   "citta": "Tortolì",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BARI06",
+   "nome": "Istituto Tecnologico Superiore Academy Agroalimentare Puglia",
+   "breve": "Istituto Tecnologico Superiore Academy Agroalimentare Puglia",
+   "citta": "Locorotondo",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FORLI02",
+   "nome": "Istituto Tecnologico Superiore Academy per I Beni e Le Attivita' Artistiche e Culturali e per il Turismo",
+   "breve": "Istituto Tecnologico Superiore Academy per I Beni e Le Attivita' Artistiche e Culturali e per il Turismo",
+   "citta": "Rimini",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BARI08",
+   "nome": "Istituto tecnologico superiore Academy per la mobilità sostenibile settore Aerospazio Puglia (its Academy mobilita' sostenibile aerospazio P uglia)",
+   "breve": "Istituto tecnologico superiore Academy per la mobilità sostenibile settore Aerospazio Puglia (its Academy mobilita' sostenibile aerospazio P uglia)",
+   "citta": "Brindisi",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TORINO10",
+   "nome": "Istituto Tecnologico Superiore Academy per Le Tecnologie della Informazione e della Comunicazione del Piemonte",
+   "breve": "Istituto Tecnologico Superiore Academy per Le Tecnologie della Informazione e della Comunicazione del Piemonte",
+   "citta": "Torino",
+   "partenza": "it-turin",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FIRENZE06",
+   "nome": "Istituto tecnologico superiore M.I.T.A.",
+   "breve": "Istituto tecnologico superiore M.I.T.A.",
+   "citta": "Scandicci",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BRESCIA07",
+   "nome": "Istituto Tecnologico Superiore per i servizi alle imprese e agli enti senza fini di lucro e per il sistema moda Machina Lonati",
+   "breve": "Istituto Tecnologico Superiore per i servizi alle imprese e agli enti senza fini di lucro e per il sistema moda Machina Lonati",
+   "citta": "Brescia",
+   "partenza": "it-brescia",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I POTENZA04",
+   "nome": "Istituto Tecnologico Superiore per l'Efficienza Energetica/energia (ITS Academy)",
+   "breve": "Istituto Tecnologico Superiore per l'Efficienza Energetica/energia (ITS Academy)",
+   "citta": "Potenza",
+   "partenza": "it-potenza",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TRIESTE05",
+   "nome": "Istituto Tecnologico Superiore per la chimica e le nuove tecnologie della vita - LifeTech ITS Academy",
+   "breve": "Istituto Tecnologico Superiore per la chimica e le nuove tecnologie della vita - LifeTech ITS Academy",
+   "citta": "Trieste",
+   "partenza": "it-trieste",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PESCARA05",
+   "nome": "Istituto Tecnologico Superiore per la Mobilità Sostenibile",
+   "breve": "Istituto Tecnologico Superiore per la Mobilità Sostenibile",
+   "citta": "Ortona",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TORINO11",
+   "nome": "Istituto tecnologico superiore per la mobilità sostenibile e logistica, per la meccatronica e per i servizi alle imprese e agli enti senza fini di lucro (ITS Academy)",
+   "breve": "Istituto tecnologico superiore per la mobilità sostenibile e logistica, per la meccatronica e per i servizi alle imprese e agli enti senza fini di lucro (ITS Academy)",
+   "citta": "Torino",
+   "partenza": "it-turin",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I UDINE04",
+   "nome": "Istituto Tecnologico Superiore per Le Tecnologie dell Informazione, della Comunicazione e dei Dati ITS Academy Alto Adriatico",
+   "breve": "Istituto Tecnologico Superiore per Le Tecnologie dell Informazione, della Comunicazione e dei Dati ITS Academy Alto Adriatico",
+   "citta": "Pordenone",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO25",
+   "nome": "Istituto Tecnologico Superiore per lo Sviluppo delle Competenze Nel Settore dell'Informazione e dei Servizi Applicati alla Comunicazione Academy",
+   "breve": "Istituto Tecnologico Superiore per lo Sviluppo delle Competenze Nel Settore dell'Informazione e dei Servizi Applicati alla Comunicazione Academy",
+   "citta": "Busto Arsizio",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SONDRIO01",
+   "nome": "ISTITUTO TECNOLOGICO SUPERORE PER L'INNOVAZIONE DEL SISTEMA AGROALIMENTARE- ITS Academy Agroalimentare",
+   "breve": "ISTITUTO TECNOLOGICO SUPERORE PER L'INNOVAZIONE DEL SISTEMA AGROALIMENTARE- ITS Academy Agroalimentare",
+   "citta": "Sondrio",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BARI09",
+   "nome": "Italicampus s.r.l. Società Benefit",
+   "breve": "Italicampus s.r.l. Società Benefit",
+   "citta": "Bari",
+   "partenza": "it-bari",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I JESOLO01",
+   "nome": "ITS Academy Turismo Veneto",
+   "breve": "ITS Academy Turismo Veneto",
+   "citta": "Jesolo",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FOGGIA04",
+   "nome": "ITS Apulia Digital Maker",
+   "breve": "ITS Apulia Digital Maker",
+   "citta": "Foggia",
+   "partenza": "it-foggia",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I NAPOLI14",
+   "nome": "ITS Campania Moda",
+   "breve": "ITS Campania Moda",
+   "citta": "Napoli",
+   "partenza": "it-naples",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I GENOVA08",
+   "nome": "ITS ICT Accademia digitale Liguria",
+   "breve": "ITS ICT Accademia digitale Liguria",
+   "citta": "Genova",
+   "partenza": "it-genoa",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I LECCE04",
+   "nome": "ITS IOTA Sviluppo Puglia",
+   "breve": "ITS IOTA Sviluppo Puglia",
+   "citta": "Lecce",
+   "partenza": "it-lecce",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VENEZIA05",
+   "nome": "ITS MARCO POLO - Fondazione per la mobilità sostenibile nel sistema portuale e aeroportuale",
+   "breve": "ITS MARCO POLO - Fondazione per la mobilità sostenibile nel sistema portuale e aeroportuale",
+   "citta": "Venezia",
+   "partenza": "it-venice",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CATANIA09",
+   "nome": "ITS Mobilita Sostenibile Trasporti Catania",
+   "breve": "ITS Mobilita Sostenibile Trasporti Catania",
+   "citta": "Catania",
+   "partenza": "it-catania",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FIRENZE12",
+   "nome": "Itsprodigi",
+   "breve": "Itsprodigi",
+   "citta": "Empoli",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TRENTO03",
+   "nome": "Itt Marconi",
+   "breve": "Itt Marconi",
+   "citta": "Rovereto",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I NAPOLI10",
+   "nome": "IUM Academy School",
+   "breve": "IUM Academy School",
+   "citta": "Napoli",
+   "partenza": "it-naples",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BRESCIA05",
+   "nome": "Laba SRL",
+   "breve": "Laba SRL",
+   "citta": "Brescia",
+   "partenza": "it-brescia",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I FIRENZE11",
+   "nome": "Libera Accademia di Belle Arti SRL (Firenze)",
+   "breve": "Libera Accademia di Belle Arti SRL (Firenze)",
+   "citta": "Firenze",
+   "partenza": "it-florence",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CASAMAS01",
+   "nome": "Lum Giuseppe Degennaro",
+   "breve": "Lum Giuseppe Degennaro",
+   "citta": "Casamassima",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PERUGIA05",
+   "nome": "Mediazione Linguistica Perugia Srl",
+   "breve": "Mediazione Linguistica Perugia Srl",
+   "citta": "Perugia",
+   "partenza": "it-perugia",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO24",
+   "nome": "Mussida Music Publishing srl",
+   "breve": "Mussida Music Publishing srl",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO11",
+   "nome": "Nuova Accademia SRL",
+   "breve": "Nuova Accademia SRL",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA44",
+   "nome": "Orizzonte Docenti S.r.l.",
+   "breve": "Orizzonte Docenti S.r.l.",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PADOVA09",
+   "nome": "Parco Scientifico e Tecnologico Galileo scpa",
+   "breve": "Parco Scientifico e Tecnologico Galileo scpa",
+   "citta": "Padova",
+   "partenza": "it-padova",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA41",
+   "nome": "Quasar Progetto S.R.L.",
+   "breve": "Quasar Progetto S.R.L.",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO35",
+   "nome": "Raffles Education Italy s.r.l con socio unico",
+   "breve": "Raffles Education Italy s.r.l con socio unico",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SIRACUS06",
+   "nome": "Rosario Gagliardi SRL",
+   "breve": "Rosario Gagliardi SRL",
+   "citta": "Siracusa",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO30",
+   "nome": "Sae Italia S.R.L. International Technology College",
+   "breve": "Sae Italia S.R.L. International Technology College",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA30",
+   "nome": "Saint Louis Music Center Srl",
+   "breve": "Saint Louis Music Center Srl",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I NOVARA02",
+   "nome": "Scuola del Teatro Musicale S.C.S.",
+   "breve": "Scuola del Teatro Musicale S.C.S.",
+   "citta": "Novara",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TRIESTE03",
+   "nome": "Scuola Internazionale Superiore di Studi Avanzati di Trieste",
+   "breve": "Scuola Internazionale Superiore di Studi Avanzati di Trieste",
+   "citta": "Trieste",
+   "partenza": "it-trieste",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I CASTELL02",
+   "nome": "Scuola Superiore Carolina Albasio",
+   "breve": "Scuola Superiore Carolina Albasio",
+   "citta": "Castellanza",
+   "partenza": "it-castellanza",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO12",
+   "nome": "Scuola Superiore per Interpreti e Traduttori",
+   "breve": "Scuola Superiore per Interpreti e Traduttori",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I LUCCA02",
+   "nome": "Scuola Superiore per Mediatori Linguistici",
+   "breve": "Scuola Superiore per Mediatori Linguistici",
+   "citta": "Lucca",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I AGRIGEN03",
+   "nome": "Scuola Superiore per Mediatori Linguistici \"Agorà Mundi",
+   "breve": "Scuola Superiore per Mediatori Linguistici \"Agorà Mundi",
+   "citta": "Agrigento",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BENEVEN05",
+   "nome": "Scuola Superiore per Mediatori Linguistici - Istituto Internazionale",
+   "breve": "Scuola Superiore per Mediatori Linguistici - Istituto Internazionale",
+   "citta": "Benevento",
+   "partenza": "it-benevento",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PADOVA05",
+   "nome": "Scuola Superiore per Mediatori Linguistici CIELS",
+   "breve": "Scuola Superiore per Mediatori Linguistici CIELS",
+   "citta": "Padova",
+   "partenza": "it-padova",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PADOVA04",
+   "nome": "Scuola Superiore per Mediatori Linguistici di Padova",
+   "breve": "Scuola Superiore per Mediatori Linguistici di Padova",
+   "citta": "Padova",
+   "partenza": "it-padova",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MATERA02",
+   "nome": "Scuola Superiore per Mediatori Linguistici Nelson Mandela e Istituto del Design - gestiti da IFOR S.r.l.",
+   "breve": "Scuola Superiore per Mediatori Linguistici Nelson Mandela e Istituto del Design - gestiti da IFOR S.r.l.",
+   "citta": "Matera",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I PALERMO08",
+   "nome": "Scuola Superiore per Mediatori Linguistici Palermo",
+   "breve": "Scuola Superiore per Mediatori Linguistici Palermo",
+   "citta": "Palermo",
+   "partenza": "it-palermo",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO27",
+   "nome": "Scuola Superiore per Mediatori Linguistici Prospero Moisé Loria",
+   "breve": "Scuola Superiore per Mediatori Linguistici Prospero Moisé Loria",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I SIENA05",
+   "nome": "Siena Jazz - Accademia Nazionale del Jazz",
+   "breve": "Siena Jazz - Accademia Nazionale del Jazz",
+   "citta": "Siena",
+   "partenza": "it-siena",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I MILANO22",
+   "nome": "SSML di Mantova",
+   "breve": "SSML di Mantova",
+   "citta": "Milano",
+   "partenza": "it-milan",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I ROMA18",
+   "nome": "SSML Gregorio VII",
+   "breve": "SSML Gregorio VII",
+   "citta": "Roma",
+   "partenza": "it-rome",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I TORINO12",
+   "nome": "Ssml Vittoria",
+   "breve": "Ssml Vittoria",
+   "citta": "Torino",
+   "partenza": "it-turin",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I GROSSETO01",
+   "nome": "Stituto Tecnologico Superiore e a T Eccellenza Agroalimentare Toscana Academy",
+   "breve": "Stituto Tecnologico Superiore e a T Eccellenza Agroalimentare Toscana Academy",
+   "citta": "Grosseto",
+   "partenza": null,
+   "tipo": "altro"
+  },
+  {
+   "codice": "I VERONA05",
+   "nome": "Unimedia SRL",
+   "breve": "Unimedia SRL",
+   "citta": "Verona",
+   "partenza": "it-verona",
+   "tipo": "altro"
+  },
+  {
+   "codice": "I BRESCIA04",
+   "nome": "Vincenzo Foppa Società Cooperativa Sociale - Impresa Sociale ETS",
+   "breve": "Vincenzo Foppa Società Cooperativa Sociale - Impresa Sociale ETS",
+   "citta": "Brescia",
+   "partenza": "it-brescia",
+   "tipo": "altro"
+  }
+ ]
+}

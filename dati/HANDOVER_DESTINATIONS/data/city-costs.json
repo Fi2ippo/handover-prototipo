@@ -1,0 +1,2071 @@
+{
+  "schema": "2.0",
+  "generato": "2026-11-19",
+  "descrizione": "Livello B. Affitto di una stanza privata in appartamento condiviso (prezzo richiesto) separato dalle spese dichiarate dagli studenti (Erasmus+ App) e dai listini delle residenze pubbliche.",
+  "costi": [
+    {
+      "city_id": "at-vienna",
+      "affitto_stanza_condivisa": {
+        "value": 619,
+        "unit": "EUR/mese",
+        "verification_status": "estimated",
+        "source_id": "ha_q3_2026",
+        "source_nature": "mercato_annunci",
+        "source_url": "https://housinganywhere.com/it/indice-dei-prezzi-per-citta",
+        "reference_period": "Q3 2026",
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Una sola fonte di mercato (HousingAnywhere).",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 475,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato (5 risposte)",
+          "price_type": "pagato",
+          "original_value": 475
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 701,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 5
+        },
+        "alloggio": {
+          "value": 475,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 5,
+          "original_value": 475
+        },
+        "durata_media_mesi": 5.2,
+        "risposte": 5,
+        "pagina": "https://erasmusapp.eu/living-cost (città 1345)",
+        "anomalie": [],
+        "uso_consigliato": "secondo riferimento (spesa dichiarata)"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "be-brussels",
+      "affitto_stanza_condivisa": {
+        "value": 650,
+        "unit": "EUR/mese",
+        "verification_status": "verified",
+        "source_id": "ha_q3_2026",
+        "source_nature": "mercato_annunci",
+        "source_url": "https://housinganywhere.com/it/indice-dei-prezzi-per-citta",
+        "reference_period": "Q3 2026",
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Due fonti entro l'8% (HousingAnywhere 650 €, BX1 705 €); BX1 include i kot.",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 705,
+          "unit": "EUR/mese",
+          "verification_status": "unverified",
+          "source_id": "bx1_2026",
+          "source_nature": "stampa",
+          "source_url": "https://bx1.be/",
+          "reference_period": "2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "media degli alloggi per studenti (kot e stanze)",
+          "price_type": "richiesto",
+          "original_value": 705
+        },
+        {
+          "value": "450–750",
+          "unit": "EUR/mese",
+          "verification_status": "unverified",
+          "source_id": "jeminforme_bxl",
+          "source_nature": "ente_pubblico",
+          "source_url": "https://www.jeminforme.be/",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "forbice indicativa dei kot",
+          "price_type": "richiesto",
+          "original_value": "450–750"
+        },
+        {
+          "value": 533,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato (3 risposte)",
+          "price_type": "pagato",
+          "original_value": 533
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 800,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 3
+        },
+        "alloggio": {
+          "value": 533,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 3,
+          "original_value": 533
+        },
+        "durata_media_mesi": 3.7,
+        "risposte": 3,
+        "pagina": "https://erasmusapp.eu/living-cost (città 272)",
+        "anomalie": [],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "cy-nicosia",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata."
+      },
+      "erasmus_app": {
+        "stato": "presente senza dati",
+        "pagina": "città 899"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": null,
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19"
+      }
+    },
+    {
+      "city_id": "cz-prague",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Conflitto: 702 € (Immobiliare, 2025) contro 13.800 CZK (Cushman 2026, alloggio studentesco privato). Misure diverse, nessuna seconda fonte sulla stanza in appartamento.",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 702,
+          "unit": "EUR/mese",
+          "verification_status": "unverified",
+          "source_id": "immobiliare_europa_2025",
+          "source_nature": "mercato_annunci",
+          "source_url": "https://www.verbanonews.it/canali-tematici/economia-varese/2025/08/19/immobiliare-prezzi-in-crescita-per-le-stanze-singole-milano-supera-i-730-euro-mese-per-una-singola/1007440/?output=pdf",
+          "reference_period": "2025",
+          "retrieved_at": "2026-11-19",
+          "measure": "stanza singola",
+          "price_type": "richiesto",
+          "original_value": 702
+        },
+        {
+          "value": 13800,
+          "unit": "CZK/mese",
+          "verification_status": "unverified",
+          "source_id": "cushman_cz_2026",
+          "source_nature": "ricerca_mercato",
+          "source_url": "https://www.cushmanwakefield.com/en/czech-republic/news/2026/09/student-housing-2026",
+          "reference_period": "2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio studentesco privato (posto letto/stanza)",
+          "price_type": "richiesto",
+          "original_value": 13800
+        },
+        {
+          "value": 6000,
+          "unit": "CZK/mese",
+          "verification_status": "official",
+          "source_id": "cushman_cz_2026",
+          "source_nature": "ricerca_mercato",
+          "source_url": "https://www.cushmanwakefield.com/en/czech-republic/news/2026/09/student-housing-2026",
+          "reference_period": "2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "residenza universitaria pubblica",
+          "price_type": "listino",
+          "original_value": 6000
+        },
+        {
+          "value": 800,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato (1 risposta)",
+          "price_type": "pagato",
+          "original_value": 800
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 690,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 1
+        },
+        "alloggio": {
+          "value": 800,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 1,
+          "original_value": 800
+        },
+        "durata_media_mesi": 3.0,
+        "risposte": 1,
+        "pagina": "https://erasmusapp.eu/living-cost (città 1035)",
+        "anomalie": [
+          "campione molto piccolo (meno di 3 risposte)",
+          "alloggio maggiore del costo di vita: definizione dei due campi poco chiara"
+        ],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "de-berlin",
+      "affitto_stanza_condivisa": {
+        "value": 659,
+        "unit": "EUR/mese",
+        "verification_status": "verified",
+        "source_id": "mlp_2026",
+        "source_nature": "ricerca_mercato",
+        "source_url": "https://www.iwkoeln.de/studien/michael-voigtlaender-christian-oberst-philipp-deschermeier-mlp-studentenwohnreport-2026.html",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Due fonti entro il 4% (MLP/IW 659 € caldo, HousingAnywhere 633 €). Attenzione: affitto caldo = spese incluse.",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 633,
+          "unit": "EUR/mese",
+          "verification_status": "unverified",
+          "source_id": "ha_q4_2025",
+          "source_nature": "mercato_annunci",
+          "source_url": "https://housinganywhere.com/rent-index-by-city",
+          "reference_period": "Q4 2025",
+          "retrieved_at": "2026-11-19",
+          "measure": "stanza arredata",
+          "price_type": "richiesto",
+          "original_value": 633
+        },
+        {
+          "value": 4254,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato (5 risposte): valore anomalo",
+          "price_type": "pagato",
+          "original_value": 4254
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 4785,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 5
+        },
+        "alloggio": {
+          "value": 4254,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 5,
+          "original_value": 4254
+        },
+        "durata_media_mesi": 4.6,
+        "risposte": 5,
+        "pagina": "https://erasmusapp.eu/living-cost (città 204)",
+        "anomalie": [
+          "costo di vita oltre 3 volte la media dell'app: probabile valore anomalo nel campione"
+        ],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "dk-copenhagen",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "DKK/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Unico dato di mercato del 2022: troppo vecchio per il 2026.",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 4800,
+          "unit": "DKK/mese",
+          "verification_status": "unverified",
+          "source_id": "bolius_boligportal",
+          "source_nature": "stampa",
+          "source_url": "https://www.bolius.dk/",
+          "reference_period": "2022",
+          "retrieved_at": "2026-11-19",
+          "measure": "stanza privata (dati 2022)",
+          "price_type": "richiesto",
+          "original_value": 4800
+        }
+      ],
+      "erasmus_app": {
+        "stato": "presente senza dati",
+        "pagina": "città 372"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "ee-tallinn",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata (solo Erasmus+ App)."
+      },
+      "altre_misure_alloggio": [],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 385,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 2
+        },
+        "alloggio": {
+          "value": 1336,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 2,
+          "original_value": 1336
+        },
+        "durata_media_mesi": 5.0,
+        "risposte": 2,
+        "pagina": "https://erasmusapp.eu/living-cost (città 1232)",
+        "anomalie": [
+          "campione molto piccolo (meno di 3 risposte)",
+          "alloggio maggiore del costo di vita: definizione dei due campi poco chiara"
+        ],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "es-madrid",
+      "affitto_stanza_condivisa": {
+        "value": 550,
+        "unit": "EUR/mese",
+        "verification_status": "estimated",
+        "source_id": "idealista_hab_2t2026",
+        "source_nature": "mercato_annunci",
+        "source_url": "https://www.mallorca.com/es/magazin/mallorca-noticias/habitaciones-compartidas-palma",
+        "reference_period": "2º trim. 2026",
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Valore idealista più recente. HousingAnywhere (660 €) misura stanze arredate a medio termine: +20%, non confermabile come stesso dato.",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 587,
+          "unit": "EUR/mese",
+          "verification_status": "unverified",
+          "source_id": "idealista_hab_1t2026",
+          "source_nature": "mercato_annunci",
+          "source_url": "https://www.eldebate.com/economia/vivienda/20260413/precio-alquilar-habitacion-sigue-aumento-600-euros-ciudad-cara-cns_406040.html",
+          "reference_period": "1º trim. 2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "stanza in appartamento condiviso, media città",
+          "price_type": "richiesto",
+          "original_value": 587
+        },
+        {
+          "value": 660,
+          "unit": "EUR/mese",
+          "verification_status": "unverified",
+          "source_id": "ha_q3_2026",
+          "source_nature": "mercato_annunci",
+          "source_url": "https://housinganywhere.com/it/indice-dei-prezzi-per-citta",
+          "reference_period": "Q3 2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "stanza arredata, affitto medio termine",
+          "price_type": "richiesto",
+          "original_value": 660
+        },
+        {
+          "value": 542,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato da studenti Erasmus (14 risposte)",
+          "price_type": "pagato",
+          "original_value": 542
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 653,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 14
+        },
+        "alloggio": {
+          "value": 542,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 14,
+          "original_value": 542
+        },
+        "durata_media_mesi": 4.4,
+        "risposte": 14,
+        "pagina": "https://erasmusapp.eu/living-cost (città 797)",
+        "anomalie": [],
+        "uso_consigliato": "secondo riferimento (spesa dichiarata)"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "es-malaga",
+      "affitto_stanza_condivisa": {
+        "value": 450,
+        "unit": "EUR/mese",
+        "verification_status": "estimated",
+        "source_id": "idealista_hab_2t2026",
+        "source_nature": "mercato_annunci",
+        "source_url": "https://www.mallorca.com/es/magazin/mallorca-noticias/habitaciones-compartidas-palma",
+        "reference_period": "2º trim. 2026",
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Una sola fonte di mercato (idealista, due trimestri coerenti). Manca una seconda fonte indipendente.",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 437,
+          "unit": "EUR/mese",
+          "verification_status": "unverified",
+          "source_id": "idealista_hab_1t2026",
+          "source_nature": "mercato_annunci",
+          "source_url": "https://www.eldebate.com/economia/vivienda/20260413/precio-alquilar-habitacion-sigue-aumento-600-euros-ciudad-cara-cns_406040.html",
+          "reference_period": "1º trim. 2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "stanza in appartamento condiviso",
+          "price_type": "richiesto",
+          "original_value": 437
+        },
+        {
+          "value": 386,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato da studenti Erasmus (7 risposte)",
+          "price_type": "pagato",
+          "original_value": 386
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 486,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 7
+        },
+        "alloggio": {
+          "value": 386,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 7,
+          "original_value": 386
+        },
+        "durata_media_mesi": 4.0,
+        "risposte": 7,
+        "pagina": "https://erasmusapp.eu/living-cost (città 803)",
+        "anomalie": [],
+        "uso_consigliato": "secondo riferimento (spesa dichiarata)"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "fi-helsinki",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Nessuna fonte sul mercato privato. Disponibile solo il listino HOAS per studenti in scambio (477–589 €).",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": "477–589",
+          "unit": "EUR/mese",
+          "verification_status": "official",
+          "source_id": "hoas_2026",
+          "source_nature": "ente_pubblico",
+          "source_url": "https://www.hoas.fi/",
+          "reference_period": "2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "stanza in appartamento condiviso HOAS per studenti in scambio",
+          "price_type": "listino",
+          "original_value": "477–589"
+        }
+      ],
+      "erasmus_app": {
+        "stato": "presente senza dati",
+        "pagina": "città 577"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "fr-paris",
+      "affitto_stanza_condivisa": {
+        "value": 776,
+        "unit": "EUR/mese",
+        "verification_status": "verified",
+        "source_id": "locservice_2026",
+        "source_nature": "mercato_annunci",
+        "source_url": "https://www.locservice.fr/",
+        "reference_period": "2026",
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Due fonti studentesche entro il 6% (LocService 776 € spese incluse, ImmoJeune 823 €). Misurano 'alloggio per studenti', non solo stanze in condivisione.",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 823,
+          "unit": "EUR/mese",
+          "verification_status": "unverified",
+          "source_id": "immojeune_2026",
+          "source_nature": "mercato_annunci",
+          "source_url": "https://www.immojeune.com/",
+          "reference_period": "giugno 2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "annunci per studenti",
+          "price_type": "richiesto",
+          "original_value": 823
+        },
+        {
+          "value": 543,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato (13 risposte)",
+          "price_type": "pagato",
+          "original_value": 543
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 816,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 13
+        },
+        "alloggio": {
+          "value": 543,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 13,
+          "original_value": 543
+        },
+        "durata_media_mesi": 6.1,
+        "risposte": 13,
+        "pagina": "https://erasmusapp.eu/living-cost (città 977)",
+        "anomalie": [],
+        "uso_consigliato": "secondo riferimento (spesa dichiarata)"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "gb-london",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata."
+      },
+      "erasmus_app": {
+        "stato": "presente senza dati",
+        "pagina": "città 770"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": null,
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19"
+      }
+    },
+    {
+      "city_id": "gr-athens",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata (solo Erasmus+ App)."
+      },
+      "altre_misure_alloggio": [],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 435,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 8
+        },
+        "alloggio": {
+          "value": 344,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 8,
+          "original_value": 344
+        },
+        "durata_media_mesi": 13.3,
+        "risposte": 8,
+        "pagina": "https://erasmusapp.eu/living-cost (città 154)",
+        "anomalie": [],
+        "uso_consigliato": "secondo riferimento (spesa dichiarata)"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "hr-zagreb",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata (solo Erasmus+ App)."
+      },
+      "altre_misure_alloggio": [],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 583,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 3
+        },
+        "alloggio": {
+          "value": 230,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 3,
+          "original_value": 230
+        },
+        "durata_media_mesi": 4.7,
+        "risposte": 3,
+        "pagina": "https://erasmusapp.eu/living-cost (città 1401)",
+        "anomalie": [],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "hu-budapest",
+      "affitto_stanza_condivisa": {
+        "value": 380,
+        "unit": "EUR/mese",
+        "verification_status": "estimated",
+        "source_id": "ha_q3_2026",
+        "source_nature": "mercato_annunci",
+        "source_url": "https://housinganywhere.com/it/indice-dei-prezzi-per-citta",
+        "reference_period": "Q3 2026",
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Una sola fonte di mercato (HousingAnywhere). L'app (350 €, 4 risposte) è coerente ma misura un'altra cosa (spesa dichiarata).",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 350,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato (4 risposte)",
+          "price_type": "pagato",
+          "original_value": 350
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 788,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 4
+        },
+        "alloggio": {
+          "value": 350,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 4,
+          "original_value": 350
+        },
+        "durata_media_mesi": 6.3,
+        "risposte": 4,
+        "pagina": "https://erasmusapp.eu/living-cost (città 277)",
+        "anomalie": [],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "ie-dublin",
+      "affitto_stanza_condivisa": {
+        "value": 804,
+        "unit": "EUR/mese",
+        "verification_status": "estimated",
+        "source_id": "daft_q1_2026",
+        "source_nature": "mercato_annunci",
+        "source_url": "https://www.daft.ie/report",
+        "reference_period": "Q1 2026",
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Una sola fonte (Daft.ie, stanza singola in casa, Dublino centro). Fuori dal centro i prezzi sono diversi.",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 944,
+          "unit": "EUR/mese",
+          "verification_status": "unverified",
+          "source_id": "daft_q1_2026",
+          "source_nature": "mercato_annunci",
+          "source_url": "https://www.daft.ie/report",
+          "reference_period": "Q1 2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "stanza doppia in casa, senza bagno privato, Dublino centro",
+          "price_type": "richiesto",
+          "original_value": 944
+        },
+        {
+          "value": 1002,
+          "unit": "EUR/mese",
+          "verification_status": "unverified",
+          "source_id": "daft_q1_2026",
+          "source_nature": "mercato_annunci",
+          "source_url": "https://www.daft.ie/report",
+          "reference_period": "Q1 2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "stanza singola in appartamento, senza bagno privato, Dublino centro",
+          "price_type": "richiesto",
+          "original_value": 1002
+        },
+        {
+          "value": null,
+          "unit": "EUR/mese",
+          "verification_status": "unavailable",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato = 0 (2 risposte): valore non plausibile",
+          "price_type": "pagato",
+          "original_value": 0
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 475,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 2
+        },
+        "alloggio": {
+          "value": null,
+          "unit": "EUR/mese",
+          "verification_status": "unavailable",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 2,
+          "original_value": 0
+        },
+        "durata_media_mesi": 6.5,
+        "risposte": 2,
+        "pagina": "https://erasmusapp.eu/living-cost (città 422)",
+        "anomalie": [
+          "campione molto piccolo (meno di 3 risposte)",
+          "alloggio = 0: non plausibile"
+        ],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "is-reykjavik",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata (solo Erasmus+ App)."
+      },
+      "altre_misure_alloggio": [],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 1050,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 2
+        },
+        "alloggio": {
+          "value": 554,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 2,
+          "original_value": 554
+        },
+        "durata_media_mesi": 7.0,
+        "risposte": 2,
+        "pagina": "https://erasmusapp.eu/living-cost (città 1065)",
+        "anomalie": [
+          "campione molto piccolo (meno di 3 risposte)"
+        ],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "it-rome",
+      "affitto_stanza_condivisa": {
+        "value": 615,
+        "unit": "EUR/mese",
+        "verification_status": "verified",
+        "source_id": "immobiliare_stanze_2026",
+        "source_nature": "mercato_annunci",
+        "source_url": "https://www.lanazione.it/economia/affitti-studenti-ku3sb2w6",
+        "reference_period": "agosto 2026",
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Due fonti indipendenti entro l'1% (Immobiliare.it 615 €, HousingAnywhere 610 €).",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 610,
+          "unit": "EUR/mese",
+          "verification_status": "unverified",
+          "source_id": "ha_q3_2026",
+          "source_nature": "mercato_annunci",
+          "source_url": "https://housinganywhere.com/it/indice-dei-prezzi-per-citta",
+          "reference_period": "Q3 2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "stanza arredata",
+          "price_type": "richiesto",
+          "original_value": 610
+        },
+        {
+          "value": 632,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato (10 risposte)",
+          "price_type": "pagato",
+          "original_value": 632
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 695,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 10
+        },
+        "alloggio": {
+          "value": 632,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 10,
+          "original_value": 632
+        },
+        "durata_media_mesi": 6.5,
+        "risposte": 10,
+        "pagina": "https://erasmusapp.eu/living-cost (città 1079)",
+        "anomalie": [],
+        "uso_consigliato": "secondo riferimento (spesa dichiarata)"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "lt-vilnius",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata (solo Erasmus+ App)."
+      },
+      "altre_misure_alloggio": [],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 610,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 5
+        },
+        "alloggio": {
+          "value": 305,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 5,
+          "original_value": 305
+        },
+        "durata_media_mesi": 17.6,
+        "risposte": 5,
+        "pagina": "https://erasmusapp.eu/living-cost (città 1358)",
+        "anomalie": [],
+        "uso_consigliato": "secondo riferimento (spesa dichiarata)"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "lv-riga",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata (solo Erasmus+ App)."
+      },
+      "altre_misure_alloggio": [],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 708,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 5
+        },
+        "alloggio": {
+          "value": 288,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 5,
+          "original_value": 288
+        },
+        "durata_media_mesi": 6.2,
+        "risposte": 5,
+        "pagina": "https://erasmusapp.eu/living-cost (città 1069)",
+        "anomalie": [],
+        "uso_consigliato": "secondo riferimento (spesa dichiarata)"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "nl-amsterdam",
+      "affitto_stanza_condivisa": {
+        "value": 1000,
+        "unit": "EUR/mese",
+        "verification_status": "estimated",
+        "source_id": "ha_q3_2026",
+        "source_nature": "mercato_annunci",
+        "source_url": "https://housinganywhere.com/it/indice-dei-prezzi-per-citta",
+        "reference_period": "Q3 2026",
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Una sola fonte di mercato (HousingAnywhere). L'app ha 1 sola risposta.",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 800,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato (1 risposta)",
+          "price_type": "pagato",
+          "original_value": 800
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 500,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 1
+        },
+        "alloggio": {
+          "value": 800,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 1,
+          "original_value": 800
+        },
+        "durata_media_mesi": 1.0,
+        "risposte": 1,
+        "pagina": "https://erasmusapp.eu/living-cost (città 126)",
+        "anomalie": [
+          "campione molto piccolo (meno di 3 risposte)",
+          "alloggio maggiore del costo di vita: definizione dei due campi poco chiara"
+        ],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "no-oslo",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata (solo Erasmus+ App)."
+      },
+      "altre_misure_alloggio": [],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 694,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 5
+        },
+        "alloggio": {
+          "value": 420,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 5,
+          "original_value": 420
+        },
+        "durata_media_mesi": 4.4,
+        "risposte": 5,
+        "pagina": "https://erasmusapp.eu/living-cost (città 950)",
+        "anomalie": [],
+        "uso_consigliato": "secondo riferimento (spesa dichiarata)"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "pl-warsaw",
+      "affitto_stanza_condivisa": {
+        "value": 1301,
+        "unit": "PLN/mese",
+        "verification_status": "estimated",
+        "source_id": "otodom_2026",
+        "source_nature": "mercato_annunci",
+        "source_url": "https://www.otodom.pl/",
+        "reference_period": "aprile 2026",
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Valore calcolato da Otodom (quota di un appartamento diviso in tre), non una media di stanze. Circa 300 € al cambio indicativo: coerente con l'app (306 €).",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": "1100–2000",
+          "unit": "PLN/mese",
+          "verification_status": "unverified",
+          "source_id": "otodom_2026",
+          "source_nature": "mercato_annunci",
+          "source_url": "https://www.otodom.pl/",
+          "reference_period": "aprile 2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "forbice delle stanze singole in annuncio",
+          "price_type": "richiesto",
+          "original_value": "1100–2000"
+        },
+        {
+          "value": 813,
+          "unit": "PLN/mese",
+          "verification_status": "official",
+          "source_id": "amron_2026",
+          "source_nature": "ricerca_mercato",
+          "source_url": "https://www.amron.pl/",
+          "reference_period": "2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "residenza pubblica, stanza singola",
+          "price_type": "listino",
+          "original_value": 813
+        },
+        {
+          "value": 674,
+          "unit": "PLN/mese",
+          "verification_status": "official",
+          "source_id": "amron_2026",
+          "source_nature": "ricerca_mercato",
+          "source_url": "https://www.amron.pl/",
+          "reference_period": "2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "residenza pubblica, stanza condivisa",
+          "price_type": "listino",
+          "original_value": 674
+        },
+        {
+          "value": 306,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato (4 risposte)",
+          "price_type": "pagato",
+          "original_value": 306
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 513,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 4
+        },
+        "alloggio": {
+          "value": 306,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 4,
+          "original_value": 306
+        },
+        "durata_media_mesi": 4.5,
+        "risposte": 4,
+        "pagina": "https://erasmusapp.eu/living-cost (città 1374)",
+        "anomalie": [],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "pt-lisbon",
+      "affitto_stanza_condivisa": {
+        "value": 570,
+        "unit": "EUR/mese",
+        "verification_status": "verified",
+        "source_id": "idealista_pt_2t2026",
+        "source_nature": "mercato_annunci",
+        "source_url": "https://www.euronews.com/2026/09/22/renting-a-one-bedroom-flat-in-portugal-costs-200-euros-more-than-the-minimum-wage",
+        "reference_period": "2º trim. 2026",
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Due fonti indipendenti entro il 2% (idealista 570 €, HousingAnywhere 560 €).",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": 560,
+          "unit": "EUR/mese",
+          "verification_status": "unverified",
+          "source_id": "ha_q3_2026",
+          "source_nature": "mercato_annunci",
+          "source_url": "https://housinganywhere.com/it/indice-dei-prezzi-per-citta",
+          "reference_period": "Q3 2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "stanza arredata",
+          "price_type": "richiesto",
+          "original_value": 560
+        },
+        {
+          "value": 364,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato (8 risposte)",
+          "price_type": "pagato",
+          "original_value": 364
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 558,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 8
+        },
+        "alloggio": {
+          "value": 364,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 8,
+          "original_value": 364
+        },
+        "durata_media_mesi": 5.4,
+        "risposte": 8,
+        "pagina": "https://erasmusapp.eu/living-cost (città 759)",
+        "anomalie": [],
+        "uso_consigliato": "secondo riferimento (spesa dichiarata)"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "ro-bucharest",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata (solo Erasmus+ App)."
+      },
+      "altre_misure_alloggio": [],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 488,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 4
+        },
+        "alloggio": {
+          "value": 238,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 4,
+          "original_value": 238
+        },
+        "durata_media_mesi": 4.8,
+        "risposte": 4,
+        "pagina": "https://erasmusapp.eu/living-cost (città 275)",
+        "anomalie": [],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "se-stockholm",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "SEK/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "price_type": "richiesto (annunci)",
+        "selection_reason": "Nessuna fonte sulla stanza nel mercato privato. Disponibili solo stanze SSSB (listino) e monolocali in subaffitto (altra misura).",
+        "measure": "stanza privata in appartamento condiviso"
+      },
+      "altre_misure_alloggio": [
+        {
+          "value": "4450–4770",
+          "unit": "SEK/mese",
+          "verification_status": "official",
+          "source_id": "sssb_2026",
+          "source_nature": "ente_pubblico",
+          "source_url": "https://sssb.se/",
+          "reference_period": "luglio 2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "stanza in corridoio della fondazione SSSB",
+          "price_type": "listino",
+          "original_value": "4450–4770"
+        },
+        {
+          "value": "9116–9660",
+          "unit": "SEK/mese",
+          "verification_status": "unverified",
+          "source_id": "zmarta_2026",
+          "source_nature": "stampa",
+          "source_url": "https://www.zmarta.se/",
+          "reference_period": "2026",
+          "retrieved_at": "2026-11-19",
+          "measure": "monolocale in subaffitto (non è una stanza)",
+          "price_type": "richiesto",
+          "original_value": "9116–9660"
+        },
+        {
+          "value": 400,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": "non dichiarato",
+          "retrieved_at": "2026-11-19",
+          "measure": "alloggio dichiarato (4 risposte)",
+          "price_type": "pagato",
+          "original_value": 400
+        }
+      ],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 700,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 4
+        },
+        "alloggio": {
+          "value": 400,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 4,
+          "original_value": 400
+        },
+        "durata_media_mesi": 4.3,
+        "risposte": 4,
+        "pagina": "https://erasmusapp.eu/living-cost (città 1208)",
+        "anomalie": [],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "si-ljubljana",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata (solo Erasmus+ App)."
+      },
+      "altre_misure_alloggio": [],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 540,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 4
+        },
+        "alloggio": {
+          "value": 355,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 4,
+          "original_value": 355
+        },
+        "durata_media_mesi": 3.3,
+        "risposte": 4,
+        "pagina": "https://erasmusapp.eu/living-cost (città 764)",
+        "anomalie": [],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "sk-bratislava",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata (solo Erasmus+ App)."
+      },
+      "altre_misure_alloggio": [],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 568,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 5
+        },
+        "alloggio": {
+          "value": 404,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 5,
+          "original_value": 404
+        },
+        "durata_media_mesi": 14.2,
+        "risposte": 5,
+        "pagina": "https://erasmusapp.eu/living-cost (città 253)",
+        "anomalie": [],
+        "uso_consigliato": "secondo riferimento (spesa dichiarata)"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    },
+    {
+      "city_id": "tr-ankara",
+      "affitto_stanza_condivisa": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "selection_reason": "Città non ancora analizzata (solo Erasmus+ App)."
+      },
+      "altre_misure_alloggio": [],
+      "erasmus_app": {
+        "costo_di_vita": {
+          "value": 399,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 2
+        },
+        "alloggio": {
+          "value": 163,
+          "unit": "EUR/mese",
+          "verification_status": "experience_based",
+          "source_id": "erasmusapp_living",
+          "source_nature": "crowdsourcing_studenti",
+          "source_url": "https://erasmusapp.eu/living-cost",
+          "reference_period": null,
+          "retrieved_at": "2026-11-19",
+          "sample_size": 2,
+          "original_value": 163
+        },
+        "durata_media_mesi": 26.0,
+        "risposte": 2,
+        "pagina": "https://erasmusapp.eu/living-cost (città 131)",
+        "anomalie": [
+          "campione molto piccolo (meno di 3 risposte)"
+        ],
+        "uso_consigliato": "contesto, non valore principale"
+      },
+      "costo_vita_senza_affitto": {
+        "value": null,
+        "unit": "EUR/mese",
+        "verification_status": "unavailable",
+        "source_id": null,
+        "source_nature": null,
+        "source_url": null,
+        "reference_period": null,
+        "retrieved_at": "2026-11-19",
+        "componenti_inclusi": null,
+        "selection_reason": "Nessuna fonte consultata separa le voci di spesa con una definizione dichiarata. L'Erasmus+ App non dice se il 'costo di vita' comprende l'alloggio."
+      }
+    }
+  ]
+}

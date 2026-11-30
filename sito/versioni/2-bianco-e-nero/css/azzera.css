@@ -1,0 +1,27 @@
+.azzera {
+  align-self: flex-end;
+  margin-inline-start: auto;
+  padding: 2px 0;
+  border: 0;
+  background: transparent;
+  color: var(--testo-2, #5a5a61);
+  font: 11px/1 var(--font, sans-serif);
+  opacity: .5;
+  cursor: pointer;
+}
+.azzera:hover, .azzera:focus-visible { opacity: 1; }
+.azzera-fissa, .pagina-home:not(.in-anteprima) .piede {
+  position: fixed;
+  inset: auto 12px 12px auto;
+}
+.pagina-home:not(.in-anteprima) .piede { display: flex; padding: 0; border: 0; }
+.pagina-home:not(.in-anteprima) .piede > span:not(.azzera-stato) { display: none; }
+
+.azzera-stato {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
