@@ -25,12 +25,12 @@
   const contesto = Contesto.leggi();
   const citta = destinazioni.find(d => d.id === (contesto.meta || "es-malaga"));
   if (!citta) { location.replace("index.html"); return; }
-  const malaga = citta.id === "es-malaga";
-  const demo = malaga ? await Contesto.demoAula().catch(() => null) : null;
   if (pagina === "preparati") {
-    Preparati.monta(main, { dati, citta, demo });
+    Preparati.monta(main, { dati, citta });
     return;
   }
+  const malaga = citta.id === "es-malaga";
+  const demo = malaga ? await Contesto.demoAula().catch(() => null) : null;
   const nome = esc(citta.nome);
   const periodo = contesto.periodo || "Autunno " + Contesto.partenzaEsempio.slice(0, 4);
   const paginaCitta = "destinazione.html?id=" + encodeURIComponent(citta.id);
@@ -213,7 +213,6 @@
     ["Primi giorni", "I primi giorni", "Cosa ti è servito nella prima settimana?"],
     ["Consiglio", "Un consiglio libero", "Quello che diresti a un amico che parte"],
   ];
-  let praticaSelezionata;
   let pilota;
 
   function esami() {
@@ -253,8 +252,7 @@
         <section class="blocco" aria-labelledby="titolo-compiti">
           <div class="blocco-titolo"><span class="numero ora" aria-hidden="true">1</span>
             <h2 id="titolo-compiti">Chiudi</h2><p id="conta-compiti" aria-live="polite"></p></div>
-          <article class="adesso" id="torna-scheda" aria-labelledby="torna-titolo"></article>
-          <ul id="lista-compiti" class="righe" aria-label="Altre pratiche"></ul>
+          <ol class="tappe" id="tappe-rientro" aria-label="Tappe di Chiudi"></ol>
         </section>
         <section class="blocco" aria-labelledby="titolo-esami">
           <div class="blocco-titolo"><span class="numero" aria-hidden="true">2</span><h2 id="titolo-esami">Fai valere</h2></div>
@@ -293,33 +291,6 @@
       </div>`;
   }
 
-  function aggiornaTorna(stato) {
-    const pratiche = dati.torna;
-    const { fatte, totale, prossimo } = Checklist.stato(pratiche, stato.fatti);
-    const pratica = pratiche.find(voce => voce.id === praticaSelezionata) || prossimo || pratiche.at(-1);
-    praticaSelezionata = pratica.id;
-    const data = voce => Contesto.dataLunga(voce.scadenza, { day: "numeric", month: "long" });
-    const quando = pratica.id === "transcript" ? "da metà marzo"
-      : `${pratica.id === "certificato-fine" ? "prima di partire, " : ""}entro il ${esc(data(pratica))}`;
-    const conta = `${fatte} di ${totale} pratiche`;
-    if ($("conta-compiti").textContent !== conta) $("conta-compiti").textContent = conta;
-    const scheda = $("torna-scheda");
-    const contenuto = Checklist.scheda(pratica, {
-      idTitolo: "torna-titolo", fatto: Boolean(stato.fatti[pratica.id]), quando, etichetta: "esempio",
-      attributo: `data-conferma-pratica="${esc(pratica.id)}"`,
-    });
-    if (scheda.dataset.contenuto !== contenuto) {
-      scheda.innerHTML = contenuto;
-      scheda.dataset.contenuto = contenuto;
-    }
-    const altre = pratiche.filter(voce => voce.id !== pratica.id);
-    $("lista-compiti").innerHTML = [
-      ...altre.filter(voce => !stato.fatti[voce.id]),
-      ...altre.filter(voce => stato.fatti[voce.id]),
-    ].map(voce => Checklist.riga(voce.id, voce.titolo, voce.id === "transcript" ? '<span class="data-riga">da metà marzo</span>'
-      : `<time datetime="${esc(voce.scadenza)}">${esc(data(voce))}</time>`, stato.fatti[voce.id], pratica.id)).join("");
-  }
-
   const viste = { casa, vivi, torna };
   main.innerHTML = await viste[pagina]();
   const fondo = {
@@ -331,10 +302,6 @@
 
   function aggiorna() {
     const stato = Contesto.leggi();
-    if (pagina === "torna") {
-      aggiornaTorna(stato);
-      return;
-    }
     if (pagina === "casa") {
       const casa = Boolean(stato.fatti.casa);
       const bottone = $("segna-casa");
@@ -358,20 +325,6 @@
   }
 
   main.addEventListener("click", e => {
-    const pratica = e.target.closest("[data-conferma-pratica], [data-scegli-passo]");
-    if (pagina === "torna" && pratica) {
-      const { confermaPratica, scegliPasso } = pratica.dataset;
-      if (scegliPasso) {
-        praticaSelezionata = scegliPasso;
-        aggiorna();
-      } else {
-        if (!Contesto.leggi().fatti[confermaPratica]) praticaSelezionata = undefined;
-        const fatto = Contesto.spunta(confermaPratica);
-        annuncio.textContent = fatto ? "Pratica segnata come fatta." : "Pratica da fare.";
-      }
-      $("torna-titolo").focus();
-      return;
-    }
     const bottone = e.target.closest("[data-spunta], [data-fatto]");
     if (bottone) {
       const id = bottone.dataset.spunta || bottone.dataset.fatto;
@@ -387,9 +340,21 @@
       $("aiuto-" + id).hidden = !aiutiAperti.has(id);
     }
   });
-  window.addEventListener("handover:contesto", aggiorna);
-  window.addEventListener("pageshow", e => { if (e.persisted) aggiorna(); });
-  aggiorna();
+  if (pagina === "torna") {
+    const contatore = $("conta-compiti");
+    Checklist.fisarmonica($("tappe-rientro"), dati.torna, {
+      aggiunti: () => Contesto.compitiErasmo("torna", citta.id),
+      annuncio,
+      aggiornaAvanzamento({ fatte, totale }) {
+        const testo = fatte + " di " + totale;
+        if (contatore.textContent !== testo) contatore.textContent = testo;
+      },
+    });
+  } else {
+    window.addEventListener("handover:contesto", aggiorna);
+    window.addEventListener("pageshow", e => { if (e.persisted) aggiorna(); });
+    aggiorna();
+  }
   const ancora = location.hash.slice(1);
   if (ancora && ancora !== "racconto-testo") requestAnimationFrame(() => $(ancora)?.scrollIntoView());
 

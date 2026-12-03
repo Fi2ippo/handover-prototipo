@@ -154,12 +154,15 @@ const Testata = (() => {
       const cambioAttivo = attivo?.hasAttribute?.("data-cambia-meta");
       const citta = destinazioni.find(d => d.id === c.meta);
       const attiva = tappe.findIndex(([id]) => id === Contesto.tappa(c));
-      const compiti = dati?.preparati.flatMap(g => g.compiti) ?? [];
+      const compiti = [
+        ...(dati?.preparati.flatMap(g => g.compiti) ?? []),
+        ...Contesto.compitiErasmo("preparati", c.meta),
+      ];
       const avanzamento = Checklist.stato(compiti, c.fatti);
       const prossimo = avanzamento.prossimo;
       const sottotitoli = citta ? [
         citta.nome + (c.sceltaIl ? ", scelta il " + Contesto.dataLunga(c.sceltaIl) : ""),
-        avanzamento.totale ? avanzamento.fatte + " cose fatte su " + avanzamento.totale : "",
+        avanzamento.totale ? avanzamento.fatte + " di " + avanzamento.totale + " tappe" : "",
         "Dal " + Contesto.dataLunga(c.arrivo || c.partenza) + (c.arrivo ? "" : ", quando arrivi" + (c.dateEsempio ? " · esempio" : "")),
         "A " + Contesto.dataLunga(c.fine, { month: "long" }) + ": esami e il tuo racconto" + (c.dateEsempio ? " · esempio" : "")
       ] : [...primaScelta];
@@ -180,9 +183,11 @@ const Testata = (() => {
         </section>
         ${citta ? `${prossimo ? `<section class="percorso-menu-prossimo">
           <div>${titolo("Il prossimo passo")}<b>${esc(prossimo.titolo)}</b>
-            ${prossimo.scadenza ? descrizione("entro il " + Contesto.dataLunga(prossimo.scadenza) + " · data di esempio") : ""}
+            ${prossimo.id === "tappa-partenza" && c.partenza
+              ? descrizione("entro il " + Contesto.dataLunga(c.partenza) + (c.dateEsempio ? " · esempio" : ""))
+              : prossimo.quando ? descrizione(prossimo.quando + " · esempio") : ""}
           </div><a class="mondo-btn mondo-primario"
-            href="${prossimo.id === "casa" ? 'casa.html' : 'preparati.html?passo=' + encodeURIComponent(prossimo.id)}">Apri</a>
+            href="preparati.html?passo=${encodeURIComponent(prossimo.id)}">Apri</a>
         </section>` : ""}${legami(c, citta)}` : mete(c)}
       `;
       if (attivo) {

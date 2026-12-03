@@ -221,9 +221,9 @@ const Contesto = (() => {
       scrivi(c);
       return c;
     },
-    spunta(id) {
+    spunta(id, fatto) {
       const c = leggi();
-      return salvaCompito(c, id, !c.fatti[id]);
+      return salvaCompito(c, id, fatto ?? !c.fatti[id]);
     },
     completaCompito(id) {
       const c = leggi();
