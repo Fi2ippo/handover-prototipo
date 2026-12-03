@@ -142,7 +142,7 @@
   }
 
   function ordinaCitazioni(lista) {
-    const temi = ["Casa", "Burocrazia", "Primi giorni"];
+    const temi = ["Casa", "Primi giorni", "Consiglio", "Burocrazia"];
     const prime = temi.map(tema => lista.find(racconto => temaRacconto(racconto) === tema)).filter(Boolean);
     return [...new Set([...prime, ...lista])];
   }

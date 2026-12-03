@@ -1132,7 +1132,7 @@ canvas[data-istantanea] { visibility: hidden; }
 .percorso-aside { display: grid; gap: 16px; padding-top: 56px; }
 .percorso-prossimo, .percorso-chi-passato, .percorso-fonti { padding: 24px 26px; }
 .percorso-prossimo { background: #fff; }
-.percorso-prossimo .mondo-etichetta, .percorso-scrittura .mondo-etichetta { color: #a64200; }
+.percorso-prossimo .mondo-etichetta { color: #a64200; }
 .percorso-prossimo h2 { margin: 14px 0 12px; }
 .percorso-prossimo p:not(.mondo-etichetta), .percorso-prossimo li { color: #4c5a71; font-size: 15px; line-height: 1.45; }
 .percorso-prossimo ul { margin: 10px 0 0; padding-left: 17px; }
@@ -1205,12 +1205,9 @@ canvas[data-istantanea] { visibility: hidden; }
 .percorso-avviso-casa h3 span { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--mondo-arancio); color: #fff; }
 
 .percorso-vivi { --mondo-eroe-altezza: clamp(520px, 45.83vw, 660px); background: linear-gradient(transparent 800px, #f4f8fd 940px), var(--mondo-cielo) center top / 100% 1900px no-repeat, #f4f8fd; }
-.percorso-torna { --mondo-eroe-altezza: clamp(490px, 43.06vw, 620px); }
 .percorso-foto-eroe { position: absolute; inset: 0 0 auto; z-index: 0; height: clamp(550px, 50vw, 720px); margin: 0; mask-image: linear-gradient(#000 72%, transparent); }
 .percorso-foto-eroe img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 80%; }
-.percorso-torna .percorso-foto-eroe img { object-position: 50% 40%; }
 .percorso-foto-eroe::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,30,70,.62), rgba(10,30,70,.25) 45%, transparent 70%), linear-gradient(rgba(10,30,70,.35), transparent 25%); }
-.percorso-torna .percorso-foto-eroe::after { background: linear-gradient(90deg, rgba(40,20,60,.62), rgba(40,20,60,.25) 45%, transparent 70%), linear-gradient(rgba(40,20,60,.35), transparent 25%); }
 .percorso-foto-eroe figcaption { position: absolute; z-index: 1; right: var(--mondo-margine); bottom: 23%; color: #fff; font-size: 11px; text-shadow: 0 1px 4px #0f1e3a; }
 .percorso-nota-pratica { margin-left: auto; font-size: 13px; font-weight: 650; }
 .percorso-primi-giorni { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 14px; padding: 0; list-style: none; }
@@ -1243,50 +1240,6 @@ canvas[data-istantanea] { visibility: hidden; }
 .percorso-avatar { display: grid; place-items: center; flex: none; width: 33px; height: 33px; border-radius: 50%; background: var(--mondo-testo); color: #fff; font-weight: 700; }
 .percorso-racconti-prova { margin-top: 16px !important; color: #52617a; }
 
-.percorso-rientro { grid-template-columns: 1fr 1.15fr; }
-.percorso-rientro .percorso-lista { padding-block: 12px; }
-.percorso-rientro .percorso-compito.prossimo { margin-inline: 0; padding: 0; background: transparent; }
-.percorso-esami { padding: 4px 27px 14px; }
-.percorso-esami table { width: 100%; border-collapse: collapse; text-align: left; color: var(--mondo-testo); font-size: 14px; line-height: 1.18; }
-.percorso-esami :is(th,td) { padding: 13px 5px; border-bottom: 1px solid rgba(15,30,58,.12); }
-.percorso-esami thead th { color: #52617c; font-size: 11px; letter-spacing: .09em; text-transform: uppercase; }
-.percorso-esami th:first-child { padding-left: 0; }
-.percorso-esami :is(th,td):last-child { padding-right: 0; text-align: right; }
-.percorso-esami td:nth-last-child(-n + 3) { white-space: nowrap; }
-.percorso-esami-freccia { color: #52617c; }
-.percorso-esami .riconosciuto, .percorso-esami .in-attesa { display: inline-block; padding: 5px 10px; border-radius: 999px; background: #dff4e5; color: #116334; font-size: 12px; font-weight: 750; white-space: nowrap; }
-.percorso-esami .in-attesa { background: #fff2e7; color: #974000; }
-.percorso-crediti { display: flex; align-items: baseline; gap: 10px; margin-top: 10px !important; }
-.percorso-crediti .mondo-cifra { font-size: 31px; }
-.percorso-crediti > span:not(.percorso-esempio) { color: #4c5a71; font-size: 13px; }
-.percorso-crediti .percorso-esempio { margin-left: auto; }
-.percorso-scrittura { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 48px; margin-top: 64px; padding: 44px 48px; border-radius: 36px; background: var(--mondo-testo); }
-.percorso-scrittura::before { content: ""; position: absolute; z-index: -1; top: -170px; right: -80px; width: 500px; height: 500px; border: 2px solid rgba(255,255,255,.08); border-radius: 50%; background: repeating-radial-gradient(ellipse at center, transparent 0 89px, rgba(255,255,255,.06) 90px 91px); }
-.percorso-scrittura-intro .mondo-etichetta { color: #ff9a50; }
-.percorso-scrittura-intro h2 { margin: 17px 0 20px; font-size: clamp(46px, 5.83vw, 84px); font-stretch: 118%; }
-.percorso-scrittura-intro p:not(.mondo-etichetta) { max-width: 490px; font-size: 18px; line-height: 1.5; color: #e1e8f3; }
-.percorso-scrittura-intro p.percorso-scrittura-nota { max-width: none; margin: 22px 0 0; font-size: 14px; text-align: left; }
-.percorso-scrittura form { padding: 28px 25px 24px; background: #fff; }
-.percorso-scrittura form .mondo-etichetta { color: #52617a; }
-.percorso-temi { min-width: 0; display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 20px; padding: 0; border: 0; }
-.percorso-temi legend { margin: 0 0 10px; padding: 0; }
-.percorso-temi label { position: relative; cursor: pointer; }
-.percorso-temi label span { display: flex; align-items: center; min-height: 36px; padding: 5px 14px; border-radius: 999px; background: #eef0f2; font-size: 14px; font-weight: 700; }
-.percorso-temi :checked + span { background: var(--mondo-arancio); color: #201304; }
-.percorso-temi :focus-visible + span { outline: 2px solid #1e5caa; outline-offset: 2px; }
-.percorso-scrittura textarea { width: 100%; min-height: 110px; resize: vertical; margin-top: 10px; padding: 15px 18px; border: 2px solid var(--mondo-arancio); border-radius: 18px; color: var(--mondo-testo); font: inherit; line-height: 1.45; }
-.percorso-scrittura textarea:focus-visible { outline: 2px solid #ad4200; outline-offset: -4px; border-radius: 18px; }
-#racconto-conta { margin: 5px 0 12px; color: #4c5a71; text-align: right; font-size: 12px; }
-.percorso-firma { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 13px; }
-.percorso-firma .percorso-avatar { width: 40px; height: 40px; }
-.percorso-firma-dati { display: flex; flex-wrap: wrap; gap: 2px 5px; align-items: baseline; }
-.percorso-firma-dati input { width: 85px; padding: 2px 0; border: 0; border-bottom: 1px solid #adb8cb; border-radius: 0; font-weight: 750; }
-.percorso-anonimo { display: inline-flex; align-items: center; gap: 5px; color: #52617a; cursor: pointer; }
-.percorso-anonimo input { appearance: none; width: 28px; height: 16px; margin: 0; border: 1px solid #69788e; border-radius: 999px; background: #e7edf4; cursor: pointer; }
-.percorso-anonimo input::before { content: ""; display: block; width: 12px; height: 12px; margin: 1px; border-radius: 50%; background: #56677e; }
-.percorso-anonimo input:checked { border-color: #a64200; background: #a64200; }
-.percorso-anonimo input:checked::before { translate: 12px 0; background: #fff; }
-.percorso-firma button { margin-left: auto; }
 #racconto-esito { margin-top: 12px; color: #116334; font-size: 14px; }
 #racconto-esito a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 750; }
 
@@ -1310,9 +1263,9 @@ canvas[data-istantanea] { visibility: hidden; }
   .percorso-menu { inset: 0; width: 100%; height: 100dvh; border-radius: 0; padding: max(20px, env(safe-area-inset-top)) 20px max(20px, env(safe-area-inset-bottom)); }
   .mondo-percorso .mondo-eroe.percorso-eroe { margin-top: calc(-1 * var(--mondo-menu-altezza)); padding-top: 140px; }
   .mondo-percorso .percorso-eroe .mondo-grande, .percorso-casa-eroe h1 { font-size: clamp(54px,18vw,72px); font-stretch: 106%; }
-  .percorso-vivi .percorso-eroe, .percorso-torna .percorso-eroe { min-height: 475px; }
+  .percorso-vivi .percorso-eroe { min-height: 475px; }
   .mondo-percorso :is(.mondo-eroe-testo, .percorso-casa-eroe) .mondo-intro { max-width: 100%; }
-  .percorso-griglia, .percorso-scrittura, .percorso-citazioni-vivi { grid-template-columns: minmax(0,1fr); }
+  .percorso-griglia, .percorso-citazioni-vivi { grid-template-columns: minmax(0,1fr); }
   .percorso-aside { padding-top: 0; }
   .percorso-piede { justify-content: flex-start; }
   .percorso-piede .azzera { min-height: 44px; margin-inline-start: 0; }
@@ -1331,7 +1284,7 @@ canvas[data-istantanea] { visibility: hidden; }
   .percorso-zona-pin { margin: 0 0 4px; }
   .percorso-zona > div { width: auto; flex: 1; }
   .percorso-zone-nota { position: static; margin-top: 15px !important; }
-  .percorso-casa-sotto, .percorso-vivi-sotto, .percorso-vivi-racconti, .percorso-scrittura { margin-top: 42px; }
+  .percorso-casa-sotto, .percorso-vivi-sotto, .percorso-vivi-racconti { margin-top: 42px; }
   .percorso-vivi { background: linear-gradient(transparent 580px, #f4f8fd 735px), var(--mondo-cielo) center top / 100% 1100px no-repeat, #f4f8fd; }
   .percorso-foto-eroe { height: 525px; }
   .percorso-foto-eroe img { object-position: 59% 75%; }
@@ -1339,15 +1292,73 @@ canvas[data-istantanea] { visibility: hidden; }
   .percorso-primi-giorni { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(72vw, 255px); overflow-x: auto; padding: 2px 2px 12px; scroll-snap-type: x mandatory; }
   .percorso-primi-giorni .percorso-compito { scroll-snap-align: start; }
   .percorso-citazioni-vivi .percorso-citazione { min-height: 0; }
-  .percorso-esami { padding-inline: 12px; }
-  .percorso-esami table { font-size: 12px; }
-  .percorso-esami thead th { font-size: 9px; letter-spacing: .03em; }
-  .percorso-esami :is(th,td) { padding-inline: 3px; }
-  .percorso-esami-freccia { display: none; }
-  .percorso-esami .riconosciuto, .percorso-esami .in-attesa { padding-inline: 5px; font-size: 10px; }
-  .percorso-crediti { flex-wrap: wrap; gap: 5px; }
-  .percorso-scrittura { gap: 22px; padding: 22px 18px; border-radius: 26px; }
-  .percorso-scrittura form { padding: 20px 14px; border-radius: 20px; }
-  .percorso-firma button { min-height: 44px; }
   .percorso-uscita > div { padding: 12px 10px 14px; }
+}
+
+/* Torna */
+.percorso-torna .crediti { display: flex; align-items: baseline; gap: 12px; margin-bottom: 4px; color: #fff; }
+.percorso-torna .crediti b { font-size: clamp(40px, 4vw, 56px); font-weight: 900; font-stretch: 112%; letter-spacing: -.04em; line-height: 1; }
+.percorso-torna .crediti span { font-size: 17px; color: #edf3ff; }
+.percorso-torna .cv { margin-top: 14px; padding: 18px 20px; border-radius: 20px; background: #fff; color: #0f1e3a; }
+.percorso-torna .cv p { margin-top: 6px; padding: 10px 14px; border-left: 4px solid var(--mondo-arancio); background: #f4f7fb; border-radius: 0 12px 12px 0; font-size: 16px; line-height: 1.5; }
+.percorso-torna .cv .eti { font-size: 15px; font-weight: 750; color: #b34700; }
+.percorso-torna .cv a { display: inline-block; margin-top: 10px; color: #174680; font-weight: 700; }
+.percorso-torna .domanda { display: grid; gap: 6px; margin-top: 16px; }
+.percorso-torna .domanda label { display: flex; justify-content: space-between; gap: 10px; font-size: 17px; font-weight: 750; }
+.percorso-torna .domanda label span { font-size: 13px; font-weight: 500; color: #6a778c; white-space: nowrap; }
+.percorso-torna .domanda textarea { width: 100%; min-height: 58px; padding: 13px 15px; border: 1.5px solid #cbd3de; border-radius: 16px; font: inherit; font-size: 17px; line-height: 1.4; resize: none; color: #0f1e3a; }
+.percorso-torna .domanda textarea::placeholder { color: #7b879a; }
+.percorso-torna .domanda.piena textarea { border-color: var(--mondo-arancio); min-height: 80px; }
+.percorso-torna .vista { margin-top: 18px; padding: 16px 18px; border-radius: 20px; background: #f1f5fb; }
+.percorso-torna .vista > span { font-size: 14px; font-weight: 750; color: #52617a; }
+.percorso-torna .vista blockquote { margin: 10px 0 0; padding: 16px 18px; border-radius: 16px; background: #fff; box-shadow: 0 8px 22px rgba(14,40,90,.08); }
+.percorso-torna .vista blockquote em { font-style: normal; font-size: 13px; font-weight: 750; color: #9a4104; }
+.percorso-torna .vista blockquote p { margin-top: 6px; font-size: 19px; font-weight: 800; font-stretch: 104%; letter-spacing: -.02em; line-height: 1.25; }
+.percorso-torna .vista blockquote footer { margin-top: 10px; font-size: 13px; color: #52617a; }
+.percorso-torna .firma { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 18px; }
+.percorso-torna .firma input[type=text] { flex: 1 1 180px; min-height: 52px; padding: 0 15px; border: 1.5px solid #cbd3de; border-radius: 16px; font: inherit; font-size: 17px; }
+.percorso-torna .firma label { display: flex; align-items: center; gap: 8px; font-size: 15px; color: #445169; }
+.percorso-torna .testata { z-index: 20; }
+.percorso-torna .torna-foto {
+  position: relative; isolation: isolate;
+  min-height: calc(clamp(300px, 30vw, 430px) + var(--mondo-menu-altezza));
+  margin-top: calc(-1 * var(--mondo-menu-altezza));
+}
+.percorso-torna .torna-foto figure {
+  position: absolute; z-index: -1; inset: 0; margin: 0;
+  mask-image: linear-gradient(#000 62%, transparent);
+}
+.percorso-torna .torna-foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.percorso-torna .torna-foto figure::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(40,20,60,.55), rgba(40,20,60,.15) 55%, transparent),
+    linear-gradient(rgba(40,20,60,.45), transparent 45%);
+}
+.percorso-torna .torna-foto figcaption {
+  position: absolute; z-index: 1; bottom: 28%; right: var(--mondo-margine);
+  font-size: 11px; text-shadow: 0 1px 4px var(--mondo-testo);
+}
+.percorso-torna .torna-foto header { padding-top: calc(var(--mondo-menu-altezza) + clamp(24px, 4vw, 62px)); }
+.percorso-torna .torna-foto header > p { margin-top: 12px; font-size: clamp(17px, 1.55vw, 22px); }
+.percorso-torna .torna-foto header > .torna-periodo { font-size: 14px; }
+.percorso-torna .torna-foto + .mondo-contenitore { margin-top: -90px; position: relative; }
+.percorso-torna .righe .voto { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.percorso-torna .firma input[type=text] { min-width: 0; }
+.percorso-torna .firma input[type=checkbox] {
+  appearance: none; flex: none; width: 40px; height: 24px; margin: 0;
+  border: 1px solid #69788e; border-radius: 999px; background: #e7edf4; cursor: pointer;
+}
+.percorso-torna .firma input[type=checkbox]::before {
+  content: ""; display: block; width: 16px; height: 16px; margin: 3px;
+  border-radius: 50%; background: #56677e;
+}
+.percorso-torna .firma input[type=checkbox]:checked { border-color: #a64200; background: #a64200; }
+.percorso-torna .firma input[type=checkbox]:checked::before { translate: 16px 0; background: #fff; }
+.percorso-torna #racconto-esito:empty { margin: 0; }
+.percorso-torna .vista { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .percorso-torna .torna-foto + .mondo-contenitore { margin-top: -75px; }
+  .percorso-torna .righe li.esame { grid-template-columns: minmax(0, 1fr); }
+  .percorso-torna .domanda.piena textarea { min-height: 104px; }
+  .percorso-torna .crediti { flex-wrap: wrap; gap: 4px 12px; }
 }

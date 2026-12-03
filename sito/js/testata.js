@@ -286,7 +286,10 @@ const Testata = (() => {
           : `<a class="percorso-avanti" href="${href}"${tappa ? ` data-avanti="${tappa}"` : ""}>${esc(etichetta)}</a>`}
       </div>`;
     }
-    return { mostra: aggiorna, fondo };
+    function aggiungiErasmo(bottone) {
+      barra.insertBefore(bottone, barra.querySelector(".percorso-apri-menu"));
+    }
+    return { mostra: aggiorna, fondo, aggiungiErasmo };
   }
   const compatta = testata.classList.contains("testata-compatta");
   const menuSempre = testata.hasAttribute("data-menu-sempre");

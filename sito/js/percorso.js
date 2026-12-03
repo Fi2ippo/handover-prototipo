@@ -208,69 +208,116 @@
       </div>`;
   }
 
+  const temiRacconto = [
+    ["Casa", "La casa", "Dove hai cercato e cosa rifaresti?"],
+    ["Primi giorni", "I primi giorni", "Cosa ti è servito nella prima settimana?"],
+    ["Consiglio", "Un consiglio libero", "Quello che diresti a un amico che parte"],
+  ];
+  let praticaSelezionata;
+  let pilota;
+
   function esami() {
     const totali = dati.esami.reduce((n, e) => n + e.crediti, 0);
     const riconosciuti = dati.esami.reduce((n, e) => n + (e.riconosciuto ? e.crediti : 0), 0);
-    return `<div class="mondo-vetro percorso-esami">
-      <table aria-label="Esami di esempio da Málaga a Milano">
-        <thead><tr><th scope="col">A Málaga</th><th scope="col" class="percorso-esami-freccia"><span class="nascosto">Conversione</span></th>
-          <th scope="col">A Milano</th><th scope="col">Crediti</th><th scope="col">Voto</th><th scope="col">Stato</th></tr></thead>
-        <tbody>${dati.esami.map(e => `<tr><th scope="row">${esc(e.aMalaga)}</th>
-          <td class="percorso-esami-freccia" aria-hidden="true">→</td><td>${esc(e.aMilano)}</td><td>${e.crediti} cfu</td>
-          <td><b>${esc(e.voto)}</b></td><td><span class="${e.riconosciuto ? "riconosciuto" : "in-attesa"}">${e.riconosciuto ? "riconosciuto" : "in attesa"}</span></td></tr>`).join("")}</tbody>
-      </table>
-      <p class="percorso-crediti"><b class="mondo-cifra">${riconosciuti} su ${totali}</b><span>crediti già riconosciuti</span>${prova}</p>
-    </div>`;
+    const facolta = contesto.bando?.facolta || contesto.bando?.corso || "facoltà di esempio";
+    const universita = pilota?.universita || `${citta.nome} · università di esempio`;
+    const lingua = pilota?.lingua || "spagnolo (esempio)";
+    return `<p class="crediti"><b>${riconosciuti} su ${totali}</b><span>crediti già riconosciuti · di prova</span></p>
+      <ul class="righe">${dati.esami.map(e => `<li class="esame mondo-vetro">
+        <span>${esc(e.aMalaga)} → ${esc(e.aMilano)}</span>
+        <span class="voto"><b>${esc(e.voto)}</b>
+          <span class="stato${e.riconosciuto ? "" : " attesa"}">${e.riconosciuto ? "riconosciuto" : "in attesa"}</span>
+        </span></li>`).join("")}</ul>
+      <div class="cv"><h3>Nel tuo CV</h3>
+        <p><b>Erasmus+ · ${esc(universita)}</b><br>
+          ${esc(periodo)}${contesto.periodo ? "" : " (esempio)"} · ${totali} CFU in ${esc(lingua)} · ${esc(facolta)} · di prova</p>
+        <a href="https://europa.eu/europass/it">Aggiungilo all'Europass ›</a></div>`;
   }
 
-  function torna() {
+  async function torna() {
+    pilota = await Contesto.pilota(citta.id).catch(() => null);
     const mese = Contesto.dataLunga(contesto.fine || Contesto.fineEsempio, { month: "long", year: "numeric" });
-    const temi = ["Casa", "Burocrazia", "Primi giorni", "Uscite", "Soldi", "Esami"];
-    const universita = contesto.bando?.nomeBreve || contesto.bando?.universita;
-    const frase = "Il prossimo studente" + (universita ? " di " + esc(universita) : "") +
-      " che sceglie " + nome + " lo leggerà nella pagina della città. Un consiglio vero vale più di dieci guide.";
     const riga = contesto.fase === "torna" && !Contesto.tappaDemo()
       ? `${nome} · Erasmus concluso a ${esc(mese)}${contesto.dateEsempio ? " · data di esempio" : ""}`
       : esc(mese) + " · le ultime settimane · esempio";
-    return eroe("Torna", riga,
-      "Chiudi le pratiche, fai riconoscere gli esami e lascia il tuo racconto a chi partirà dopo di te.",
-      "", fotoEroe("copertina.jpg", "Málaga dall'alto al tramonto", "Willian Justen de Vasconcellos")) +
-      `<div class="mondo-contenitore">
-        <div class="percorso-griglia percorso-rientro">
-          <section aria-labelledby="titolo-compiti">
-            ${t("titolo-compiti", "Prima di lasciare " + nome, '<span id="conta-compiti"></span>')}
-            <ul id="lista-compiti" class="mondo-vetro percorso-lista"></ul>
-          </section>
-          <section aria-labelledby="titolo-esami">${t("titolo-esami", "I tuoi esami", periodoEsami || "dalla UMA alla IULM")}${esami()}</section>
-        </div>
-        <section class="percorso-scrittura" aria-labelledby="titolo-scrittura">
-          <div class="percorso-scrittura-intro">
-            <p class="mondo-etichetta">L'ultimo passo</p>
-            <h2 id="titolo-scrittura" class="mondo-grande">Lascia il tuo racconto</h2>
-            <p>${frase}</p>
-            <p class="percorso-scrittura-nota">HANDOVER esiste grazie ai racconti di chi è già tornato.</p>
-          </div>
-          <form id="pubblica-racconto" class="percorso-carta-bianca">
-            <fieldset class="percorso-temi"><legend class="mondo-etichetta">Di cosa parli?</legend>
-              ${temi.map((tema, i) => `<label><input class="nascosto" type="radio" name="tema" value="${tema}"${i === 0 ? " checked" : ""}><span>${tema}</span></label>`).join("")}
-            </fieldset>
-            <label for="racconto-testo" class="mondo-etichetta">Il tuo consiglio</label>
-            <textarea id="racconto-testo" name="racconto" required maxlength="280" rows="3" aria-describedby="racconto-conta"
-              placeholder="Il contratto fatelo sempre scritto: io l'avevo solo a voce e la caparra me l'hanno resa a metà."></textarea>
-            <p id="racconto-conta">0 / 280</p>
-            <div class="percorso-firma">
-              <span class="percorso-avatar" id="iniziale-firma" aria-hidden="true">E</span>
-              <div>
-                <div class="percorso-firma-dati"><input name="nome" aria-label="Il tuo nome" autocomplete="given-name" maxlength="50" placeholder="Il tuo nome">
-                  <span>${esc([universita, periodo].filter(Boolean).join(" · "))}${contesto.periodo ? "" : " · esempio"}</span></div>
-                <label class="percorso-anonimo"><input type="checkbox" role="switch" name="anonimo"> Puoi restare anonimo</label>
-              </div>
-              <button class="mondo-btn mondo-primario" type="submit">Pubblica</button>
+    return `<div class="torna-foto">
+        <figure><img src="${immagini}copertina.jpg" alt="Málaga dall’alto al tramonto">
+          <figcaption>Foto: Willian Justen de Vasconcellos · Unsplash</figcaption></figure>
+        <header class="mondo-contenitore colonna-semplice semplice-testa">
+          <h1>Torna</h1>
+          <p>Il tuo Erasmus a ${nome} sta finendo. Ti restano tre cose.</p>
+          <p class="torna-periodo">${riga}</p>
+        </header>
+      </div>
+      <div class="mondo-contenitore colonna-semplice">
+        <section class="blocco" aria-labelledby="titolo-compiti">
+          <div class="blocco-titolo"><span class="numero ora" aria-hidden="true">1</span>
+            <h2 id="titolo-compiti">Chiudi</h2><p id="conta-compiti" aria-live="polite"></p></div>
+          <article class="adesso" id="torna-scheda" aria-labelledby="torna-titolo"></article>
+          <ul id="lista-compiti" class="righe" aria-label="Altre pratiche"></ul>
+        </section>
+        <section class="blocco" aria-labelledby="titolo-esami">
+          <div class="blocco-titolo"><span class="numero" aria-hidden="true">2</span><h2 id="titolo-esami">Fai valere</h2></div>
+          ${esami()}
+        </section>
+        <section class="blocco" aria-labelledby="titolo-scrittura">
+          <div class="blocco-titolo"><span class="numero" aria-hidden="true">3</span><h2 id="titolo-scrittura">Passa il testimone</h2></div>
+          <form id="pubblica-racconto" class="adesso">
+            <p class="adesso-quando">Tre risposte brevi</p>
+            <h3>Quello che avresti voluto sapere</h3>
+            ${temiRacconto.map(([, etichetta, suggerimento], indice) => {
+              const id = indice ? `racconto-testo-${indice}` : "racconto-testo";
+              return `<div class="domanda">
+                <label for="${id}">${etichetta}<span id="racconto-conta-${indice}">0 / 200</span></label>
+                <textarea id="${id}" maxlength="200" rows="2" placeholder="${suggerimento}"
+                  aria-describedby="racconto-conta-${indice}"></textarea></div>`;
+            }).join("")}
+            <div class="vista">
+              <span>Così lo vedrà chi parte, nella pagina di ${nome}</span>
+              <blockquote hidden>
+                <em id="anteprima-tema"></em><p id="anteprima-frase"></p><footer id="anteprima-firma"></footer>
+              </blockquote>
             </div>
-            <p id="racconto-esito" role="status" hidden></p>
+            <div class="firma">
+              <input type="text" name="nome" aria-label="Il tuo nome" autocomplete="given-name" maxlength="50" placeholder="Il tuo nome">
+              <label><input type="checkbox" role="switch" name="anonimo"> Resta anonimo</label>
+              <button class="fatto" type="submit">Pubblica</button>
+            </div>
+            <p id="racconto-esito" role="status"></p>
           </form>
         </section>
+        <section class="fondo-semplice">
+          <div><h2>Il cerchio si chiude</h2><p>Il tuo racconto comparirà nella pagina di ${nome}, prima per chi viene dalla tua università.</p></div>
+          <a class="mondo-vetro" href="${paginaCitta}">Rivedi la pagina di ${nome}</a>
+        </section>
       </div>`;
+  }
+
+  function aggiornaTorna(stato) {
+    const pratiche = dati.torna;
+    const { fatte, totale, prossimo } = Checklist.stato(pratiche, stato.fatti);
+    const pratica = pratiche.find(voce => voce.id === praticaSelezionata) || prossimo || pratiche.at(-1);
+    praticaSelezionata = pratica.id;
+    const data = voce => Contesto.dataLunga(voce.scadenza, { day: "numeric", month: "long" });
+    const quando = pratica.id === "transcript" ? "da metà marzo"
+      : `${pratica.id === "certificato-fine" ? "prima di partire, " : ""}entro il ${esc(data(pratica))}`;
+    const conta = `${fatte} di ${totale} pratiche`;
+    if ($("conta-compiti").textContent !== conta) $("conta-compiti").textContent = conta;
+    const scheda = $("torna-scheda");
+    const contenuto = Checklist.scheda(pratica, {
+      idTitolo: "torna-titolo", fatto: Boolean(stato.fatti[pratica.id]), quando, etichetta: "esempio",
+      attributo: `data-conferma-pratica="${esc(pratica.id)}"`,
+    });
+    if (scheda.dataset.contenuto !== contenuto) {
+      scheda.innerHTML = contenuto;
+      scheda.dataset.contenuto = contenuto;
+    }
+    const altre = pratiche.filter(voce => voce.id !== pratica.id);
+    $("lista-compiti").innerHTML = [
+      ...altre.filter(voce => !stato.fatti[voce.id]),
+      ...altre.filter(voce => stato.fatti[voce.id]),
+    ].map(voce => Checklist.riga(voce.id, voce.titolo, voce.id === "transcript" ? '<span class="data-riga">da metà marzo</span>'
+      : `<time datetime="${esc(voce.scadenza)}">${esc(data(voce))}</time>`, stato.fatti[voce.id], pratica.id)).join("");
   }
 
   const viste = { casa, vivi, torna };
@@ -278,8 +325,6 @@
   const fondo = {
     vivi: () => Testata.fondo("A fine semestre", "ti aiutiamo a chiudere le pratiche e a far riconoscere gli esami.",
       { etichetta: "Avanti: Torna →", href: "torna.html", tappa: "torna" }),
-    torna: () => Testata.fondo("È l'ultima tappa.", "Chiudi il cerchio: il tuo racconto aiuterà chi parte dopo di te.",
-      { etichetta: "Racconta il tuo Erasmus ✎", href: "#racconto-testo" }),
   };
   if (fondo[pagina]) main.insertAdjacentHTML("beforeend", `<section class="percorso-fondo">${fondo[pagina]()}</section>`);
   main.append(annuncio);
@@ -287,7 +332,8 @@
   function aggiorna() {
     const stato = Contesto.leggi();
     if (pagina === "torna") {
-      main.querySelector(".percorso-avanti").hidden = stato.racconti.some(racconto => racconto.citta === citta.id);
+      aggiornaTorna(stato);
+      return;
     }
     if (pagina === "casa") {
       const casa = Boolean(stato.fatti.casa);
@@ -312,6 +358,20 @@
   }
 
   main.addEventListener("click", e => {
+    const pratica = e.target.closest("[data-conferma-pratica], [data-scegli-passo]");
+    if (pagina === "torna" && pratica) {
+      const { confermaPratica, scegliPasso } = pratica.dataset;
+      if (scegliPasso) {
+        praticaSelezionata = scegliPasso;
+        aggiorna();
+      } else {
+        if (!Contesto.leggi().fatti[confermaPratica]) praticaSelezionata = undefined;
+        const fatto = Contesto.spunta(confermaPratica);
+        annuncio.textContent = fatto ? "Pratica segnata come fatta." : "Pratica da fare.";
+      }
+      $("torna-titolo").focus();
+      return;
+    }
     const bottone = e.target.closest("[data-spunta], [data-fatto]");
     if (bottone) {
       const id = bottone.dataset.spunta || bottone.dataset.fatto;
@@ -335,43 +395,55 @@
 
   if (pagina === "torna") {
     const form = $("pubblica-racconto");
-    const { nome: firma, anonimo, racconto: testo } = form.elements;
-    const anteprimaFirma = () => {
+    const { nome: firma, anonimo } = form.elements;
+    const testi = Array.from(form.querySelectorAll("textarea"));
+    const [prima] = testi;
+    const esito = $("racconto-esito");
+    const universita = contesto.bando?.nomeBreve || contesto.bando?.universita || "";
+    const nomeFirma = () => anonimo.checked ? "Anonimo" : firma.value.trim() || "Anonimo";
+    function aggiornaAnteprima() {
+      testi.forEach((testo, indice) => {
+        $("racconto-conta-" + indice).textContent = testo.value.length + " / 200";
+        testo.closest(".domanda").classList.toggle("piena", Boolean(testo.value.trim()));
+      });
+      const indice = testi.findIndex(testo => testo.value.trim());
+      const visibile = indice >= 0;
+      form.querySelector("blockquote").hidden = !visibile;
       firma.disabled = anonimo.checked;
-      $("iniziale-firma").textContent = anonimo.checked ? "A" : firma.value.trim()[0]?.toUpperCase() || "E";
-    };
-    firma.addEventListener("input", anteprimaFirma);
-    anonimo.addEventListener("change", anteprimaFirma);
-    testo.addEventListener("input", () => {
-      testo.setCustomValidity("");
-      $("racconto-conta").textContent = testo.value.length + " / 280";
+      if (!visibile) return;
+      $("anteprima-tema").textContent = temiRacconto[indice][0];
+      $("anteprima-frase").textContent = "«" + testi[indice].value.trim() + "»";
+      $("anteprima-firma").textContent = [nomeFirma(), universita || "università di esempio",
+        periodo + (contesto.periodo ? "" : " (esempio)")].join(" · ");
+    }
+    form.addEventListener("input", () => {
+      prima.setCustomValidity("");
+      esito.textContent = "";
+      aggiornaAnteprima();
     });
-    form.addEventListener("submit", async e => {
+    form.addEventListener("submit", e => {
       e.preventDefault();
-      if (!testo.value.trim()) {
-        testo.setCustomValidity("Scrivi il tuo consiglio.");
-        testo.reportValidity();
+      const risposte = testi.map((testo, indice) => ({
+        tema: temiRacconto[indice][0], frase: testo.value.trim(),
+      })).filter(risposta => risposta.frase);
+      if (!risposte.length) {
+        prima.setCustomValidity("Scrivi almeno una risposta.");
+        prima.reportValidity();
         return;
       }
-      const invia = form.querySelector("[type=submit]");
-      invia.disabled = true;
-      const contenuto = { citta: citta.id, nome: anonimo.checked ? "Anonimo" : firma.value,
-        tema: form.elements.tema.value, frase: testo.value, periodo,
-        uniPartenza: contesto.bando?.nomeBreve || contesto.bando?.universita || "" };
-      try {
-        const pilota = await Contesto.pilota(citta.id).catch(() => null);
-        const r = Contesto.pubblicaRacconto({ ...contenuto, uniArrivo: pilota?.universita || citta.nome });
-        if (!r) return;
-        testo.value = "";
-        $("racconto-conta").textContent = "0 / 280";
-        $("racconto-esito").hidden = false;
-        $("racconto-esito").innerHTML = `Racconto salvato su questo browser. <a href="${paginaCitta}#racconti">Leggi il tuo racconto →</a>`;
-      } finally { invia.disabled = false; }
+      for (const risposta of risposte) {
+        Contesto.pubblicaRacconto({ ...risposta, citta: citta.id, nome: nomeFirma(),
+          periodo, uniPartenza: universita, uniArrivo: pilota?.universita || citta.nome });
+      }
+      testi.forEach(testo => { testo.value = ""; });
+      aggiornaAnteprima();
+      const messaggio = risposte.length === 1 ? "Racconto salvato" : `${risposte.length} racconti salvati`;
+      esito.innerHTML = `${messaggio} su questo browser. <a href="${paginaCitta}#racconti">Leggi nella pagina di ${nome} →</a>`;
     });
     window.dispatchEvent(new Event("handover:percorso-pronto"));
     if (location.hash === "#racconto-testo") requestAnimationFrame(() => {
-      testo.scrollIntoView({ block: "center" });
-      testo.focus({ preventScroll: true });
+      prima.scrollIntoView({ block: "center" });
+      prima.focus({ preventScroll: true });
     });
   }
 })();

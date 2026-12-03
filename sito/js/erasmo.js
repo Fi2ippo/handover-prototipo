@@ -7,19 +7,28 @@
   const avatar = "img/mondo/mondino.svg";
   const dialogo = Contesto.dialogoErasmo;
   const ridotto = matchMedia("(prefers-reduced-motion: reduce)");
-  const telefono = matchMedia("(max-width: 720px)");
+  const telefono = matchMedia("(max-width: 760px)");
   const attesa = ms => new Promise(risolvi => setTimeout(risolvi, ms));
   const nomeTappa = id => Contesto.tappe.find(([tappa]) => tappa === id)?.[1] || "";
   const query = new URLSearchParams(location.search);
   let catalogo, citta, inCorso = false, fase = "riposo", ricerca, volo;
 
   const partenza = document.createElement("button");
-  partenza.className = "erasmo-partenza";
   partenza.type = "button";
   partenza.setAttribute("aria-label", "Chiedi a Erasmo");
   partenza.setAttribute("aria-haspopup", "dialog");
   partenza.setAttribute("aria-controls", "erasmo-dialogo");
-  partenza.innerHTML = `<img src="${avatar}" alt=""><span>Erasmo${pagina === "index" ? " · chiedimi dove andare" : ""}</span>`;
+  partenza.innerHTML = `<img src="${avatar}" alt=""><span></span>`;
+  function posizionaPulsante() {
+    partenza.classList.toggle("erasmo-riposo", telefono.matches);
+    partenza.classList.toggle("erasmo-testata", !telefono.matches);
+    partenza.lastElementChild.textContent = telefono.matches ? "Chiedi a Erasmo…" : "Erasmo";
+    if (telefono.matches) corpo.append(partenza);
+    else Testata.aggiungiErasmo(partenza);
+  }
+  corpo.classList.add("con-erasmo");
+  telefono.addEventListener("change", posizionaPulsante);
+  posizionaPulsante();
 
   const modale = document.createElement("dialog");
   modale.id = "erasmo-dialogo";
@@ -53,7 +62,7 @@
       </form>
     </div>
     <p class="erasmo-avvertenza">Erasmo risponde con i racconti e le fonti di HANDOVER · può sbagliare, controlla sempre le fonti</p>`;
-  corpo.append(partenza, modale);
+  corpo.append(modale);
 
   const $ = selettore => modale.querySelector(selettore);
   const barra = $(".erasmo-barra");
@@ -481,7 +490,7 @@
   }
 
   function incollaBozza(campoRacconto, testo) {
-    campoRacconto.value = testo;
+    campoRacconto.value = testo.slice(0, campoRacconto.maxLength);
     campoRacconto.dispatchEvent(new Event("input", { bubbles: true }));
     campoRacconto.scrollIntoView({ block: "center", behavior: ridotto.matches ? "auto" : "smooth" });
     campoRacconto.focus({ preventScroll: true });

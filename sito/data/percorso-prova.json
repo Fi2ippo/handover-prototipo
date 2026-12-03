@@ -32,6 +32,7 @@
         },
         {
           "id": "candidatura",
+          "traguardo": true,
           "titolo": "Invia la candidatura",
           "descrizione": "scegli le mete in ordine di preferenza, Málaga per prima",
           "fonte": "IULM",
@@ -65,6 +66,7 @@
       "compiti": [
         {
           "id": "borsa",
+          "traguardo": true,
           "titolo": "Accetta la borsa Erasmus",
           "descrizione": "firmi l'accordo con IULM: circa 350 € al mese per la Spagna",
           "fonte": "IULM",
@@ -116,6 +118,7 @@
         },
         {
           "id": "learning-agreement",
+          "traguardo": true,
           "titolo": "Firma il Learning Agreement",
           "descrizione": "gli esami che farai, approvati da IULM e UMA",
           "fonte": "IULM · UMA",
@@ -169,6 +172,7 @@
         },
         {
           "id": "casa",
+          "traguardo": true,
           "titolo": "Trova casa",
           "descrizione": "il passo più difficile, dicono gli studenti",
           "fonte": "ESN",
@@ -301,35 +305,60 @@
       "titolo": "Certificato di fine periodo",
       "descrizione": "le date vere del tuo Erasmus, firmate dalla UMA",
       "fonte": "UMA",
-      "scadenza": "2028-01-28"
+      "scadenza": "2028-01-28",
+      "passi": [
+        "Scarica il modulo dalla pagina Erasmus della tua università",
+        "Portalo all'ufficio della UMA negli ultimi giorni, non prima",
+        "Manda la scansione al tuo ufficio Erasmus e tieni l'originale"
+      ]
     },
     {
       "id": "riconsegna-casa",
       "titolo": "Riconsegna la casa",
       "descrizione": "foto delle stanze e caparra restituita",
       "fonte": "ESN",
-      "scadenza": "2028-01-31"
+      "scadenza": "2028-01-31",
+      "passi": [
+        "Fai le foto di ogni stanza prima di consegnare le chiavi",
+        "Leggi il contatore di luce e acqua",
+        "Chiedi per scritto quando ti ridanno la caparra"
+      ]
     },
     {
       "id": "questionario-ue",
       "titolo": "Questionario finale dell'UE",
       "descrizione": "arriva per email, serve per chiudere la borsa",
       "fonte": "UE",
-      "scadenza": "2028-02-15"
+      "scadenza": "2028-02-15",
+      "passi": [
+        "Cerca l'email della Commissione europea (EU Survey)",
+        "Compilalo appena arriva: di solito hai circa 30 giorni",
+        "Salva la conferma: serve per il saldo della borsa"
+      ]
     },
     {
       "id": "transcript",
       "titolo": "Transcript of Records",
       "descrizione": "i voti degli esami: lo manda la UMA alla IULM, di solito da metà marzo",
       "fonte": "UMA",
-      "scadenza": "2028-03-15"
+      "scadenza": "2028-03-15",
+      "passi": [
+        "Controlla che la UMA abbia tutti i tuoi voti",
+        "Chiedi all'ufficio della UMA quando lo spedisce",
+        "Verifica con il tuo ufficio Erasmus che sia arrivato"
+      ]
     },
     {
       "id": "riconoscimento",
       "titolo": "Riconoscimento degli esami",
       "descrizione": "IULM converte i voti e li mette nel tuo libretto",
       "fonte": "IULM",
-      "scadenza": "2028-04-14"
+      "scadenza": "2028-04-14",
+      "passi": [
+        "Controlla le conversioni dei voti sul libretto",
+        "Se manca un esame, scrivi al tuo coordinatore",
+        "Tieni una copia del Learning Agreement firmato"
+      ]
     }
   ],
   "esami": [

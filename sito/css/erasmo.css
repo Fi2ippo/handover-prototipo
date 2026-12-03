@@ -1,57 +1,27 @@
 /* Erasmo */
-.erasmo-partenza {
-  --erasmo-x: 93.75%;
-  --erasmo-y: 62.2222%;
-  position: fixed;
-  z-index: 44;
-  left: var(--erasmo-x);
-  top: var(--erasmo-y);
-  transform: translate(-50%, -50%);
-  width: 74px;
-  height: 106px;
-  padding: 0;
-  border: 0;
-  overflow: visible;
-  background: transparent;
-  color: #0f1e3a;
-  cursor: pointer;
+.erasmo-testata, .erasmo-riposo {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 52px; padding: 4px 16px 4px 6px;
+  border-radius: 999px; border: 1px solid rgba(255,255,255,.8); background: rgba(255,255,255,.45);
+  color: var(--mondo-testo); font-size: 15px; font-weight: 750; backdrop-filter: blur(18px);
 }
-
-.mondo-home .erasmo-partenza {
-  --erasmo-x: 88.0556%;
-  --erasmo-y: 33.3333%;
+.erasmo-testata { margin-left: auto; }
+.erasmo-testata img, .erasmo-riposo img { width: 36px; height: 42px; object-fit: contain; }
+.erasmo-volo, .erasmo-avatar-barra {
+  display: block; width: 74px; height: 106px; filter: drop-shadow(0 14px 22px rgba(15,30,58,.25));
 }
+.erasmo-nascosto, .erasmo-in-ascolto .mondo-barra { visibility: hidden; }
 
-.erasmo-partenza img,
-.erasmo-volo,
-.erasmo-avatar-barra {
-  display: block;
-  width: 74px;
-  height: 106px;
-  filter: drop-shadow(0 14px 22px rgba(15,30,58,.25));
-}
-
-.erasmo-partenza img { animation: erasmo-dondola 4s ease-in-out infinite; }
-.erasmo-partenza span {
-  position: absolute;
-  top: calc(100% + 9px);
-  left: 50%;
-  transform: translateX(-50%);
-  border-radius: 999px;
-  padding: 5px 11px;
-  background: #fff;
-  box-shadow: 0 8px 20px rgba(15,30,58,.18);
-  font-size: 12px;
-  font-weight: 800;
-  white-space: nowrap;
-}
-
-.erasmo-partenza.erasmo-nascosto,
-.erasmo-in-ascolto .mondo-barra { visibility: hidden; }
-
-@keyframes erasmo-dondola {
-  0%, 100% { transform: rotate(-6deg); }
-  50% { transform: translateY(-8px) rotate(-2deg); }
+@media (max-width: 760px) {
+  body.con-erasmo { --erasmo-spazio: calc(66px + env(safe-area-inset-bottom, 0px)); padding-bottom: var(--erasmo-spazio); }
+  html:has(body.con-erasmo) { scroll-padding-bottom: calc(66px + env(safe-area-inset-bottom, 0px)); }
+  .mondo-home.con-erasmo .mondo-scena {
+    min-height: max(655px, calc(100svh - var(--mondo-menu-altezza) - var(--erasmo-spazio)));
+  }
+  .erasmo-riposo {
+    position: fixed; inset: auto 12px calc(10px + env(safe-area-inset-bottom, 0px)); z-index: 44;
+    min-height: 54px; padding: 5px 16px 5px 8px; background: #fff; color: #52617a;
+    font-weight: 500; box-shadow: 0 12px 30px rgba(14,40,90,.25);
+  }
 }
 
 .erasmo {
@@ -80,7 +50,7 @@
 .erasmo [hidden] { display: none; }
 
 .erasmo :is(button, input) { font-family: inherit; }
-.erasmo :is(a, button):focus-visible, .erasmo-partenza:focus-visible, .erasmo-scroll:focus-visible {
+.erasmo :is(a, button):focus-visible, :is(.erasmo-testata, .erasmo-riposo):focus-visible, .erasmo-scroll:focus-visible {
   outline: 2px solid #c2510a;
   outline-offset: 2px;
 }
@@ -467,19 +437,7 @@
 }
 .erasmo-tardi { opacity: .65; }
 
-@media (max-width: 960px) and (min-width: 721px) {
-  .mondo-home .erasmo-partenza span { left: auto; right: -24px; transform: none; }
-}
-
-@media (max-width: 720px) {
-  .erasmo-partenza, .mondo-home .erasmo-partenza {
-    inset: auto 16px max(35px, env(safe-area-inset-bottom)) auto;
-    width: 56px;
-    height: 81px;
-    transform: none;
-  }
-  .erasmo-partenza img { width: 56px; height: 81px; }
-  .erasmo-partenza span { left: auto; right: 0; transform: none; }
+@media (max-width: 760px) {
   .erasmo-card {
     width: 100%;
     max-height: min(70%, max(100px, calc(100% - 116px - var(--erasmo-tastiera, 0px))));
@@ -497,9 +455,13 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .erasmo-partenza img, .erasmo-sta-cercando .erasmo-avatar-barra, .erasmo-ricerca > span { animation: none; }
-  .erasmo-partenza img { transform: rotate(-6deg); }
+  .erasmo-sta-cercando .erasmo-avatar-barra, .erasmo-ricerca > span { animation: none; }
   .erasmo-barra { width: 100%; transition: opacity .15s ease; }
   .erasmo::backdrop, .erasmo-card, .erasmo-barra, .erasmo-avvertenza { transition-duration: .15s !important; }
   .erasmo-barra > :is(input, button) { opacity: 1; transition: none; }
+}
+
+@media (min-width: 761px) and (max-width: 1050px) {
+  .con-erasmo .percorso-tappe { position: static; translate: none; gap: 2px; }
+  .con-erasmo .percorso-tappe a { padding-inline: 8px; }
 }
