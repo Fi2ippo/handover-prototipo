@@ -1,26 +1,51 @@
 /* Erasmo */
 .erasmo-testata, .erasmo-riposo {
-  display: inline-flex; align-items: center; gap: 6px; min-height: 52px; padding: 4px 16px 4px 6px;
-  border-radius: 999px; border: 1px solid rgba(255,255,255,.8); background: rgba(255,255,255,.45);
-  color: var(--mondo-testo); font-size: 15px; font-weight: 750; backdrop-filter: blur(18px);
+  display: inline-flex; align-items: center; gap: 6px; border: 0; border-radius: 999px;
 }
-.erasmo-testata { margin-left: auto; }
-.erasmo-testata img, .erasmo-riposo img { width: 36px; height: 42px; object-fit: contain; }
+.erasmo-testata {
+  margin-left: auto; min-height: 44px; padding: 4px 16px 4px 6px;
+  background: #fff; color: #0f1e3a; font-size: 13px; font-weight: 750; white-space: nowrap;
+  box-shadow: 0 0 0 2px rgba(255,122,26,.55); overflow: visible;
+}
+.mondo.con-erasmo .testata .barra:has(.erasmo-testata) { gap: 10px; }
+.erasmo-ritratto { display: grid; place-items: center; flex: none; }
+.erasmo-testata .erasmo-ritratto {
+  width: 32px; height: 32px; border-radius: 50%; background: #e6f0fd; overflow: visible;
+}
+.erasmo-ritratto img { display: block; object-fit: contain; }
+.erasmo-testata img { width: 26px; height: 37px; margin-top: -6px; transition: rotate 180ms; }
+@media (hover: hover) {
+  .erasmo-testata:hover img { rotate: 6deg; }
+}
+.erasmo-riposo .erasmo-etichetta::after { content: "…"; }
+.erasmo-riposo img { width: 36px; height: 42px; }
 .erasmo-volo, .erasmo-avatar-barra {
-  display: block; width: 74px; height: 106px; filter: drop-shadow(0 14px 22px rgba(15,30,58,.25));
+  display: block; object-fit: contain; filter: drop-shadow(0 14px 22px rgba(15,30,58,.25));
 }
-.erasmo-nascosto, .erasmo-in-ascolto .mondo-barra { visibility: hidden; }
+.erasmo-nascosto { visibility: hidden; }
+
+.con-erasmo { --erasmo-sgombero: 200ms; }
+.con-erasmo .mondo-barra, .erasmo-riposo::before, .erasmo-riposo .erasmo-etichetta {
+  transition: opacity var(--erasmo-sgombero) ease, translate var(--erasmo-sgombero) ease;
+}
+.erasmo-sgombra .mondo-barra, .erasmo-sgombra .erasmo-riposo::before, .erasmo-sgombra .erasmo-riposo .erasmo-etichetta {
+  opacity: 0; translate: 0 12px; pointer-events: none;
+}
 
 @media (max-width: 760px) {
-  body.con-erasmo { --erasmo-spazio: calc(66px + env(safe-area-inset-bottom, 0px)); padding-bottom: var(--erasmo-spazio); }
+  body.con-erasmo { --erasmo-sgombero: 150ms; --erasmo-spazio: calc(66px + env(safe-area-inset-bottom, 0px)); padding-bottom: var(--erasmo-spazio); }
   html:has(body.con-erasmo) { scroll-padding-bottom: calc(66px + env(safe-area-inset-bottom, 0px)); }
   .mondo-home.con-erasmo .mondo-scena {
     min-height: max(655px, calc(100svh - var(--mondo-menu-altezza) - var(--erasmo-spazio)));
   }
   .erasmo-riposo {
     position: fixed; inset: auto 12px calc(10px + env(safe-area-inset-bottom, 0px)); z-index: 44;
-    min-height: 54px; padding: 5px 16px 5px 8px; background: #fff; color: #52617a;
-    font-weight: 500; box-shadow: 0 12px 30px rgba(14,40,90,.25);
+    min-height: 54px; padding: 5px 16px 5px 8px; isolation: isolate;
+    background: transparent; color: #52617a; font-size: 15px; font-weight: 500;
+  }
+  .erasmo-riposo::before {
+    content: ""; position: absolute; z-index: -1; inset: 0; border-radius: inherit;
+    background: #fff; box-shadow: 0 12px 30px rgba(14,40,90,.25);
   }
 }
 
@@ -43,7 +68,7 @@
 
 .erasmo::backdrop {
   background: rgba(15,30,58,0);
-  transition: background .3s ease;
+  transition: background 150ms ease;
 }
 
 .erasmo.erasmo-aperto::backdrop { background: rgba(15,30,58,.32); }
@@ -81,16 +106,12 @@
   box-shadow: 0 0 0 3px rgba(255,122,26,.55), 0 24px 60px rgba(15,30,58,.3);
   opacity: 0;
   pointer-events: none;
-  transition: width .35s cubic-bezier(.65,0,.35,1), opacity .15s ease;
+  transition: width 350ms cubic-bezier(.65,0,.35,1);
 }
 
-.erasmo-aperto .erasmo-barra {
-  width: 100%;
-  opacity: 1;
-  pointer-events: auto;
-}
-
-.erasmo-rientro .erasmo-barra { opacity: 1; }
+.erasmo-atterrato .erasmo-barra { opacity: 1; }
+.erasmo-barra-su .erasmo-barra { width: 100%; }
+.erasmo-aperto .erasmo-barra { pointer-events: auto; }
 .erasmo-volo { position: absolute; inset: 0 auto auto 0; pointer-events: none; }
 .erasmo-avatar-barra {
   width: 48px;
@@ -130,9 +151,9 @@
 }
 .erasmo-invia svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
 .erasmo-invia:disabled { opacity: .65; cursor: default; }
-.erasmo-barra > :is(input, button) { opacity: 0; transition: opacity .16s ease; }
-.erasmo-aperto .erasmo-barra > :is(input, button) { opacity: 1; transition-delay: .12s; }
-.erasmo-sta-cercando .erasmo-avatar-barra { animation: erasmo-cerca .45s ease-in-out infinite; }
+.erasmo-barra > :is(input, button) { opacity: 0; transition: opacity 150ms ease; }
+.erasmo-campo .erasmo-barra > :is(input, button) { opacity: 1; }
+.erasmo-aperto .erasmo-sta-cercando .erasmo-avatar-barra { animation: erasmo-cerca .45s ease-in-out infinite; }
 @keyframes erasmo-cerca {
   50% { transform: translateY(-4px) rotate(-7deg); }
 }
@@ -438,6 +459,7 @@
 .erasmo-tardi { opacity: .65; }
 
 @media (max-width: 760px) {
+  .erasmo-barra { transition-duration: 280ms; }
   .erasmo-card {
     width: 100%;
     max-height: min(70%, max(100px, calc(100% - 116px - var(--erasmo-tastiera, 0px))));
@@ -455,13 +477,16 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .erasmo-sta-cercando .erasmo-avatar-barra, .erasmo-ricerca > span { animation: none; }
-  .erasmo-barra { width: 100%; transition: opacity .15s ease; }
-  .erasmo::backdrop, .erasmo-card, .erasmo-barra, .erasmo-avvertenza { transition-duration: .15s !important; }
+  body.con-erasmo { --erasmo-sgombero: 150ms; }
+  .erasmo-sgombra .mondo-barra, .erasmo-sgombra .erasmo-riposo::before, .erasmo-sgombra .erasmo-riposo .erasmo-etichetta { translate: none; }
+  .erasmo-testata:hover img { rotate: none; }
+  .erasmo-aperto .erasmo-sta-cercando .erasmo-avatar-barra, .erasmo-ricerca > span { animation: none; }
+  .erasmo-barra { width: 100%; transition: opacity 150ms ease; }
   .erasmo-barra > :is(input, button) { opacity: 1; transition: none; }
 }
 
 @media (min-width: 761px) and (max-width: 1050px) {
+  .erasmo-testata .erasmo-invito { display: none; }
   .con-erasmo .percorso-tappe { position: static; translate: none; gap: 2px; }
   .con-erasmo .percorso-tappe a { padding-inline: 8px; }
 }

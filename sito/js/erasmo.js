@@ -18,11 +18,12 @@
   partenza.setAttribute("aria-label", "Chiedi a Erasmo");
   partenza.setAttribute("aria-haspopup", "dialog");
   partenza.setAttribute("aria-controls", "erasmo-dialogo");
-  partenza.innerHTML = `<img src="${avatar}" alt=""><span></span>`;
+  partenza.innerHTML = `<span class="erasmo-ritratto"><img src="${avatar}" alt=""></span>
+    <span class="erasmo-etichetta"><span class="erasmo-invito">Chiedi a </span>Erasmo</span>`;
+  const ritratto = partenza.querySelector("img");
   function posizionaPulsante() {
     partenza.classList.toggle("erasmo-riposo", telefono.matches);
     partenza.classList.toggle("erasmo-testata", !telefono.matches);
-    partenza.lastElementChild.textContent = telefono.matches ? "Chiedi a Erasmo…" : "Erasmo";
     if (telefono.matches) corpo.append(partenza);
     else Testata.aggiungiErasmo(partenza);
   }
@@ -41,7 +42,7 @@
         <b id="erasmo-titolo">Erasmo</b>
         <span class="erasmo-sottotitolo">risponde con i racconti e le fonti</span>
         <span class="erasmo-contesto"></span>
-        <button class="erasmo-chiudi" type="button" aria-label="Chiudi Erasmo" autofocus>✕</button>
+        <button class="erasmo-chiudi" type="button" aria-label="Chiudi Erasmo">✕</button>
       </header>
       <div class="erasmo-scroll" tabindex="0" aria-label="Conversazione con Erasmo">
         <div class="erasmo-messaggi"></div>
@@ -66,6 +67,9 @@
 
   const $ = selettore => modale.querySelector(selettore);
   const barra = $(".erasmo-barra");
+  const figuraBarra = $(".erasmo-avatar-barra");
+  const card = $(".erasmo-card");
+  card.inert = barra.inert = true;
   const campo = barra.elements.domanda;
   const invia = $(".erasmo-invia");
   const chiudiBottone = $(".erasmo-chiudi");
@@ -186,78 +190,135 @@
     }
   }
 
-  function misureVolo() {
-    const inizio = partenza.firstElementChild.getBoundingClientRect();
-    const fine = $(".erasmo-binario").getBoundingClientRect();
-    return { x: inizio.left + inizio.width / 2, y: inizio.top + inizio.height / 2,
-      px: fine.left + 34, py: fine.top + 28 };
+  function misura(immagine) {
+    const { left, top, width, height } = immagine.getBoundingClientRect();
+    return {
+      x: left + width / 2, y: top + height / 2,
+      larghezza: immagine.offsetWidth, altezza: immagine.offsetHeight,
+      rotazione: Number.parseFloat(getComputedStyle(immagine).rotate) || 0,
+    };
   }
 
-  async function vola(indietro, punti) {
-    if (ridotto.matches) return;
+  function avviaVolo(indietro = false) {
+    const inizio = misura(ritratto);
+    const fine = misura(figuraBarra);
+    const arco = Math.min(96, Math.abs(fine.x - inizio.x) * .18);
     const immagine = document.createElement("img");
     immagine.className = "erasmo-volo";
     immagine.src = avatar;
     immagine.alt = "";
     modale.append(immagine);
-    const { x, y, px, py } = punti;
-    const altezza = Math.min(96, Math.abs(px - x) * .18);
     const fotogrammi = Array.from({ length: 21 }, (_, i) => {
       const t = i / 20, resto = 1 - t;
-      const vx = x + (px - x) * t;
-      const vy = resto ** 3 * y + 3 * resto ** 2 * t * (y - altezza)
-        + 3 * resto * t ** 2 * (py - altezza / 2) + t ** 3 * py;
-      const scala = (telefono.matches ? 56 / 74 : 1) * resto + .66 * t;
-      return { transform: `translate(${vx}px, ${vy}px) translate(-50%, -50%) rotate(${-6 + 16 * t}deg) scale(${scala})` };
+      const x = inizio.x + (fine.x - inizio.x) * t;
+      const y = resto ** 3 * inizio.y + 3 * resto ** 2 * t * (inizio.y - arco)
+        + 3 * resto * t ** 2 * (fine.y - arco / 2) + t ** 3 * fine.y;
+      return {
+        width: `${inizio.larghezza * resto + fine.larghezza * t}px`,
+        height: `${inizio.altezza * resto + fine.altezza * t}px`,
+        transform: `translate(${x}px, ${y}px) translate(-50%, -50%)
+          rotate(${inizio.rotazione * resto + 12 * Math.sin(Math.PI * t)}deg)`,
+      };
     });
-    const animazione = volo = immagine.animate(indietro ? fotogrammi.reverse() : fotogrammi, {
-      duration: telefono.matches ? 450 : 700, easing: "cubic-bezier(.65,0,.35,1)", fill: "both"
+    const animazione = immagine.animate(indietro ? fotogrammi.reverse() : fotogrammi, {
+      duration: telefono.matches ? 450 : 700, easing: "cubic-bezier(.65,0,.35,1)", fill: "both",
     });
-    await animazione.finished.catch(() => {});
-    if (volo === animazione) volo = null;
-    immagine.remove();
+    volo = { immagine, animazione };
+    return animazione.finished.catch(() => {});
+  }
+
+  function terminaVolo() {
+    volo?.immagine.remove();
+    volo = null;
+  }
+
+  function transizioni(elementi, proprieta) {
+    return Promise.allSettled(elementi.flatMap(el => el.getAnimations({ subtree: true }))
+      .filter(animazione => proprieta.includes(animazione.transitionProperty))
+      .map(animazione => animazione.finished));
+  }
+
+  function sgombra(attivo) {
+    corpo.classList.toggle("erasmo-sgombra", attivo);
+    const barraRicerca = document.querySelector(".mondo-barra");
+    const barre = [barraRicerca, telefono.matches ? partenza : null].filter(Boolean);
+    return transizioni(barre, ["opacity", "translate"]);
   }
 
   async function apri() {
     if (fase !== "riposo") return;
-    fase = "volo";
+    fase = "sgombra";
     aggiorna();
     modale.showModal();
-    partenza.classList.add("erasmo-nascosto");
-    await vola(false, misureVolo());
-    if (fase !== "volo") return;
+    await sgombra(true);
+    if (fase !== "sgombra") return;
+
+    if (!ridotto.matches) {
+      fase = "volo";
+      const arrivo = avviaVolo();
+      partenza.classList.add("erasmo-nascosto");
+      await arrivo;
+      if (fase !== "volo") return;
+    } else {
+      partenza.classList.add("erasmo-nascosto");
+    }
+
+    fase = "barra";
+    modale.classList.add("erasmo-atterrato");
+    terminaVolo();
+    if (!ridotto.matches) {
+      modale.classList.add("erasmo-barra-su");
+      await transizioni([barra], ["width"]);
+      if (fase !== "barra") return;
+      modale.classList.add("erasmo-campo");
+      await transizioni([barra], ["opacity"]);
+      if (fase !== "barra") return;
+    }
+    modale.classList.add("erasmo-campo", "erasmo-aperto");
+    await attesa(150);
+    if (fase !== "barra") return;
     fase = "aperto";
-    corpo.classList.add("erasmo-in-ascolto");
-    modale.classList.add("erasmo-aperto");
+    card.inert = barra.inert = false;
     (campo.readOnly ? $(".erasmo-crea-account") || chiudiBottone : campo).focus({ preventScroll: true });
     fondo();
   }
 
   async function chiudi(azione) {
     if (fase === "riposo" || fase === "ritorno") return;
-    const aperto = fase === "aperto";
+    const passaggio = fase;
     fase = "ritorno";
-    if (aperto && !ridotto.matches) modale.classList.add("erasmo-rientro");
-    modale.classList.remove("erasmo-aperto");
-    if (aperto) {
-      await attesa(ridotto.matches ? 150 : 350);
-      modale.classList.remove("erasmo-rientro");
-      await vola(true, misureVolo());
-    } else if (volo) {
-      volo.reverse();
-      await volo.finished.catch(() => {});
+    card.inert = barra.inert = true;
+    if (modale.classList.contains("erasmo-aperto")) {
+      modale.classList.remove("erasmo-aperto");
+      if (ridotto.matches) modale.classList.remove("erasmo-campo", "erasmo-atterrato");
+      await attesa(150);
     }
-    corpo.classList.remove("erasmo-in-ascolto");
+
+    if (modale.classList.contains("erasmo-campo")) {
+      modale.classList.remove("erasmo-campo");
+      await transizioni([barra], ["opacity"]);
+    }
+    if (modale.classList.contains("erasmo-barra-su")) {
+      modale.classList.remove("erasmo-barra-su");
+      await transizioni([barra], ["width"]);
+    }
+
+    if (volo) {
+      volo.animazione.reverse();
+      await volo.animazione.finished.catch(() => {});
+    } else if (passaggio !== "sgombra" && !ridotto.matches) {
+      const ritorno = avviaVolo(true);
+      modale.classList.remove("erasmo-atterrato");
+      await ritorno;
+    }
     partenza.classList.remove("erasmo-nascosto");
-    modale.addEventListener("close", () => {
-      requestAnimationFrame(() => requestAnimationFrame(() => {
-        if (fase !== "riposo") return;
-        partenza.focus({ preventScroll: true });
-        azione?.();
-      }));
-    }, { once: true });
+    terminaVolo();
+    modale.classList.remove("erasmo-atterrato");
+    await sgombra(false);
     modale.close();
     fase = "riposo";
+    partenza.focus({ preventScroll: true });
+    azione?.();
   }
 
   // Per collegare il servizio, sostituire questa funzione mantenendo il formato delle risposte.
