@@ -1,0 +1,739 @@
+<title>HANDOVER · Plan de empresa</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: documento accademico da leggere e consegnare, con il piano economico al centro
+   IDEA il «mondo vero» del sito Handover: cielo, vetro, arancione; il documento è il percorso dell'azienda come quello dello studente
+   PICTURE la cassa del 2027 mese per mese, da 10.500 € a 1.968 €, con la linea della prova di stress
+   COLOUR cielo #BFE3FF→bianco, inchiostro #0B1F3A, arancione Handover #FF6A13, foglia #2E9E5B per ciò che è ufficiale, limone per le stime
+   TYPE Inter Tight 700/800 per titoli e cifre + Inter per il testo (gli stessi del sito)
+   LAYOUT titolo e conclusione su cielo, cifre chiave e grafico in un pannello di vetro; capitoli a pillola come la navbar del sito; poi bande bianche e azzurre */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1626);--sky1:light-dark(#bfe3ff,#0f2547);--sky2:light-dark(#eef8ff,#16335c);--band:light-dark(#f3f9ff,#0f1d31);--ink:light-dark(#0b1f3a,#e9eef6);--mute:light-dark(#4d5b74,#a6b3c7);--line:light-dark(#dbe4ef,#26364d);--glass:light-dark(rgba(255,255,255,.66),rgba(255,255,255,.07));--gline:light-dark(rgba(255,255,255,.9),rgba(255,255,255,.16));--org:#ff6a13;--orgink:light-dark(#c24600,#ff9a5c);--orgsoft:light-dark(#fff0e6,#3a2416);--leaf:light-dark(#1f7a4d,#5fd09a);--leafsoft:light-dark(#e3f4ea,#13301f);--lemon:light-dark(#fff3c4,#3a3212);--lemonink:light-dark(#7a5600,#f2c14e);--neg:light-dark(#b4352b,#ff8a7e)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Helvetica Neue",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(30px,4.5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--band)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3,h4{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,4.8vw,52px);font-weight:800;max-width:21ch}
+h2{font-size:clamp(25px,3.2vw,36px);font-weight:700;max-width:28ch;margin-bottom:14px}
+h3{font-size:20px;font-weight:700;margin:30px 0 10px}
+h4{font-size:16px;font-weight:700;margin:0 0 6px}
+p{margin:0 0 12px;max-width:72ch}
+a{color:var(--orgink)}
+.lead{font-size:18px;max-width:62ch;margin-top:16px}
+.meta{font-size:14px;color:var(--mute);margin-top:10px}
+.small{font-size:14px;color:var(--mute)}
+.ch{font:600 15px "Inter Tight",sans-serif;color:var(--orgink);margin-bottom:6px}
+.hero{background:linear-gradient(var(--sky1),var(--sky2) 62%,var(--bg));margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(30px,4.5vw,60px))}
+.logo{font:800 15px "Inter Tight",sans-serif;letter-spacing:.02em;display:flex;align-items:center;gap:6px;margin-bottom:22px}
+.logo i{width:10px;height:10px;border-radius:50%;background:var(--org);display:inline-block}
+.glass{background:var(--glass);border:1px solid var(--gline);border-radius:20px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px 40px;align-items:start}
+.panel{padding:18px 20px 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:12px 16px;margin:26px 0 0}
+.kpi b{display:block;font:800 clamp(24px,2.6vw,30px)/1.05 "Inter Tight",sans-serif;white-space:nowrap}
+.kpi span{font-size:14px;color:var(--mute);display:block;margin-top:4px;line-height:1.3}
+.kpi.o b{color:var(--orgink)}
+.fig{position:relative;min-height:330px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig.s{min-height:280px}
+svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;font:13px Inter,sans-serif;fill:var(--mute)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--mute);margin:6px 0 4px}
+.legend i{display:inline-block;width:18px;height:4px;border-radius:2px;vertical-align:middle;margin-right:6px}
+nav.chap{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;padding:10px max(5vw,16px);display:flex;justify-content:center;pointer-events:none}
+nav.chap div{pointer-events:auto;display:flex;gap:4px;overflow-x:auto;max-width:100%;padding:5px;border-radius:99px;scrollbar-width:none;box-shadow:0 6px 20px -14px rgba(11,31,58,.5)}
+nav.chap a{flex:none;font:600 14px Inter,sans-serif;color:var(--ink);text-decoration:none;padding:8px 13px;border-radius:99px;white-space:nowrap;min-height:36px}
+nav.chap a:hover,nav.chap a.on{background:var(--org);color:#fff}
+body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.scroll{overflow-x:auto;margin:12px 0 18px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mute);border-bottom:2px solid var(--ink);padding:8px 10px 6px;vertical-align:bottom}
+td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td{font-weight:700;border-top:1px solid var(--ink);border-bottom:2px solid var(--org)}
+tr.sub td{font-weight:600}
+tr.sec td{font-weight:700;background:var(--band);color:var(--ink)}
+td.neg{color:var(--neg)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:18px 32px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:14px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.alt .card{background:var(--bg)}
+.card p{font-size:15px;margin:0;color:var(--mute)}
+.card b{color:var(--ink)}
+.box{border-left:4px solid var(--org);padding:4px 0 4px 16px;margin:16px 0}
+.box.g{border-color:var(--leaf)}
+.box p{margin-bottom:6px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;white-space:nowrap}
+.t-of{background:var(--leafsoft);color:var(--leaf)}.t-st{background:var(--lemon);color:var(--lemonink)}.t-ex{background:var(--orgsoft);color:var(--orgink)}
+.moments{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative;margin:18px 0 8px}
+.moments::before{content:"";position:absolute;left:18px;right:18px;top:17px;height:4px;border-radius:2px;background:var(--org);opacity:.35}
+.mom{padding-right:16px;position:relative}
+.mom .d{width:38px;height:38px;border-radius:50%;background:var(--org);color:#fff;font:800 15px "Inter Tight";display:grid;place-items:center;border:4px solid var(--bg)}
+.mom h4{margin-top:10px;font-size:19px}
+.mom ul{margin:6px 0 0;padding-left:18px;font-size:14px;color:var(--mute)}
+.canvas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:auto auto auto;gap:8px}
+.cv{border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;background:var(--bg)}
+.cv h4{font-size:14px;color:var(--orgink);margin-bottom:4px}
+.cv ul{margin:0;padding-left:16px;color:var(--mute)}
+.cv.tall{grid-row:span 2}.cv.wide{grid-column:span 5}
+.cv.half{grid-column:span 5}
+.swot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sw{border-radius:14px;padding:14px 16px;font-size:15px}
+.sw ul{margin:0;padding-left:18px}
+.sw.f{background:var(--leafsoft)}.sw.d{background:var(--orgsoft)}.sw.o{background:color-mix(in srgb,var(--sky1) 55%,var(--bg))}.sw.a{background:var(--lemon)}
+.org{display:grid;gap:10px;justify-items:center;text-align:center}
+.org .lv{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.org .n{border:1px solid var(--line);border-radius:14px;padding:10px 14px;background:var(--bg);min-width:9.5em}
+.org .n b{display:block;font:700 15px "Inter Tight"}
+.org .n span{font-size:13px;color:var(--mute)}
+.org .n.top{background:var(--org);color:#fff;border-color:var(--org)}.org .n.top span{color:#fff}
+.org .ln{width:2px;height:16px;background:var(--line)}
+.gantt{display:grid;grid-template-columns:minmax(12em,1.4fr) repeat(12,minmax(26px,1fr));gap:3px 2px;font-size:14px;min-width:640px}
+.gantt .h{font-size:12px;color:var(--mute);text-align:center}
+.gantt .l{padding-right:8px;line-height:1.25}
+.gantt .l span{display:block;font-size:12px;color:var(--mute)}
+.gantt .c{height:22px;border-radius:5px;align-self:center}
+.gantt .on{background:var(--org)}.gantt .of{background:color-mix(in srgb,var(--org) 35%,transparent)}.gantt .gr{background:var(--leaf)}
+details{margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+ol.refs{padding-left:20px;font-size:14px;color:var(--mute)}ol.refs li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--org);color:#fff;font:700 15px "Inter Tight";border-radius:99px;padding:10px 18px;text-decoration:none;min-height:44px}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.canvas{grid-template-columns:repeat(2,minmax(0,1fr))}.cv.tall{grid-row:auto}.cv.wide,.cv.half{grid-column:span 2}}
+@media(max-width:640px){.moments{grid-template-columns:minmax(0,1fr);gap:16px}.moments::before{left:17px;right:auto;top:8px;bottom:8px;width:4px;height:auto}.mom{display:grid;grid-template-columns:38px minmax(0,1fr);column-gap:14px}.mom .d{grid-row:span 3}.mom h4{margin-top:6px}.swot{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 5px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px;flex:none;max-width:42%;text-align:left}.canvas{grid-template-columns:minmax(0,1fr)}.cv.wide,.cv.half{grid-column:auto}}
+.acc{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-bottom:22px}.acc .logo{margin:0}
+.acc-l{display:flex;flex-wrap:wrap;gap:8px}.acc-l a{font:600 14px Inter,sans-serif;color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:99px;background:var(--glass);border:1px solid var(--gline);min-height:36px}
+.acc-l a.on,.acc-l a:hover{background:var(--org);border-color:var(--org);color:#fff}
+@media print{.acc-l{display:none}}
+</style>
+
+<header class="band hero" id="sintesi">
+<div class="wrap">
+<div class="acc"><div class="logo">HANDOVER<i></i></div><div class="acc-l">
+<a href="../index.html">← Versiones</a><a class="on" href="excel.html">Ver el Excel</a><a href="HANDOVER_Plan_de_empresa_2027-2031.pdf" download>PDF ↓</a><a href="HANDOVER_Plan_economico_2027-2031.xlsx" download>Excel ↓</a></div></div>
+<div class="top">
+<div>
+<h1>Handover aguanta el primer año con el capital de los socios, pero con poco margen</h1>
+<p class="lead">HANDOVER, S.L. arranca en enero de 2027 con 10.500 € de los 7 socios, sin deudas y sin sueldos. 2027 es el año del piloto gratuito en la UMA: cierra con una pérdida de 4.375 € y 1.968 € en caja. Desde 2028 las licencias a las universidades llevan el resultado a positivo: en régimen bastan 2 universidades para alcanzar el equilibrio.</p>
+<p class="meta">Plan de empresa y plan económico-financiero 2027–2031, versión del 3 de diciembre de 2026. Asignatura Creación y Gestión de Empresas Informativas, Universidad de Málaga. Se adjunta el Excel completo, con todas las fórmulas.</p>
+<div class="kpis">
+<div class="kpi"><b>10.500 €</b><span>capital, 7 × 1.500 €</span></div>
+<div class="kpi o"><b>−4.375 €</b><span>resultado 2027</span></div>
+<div class="kpi"><b>1.968 €</b><span>caja a 31/12/2027</span></div>
+<div class="kpi"><b>2</b><span>universidades para el equilibrio</span></div>
+<div class="kpi"><b>38.135 €</b><span>VAN 2027–2031, escenario base</span></div>
+</div>
+</div>
+<div class="glass panel">
+<h4>La caja de 2027, mes a mes</h4>
+<div class="legend"><span><i style="background:var(--org)"></i>Con los ingresos previstos</span><span><i style="background:var(--ink)"></i>Si no entra ningún ingreso</span></div>
+<div class="fig" id="cash"></div>
+<p class="small" style="margin:6px 0 0">La caja nunca baja de cero. Sin ningún ingreso llega a diciembre con 467 €: es el punto débil del plan.</p>
+</div>
+</div>
+</div>
+</header>
+
+<nav class="chap" aria-label="Capitoli"><div class="glass" id="nav">
+<a href="#sintesi">Resumen</a><a href="#progetto">Proyecto</a><a href="#mercato">Mercado</a><a href="#modello">Ingresos y precios</a><a href="#organizzazione">Organización</a><a href="#marketing">Marketing</a><a href="#ecofin">Plan 2027</a><a href="#scenari">2027–2031</a><a href="#cronogramma">Cronograma</a><a href="#versioni">Qué cambia</a><a href="#fonti">Fuentes</a>
+<a href="excel.html">Excel</a></div></nav>
+
+<section class="band"><div class="wrap">
+<div class="ch">Resumen ejecutivo</div>
+<h2>El proyecto en una página</h2>
+<div class="cards">
+<div class="card"><h4>Oportunidad</h4><p>Cada año casi 1,5 millones de personas se van de Erasmus+. La información existe pero está dispersa y es genérica: para el 35,6% la beca no basta, el 35,5% tiene dificultades para encontrar casa y casi 3 de cada 10 no consiguen que les reconozcan todos los créditos (ESNsurvey 2024).</p></div>
+<div class="card"><h4>Qué ofrecemos</h4><p>Una plataforma web consultiva que acompaña al estudiante en <b>4 momentos</b>: Elige, Prepárate, Vive, Vuelve. Une datos oficiales verificados y relatos de quien ya ha estado, ordenados por <b>universidad de origen y carrera</b>.</p></div>
+<div class="card"><h4>Quién paga</h4><p>Los estudiantes, nunca. La oficina Erasmus de la universidad (ORI) paga una <b>licencia de 3.600 € al año</b> más 500 € de activación: por debajo de 15.000 € es un contrato menor, sin licitación. Las comisiones de afiliación y los pequeños servicios son un extra.</p></div>
+<div class="card"><h4>Marketing</h4><p>Piloto gratuito en la UMA de marzo a junio de 2027, Welcome Days de ESN, Reels y TikTok, estudiantes embajadores. Presupuesto 2027: 1.350 €.</p></div>
+<div class="card"><h4>Cifras</h4><p>Puesta en marcha 3.242 € (constitución 1.792 € e inversión 1.450 €), costes de explotación 5.666 €, ingresos devengados 2.747 €. Ningún préstamo. VAN base 38.135 €, inversión recuperada en 2029.</p></div>
+<div class="card"><h4>Equipo y estado</h4><p>7 socios con un rol cada uno, administradora única Giulia. Prototipo en línea (v.2) con 7 ciudades completas y unas 720 fichas básicas, probado por el grupo el 30 de noviembre.</p></div>
+</div>
+</div></section>
+
+<section class="band alt" id="progetto"><div class="wrap">
+<div class="ch">1 · Idea y proyecto</div>
+<h2>Quien vuelve cuenta, quien se va elige mejor</h2>
+<div class="cols">
+<div>
+<h3 style="margin-top:0">El problema</h3>
+<p>El estudiante elige el destino de oídas. Las guías hablan de países, no de su universidad ni de su carrera, y se quedan viejas enseguida. Cuando elige destino, primero pesa el coste de la ciudad (3,83 sobre 5), luego la convalidación de asignaturas (3,79), el idioma de las clases (3,61) y los consejos de otros estudiantes (3,60).</p>
+<h3>Misión, visión, valores</h3>
+<p><b>Misión.</b> Acompañar al estudiante desde la elección del destino hasta la vuelta con una sola guía que une datos oficiales verificados y experiencias reales, y devolver cada relato a quien se va después.</p>
+<p><b>Visión.</b> Que nadie elija su destino Erasmus a ciegas.</p>
+<p><b>Valores.</b> Honestidad: cada dato dice de dónde viene. Concreción: cifras, fechas, cosas que hacer. Reciprocidad: quien vuelve cuenta. Neutralidad: lo patrocinado se ve. Como pide la teoría de la empresa informativa, lo social va antes que lo comercial y la credibilidad antes que el clic (Galán y Aguado, 2014).</p>
+</div>
+<div>
+<h3 style="margin-top:0">Confianza en los datos: las tres etiquetas de la web</h3>
+<div class="scroll"><table>
+<thead><tr><th>Etiqueta</th><th>De dónde viene</th></tr></thead>
+<tbody>
+<tr><td><span class="tag t-of">Oficial</span></td><td>Convocatorias de las universidades, ESN, Comisión Europea</td></tr>
+<tr><td><span class="tag t-st">Verificado</span></td><td>Comprobado por el grupo, con fecha; para las estimaciones se usa «Estimación»</td></tr>
+<tr><td><span class="tag t-ex">Experiencia</span></td><td>Relato de un estudiante, con universidad y carrera</td></tr>
+</tbody></table></div>
+<p>Cada enlace comercial lleva la etiqueta «Entidad colaboradora» y cada contenido pagado «Contenido patrocinado». Las recomendaciones comerciales nunca tapan los servicios públicos y gratuitos, como la Tarjeta Sanitaria Europea.</p>
+</div>
+</div>
+
+<h3>Qué encuentra hoy el estudiante en la web</h3>
+<div class="moments">
+<div class="mom"><div class="d">1</div><h4>Elige</h4><ul><li>Globo «¿Adónde vas?» y búsqueda por universidad y facultad</li><li>Solo los destinos posibles, con comparación de coste, asignaturas, casa, idioma</li><li>7 ciudades completas, unas 720 fichas básicas</li></ul></div>
+<div class="mom"><div class="d">2</div><h4>Prepárate</h4><ul><li>El camino hasta el destino, con fechas y cosas que hacer</li><li>Beca, Learning Agreement, casa, vuelo</li><li>Cada dato con su etiqueta</li></ul></div>
+<div class="mom"><div class="d">3</div><h4>Vive</h4><ul><li>Página de ciudad, grupo de WhatsApp, relatos</li><li>Como un local, Para probar, El fin de semana</li><li>Salidas organizadas por socios registrados</li></ul></div>
+<div class="mom"><div class="d">4</div><h4>Vuelve</h4><ul><li>Reconocimiento de asignaturas</li><li>«Cuenta tu Erasmus» para quien se va después</li></ul></div>
+</div>
+<p class="small">Transversales: «¿En qué punto estás?» para entrar en el momento adecuado; <b>Erasmo</b>, el asistente de IA que siempre cita la fuente, reservado a quien tiene cuenta; cuenta con correo y nombre, pedida solo cuando hace falta (para comentar o para Erasmo); todos los relatos visibles, primero los de tu universidad y tu carrera.</p>
+
+<h3>De la investigación al prototipo: el Design Thinking del grupo</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Fase</th><th>Qué hicimos</th><th>Resultado</th></tr></thead>
+<tbody>
+<tr><td data-l="Fase"><b>Empatizar</b></td><td data-l="Fatto">ESNsurvey 2024 (unas 23.000 respuestas), cuestionario en 7 idiomas a estudiantes Erasmus, experiencia directa de los socios</td><td data-l="Risultato">Las necesidades reales: dinero, asignaturas, casa, idioma</td></tr>
+<tr><td data-l="Fase"><b>Definir</b></td><td data-l="Fatto">«El estudiante no encuentra información para su universidad y su carrera, y elige a ciegas»</td><td data-l="Risultato">Promesa: «Lo que me habría gustado saber antes del Erasmus»</td></tr>
+<tr><td data-l="Fase"><b>Idear</b></td><td data-l="Fatto">SCAMPER: <i>combinar</i> datos oficiales y relatos; <i>eliminar</i> las 6 etapas por 4 momentos; <i>adaptar</i> la recomendación de las plataformas al filtro universidad + carrera</td><td data-l="Risultato">Recorrido en 4 momentos, etiquetas, Erasmo</td></tr>
+<tr><td data-l="Fase"><b>Prototipar</b></td><td data-l="Fatto">v.0 mapa plano, v.1 blanco y negro, v.2 «mundo real» en GitHub Pages</td><td data-l="Risultato">Demo IULM → Málaga funcionando</td></tr>
+<tr><td data-l="Fase"><b>Testear</b></td><td data-l="Fatto">Prueba de uso con el grupo (30 nov) y piloto UMA en 2027 con informe de impacto en julio</td><td data-l="Risultato">Qué bloquea a los usuarios, qué falta</td></tr>
+</tbody></table></div>
+
+<h3>El modelo Canvas</h3>
+<div class="canvas">
+<div class="cv tall"><h4>Socios clave</h4><ul><li>UMA y ORI (piloto)</li><li>ESN Málaga</li><li>Wise, HousingAnywhere, FlixBus, seguros para estudiantes</li><li>Agencias locales para las salidas</li><li>Promálaga, Andalucía Emprende</li></ul></div>
+<div class="cv"><h4>Actividades clave</h4><ul><li>Verificar los datos oficiales</li><li>Recoger y moderar los relatos</li><li>Desarrollo de la web</li></ul></div>
+<div class="cv tall"><h4>Propuesta de valor</h4><ul><li>Estudiante: su destino, para su universidad y su carrera, desde la elección hasta la vuelta</li><li>Universidad: estudiantes preparados, menos preguntas repetidas, estadísticas anónimas sobre las dudas</li></ul></div>
+<div class="cv"><h4>Relación con clientes</h4><ul><li>Gratis y sin cuenta para leer</li><li>Panel e informe para la ORI</li></ul></div>
+<div class="cv tall"><h4>Segmentos</h4><ul><li>Pagan: universidades (ORI)</li><li>Usan: estudiantes que eligen, se van, viven, vuelven</li><li>Producen contenidos: quien vuelve</li></ul></div>
+<div class="cv"><h4>Recursos clave</h4><ul><li>Plataforma y datos de 7 ciudades</li><li>Relatos verificados</li><li>7 socios, 2.576 horas</li></ul></div>
+<div class="cv"><h4>Canales</h4><ul><li>Web, Instagram, TikTok</li><li>Welcome Days ESN, ORI</li></ul></div>
+<div class="cv half" style="grid-column:span 2"><h4>Estructura de costes</h4><ul><li>Explotación 2027: 5.666 € (software, gestoría, seguro, marketing, Erasmo)</li><li>Ningún sueldo en 2027; desde 2028 trabajo editorial a 20 €/hora</li></ul></div>
+<div class="cv half" style="grid-column:span 3"><h4>Fuentes de ingresos</h4><ul><li>Licencia 3.600 €/año + activación 500 € (principal)</li><li>Comisiones de afiliación «Entidad colaboradora» (837 € en 2027)</li><li>Patrocinio, talleres, micropagos (810 €)</li></ul></div>
+</div>
+</div></section>
+
+<section class="band" id="mercato"><div class="wrap">
+<div class="ch">2 · Mercado y contexto</div>
+<h2>Nuestro espacio es el cruce universidad + carrera + ciudad, que nadie cubre</h2>
+<div class="cols">
+<div>
+<h3 style="margin-top:0">Mercado meta</h3>
+<p><b>Potencial.</b> Casi 1,5 millones de personas en movilidad Erasmus+ en 2024; España es el primer destino europeo. <b>Potencial de ventas.</b> Unas 50 universidades públicas en España, cada una con su oficina Erasmus. <b>Previsión.</b> 1 universidad en 2027 (UMA), 14 en 2031 en el escenario base. La demanda es estacional: convocatorias entre noviembre y febrero, llegadas en septiembre y febrero, oficinas cerradas en agosto.</p>
+<p><b>Segmentación.</b> Geográfica (primero Andalucía, luego el eje Italia–España) y psicográfica: el estudiante se divide por momento del recorrido, no por edad.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Análisis PESTEL</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Factor</th><th>Qué importa para Handover</th></tr></thead>
+<tbody>
+<tr><td data-l="Fattore"><b>Político</b></td><td data-l="Conta">Erasmus+ es una prioridad de la UE hasta 2027; el programa siguiente está en debate. Promálaga y la UMA apoyan las spin-off</td></tr>
+<tr><td data-l="Fattore"><b>Económico</b></td><td data-l="Conta">Beca de 350–400 € al mes frente a alquileres en subida; las universidades públicas compran pequeños servicios sin licitación</td></tr>
+<tr><td data-l="Fattore"><b>Social</b></td><td data-l="Conta">Estudiantes que confían más en sus iguales que en las instituciones, y pasan por TikTok y WhatsApp</td></tr>
+<tr><td data-l="Fattore"><b>Tecnológico</b></td><td data-l="Conta">IA generativa (Erasmo) a bajo coste, pero con riesgo de respuestas erróneas: siempre con fuente</td></tr>
+<tr><td data-l="Fattore"><b>Ecológico</b></td><td data-l="Conta">Viajes en tren y autobús sugeridos antes que el avión (Green Erasmus); nada de papel impreso aparte de los folletos</td></tr>
+<tr><td data-l="Fattore"><b>Legal</b></td><td data-l="Conta">RGPD y LOPDGDD (datos de estudiantes), LSSI para la web, Ley 9/2017 para vender a las universidades, mediación de seguros</td></tr>
+</tbody></table></div>
+</div>
+</div>
+
+<h3>Competencia</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Competidor</th><th>Tipo</th><th>Qué hace</th><th>Cómo gana dinero</th><th>En qué se diferencia Handover</th></tr></thead>
+<tbody>
+<tr><td data-l="Chi"><b>Studcasa</b></td><td data-l="Tipo">Directa</td><td data-l="Fa">Guías de ciudad, alojamiento, reseñas, grupos de WhatsApp, oferta para universidades sin contrato</td><td data-l="Guadagna">No declarado</td><td data-l="Diverso">Filtro por universidad y carrera, asignaturas convalidadas, datos oficiales validados con la ORI</td></tr>
+<tr><td data-l="Chi"><b>Erasmus+ App</b> (UE)</td><td data-l="Tipo">Indirecta</td><td data-l="Fa">Learning Agreement en línea, trámites</td><td data-l="Guadagna">Pública</td><td data-l="Diverso">Handover explica y ordena, con la vida en la ciudad</td></tr>
+<tr><td data-l="Chi"><b>ESN</b></td><td data-l="Tipo">Indirecta</td><td data-l="Fa">Eventos, excursiones, ESNcard</td><td data-l="Guadagna">Carnés, socios</td><td data-l="Diverso">Fuerte cuando ya estás allí; Handover cubre la elección y la preparación. Socio, no rival</td></tr>
+<tr><td data-l="Chi"><b>Erasmusu</b>, Erasmus Play</td><td data-l="Tipo">Indirecta</td><td data-l="Fa">Relatos y alojamiento</td><td data-l="Guadagna">Publicidad, alojamiento</td><td data-l="Diverso">Relatos no verificados ni ligados a la carrera</td></tr>
+<tr><td data-l="Chi"><b>Nuevas apps con IA</b></td><td data-l="Tipo">Potencial</td><td data-l="Fa">Asistentes de viaje genéricos</td><td data-l="Guadagna">Suscripciones</td><td data-l="Diverso">Barrera: datos verificados y relatos por universidad</td></tr>
+<tr><td data-l="Chi"><b>Grupos de WhatsApp, webs de las universidades</b></td><td data-l="Tipo">Sustitutivos</td><td data-l="Fa">Boca a boca y convocatorias</td><td data-l="Guadagna">Gratis</td><td data-l="Diverso">Orden, fuentes y comparación entre destinos</td></tr>
+</tbody></table></div>
+
+<h3>DAFO y estrategias CAME</h3>
+<div class="swot">
+<div class="sw f"><h4>Fortalezas</h4><ul><li>Filtro universidad + carrera que nadie tiene</li><li>Prototipo funcionando y demo creíble</li><li>Equipo internacional de ex Erasmus</li><li>Costes fijos bajos, ninguna deuda</li></ul></div>
+<div class="sw d"><h4>Debilidades</h4><ul><li>Pocos relatos reales al principio</li><li>Solo 7 ciudades completas</li><li>Trabajo de los socios no pagado, dedicación en riesgo</li><li>Caja ajustada en 2027</li></ul></div>
+<div class="sw o"><h4>Oportunidades</h4><ul><li>Universidades que buscan herramientas baratas (contrato menor)</li><li>Premios Spin-Off UMA y Promálaga</li><li>IA de bajo coste para Erasmo</li></ul></div>
+<div class="sw a"><h4>Amenazas</h4><ul><li>Studcasa gratis para las universidades</li><li>Nuevas apps y asistentes de IA</li><li>Cambios en el programa después de 2027</li><li>Riesgo legal en excursiones y seguros</li></ul></div>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>CAME</th><th>Estrategia</th></tr></thead>
+<tbody>
+<tr><td data-l="CAME"><b>Corregir</b> (D·O)</td><td data-l="Strategia">Usar el cuestionario y el piloto como primera recogida de relatos; concentrar los datos en pocas ciudades completas</td></tr>
+<tr><td data-l="CAME"><b>Afrontar</b> (D·A)</td><td data-l="Strategia">Excursiones solo a través de socios registrados; seguros solo tras el dictamen de la gestoría; aportación de los socios preparada si falta la licencia</td></tr>
+<tr><td data-l="CAME"><b>Mantener</b> (F·A)</td><td data-l="Strategia">Responder a Studcasa con lo que no tiene: contenido validado con la ORI, filtro por carrera, panel de dudas frecuentes</td></tr>
+<tr><td data-l="CAME"><b>Explotar</b> (F·O)</td><td data-l="Strategia">Piloto UMA → informe de impacto → otras universidades andaluzas con contrato menor</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band alt" id="modello"><div class="wrap">
+<div class="ch">3 · Modelo de ingresos y precios</div>
+<h2>Pagan las universidades; las comisiones son un extra, los estudiantes nunca pagan</h2>
+<p>Siguiendo el consejo de no poner todos los huevos en la misma cesta (Yuste y Cabrera, 2014), Handover usa varias fuentes, pero solo una sostiene el plan. Una licencia vale más de 4 veces las comisiones prudentes de 2027: para igualarla solo con comisiones harían falta unos 16.000 visitantes en lugar de 3.700.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Fuente</th><th>Fórmula de la teoría</th><th>Quién paga</th><th class="n">2027</th><th>Peso</th></tr></thead>
+<tbody>
+<tr><td data-l="Fonte"><b>Licencia institucional</b> 3.600 €/año + 500 € de activación</td><td data-l="Formula">Suscripción + versioning</td><td data-l="Chi">Universidades (ORI)</td><td data-l="2027" class="n">1.100 €</td><td data-l="Peso">Principal</td></tr>
+<tr><td data-l="Fonte"><b>Comisiones de afiliación</b>: banco, seguros, transporte, alojamiento</td><td data-l="Formula">Cupones: el medio como intermediario</td><td data-l="Chi">Socios</td><td data-l="2027" class="n">837 €</td><td data-l="Peso">Extra, caso prudente</td></tr>
+<tr><td data-l="Fonte"><b>Patrocinio local</b></td><td data-l="Formula">Publicidad y patrocinio</td><td data-l="Chi">Marca local</td><td data-l="2027" class="n">360 €</td><td data-l="Peso">Extra</td></tr>
+<tr><td data-l="Fonte"><b>Talleres y guías para facultades</b></td><td data-l="Formula">Contenidos a medida</td><td data-l="Chi">Facultades</td><td data-l="2027" class="n">200 €</td><td data-l="Peso">Extra</td></tr>
+<tr><td data-l="Fonte"><b>Revisión de documentos y mentoría</b></td><td data-l="Formula">Micropagos</td><td data-l="Chi">Estudiantes que lo eligen</td><td data-l="2027" class="n">150 €</td><td data-l="Peso">Extra</td></tr>
+<tr><td data-l="Fonte"><b>Perfil destacado</b> para entidades colaboradoras</td><td data-l="Formula">Suscripción B2B</td><td data-l="Chi">Entidades</td><td data-l="2027" class="n">100 €</td><td data-l="Peso">Extra</td></tr>
+<tr><td data-l="Fonte"><b>Salidas y excursiones</b> en los grupos de ciudad</td><td data-l="Formula">Diversificación (eventos)</td><td data-l="Chi">Socios</td><td data-l="2027" class="n">0 €</td><td data-l="Peso">Fase 2, solo a través de socios</td></tr>
+</tbody></table></div>
+<div class="cols">
+<div>
+<h3>Cómo hemos fijado el precio</h3>
+<p>Con los tres factores objetivos de la teoría (Galán, 2014) más lo que el mercado está dispuesto a pagar:</p>
+<p><b>Costes.</b> Cada universidad cuesta unos 1.386 € al año (Erasmo, 4 horas editoriales al mes a 20 €, imprevistos). <b>Ingresos esperados.</b> Con 3.600 € de licencia y unos 1.650 € de extras, cada universidad deja 3.861 € de margen. <b>Beneficio.</b> En régimen bastan 2 universidades para cubrir la estructura. <b>Mercado.</b> Por debajo de 15.000 € la universidad compra con contrato menor (art. 118 Ley 9/2017), sin licitación, en 2–4 meses.</p>
+</div>
+<div>
+<h3>Por qué paga una universidad, si Studcasa es gratis</h3>
+<p>Porque recibe lo que ningún otro servicio ofrece: información filtrada por universidad de origen y carrera, contenido oficial validado con su propia ORI, un panel con las dudas más frecuentes de sus estudiantes y un informe de impacto. Para la universidad el precio real es con IVA (4.961 € el primer año), porque no lo recupera.</p>
+<div class="box"><p><b>A comprobar antes de activarlas.</b> Las comisiones sobre las pólizas convierten de hecho a Handover en auxiliar externo de la aseguradora (Ley de distribución de seguros): hace falta el dictamen de la gestoría. Las excursiones con transporte y alojamiento requieren licencia de agencia de viajes: por eso solo las organizan socios registrados.</p></div>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="organizzazione"><div class="wrap">
+<div class="ch">4 · Forma jurídica y organización</div>
+<h2>Una S.L. con 7 socios iguales, una administradora única y ningún sueldo en 2027</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Forma</th><th>Responsabilidad</th><th>Capital mínimo</th><th>Impuestos</th><th>Para Handover</th></tr></thead>
+<tbody>
+<tr><td data-l="Forma"><b>7 autónomos</b></td><td data-l="Resp.">Ilimitada</td><td data-l="Capitale">Ninguno</td><td data-l="Imposte">IRPF</td><td data-l="Per noi">No: patrimonio personal en riesgo, 7 cuotas de RETA</td></tr>
+<tr><td data-l="Forma"><b>Sociedad civil, comunidad de bienes</b></td><td data-l="Resp.">Ilimitada</td><td data-l="Capitale">Ninguno</td><td data-l="Imposte">IRPF de los socios</td><td data-l="Per noi">No: poca confianza para las universidades</td></tr>
+<tr><td data-l="Forma"><b>Sociedad Limitada Nueva Empresa</b></td><td data-l="Resp.">Limitada</td><td data-l="Capitale">3.012 €</td><td data-l="Imposte">IS</td><td data-l="Per noi">No: máximo 5 socios</td></tr>
+<tr><td data-l="Forma"><b>Sociedad Anónima</b></td><td data-l="Resp.">Limitada</td><td data-l="Capitale">60.000 €</td><td data-l="Imposte">IS</td><td data-l="Per noi">No: capital demasiado alto</td></tr>
+<tr><td data-l="Forma"><b>Sociedad Limitada</b></td><td data-l="Resp.">Limitada al capital</td><td data-l="Capitale">1 € (Ley 18/2022)</td><td data-l="Imposte">IS al 15% los 2 primeros años con beneficio</td><td data-l="Per noi"><b>Elegida</b></td></tr>
+</tbody></table></div>
+<div class="cols">
+<div>
+<p><b>Por qué 10.500 € y no 1 €.</b> Por debajo de 3.000 € de capital el 20% del beneficio va a reserva y los socios responden solidariamente de la diferencia en caso de liquidación. Con 10.500 € la S.L. está en el régimen ordinario y la reserva legal es el 10% del beneficio hasta el 20% del capital (2.100 €). En una S.L. el trabajo no se puede aportar como capital: por eso aparece como horas valoradas.</p>
+<p><b>Seguridad Social.</b> Cada uno tiene el 14,29%: nadie llega al 25% o al 33% del control efectivo. Con cargo gratuito y sin sueldo no hay obligación de RETA. La gestoría debe confirmarlo antes de pagar a nadie.</p>
+<p><b>Pacto de socios.</b> Regula permanencia, salida y precio de las participaciones si un socio vuelve a su país.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Organigrama</h3>
+<div class="org">
+<div class="n"><b>Junta general</b><span>7 socios, 14,29% cada uno</span></div>
+<div class="ln"></div>
+<div class="n top"><b>Giulia</b><span>Administradora única, dirección, universidades, ORI, ESN</span></div>
+<div class="ln"></div>
+<div class="lv">
+<div class="n"><b>Maria Antonia</b><span>Finanzas</span></div>
+<div class="n"><b>Filippo</b><span>Web y plataforma</span></div>
+<div class="n"><b>Elena</b><span>Contenidos oficiales</span></div>
+<div class="n"><b>Sara</b><span>Publicidad y análisis</span></div>
+<div class="n"><b>Siria</b><span>Comunidad</span></div>
+<div class="n"><b>Renee</b><span>Alianzas y financiación</span></div>
+</div>
+<p class="small" style="margin-top:6px">Externos: gestoría, abogado, diseñador freelance, auditor de seguridad.</p>
+</div>
+</div>
+</div>
+<div class="box g"><p><b>El trabajo de los socios vale 51.520 € al año</b> (7 × 368 horas × 20 €). No sale de caja y no es un coste contable, pero hay que decirlo: si se pagara, 2027 cerraría con −55.895 €. Un puesto pagado con el salario mínimo de 2026 (1.221 € × 14, Real Decreto 126/2026) cuesta a la empresa unos 22.735 € a jornada completa y 11.368 € a media jornada.</p></div>
+</div></section>
+
+<section class="band alt" id="marketing"><div class="wrap">
+<div class="ch">5 · Marketing y comunicación</div>
+<h2>Estrategia de nicho: primero la UMA, luego las universidades andaluzas</h2>
+<div class="cols">
+<div>
+<p><b>Posicionamiento.</b> Por beneficio y por uso: «la guía Erasmus para tu universidad y tu carrera». Estrategia de nicho (Aguado, 2013) con segmentación geográfica, como especialista y no como líder.</p>
+<p><b>Lanzamiento (2027).</b> Piloto gratuito en la UMA de marzo a junio, informe de impacto en julio, presentación a las ORI andaluzas en otoño.</p>
+<p><b>Canales.</b> Propios: web, Instagram, TikTok, Reels del kit audiovisual. Ganados: ESN, ORI, embajadores del HANDOVER Team, campaña «Pasa el testigo». Pagados: 4 campañas de 200 € al inicio de cada semestre.</p>
+<p><b>Identidad.</b> Logotipo e identidad visual con un freelance (350 €), marca registrada en la OEPM, el «mundo real» de la web como lenguaje único.</p>
+</div>
+<div>
+<div class="scroll"><table>
+<thead><tr><th>Acción 2027</th><th>Cuándo</th><th class="n">€</th></tr></thead>
+<tbody>
+<tr><td>Anuncios en Instagram y TikTok</td><td>Feb, mar, sep, oct</td><td class="n">800</td></tr>
+<tr><td>Welcome Days ESN: roll-up, folletos, QR</td><td>Feb, sep</td><td class="n">300</td></tr>
+<tr><td>Camisetas y pegatinas para embajadores</td><td>Feb</td><td class="n">100</td></tr>
+<tr><td>Eventos de emprendimiento en Málaga</td><td>Mar, may, nov</td><td class="n">150</td></tr>
+<tr><td>Sesiones informativas en línea (Meet, Instagram Live)</td><td>Cada semestre</td><td class="n">0</td></tr>
+<tr class="tot"><td>Total marketing</td><td></td><td class="n">1.350</td></tr>
+</tbody></table></div>
+<p class="small">Indicadores: 3.700 visitas únicas en 2027 (estimación prudente sobre unos 1.000 estudiantes Erasmus de la UMA entre entrantes y salientes), porcentaje de usuarios con cuenta, preguntas a Erasmo, relatos publicados, licencia firmada en noviembre.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="ecofin"><div class="wrap">
+<div class="ch">6 · Plan económico-financiero 2027</div>
+<h2>2027 pierde 4.375 € porque el piloto es gratis y la licencia solo se devenga en noviembre y diciembre</h2>
+<p>Los importes son sin IVA, salvo en la tesorería. El plan parte del de Maria del 3 de diciembre, con tres correcciones contables y las decisiones tomadas hoy. Cada cifra se recalcula en el Excel adjunto.</p>
+
+<h3>6.1 Inversión inicial y cómo se financia</h3>
+<div class="cols">
+<div class="scroll"><table>
+<thead><tr><th>Uso del dinero</th><th class="n">€</th></tr></thead>
+<tbody>
+<tr class="sec"><td colspan="2">Constitución de la S.L.</td></tr>
+<tr><td>Notaría, Registro Mercantil, denominación (a reserva)</td><td class="n">477</td></tr>
+<tr><td>Marca OEPM (inmovilizado)</td><td class="n">150</td></tr>
+<tr><td>Pacto de socios, textos legales, certificado, libros (gasto)</td><td class="n">1.165</td></tr>
+<tr class="sec"><td colspan="2">Inversión</td></tr>
+<tr><td>Plataforma: logotipo, revisión de seguridad, imágenes</td><td class="n">1.200</td></tr>
+<tr><td>Kit audiovisual</td><td class="n">250</td></tr>
+<tr><td>7 portátiles, cedidos por escrito por los socios</td><td class="n">0</td></tr>
+<tr class="sub"><td>Total puesta en marcha sin IVA</td><td class="n">3.242</td></tr>
+<tr><td>IVA anticipado sobre la puesta en marcha (se recupera)</td><td class="n">597</td></tr>
+<tr><td>Fondo de caja para la explotación</td><td class="n">6.661</td></tr>
+<tr class="tot"><td>Total</td><td class="n">10.500</td></tr>
+</tbody></table></div>
+<div class="scroll"><table>
+<thead><tr><th>Financiación</th><th class="n">€</th></tr></thead>
+<tbody>
+<tr class="sec"><td colspan="2">Recursos propios</td></tr>
+<tr><td>Capital social, 7 × 1.500 €</td><td class="n">10.500</td></tr>
+<tr class="sec"><td colspan="2">Recursos ajenos</td></tr>
+<tr><td>Préstamos bancarios</td><td class="n">0</td></tr>
+<tr><td>Préstamo de los socios (estaba en el plan del 26 nov)</td><td class="n">0</td></tr>
+<tr class="sec"><td colspan="2">Otros</td></tr>
+<tr><td>Premios y subvenciones (no garantizados, fuera de las cuentas)</td><td class="n">0</td></tr>
+<tr class="tot"><td>Total</td><td class="n">10.500</td></tr>
+</tbody></table>
+<p class="small">Como pide la teoría, activo y financiación cuadran. Nada de 3F aparte de los socios, nada de business angels mientras no haya contratos.</p></div>
+</div>
+
+<h3>6.2 Costes de explotación 2027</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Partida</th><th>Cálculo</th><th>Tipo</th><th class="n">€/año</th></tr></thead>
+<tbody>
+<tr class="sec"><td colspan="4">Software e infraestructura · 1.391 €</td></tr>
+<tr><td data-l="Voce">Dominios .com y .es</td><td data-l="Calcolo">1 de cada</td><td data-l="Tipo">Fijo</td><td data-l="€" class="n">25</td></tr>
+<tr><td data-l="Voce">Supabase Pro (base de datos y hosting)</td><td data-l="Calcolo">25 $ × 12</td><td data-l="Tipo">Fijo</td><td data-l="€" class="n">275</td></tr>
+<tr><td data-l="Voce">Google Workspace, 7 cuentas</td><td data-l="Calcolo">7 × 6,80 € × 12</td><td data-l="Tipo">Fijo</td><td data-l="€" class="n">571</td></tr>
+<tr><td data-l="Voce">Canva Pro, 2 puestos</td><td data-l="Calcolo">2 × 110 €</td><td data-l="Tipo">Fijo</td><td data-l="€" class="n">220</td></tr>
+<tr><td data-l="Voce">Erasmo, asistente de IA, con límite de gasto</td><td data-l="Calcolo">≈ 500 usuarios × 5 preguntas × 0,01 € × 12</td><td data-l="Tipo">Variable</td><td data-l="€" class="n">300</td></tr>
+<tr class="sec"><td colspan="4">Servicios profesionales · 2.410 €</td></tr>
+<tr><td data-l="Voce">Gestoría fiscal y contable</td><td data-l="Calcolo">100 € × 12</td><td data-l="Tipo">Fijo</td><td data-l="€" class="n">1.200</td></tr>
+<tr><td data-l="Voce">Depósito de cuentas y libros (pagado en 2028)</td><td data-l="Calcolo">Una vez</td><td data-l="Tipo">Fijo</td><td data-l="€" class="n">100</td></tr>
+<tr><td data-l="Voce">Asesoría jurídica: carta de intenciones, convenio piloto, datos</td><td data-l="Calcolo">3 encargos</td><td data-l="Tipo">Fijo</td><td data-l="€" class="n">400</td></tr>
+<tr><td data-l="Voce">Seguro RC y ciberriesgos</td><td data-l="Calcolo">1 póliza</td><td data-l="Tipo">Fijo</td><td data-l="€" class="n">350</td></tr>
+<tr><td data-l="Voce">Cuenta corriente</td><td data-l="Calcolo">5 € × 12</td><td data-l="Tipo">Fijo</td><td data-l="€" class="n">60</td></tr>
+<tr><td data-l="Voce">Oficina virtual (domicilio social)</td><td data-l="Calcolo">25 € × 12</td><td data-l="Tipo">Fijo</td><td data-l="€" class="n">300</td></tr>
+<tr class="sec"><td colspan="4">Marketing · 1.350 € · Personal · 0 €</td></tr>
+<tr class="sub"><td data-l="Voce">Subtotal</td><td></td><td></td><td data-l="€" class="n">5.151</td></tr>
+<tr><td data-l="Voce">Imprevistos</td><td data-l="Calcolo">10%</td><td data-l="Tipo">Fijo</td><td data-l="€" class="n">515</td></tr>
+<tr class="tot"><td data-l="Voce">Total costes de explotación</td><td></td><td></td><td data-l="€" class="n">5.666</td></tr>
+</tbody></table></div>
+
+<h3>6.3 Ingresos 2027: devengado y cobrado</h3>
+<p>La teoría pide distinguir ingreso y cobro. La licencia UMA se firma y se factura en noviembre (4.100 € + 861 € de IVA) y se cobra en enero de 2028; cubre de noviembre de 2027 a octubre de 2028, así que en 2027 solo se devengan la activación y dos meses.</p>
+<div class="scroll"><table>
+<thead><tr><th>Ingreso</th><th class="n">Devengado 2027</th><th class="n">Cobrado 2027</th><th class="n">Pendiente de cobro</th></tr></thead>
+<tbody>
+<tr><td>Activación UMA (noviembre)</td><td class="n">500</td><td class="n">0</td><td class="n">500</td></tr>
+<tr><td>Licencia UMA, noviembre y diciembre (2 × 300 €)</td><td class="n">600</td><td class="n">0</td><td class="n">3.600</td></tr>
+<tr><td>Comisiones: Wise, seguros, FlixBus, HousingAnywhere</td><td class="n">837</td><td class="n">691</td><td class="n">146</td></tr>
+<tr><td>Patrocinio, talleres, micropagos, perfiles</td><td class="n">810</td><td class="n">810</td><td class="n">0</td></tr>
+<tr class="tot"><td>Total</td><td class="n">2.747</td><td class="n">1.501</td><td class="n">4.246</td></tr>
+</tbody></table></div>
+<p class="small">Los 3.000 € de licencia de enero–octubre de 2028 ya están facturados pero no devengados: en el balance son una periodificación (cuenta 485). El IVA de 861 € se ingresa con el 4.º trimestre.</p>
+
+<h3>6.4 Cuenta de resultados 2027 (modelo abreviado PGC)</h3>
+<div class="scroll"><table>
+<thead><tr><th>Partida</th><th class="n">2027</th><th class="n">Plan de Maria</th><th>Por qué cambia</th></tr></thead>
+<tbody>
+<tr><td>1. Importe neto de la cifra de negocios</td><td class="n">2.747</td><td class="n">6.584</td><td>Licencia por devengo, comisiones prudentes</td></tr>
+<tr><td>6. Gastos de personal</td><td class="n">0</td><td class="n">0</td><td></td></tr>
+<tr><td>7. Otros gastos de explotación: explotación</td><td class="n neg">−5.666</td><td class="n neg">−5.336</td><td>Erasmo y sus imprevistos</td></tr>
+<tr><td>7. Otros gastos de explotación: gastos de puesta en marcha</td><td class="n neg">−1.165</td><td class="n neg">−1.792</td><td>477 € a reserva, 150 € de marca al activo</td></tr>
+<tr><td>8. Amortización del inmovilizado</td><td class="n neg">−291</td><td class="n neg">−276</td><td>Plataforma desde marzo 200, kit desde febrero 76, marca 15</td></tr>
+<tr class="sub"><td>A.1) Resultado de explotación</td><td class="n neg">−4.375</td><td class="n neg">−820</td><td></td></tr>
+<tr><td>A.2) Resultado financiero</td><td class="n">0</td><td class="n">0</td><td>Sin deuda</td></tr>
+<tr><td>Impuesto sobre Sociedades</td><td class="n">0</td><td class="n">0</td><td>Pérdida</td></tr>
+<tr class="tot"><td>A.4) Resultado del ejercicio</td><td class="n neg">−4.375</td><td class="n neg">−820</td><td></td></tr>
+</tbody></table></div>
+<p class="small">Base imponible negativa a compensar en los años siguientes: −4.852 € (la pérdida más los 477 € de constitución a reserva, que siguen siendo deducibles).</p>
+
+<h3>6.5 Tesorería 2027</h3>
+<div class="cols">
+<div>
+<p>El capital entra en enero; en enero y febrero se pagan la constitución y la inversión. Después la caja baja despacio, unos 300–700 € al mes, hasta 1.968 € en diciembre.</p>
+<div class="box"><p><b>Por qué 1.968 € y no 3.093 €.</b> El plan de Maria no cuenta el IVA. En los gastos españoles la S.L. paga unos 1.225 € de IVA que solo recupera con el modelo 303 del 4.º trimestre, en enero de 2028: en los tres primeros trimestres el saldo es «a compensar». En cambio, el depósito de cuentas (100 €) se paga en 2028. El software extranjero, Erasmo y los anuncios usan la inversión del sujeto pasivo y no pesan en la caja.</p></div>
+<div class="box"><p><b>La prueba de estrés.</b> Si no entrara ningún ingreso, en diciembre quedarían 467 €: la sociedad no entraría en números rojos, pero no tendría margen. Remedios ya preparados: aplazar la revisión de seguridad o una campaña, o adelantar la aportación de los socios.</p></div>
+</div>
+<div>
+<h4>De 10.500 € a 1.968 €</h4>
+<div class="fig s" id="wf"></div>
+</div>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>€</th><th class="n">Ene</th><th class="n">Feb</th><th class="n">Mar</th><th class="n">Abr</th><th class="n">May</th><th class="n">Jun</th><th class="n">Jul</th><th class="n">Ago</th><th class="n">Sep</th><th class="n">Oct</th><th class="n">Nov</th><th class="n">Dic</th></tr></thead>
+<tbody id="tes"></tbody></table></div>
+
+<h3>6.6 Ingresos y costes mes a mes</h3>
+<p>La tesorería dice cuándo entra y sale el dinero; esta tabla dice cuándo se gana y cuándo se gasta (devengo, sin IVA). Enero y febrero pesan por la puesta en marcha; el único mes en positivo de 2027 es noviembre, con la activación y la primera mensualidad de la licencia UMA. El detalle por partida está en las hojas «Mensual 2027» y «Mensual 2028-2031» del Excel.</p>
+<h4>2027</h4>
+<div class="scroll"><table><thead><tr><th>€</th><th class="n">Ene</th><th class="n">Feb</th><th class="n">Mar</th><th class="n">Abr</th><th class="n">May</th><th class="n">Jun</th><th class="n">Jul</th><th class="n">Ago</th><th class="n">Sep</th><th class="n">Oct</th><th class="n">Nov</th><th class="n">Dic</th><th class="n">Total</th></tr></thead><tbody><tr><td>Ingresos</td><td class="n">0</td><td class="n">0</td><td class="n">190</td><td class="n">230</td><td class="n">245</td><td class="n">100</td><td class="n">0</td><td class="n">0</td><td class="n">190</td><td class="n">445</td><td class="n">973</td><td class="n">373</td><td class="n">2.747</td></tr><tr><td>Costes</td><td class="n">1.655</td><td class="n">1.202</td><td class="n">552</td><td class="n">302</td><td class="n">352</td><td class="n">402</td><td class="n">302</td><td class="n">302</td><td class="n">652</td><td class="n">652</td><td class="n">352</td><td class="n">402</td><td class="n">7.122</td></tr><tr class="tot"><td>Resultado del mes</td><td class="n neg">−1.655</td><td class="n neg">−1.202</td><td class="n neg">−362</td><td class="n neg">−72</td><td class="n neg">−107</td><td class="n neg">−302</td><td class="n neg">−302</td><td class="n neg">−302</td><td class="n neg">−461</td><td class="n neg">−206</td><td class="n">621</td><td class="n neg">−29</td><td class="n neg">−4.375</td></tr><tr class="sub"><td>Resultado acumulado</td><td class="n neg">−1.655</td><td class="n neg">−2.856</td><td class="n neg">−3.218</td><td class="n neg">−3.289</td><td class="n neg">−3.396</td><td class="n neg">−3.698</td><td class="n neg">−3.999</td><td class="n neg">−4.301</td><td class="n neg">−4.762</td><td class="n neg">−4.968</td><td class="n neg">−4.346</td><td class="n neg">−4.375</td><td class="n neg">−4.375</td></tr></tbody></table></div>
+<h4>2028, escenario base</h4>
+<div class="scroll"><table><thead><tr><th>€</th><th class="n">Ene</th><th class="n">Feb</th><th class="n">Mar</th><th class="n">Abr</th><th class="n">May</th><th class="n">Jun</th><th class="n">Jul</th><th class="n">Ago</th><th class="n">Sep</th><th class="n">Oct</th><th class="n">Nov</th><th class="n">Dic</th><th class="n">Total</th></tr></thead><tbody><tr><td>Ingresos</td><td class="n">529</td><td class="n">529</td><td class="n">529</td><td class="n">529</td><td class="n">529</td><td class="n">529</td><td class="n">529</td><td class="n">529</td><td class="n">2.129</td><td class="n">1.129</td><td class="n">1.129</td><td class="n">1.129</td><td class="n">9.745</td></tr><tr><td>Costes</td><td class="n">762</td><td class="n">762</td><td class="n">762</td><td class="n">762</td><td class="n">762</td><td class="n">762</td><td class="n">762</td><td class="n">762</td><td class="n">762</td><td class="n">762</td><td class="n">762</td><td class="n">762</td><td class="n">9.139</td></tr><tr class="tot"><td>Resultado neto del mes</td><td class="n neg">−233</td><td class="n neg">−233</td><td class="n neg">−233</td><td class="n neg">−233</td><td class="n neg">−233</td><td class="n neg">−233</td><td class="n neg">−233</td><td class="n neg">−233</td><td class="n">1.367</td><td class="n">367</td><td class="n">367</td><td class="n">367</td><td class="n">606</td></tr></tbody></table></div>
+<p class="small">En 2028 las dos universidades nuevas empiezan en septiembre: ese mes cuenta sus activaciones (1.000 €) y desde entonces sus licencias. Comisiones, otros ingresos y costes se reparten por igual entre los meses.</p>
+
+<h3>6.7 Balance de situación</h3>
+<div class="scroll"><table>
+<thead><tr><th>€</th><th class="n">Apertura</th><th class="n">31/12/2027</th><th class="n">31/12/2028</th><th class="n">31/12/2029</th></tr></thead>
+<tbody>
+<tr class="sec"><td colspan="5">Activo</td></tr>
+<tr><td>Inmovilizado: plataforma, marca, kit (neto)</td><td class="n">1.600</td><td class="n">1.309</td><td class="n">971</td><td class="n">633</td></tr>
+<tr><td>Clientes: factura UMA de noviembre, con IVA (430)</td><td class="n">0</td><td class="n">4.961</td><td class="n">4.356</td><td class="n">4.356</td></tr>
+<tr><td>Comisiones pendientes de cobro (440)</td><td class="n">0</td><td class="n">146</td><td class="n">243</td><td class="n">584</td></tr>
+<tr><td>Hacienda Pública deudora por IVA (4700)</td><td class="n">597</td><td class="n">364</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>Tesorería (57)</td><td class="n">6.661</td><td class="n">1.968</td><td class="n">9.340</td><td class="n">26.100</td></tr>
+<tr class="tot"><td>Total activo</td><td class="n">8.858</td><td class="n">8.748</td><td class="n">14.910</td><td class="n">31.673</td></tr>
+<tr class="sec"><td colspan="5">Patrimonio neto y pasivo</td></tr>
+<tr><td>Capital social (100)</td><td class="n">10.500</td><td class="n">10.500</td><td class="n">10.500</td><td class="n">10.500</td></tr>
+<tr><td>Reservas: gastos de constitución (113)</td><td class="n neg">−477</td><td class="n neg">−477</td><td class="n neg">−477</td><td class="n neg">−477</td></tr>
+<tr><td>Resultados anteriores y del ejercicio (121, 129)</td><td class="n neg">−1.165</td><td class="n neg">−4.375</td><td class="n neg">−3.769</td><td class="n">4.996</td></tr>
+<tr class="sub"><td>Patrimonio neto</td><td class="n">8.858</td><td class="n">5.648</td><td class="n">6.254</td><td class="n">15.019</td></tr>
+<tr><td>Periodificaciones: licencias del año siguiente (485)</td><td class="n">0</td><td class="n">3.000</td><td class="n">7.800</td><td class="n">15.000</td></tr>
+<tr><td>Hacienda: IVA e Impuesto sobre Sociedades a ingresar</td><td class="n">0</td><td class="n">0</td><td class="n">756</td><td class="n">1.554</td></tr>
+<tr><td>Proveedores: depósito de cuentas (410)</td><td class="n">0</td><td class="n">100</td><td class="n">100</td><td class="n">100</td></tr>
+<tr class="tot"><td>Total patrimonio neto y pasivo</td><td class="n">8.858</td><td class="n">8.748</td><td class="n">14.910</td><td class="n">31.673</td></tr>
+</tbody></table></div>
+<p class="small">2028 y 2029 en el escenario base. «Apertura» es la situación tras la constitución y la inversión (febrero de 2027).</p>
+
+<div class="cols">
+<div>
+<h3>6.8 Ratios financieras</h3>
+<div class="scroll"><table>
+<thead><tr><th>Ratio</th><th class="n">2027</th><th class="n">2028</th><th class="n">2029</th></tr></thead>
+<tbody>
+<tr><td>Fondo de maniobra</td><td class="n">4.339 €</td><td class="n">5.283 €</td><td class="n">14.386 €</td></tr>
+<tr><td>Liquidez (activo corriente / pasivo corriente)</td><td class="n">2,40</td><td class="n">1,61</td><td class="n">1,86</td></tr>
+<tr><td>Solvencia (activo / pasivo)</td><td class="n">2,82</td><td class="n">1,72</td><td class="n">1,90</td></tr>
+<tr><td>Endeudamiento (pasivo / patrimonio neto)</td><td class="n">0,55</td><td class="n">1,38</td><td class="n">1,11</td></tr>
+<tr><td>Autonomía (patrimonio neto / activo)</td><td class="n">65%</td><td class="n">42%</td><td class="n">47%</td></tr>
+<tr><td>Margen neto</td><td class="n neg">−159%</td><td class="n">6%</td><td class="n">39%</td></tr>
+</tbody></table></div>
+<p class="small">El endeudamiento sube solo porque las universidades pagan por adelantado: el pasivo son periodificaciones, no préstamos.</p>
+</div>
+<div>
+<h3>6.9 Punto muerto</h3>
+<p>Costes fijos divididos por el margen de cada universidad (3.861 €: licencia y extras menos Erasmo, horas editoriales e imprevistos).</p>
+<div class="fig s" id="pm"></div>
+<div class="legend"><span><i style="background:var(--org)"></i>Ingresos</span><span><i style="background:var(--ink)"></i>Costes, con el personal que entra con 6 y con 10 universidades</span></div>
+</div>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>Situación</th><th class="n">Costes fijos</th><th class="n">Equilibrio exacto</th><th class="n">Universidades</th></tr></thead>
+<tbody>
+<tr><td>2027, piloto (casi todos los costes son fijos)</td><td class="n">6.792 €</td><td class="n">1,38 licencias anuales</td><td class="n">2</td></tr>
+<tr><td>Desde 2028, sin personal de estructura</td><td class="n">5.949 €</td><td class="n">1,54</td><td class="n"><b>2</b></td></tr>
+<tr><td>Con un coordinador a media jornada</td><td class="n">17.317 €</td><td class="n">4,49</td><td class="n"><b>5</b></td></tr>
+<tr><td>Con un coordinador a jornada completa</td><td class="n">28.684 €</td><td class="n">7,43</td><td class="n"><b>8</b></td></tr>
+</tbody></table></div>
+
+<h3>6.10 El riesgo a vigilar: art. 363 de la Ley de Sociedades de Capital</h3>
+<div class="cols">
+<div>
+<p>Si el patrimonio neto baja de la mitad del capital (5.250 €), la sociedad debe disolverse o restablecerlo. A final de 2027 el patrimonio neto es de 5.648 €: el margen es de solo <b>398 €</b>.</p>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>Prueba de estrés 2027</th><th class="n">Patrimonio neto</th><th>Qué hacer</th></tr></thead>
+<tbody>
+<tr><td>Plan</td><td class="n">5.648 €</td><td>Nada</td></tr>
+<tr><td>La UMA no firma la licencia (−1.100 €)</td><td class="n neg">4.548 €</td><td>Aportación de los socios ≥ 702 € (cuenta 118, unos 101 € por persona) antes de octubre</td></tr>
+<tr><td>Ninguna comisión (−837 €)</td><td class="n neg">4.811 €</td><td>Aportación ≥ 439 €</td></tr>
+<tr><td>Escenario pesimista 2028</td><td class="n neg">4.907 €</td><td>Aportación ≥ 343 €</td></tr>
+</tbody></table></div>
+</div>
+</div></section>
+
+<section class="band alt" id="scenari"><div class="wrap">
+<div class="ch">7 · Previsiones 2027–2031</div>
+<h2>En los tres escenarios el VAN es positivo y la inversión se recupera antes de 2029</h2>
+<div class="cols">
+<div>
+<div class="fig" id="sc"></div>
+<div class="legend"><span><i style="background:color-mix(in srgb,var(--org) 40%,transparent)"></i>Ingresos</span><span><i style="background:var(--org)"></i>Resultado neto</span></div>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>€</th><th class="n">Pesimista</th><th class="n">Base</th><th class="n">Optimista</th></tr></thead>
+<tbody>
+<tr><td>Universidades 2027 → 2031</td><td class="n">1 → 5</td><td class="n">1 → 14</td><td class="n">1 → 24</td></tr>
+<tr><td>Ingresos 2031</td><td class="n">23.237</td><td class="n">61.466</td><td class="n">101.944</td></tr>
+<tr><td>EBITDA 2031</td><td class="n">10.837</td><td class="n">15.309</td><td class="n">21.128</td></tr>
+<tr><td>Resultado neto 2031</td><td class="n">8.995</td><td class="n">12.495</td><td class="n">17.325</td></tr>
+<tr><td>Personal de estructura 2031</td><td class="n">0</td><td class="n">22.735</td><td class="n">45.470</td></tr>
+<tr><td>Caja a final de 2031</td><td class="n">33.041</td><td class="n">68.425</td><td class="n">104.410</td></tr>
+<tr class="tot"><td>VAN al 10%</td><td class="n">13.308</td><td class="n">38.135</td><td class="n">63.147</td></tr>
+<tr class="tot"><td>TIR</td><td class="n">50%</td><td class="n">100%</td><td class="n">140%</td></tr>
+<tr><td>Inversión recuperada en</td><td class="n">2029</td><td class="n">2029</td><td class="n">2028</td></tr>
+</tbody></table></div>
+</div>
+<h3>Hipótesis</h3>
+<div class="cols">
+<p><b>Licencias.</b> 3.600 € sin subidas. La UMA renueva cada noviembre y paga en enero; las otras universidades empiezan en septiembre y pagan en 30 días (art. 198 Ley 9/2017). <b>Extras.</b> 837 € de comisiones y 810 € de otros ingresos por universidad activa. <b>Costes.</b> Estructura 5.101 € desde 2028 (+2% al año), 300 € de Erasmo y 960 € de trabajo editorial pagado por universidad, 400 € por cada universidad nueva, 10% de imprevistos.</p>
+<p><b>Personal.</b> Media jornada desde 6 universidades activas, jornada completa desde 10, dos desde 18 (salario mínimo 2026). <b>Impuestos.</b> 15% en los dos primeros años con base positiva (art. 29.1 LIS), luego 17% hasta 50.000 € y 20% por encima, tras compensar las pérdidas. <b>VAN.</b> Año 0 = constitución e inversión (3.242 €), tasa 10%, sin valor residual después de 2031.</p>
+</div>
+<div class="box"><p><b>Cómo leer la TIR y el VAN.</b> La TIR es alta porque la inversión es pequeña, las universidades pagan por adelantado y la dirección sigue en manos de los socios sin sueldo hasta que se alcanza el umbral de personal. No es una rentabilidad «de mercado»: dice que el riesgo financiero es bajo. El riesgo real es comercial (convencer a las universidades) y de dedicación del equipo. Repartido entre 7 socios, el resultado 2031 del escenario base es de unos 1.785 € por persona.</p></div>
+</div></section>
+
+<section class="band" id="cronogramma"><div class="wrap">
+<div class="ch">8 · Plan de acción y calendario</div>
+<h2>2027 mes a mes</h2>
+<div class="scroll"><div class="gantt" id="gantt"></div></div>
+<h3>Plazos fiscales y societarios</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Cuándo</th><th>Obligación</th><th>Para Handover</th></tr></thead>
+<tbody>
+<tr><td data-l="Quando">Enero 2027</td><td data-l="Cosa">Modelo 036 y ROI</td><td data-l="Effetto">NIF definitivo, IVA, alta para comprar servicios UE sin IVA español. IAE exento</td></tr>
+<tr><td data-l="Quando">20 abr, 20 jul, 20 oct</td><td data-l="Cosa">Modelo 303 (IVA) y 349</td><td data-l="Effetto">Saldo «a compensar», ningún pago</td></tr>
+<tr><td data-l="Quando">Octubre 2027</td><td data-l="Cosa">Comprobación art. 363 LSC</td><td data-l="Effetto">Si no se firma la licencia, aportación de los socios</td></tr>
+<tr><td data-l="Quando">30 de enero de 2028</td><td data-l="Cosa">Modelo 303 del 4.º trimestre y 390</td><td data-l="Effetto">IVA de la factura UMA menos el IVA del año: unos 364 € a devolver</td></tr>
+<tr><td data-l="Quando">31 de enero de 2028</td><td data-l="Cosa">Modelo 347</td><td data-l="Effetto">Operaciones con la UMA por encima de 3.005,06 €</td></tr>
+<tr><td data-l="Quando">31 mar, 30 abr 2028</td><td data-l="Cosa">Formulación de las cuentas, legalización de libros</td><td data-l="Effetto">La administradora prepara las cuentas abreviadas</td></tr>
+<tr><td data-l="Quando">30 de junio de 2028</td><td data-l="Cosa">Junta general</td><td data-l="Effetto">Los 7 socios aprueban las cuentas</td></tr>
+<tr><td data-l="Quando">25–30 de julio de 2028</td><td data-l="Cosa">Modelo 200 y depósito de cuentas</td><td data-l="Effetto">Ningún impuesto; se declaran 4.852 € de bases negativas</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band alt" id="versioni"><div class="wrap">
+<div class="ch">9 · Qué cambia respecto a las versiones anteriores</div>
+<h2>El plan es más prudente: menos ingresos en 2027, pero cuentas correctas</h2>
+<div class="scroll"><table>
+<thead><tr><th>2027</th><th class="n">Plan 26 nov</th><th class="n">Maria 3 dic</th><th class="n">Este plan</th><th>Por qué</th></tr></thead>
+<tbody>
+<tr><td>Capital</td><td class="n">5.600</td><td class="n">10.500</td><td class="n">10.500</td><td>1.500 € por socio, ningún préstamo de los socios</td></tr>
+<tr><td>Costes de explotación</td><td class="n">5.640</td><td class="n">5.336</td><td class="n">5.666</td><td>Erasmo en el presupuesto</td></tr>
+<tr><td>Ingresos devengados</td><td class="n">2.600</td><td class="n">6.584</td><td class="n">2.747</td><td>Licencia por devengo, comisiones prudentes</td></tr>
+<tr><td>Premios</td><td class="n">3.000</td><td class="n">0</td><td class="n">0</td><td>No garantizados, fuera de las cuentas</td></tr>
+<tr><td>Resultado</td><td class="n neg">−748</td><td class="n neg">−820</td><td class="n neg">−4.375</td><td>Piloto gratuito</td></tr>
+<tr><td>Patrimonio neto</td><td class="n">4.223</td><td class="n">9.680</td><td class="n">5.648</td><td>Constitución a reserva</td></tr>
+<tr><td>Caja a final de año</td><td class="n">7.590</td><td class="n">4.113</td><td class="n">1.968</td><td>IVA anticipado y licencia cobrada en enero</td></tr>
+</tbody></table></div>
+<div class="cols">
+<div>
+<h3>Correcciones contables</h3>
+<ol style="padding-left:20px">
+<li><b>Devengo de la licencia:</b> en 2027 cuentan 500 € de activación y 600 € de licencia; 3.000 € son periodificación.</li>
+<li><b>Constitución:</b> notaría, registro y denominación (477 €) a reserva (NRV 9ª del PGC), marca (150 €) al activo (NRV 6ª).</li>
+<li><b>Salario mínimo 2026:</b> 1.221 € × 14, no 1.286 €.</li>
+<li><b>IVA en la tesorería</b> y depósito de cuentas pagado en 2028.</li>
+</ol>
+</div>
+<div>
+<h3>Errores encontrados en el Excel recibido</h3>
+<ol style="padding-left:20px">
+<li>Balance de cierre escrito a mano, no vinculado a la tesorería.</li>
+<li>En los escenarios la activación de 500 € se paga cada año por todas las universidades.</li>
+<li>El VAN usa 10.500 € de capital como inversión pero no cuenta la caja que queda.</li>
+<li>Coste editorial a 25 €/hora en lugar de 20 €; falta el impuesto sobre sociedades.</li>
+</ol>
+</div>
+</div>
+<p class="small">Decisiones del 3 de diciembre usadas en el plan: licencia como fuente principal; excursiones solo a través de socios; Erasmo desde 2027 con 300 € al año; comisiones en el caso prudente; todos los relatos visibles, primero los de tu universidad y carrera; S.L. con 7 socios al 14,29%; 1.500 € por socio; administradora única; piloto gratuito marzo–junio; premios fuera de las cuentas; 4 momentos; ninguna función nueva en la web.</p>
+</div></section>
+
+<section class="band" id="fonti"><div class="wrap">
+<div class="ch">10 · Fuentes</div>
+<h2>Teoría de la asignatura, normas y datos</h2>
+<div class="cols">
+<ol class="refs">
+<li>Gallardo Agudo, Á. (2026). <i>Creación y gestión de empresas informativas</i>, bloques I–IX, UMA, a partir de Sánchez González, M. (2018, 2020).</li>
+<li>Sánchez González, M. (2017). <i>Gestión estratégica, innovación y prospectiva en comunicación</i>. Barcelona: UOC.</li>
+<li>Galán, J. y Aguado, G. (2013). <i>Periodismo emprendedor. Planificación y desarrollo de empresas informativas</i>. Madrid: McGraw-Hill.</li>
+<li>Yuste, B. y Cabrera, M. A. (2014). <i>Emprender en periodismo</i>. Barcelona: UOC.</li>
+<li>Andalucía Emprende, <i>Plan de Negocio</i>; Promálaga, <i>Plan de empresa</i>.</li>
+<li>ESN (2025). <i>ESNsurvey XV</i>, unas 23.000 respuestas. Comisión Europea, informe anual Erasmus+ 2024.</li>
+</ol>
+<ol class="refs" start="7">
+<li>Real Decreto 1514/2007, Plan General de Contabilidad: NRV 6ª y 9ª, modelo abreviado.</li>
+<li>Real Decreto Legislativo 1/2010, Ley de Sociedades de Capital, art. 363; Ley 18/2022 «Crea y Crece».</li>
+<li>Ley 27/2014 del Impuesto sobre Sociedades, arts. 29 y 103; Ley 7/2024.</li>
+<li>Ley 37/1992 del IVA (art. 84, inversión del sujeto pasivo; art. 90).</li>
+<li>Ley 9/2017 de Contratos del Sector Público, arts. 118 y 198.</li>
+<li>Real Decreto 126/2026, salario mínimo 2026. Studcasa, página para universidades (studcasa.com/education-partners).</li>
+</ol>
+</div>
+<p class="small">Este plan es una previsión para un proyecto universitario. Antes de constituir realmente la sociedad, la parte fiscal y laboral debe confirmarla una gestoría. Los personajes y las cifras de la demo (Giulia IULM → Málaga) son de ejemplo.</p>
+</div></section>
+
+<script>
+{
+const fmt=v=>Math.round(v).toLocaleString('es-ES');
+const M=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+const FIN=[6858.25,4819.57,4350.39,4161.71,4052.53,3832.85,3599.17,3290.49,2600.31,2130.13,2051.45,1968.31];
+const ST=[6858.25,4819.57,4250.39,3941.71,3572.53,3142.85,2834.17,2525.49,1835.31,1145.13,775.95,467.32];
+const ENT=[10500,0,100,120,260,210,75,0,0,220,290.5,225.49];
+const USC=[3641.75,2038.68,569.18,308.68,369.18,429.68,308.68,308.68,690.18,690.18,369.18,308.63];
+const IVA=[511.33,245.26,45.76,35.26,45.76,56.26,35.26,35.26,66.76,66.76,45.76,35.25];
+const rows=[['Cobros (capital incluido)',ENT],['Pagos sin IVA',USC.map((u,i)=>u-IVA[i])],['IVA soportado',IVA],['Saldo a fin de mes',FIN],['Saldo sin ingresos',ST]];
+document.getElementById('tes').innerHTML=rows.map((r,k)=>'<tr'+(k==3?' class="tot"':'')+'><td>'+r[0]+'</td>'+r[1].map(v=>'<td class="n">'+fmt(v)+'</td>').join('')+'</tr>').join('');
+
+const obs=[];
+const plot=(id,fn)=>{const el=document.getElementById(id);if(!el)return;const d=()=>fn(el,el.clientWidth,el.clientHeight);const ro=new ResizeObserver(d);ro.observe(el);obs.push(ro)};
+
+plot('cash',(s,W,H)=>{
+ const ml=50,mr=58,mt=14,mb=30,max=11000;
+ const x=i=>ml+(W-ml-mr)*(i+0.5)/12,y=v=>mt+(H-mt-mb)*(1-v/max);
+ let g='';
+ for(const v of [0,2500,5000,7500,10000]){g+=`<line x1="${ml}" x2="${W-mr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${ml-8}" y="${y(v)+4}" text-anchor="end">${v?(v/1000).toLocaleString('es-ES')+'k':'0'}</text>`}
+ const step=W<480?2:1;
+ M.forEach((m,i)=>{if(i%step==0)g+=`<text x="${x(i)}" y="${H-8}" text-anchor="middle">${m}</text>`});
+ const area='M'+x(0)+','+y(10500)+' '+FIN.map((v,i)=>'L'+x(i)+','+y(v)).join(' ')+' L'+x(11)+','+y(0)+' L'+x(0)+','+y(0)+'Z';
+ g+=`<path d="${area}" fill="var(--org)" opacity=".16"/>`;
+ g+=`<path d="M${x(0)},${y(10500)} `+FIN.map((v,i)=>'L'+x(i)+','+y(v)).join(' ')+`" fill="none" stroke="var(--org)" stroke-width="3.5"/>`;
+ g+=`<path d="`+ST.map((v,i)=>(i?'L':'M')+x(i)+','+y(v)).join(' ')+`" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="6 5"/>`;
+ g+=`<circle cx="${x(0)}" cy="${y(10500)}" r="5" fill="var(--org)"/><text x="${x(0)+10}" y="${y(10500)+4}" style="fill:var(--ink);font-weight:600">10.500 € aportados por los socios</text>`;
+ g+=`<circle cx="${x(11)}" cy="${y(FIN[11])}" r="6" fill="var(--org)" stroke="var(--bg)" stroke-width="2"/><text x="${x(11)+10}" y="${y(FIN[11])-6}" style="fill:var(--ink);font-weight:700">1.968 €</text>`;
+ g+=`<circle cx="${x(11)}" cy="${y(ST[11])}" r="5" fill="var(--ink)"/><text x="${x(11)+10}" y="${y(ST[11])+12}" style="fill:var(--ink)">467 €</text>`;
+ s.innerHTML=`<svg role="img" aria-label="Saldo de caja mensual 2027">${g}</svg>`;
+});
+
+plot('wf',(s,W,H)=>{
+ const B=[['Capital',0,10500,'var(--sky1)'],['Cobros',10500,12001,'var(--leaf)'],['Puesta en marcha',8759,12001,'var(--org)'],['Explotación',3193,8759,'var(--org)'],['IVA',1968,3193,'var(--lemonink)'],['Caja',0,1968,'var(--ink)']];
+ const lab=['+10.500','+1.501','−3.242','−5.566','−1.225','1.968'];
+ const ml=8,mr=8,mt=26,mb=34,max=12500,n=B.length,bw=(W-ml-mr)/n;
+ const y=v=>mt+(H-mt-mb)*(1-v/max);
+ let g=`<line x1="${ml}" x2="${W-mr}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)"/>`;
+ B.forEach((b,i)=>{const x0=ml+i*bw+bw*.14,w=bw*.72;g+=`<rect x="${x0}" y="${y(b[2])}" width="${w}" height="${Math.max(2,y(b[1])-y(b[2]))}" rx="4" fill="${b[3]}"/>`;g+=`<text x="${x0+w/2}" y="${y(b[2])-7}" text-anchor="middle" style="fill:var(--ink);font-weight:600">${lab[i]}</text><text x="${x0+w/2}" y="${H-10}" text-anchor="middle">${b[0]}</text>`;if(i<n-1){const nx=ml+(i+1)*bw+bw*.14;const lv=i==0?10500:i==1?12001:b[1];g+=`<line x1="${x0+w}" x2="${nx}" y1="${y(lv)}" y2="${y(lv)}" stroke="var(--mute)" stroke-dasharray="3 3"/>`}});
+ s.innerHTML=`<svg role="img" aria-label="Del capital a la caja de fin de 2027">${g}</svg>`;
+});
+
+plot('pm',(s,W,H)=>{
+ const FX=5949,MC=3861,CV=1386,FT=22735,PR=5247;
+ const cost=n=>FX+CV*n+(n>=10?FT:n>=6?Math.round(FT/2):0);
+ const N=15,max=80000,ml=48,mr=14,mt=12,mb=34;
+ const x=n=>ml+(W-ml-mr)*n/N,y=v=>mt+(H-mt-mb)*(1-v/max);
+ let g='';
+ for(const v of [0,20000,40000,60000,80000])g+=`<line x1="${ml}" x2="${W-mr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${ml-6}" y="${y(v)+4}" text-anchor="end">${v?v/1000+'k':'0'}</text>`;
+ const st=W<480?3:1;for(let n=0;n<=N;n+=st)g+=`<text x="${x(n)}" y="${H-14}" text-anchor="middle">${n}</text>`;
+ g+=`<text x="${(ml+W-mr)/2}" y="${H-1}" text-anchor="middle">universidades clientes</text>`;
+ let pc='';for(let n=0;n<=N;n++){pc+=(n?'L':'M')+x(n)+','+y(cost(n));if(n<N){const nn=n+1;if(cost(nn)-cost(n)>5000)pc+='L'+x(nn)+','+y(cost(n)+CV)}}
+ g+=`<path d="${pc}" fill="none" stroke="var(--ink)" stroke-width="2.5"/>`;
+ g+=`<path d="M${x(0)},${y(0)} L${x(N)},${y(PR*N)}" stroke="var(--org)" stroke-width="3.5" fill="none"/>`;
+ [[1.54,'2'],[4.49,'5'],[7.43,'8']].forEach(([n,t])=>{const cx=x(n),cy=y(PR*n);g+=`<circle cx="${cx}" cy="${cy}" r="5" fill="var(--org)" stroke="var(--bg)" stroke-width="2"/><text x="${cx-8}" y="${cy-10}" text-anchor="end" style="fill:var(--ink);font-weight:600">${t}</text>`});
+ s.innerHTML=`<svg role="img" aria-label="Punto muerto">${g}</svg>`;
+});
+
+plot('sc',(s,W,H)=>{
+ const S=[['Pesimista',[2747,7496,12743,17990,23237],[-4375,-741,3008,6192,8995]],['Base',[2747,9745,22488,40478,61466],[-4375,606,8765,9422,12495]],['Optimista',[2747,14243,37480,65964,101944],[-4375,3300,7552,15178,17325]]];
+ const Y=['27','28','29','30','31'],ml=44,mr=8,mt=26,mb=26,min=-10000,max=110000,gap=14;
+ const pw=(W-ml-mr-gap*2)/3,y=v=>mt+(H-mt-mb)*(max-v)/(max-min);
+ let g='';
+ for(const v of [0,50000,100000])g+=`<line x1="${ml}" x2="${W-mr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${ml-6}" y="${y(v)+4}" text-anchor="end">${v?v/1000+'k':'0'}</text>`;
+ S.forEach((sc,k)=>{const x0=ml+k*(pw+gap),bw=pw/5;g+=`<text x="${x0+pw/2}" y="14" text-anchor="middle" style="fill:var(--ink);font-weight:700">${sc[0]}</text>`;
+  sc[1].forEach((v,i)=>{const bx=x0+i*bw+bw*.12,w=bw*.76;g+=`<rect x="${bx}" y="${y(v)}" width="${w}" height="${y(0)-y(v)}" fill="var(--org)" opacity=".35" rx="2"/>`;const r=sc[2][i];g+=`<rect x="${bx+w*.22}" y="${Math.min(y(r),y(0))}" width="${w*.56}" height="${Math.max(2,Math.abs(y(r)-y(0)))}" fill="var(--org)" rx="2"/>`;if(W>560||i%2==0)g+=`<text x="${bx+w/2}" y="${H-8}" text-anchor="middle">${Y[i]}</text>`});
+  g+=`<text x="${x0+pw-2}" y="${y(sc[1][4])-6}" text-anchor="end" style="fill:var(--ink);font-weight:600">${Math.round(sc[1][4]/1000)}k</text>`});
+ s.innerHTML=`<svg role="img" aria-label="Ingresos y resultado por escenario">${g}</svg>`;
+});
+
+const G=[['Constitución de la S.L.','Giulia, Maria · 1.792 €',[0],'on'],['Inversión y revisión de seguridad','Filippo · 1.450 €',[0,1],'on'],['Carta de intenciones con la ORI de la UMA','Giulia · jurídico 150 €',[1],'on'],['Piloto gratuito en la UMA','Todos',[2,3,4,5],'on'],['Informe de impacto','Sara, Elena',[6],'on'],['Welcome Days ESN y campañas','Siria, Sara · 1.350 €',[1,2,8,9],'of'],['Convenios de afiliación','Renee',[3,4,5],'of'],['Presentación a las ORI andaluzas','Giulia, Renee',[8,9,10],'of'],['Firma y factura de la licencia UMA','Giulia, Maria · 4.100 €',[10],'gr'],['Comprobación art. 363 LSC','Maria',[9],'gr'],['Modelos 303 trimestrales','Maria, gestoría',[3,6,9],'gr']];
+let gh='<div></div>'+M.map(m=>'<div class="h">'+m+'</div>').join('');
+G.forEach(r=>{gh+='<div class="l">'+r[0]+'<span>'+r[1]+'</span></div>';for(let i=0;i<12;i++)gh+='<div class="c '+(r[2].includes(i)?r[3]:'')+'"></div>'});
+document.getElementById('gantt').innerHTML=gh;
+
+const links=[...document.querySelectorAll('#nav a')];
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-40% 0px -55% 0px'});
+links.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));if(t)io.observe(t)});
+}
+</script>
