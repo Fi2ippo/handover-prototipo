@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="it" style="background: url(img/mondo/cielo-giorno.jpg) center top / 100% max(900px, 100svh) no-repeat, linear-gradient(#2868d6, #80b8f0)">
+<html lang="es" style="background: url(img/mondo/cielo-giorno.jpg) center top / 100% max(900px, 100svh) no-repeat, linear-gradient(#2868d6, #80b8f0)">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HANDOVER · Dove vai in Erasmus?</title>
+  <title>HANDOVER · ¿Adónde te vas de Erasmus?</title>
   <link rel="stylesheet" href="css/passaggio.css">
   <script src="js/passaggio.js"></script>
   <link rel="preload" href="font/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="img/mondo/cielo-giorno.jpg" as="image">
   <link rel="prefetch" href="preparati.html">
-  <meta name="description" content="Dal bando al ritorno: cerca la tua destinazione o confronta le mete Erasmus.">
+  <meta name="description" content="Desde la convocatoria hasta la vuelta. Busca tu destino o compara destinos Erasmus.">
   <link rel="expect" href="#primo-schermo" blocking="render">
   <link rel="icon" href="data:,">
   <link rel="prefetch" href="destinazione.html">
@@ -21,63 +21,63 @@
   <link rel="stylesheet" href="css/account.css">
 </head>
 <body class="mondo mondo-home">
-  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <a class="salta" href="#contenuto">Ir al contenido</a>
   <header class="testata" data-mondo>
     <div class="barra"><a class="marchio" href="index.html" data-marchio>HANDOVER</a></div>
   </header>
 
   <main id="contenuto" class="mondo-scena" tabindex="-1">
     <div class="mondo-titolo-home">
-      <p>La tua guida all'Erasmus, dalla scelta al ritorno</p>
-      <h1 class="nascosto">Dove vai in Erasmus?</h1>
+      <p>Tu guía Erasmus, desde la elección hasta la vuelta</p>
+      <h1 class="nascosto">¿Adónde te vas de Erasmus?</h1>
     </div>
     <div class="mondo-sfera">
       <canvas id="globo" class="globo" tabindex="0" role="img"
-        aria-label="Globo delle destinazioni. Trascina o usa le frecce per ruotare. Puoi cercare le città anche dal pannello."></canvas>
+        aria-label="Globo de destinos. Arrastra o usa las flechas para girarlo. También puedes buscar ciudades en el panel."></canvas>
       <img id="globo-riserva" class="globo" src="img/mondo/globo-giorno.webp" alt="" loading="lazy" decoding="async" hidden>
-      <p id="globo-nota" class="mondo-nota" hidden>Il globo non è disponibile. Puoi cercare una città dal pannello.</p>
+      <p id="globo-nota" class="mondo-nota" hidden>El globo no está disponible. Puedes buscar una ciudad en el panel.</p>
     </div>
     <svg class="mondo-titolo-arco" id="titolo-arco" aria-hidden="true" focusable="false">
       <path id="arco-globo" fill="none"></path>
-      <text><textPath href="#arco-globo" startOffset="50%" text-anchor="middle" lengthAdjust="spacingAndGlyphs"><tspan>DOVE VAI</tspan><tspan class="mondo-titolo-arancio">?</tspan></textPath></text>
+      <text><textPath href="#arco-globo" startOffset="50%" text-anchor="middle" lengthAdjust="spacingAndGlyphs"><tspan>¿ADÓNDE VAS?</tspan><tspan class="mondo-titolo-arancio">?</tspan></textPath></text>
     </svg>
     <div class="mondo-note-home">
       <aside class="mondo-lato mondo-lato-orario">
-        <p class="mondo-etichetta">Il mondo adesso</p>
-        <p id="luce-globo">La luce sul globo segue l'ora del giorno.</p>
-        <p id="luce-notte" hidden>Le luci sono quelle delle città, nell'ora vera.</p>
+        <p class="mondo-etichetta">El mundo ahora</p>
+        <p id="luce-globo">La luz del globo cambia según la hora del día.</p>
+        <p id="luce-notte" hidden>Las ciudades se iluminan en tiempo real.</p>
       </aside>
       <aside class="mondo-lato mondo-lato-bando">
-        <p class="mondo-etichetta">Prima volta qui?</p>
-        <p><strong>Parti dalla tua università</strong><br>ti mostriamo solo le mete che puoi scegliere davvero</p>
+        <p class="mondo-etichetta">¿Es tu primera vez aquí?</p>
+        <p><strong>Empieza por tu universidad</strong><br>Te mostramos solo los destinos a los que puedes ir.</p>
       </aside>
     </div>
 
     <div class="mondo-home-controlli">
       <section class="mondo-vetro mondo-pannello mondo-bandi" id="pannello-bando" aria-labelledby="titolo-bando" hidden>
         <div class="mondo-riga mondo-universita-testa">
-          <h2 class="mondo-etichetta" id="titolo-bando">La tua università di partenza</h2>
-          <p id="bando-esempio" class="mondo-nota">Fonte: elenco ufficiale Erasmus (ECHE)</p>
+          <h2 class="mondo-etichetta" id="titolo-bando">Tu universidad de origen</h2>
+          <p id="bando-esempio" class="mondo-nota">Fuente: lista oficial Erasmus (ECHE)</p>
         </div>
         <div id="scelta-universita" class="mondo-universita-scelta" hidden>
           <div class="mondo-universita-pillola">
             <span><strong id="universita-scelta-nome"></strong><small id="universita-scelta-corso" hidden></small></span>
-            <button type="button" class="mondo-tondo" id="rimuovi-bozza-universita" aria-label="Togli l’università dalla scelta">✕</button>
+            <button type="button" class="mondo-tondo" id="rimuovi-bozza-universita" aria-label="Quitar la universidad seleccionada">✕</button>
           </div>
-          <button type="button" class="mondo-link" id="torna-universita">Cambia</button>
-          <button type="button" class="mondo-link" id="togli-universita" hidden>Togli</button>
+          <button type="button" class="mondo-link" id="torna-universita">Cambiar</button>
+          <button type="button" class="mondo-link" id="togli-universita" hidden>Quitar</button>
         </div>
         <div id="ricerca-universita">
           <div class="mondo-ricerca">
-            <label class="nascosto" id="etichetta-cerca-bando" for="cerca-bando">Cerca università</label>
+            <label class="nascosto" id="etichetta-cerca-bando" for="cerca-bando">Buscar universidad</label>
             <input id="cerca-bando" type="text" autocomplete="off" maxlength="120"
               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="elenco-bandi"
-              placeholder="Nome, sigla o città">
+              placeholder="Nombre, siglas o ciudad">
           </div>
           <div class="mondo-universita-risultati" id="risultati-universita">
-            <ul id="elenco-bandi" role="listbox" aria-label="Università trovate" hidden></ul>
-            <p class="mondo-nota" id="bando-vuoto">Scrivi il nome, la sigla o la città della tua università</p>
-            <button type="button" class="mondo-link" id="scrivi-bando" aria-controls="bando-personale" hidden>Scrivila tu</button>
+            <ul id="elenco-bandi" role="listbox" aria-label="Universidades encontradas" hidden></ul>
+            <p class="mondo-nota" id="bando-vuoto">Escribe el nombre, las siglas o la ciudad de tu universidad</p>
+            <button type="button" class="mondo-link" id="scrivi-bando" aria-controls="bando-personale" hidden>Introdúcela a mano</button>
           </div>
           <div class="mondo-facolta" id="risultati-facolta" hidden>
             <div class="mondo-facolta-elenco" id="elenco-facolta"></div>
@@ -85,53 +85,53 @@
         </div>
         <p class="nascosto" id="stato-universita" role="status"></p>
         <form class="mondo-modifica" id="bando-personale" hidden>
-          <label>Università <input name="universita" required maxlength="120" autocomplete="organization"></label>
-          <label>Facoltà o corso <input name="corso" required maxlength="100"></label>
-          <label>Città di partenza <input name="partenza" list="citta-partenza" required maxlength="120"></label>
+          <label>Universidad <input name="universita" required maxlength="120" autocomplete="organization"></label>
+          <label>Facultad o grado <input name="corso" required maxlength="100"></label>
+          <label>Ciudad de origen <input name="partenza" list="citta-partenza" required maxlength="120"></label>
           <datalist id="citta-partenza"></datalist>
-          <p class="mondo-nota">Resta solo su questo dispositivo.</p>
-          <button class="mondo-btn mondo-primario" type="submit">Salva</button>
+          <p class="mondo-nota">Solo se guarda en este dispositivo.</p>
+          <button class="mondo-btn mondo-primario" type="submit">Guardar</button>
         </form>
         <div class="mondo-universita-piede">
-          <button type="button" class="mondo-link" id="torna-ricerca-universita" hidden>← Torna alla ricerca</button>
-          <button type="button" class="mondo-link" id="annulla-universita">Annulla</button>
+          <button type="button" class="mondo-link" id="torna-ricerca-universita" hidden>← Volver a la búsqueda</button>
+          <button type="button" class="mondo-link" id="annulla-universita">Cancelar</button>
         </div>
       </section>
 
       <section class="mondo-vetro mondo-pannello fase-pannello" id="pannello-fase" aria-labelledby="titolo-fase" hidden>
         <div class="fase-intestazione">
-          <h2 class="mondo-h2" id="titolo-fase" tabindex="-1">A che punto sei del tuo Erasmus?</h2>
-          <p class="mondo-nota">così ti portiamo nel punto giusto del sito</p>
+          <h2 class="mondo-h2" id="titolo-fase" tabindex="-1">¿En qué punto de tu Erasmus estás?</h2>
+          <p class="mondo-nota">Así te llevamos a la sección que necesitas.</p>
         </div>
         <div class="fase-card-griglia" id="scelte-fase"></div>
-        <p class="fase-nota">Puoi cambiarlo quando vuoi da «Il mio Erasmus».</p>
+        <p class="fase-nota">Puedes cambiarlo cuando quieras en «Mi Erasmus».</p>
       </section>
 
       <section class="mondo-vetro mondo-pannello fase-pannello" id="pannello-quando" aria-labelledby="titolo-quando" hidden></section>
 
       <section class="mondo-vetro mondo-pannello mondo-meta" id="pannello-meta" aria-labelledby="titolo-meta" hidden>
         <div class="fase-passo" id="fase-nella-meta" hidden></div>
-        <h2 class="mondo-h2" id="titolo-meta" tabindex="-1">Hai già una meta?</h2>
+        <h2 class="mondo-h2" id="titolo-meta" tabindex="-1">¿Ya tienes destino?</h2>
         <div class="mondo-meta-corpo">
           <div class="mondo-scelte">
             <div>
               <svg class="mondo-scelta-icona mondo-scelta-pin" aria-hidden="true" viewBox="0 0 32 32"><path d="M16 28S7 19 7 13a9 9 0 0 1 18 0c0 6-9 15-9 15Z"/><circle cx="16" cy="13" r="3"/></svg>
-              <h3>Sì, so dove vado</h3>
+              <h3>Sí, sé adónde voy</h3>
               <form id="ricerca" role="search">
                 <div class="mondo-ricerca">
-                  <label class="nascosto" for="campo">Scrivi la tua città</label>
-                  <input id="campo" type="text" autocomplete="off" placeholder="Scrivi la tua città" role="combobox" disabled
+                  <label class="nascosto" for="campo">Escribe el nombre de tu ciudad</label>
+                  <input id="campo" type="text" autocomplete="off" placeholder="Escribe el nombre de tu ciudad" role="combobox" disabled
                     aria-autocomplete="list" aria-expanded="false" aria-controls="suggerimenti">
-                  <button class="mondo-btn mondo-primario" id="vai-meta" type="submit" disabled>Vai →</button>
+                  <button class="mondo-btn mondo-primario" id="vai-meta" type="submit" disabled>Ir →</button>
                 </div>
-                <ul class="suggerimenti" id="suggerimenti" role="listbox" aria-label="Città trovate" hidden></ul>
+                <ul class="suggerimenti" id="suggerimenti" role="listbox" aria-label="Ciudades encontradas" hidden></ul>
               </form>
             </div>
             <div>
               <svg class="mondo-scelta-icona" aria-hidden="true" viewBox="0 0 32 32"><rect x="5" y="6" width="9" height="20" rx="2"/><rect x="18" y="6" width="9" height="20" rx="2"/></svg>
-              <h3>No, devo ancora scegliere</h3>
-              <p>Scrivi le mete che puoi scegliere: te le confrontiamo subito, senza questionari.</p>
-              <a class="mondo-link" href="shaker.html?nuovo=1">Confronta le mete →</a>
+              <h3>Todavía estoy eligiendo</h3>
+              <p>Escribe los destinos que puedes elegir. Te los comparamos al momento, sin cuestionarios.</p>
+              <a class="mondo-link" href="shaker.html?nuovo=1">Compara los destinos →</a>
             </div>
           </div>
         </div>
@@ -140,7 +140,7 @@
       <section class="mondo-vetro mondo-pannello mondo-bandi" id="pannello-paese" aria-labelledby="paese-nome" hidden>
         <div class="mondo-riga">
           <h2 class="mondo-h2" id="paese-nome" tabindex="-1"></h2>
-          <button class="mondo-tondo" id="paese-chiudi" type="button" aria-label="Chiudi l’elenco delle città">×</button>
+          <button class="mondo-tondo" id="paese-chiudi" type="button" aria-label="Cerrar la lista de ciudades">×</button>
         </div>
         <ul class="mondo-bandi-lista" id="paese-citta"></ul>
       </section>
@@ -148,27 +148,27 @@
       <section class="mondo-vetro mondo-pannello mondo-bandi" id="pannello-preparativi" aria-labelledby="titolo-preparativi" hidden>
         <h2 class="mondo-h2" id="titolo-preparativi"></h2>
         <form class="mondo-modifica" id="modifica-preparativi">
-          <label>Quando parti? <select name="periodo"></select></label>
-          <label>Da dove parti? <input name="origine"></label>
-          <label>Hai già una casa? <select name="casa"></select></label>
-          <button class="mondo-btn mondo-primario" type="submit">Salva i preparativi</button>
+          <label>¿Cuándo te vas? <select name="periodo"></select></label>
+          <label>¿Desde dónde sales? <input name="origine"></label>
+          <label>¿Ya tienes alojamiento? <select name="casa"></select></label>
+          <button class="mondo-btn mondo-primario" type="submit">Guardar los preparativos</button>
         </form>
       </section>
 
       <div class="mondo-vetro-leggero mondo-barra">
         <button type="button" class="mondo-barra-campo" id="apri-bando" aria-controls="pannello-bando" aria-expanded="false">
-          <span class="mondo-etichetta">Università di partenza<span id="bando-stato"></span></span>
-          <span id="riepilogo-bando">Scegli università e facoltà ▾</span>
+          <span class="mondo-etichetta">Universidad de origen<span id="bando-stato"></span></span>
+          <span id="riepilogo-bando">Elige universidad y facultad ▾</span>
         </button>
         <button type="button" class="mondo-barra-campo" id="apri-fase" aria-controls="pannello-fase pannello-quando" aria-expanded="false" disabled>
-          <span class="mondo-etichetta">A che punto sei?</span>
-          <span id="riepilogo-fase">Prima scegli la tua università</span>
+          <span class="mondo-etichetta">¿En qué punto estás?</span>
+          <span id="riepilogo-fase">Elige primero tu universidad</span>
         </button>
         <button type="button" class="mondo-barra-campo" id="apri-meta" aria-controls="pannello-meta pannello-quando" aria-expanded="false" disabled>
-          <span class="mondo-etichetta" id="etichetta-meta">Dove vuoi andare?</span>
-          <span id="riepilogo-meta">Prima dicci a che punto sei</span>
+          <span class="mondo-etichetta" id="etichetta-meta">¿Adónde quieres ir?</span>
+          <span id="riepilogo-meta">Indica primero en qué punto estás</span>
         </button>
-        <button type="button" class="mondo-btn mondo-primario" id="cerca" disabled>Cerca</button>
+        <button type="button" class="mondo-btn mondo-primario" id="cerca" disabled>Buscar</button>
       </div>
       <p class="mondo-nota mondo-errore" id="home-errore" role="status" hidden></p>
     </div>
@@ -176,7 +176,7 @@
 
   <footer class="piede mondo-piede">
     <span>Prototipo universitario · Universidad de Málaga, 2026</span>
-    <a href="metodo.html">Come leggiamo i dati</a>
+    <a href="metodo.html">Cómo interpretamos los datos</a>
   </footer>
 
   <script src="js/marchio.js"></script>

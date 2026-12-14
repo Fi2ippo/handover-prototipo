@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="it">
+<html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HANDOVER · Racconti da Málaga</title>
+  <title>HANDOVER · Experiencias en Málaga</title>
   <link rel="stylesheet" href="css/passaggio.css">
   <script src="js/passaggio.js"></script>
   <link rel="preload" href="font/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="css/azzera.css">
 </head>
 <body>
-  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <a class="salta" href="#contenuto">Ir al contenido</a>
   <header class="testata" data-contesto-salvato>
     <div class="barra">
       <a class="marchio" href="index.html" data-marchio>HANDOVER</a>
@@ -23,31 +23,31 @@
 
     <div class="testa-pag">
       <div>
-        <p class="kicker" id="kicker-racconti">Racconti</p>
-        <h1 class="h1">Chi c'è già stato</h1>
-        <p class="lead">Com'è andata davvero: soldi, esami, casa e aspettative. Prima chi è partito come te.</p>
+        <p class="kicker" id="kicker-racconti">Experiencias</p>
+        <h1 class="h1">Quienes ya han estado allí</h1>
+        <p class="lead">Cómo les fue con el dinero, las asignaturas, el alojamiento y las expectativas. Primero verás las experiencias de quienes salieron en condiciones parecidas a las tuyas.</p>
       </div>
     </div>
     <div id="elenco-racconti" style="margin-top:4px"></div>
-    <p class="grigio" style="margin:40px 0 0;font-size:14px;border-top:1px solid var(--riga);padding-top:18px">Sei già tornato dal tuo Erasmus? <a class="vai" href="racconti.html?apri=scrivi">Lascia il tuo racconto</a></p>
+    <p class="grigio" style="margin:40px 0 0;font-size:14px;border-top:1px solid var(--riga);padding-top:18px">¿Ya has vuelto de tu Erasmus? <a class="vai" href="racconti.html?apri=scrivi">Cuenta tu experiencia</a></p>
   </main>
   <footer class="piede">
     <span>Prototipo universitario · Universidad de Málaga, 2026</span>
-    <span>Le città sono reali; numeri e racconti di questa pagina sono di prova. <a href="metodo.html">Come leggiamo i dati</a></span>
+    <span>Las ciudades son reales. Las cifras y las experiencias de esta página son de prueba. <a href="metodo.html">Cómo interpretamos los datos</a></span>
   </footer>
 
-  <div class="velo" data-finestra="scrivi" role="dialog" aria-modal="true" aria-label="Lascia il tuo racconto">
+  <div class="velo" data-finestra="scrivi" role="dialog" aria-modal="true" aria-label="Cuenta tu experiencia">
     <div class="finestra" style="width:min(720px,100%)">
-      <div class="finestra-testa"><span>Lascia il tuo racconto · Málaga</span><button class="chiudi" type="button" aria-label="Chiudi">×</button></div>
+      <div class="finestra-testa"><span>Cuenta tu experiencia · Málaga</span><button class="chiudi" type="button" aria-label="Cerrar">×</button></div>
       <div class="finestra-corpo">
         <div class="passi-form"><i class="si"></i><i class="si"></i><i class="si"></i><i></i><i></i><i></i><i></i><i></i></div>
-        <p class="kicker">Domanda 3 di 8 · Casa</p>
-        <h2 class="h1" style="font-size:40px">Quanto pagavi di affitto al mese?</h2>
-        <label class="campo">Affitto, spese incluse<input value="420 €"></label>
-        <div class="campo">In che zona<div class="scelte"><span class="si">Teatinos</span><span>Centro histórico</span><span>El Ejido</span><span>Huelin</span><span>Altra</span></div></div>
-        <label class="campo">Un consiglio sulla casa per chi parte dopo di te<textarea>Cercate casa a Teatinos, non in centro: risparmi e vai a lezione a piedi.</textarea></label>
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:24px"><span class="testo-btn">← Indietro</span><span class="btn btn-pieno">Avanti</span></div>
-        <p class="grigio" style="font-size:13px;margin:18px 0 0">Il racconto resta anonimo: si vedono solo il nome, l'università e il semestre.</p>
+        <p class="kicker">Pregunta 3 de 8 · Alojamiento</p>
+        <h2 class="h1" style="font-size:40px">¿Cuánto pagabas de alquiler al mes?</h2>
+        <label class="campo">Alquiler con gastos incluidos<input value="420 €"></label>
+        <div class="campo">¿En qué zona?<div class="scelte"><span class="si">Teatinos</span><span>Centro histórico</span><span>El Ejido</span><span>Huelin</span><span>Otra</span></div></div>
+        <label class="campo">Un consejo sobre alojamiento para quien vaya después que tú<textarea>Busca alojamiento en Teatinos. Ahorrarás y podrás ir a clase a pie.</textarea></label>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:24px"><span class="testo-btn">← Atrás</span><span class="btn btn-pieno">Siguiente</span></div>
+        <p class="grigio" style="font-size:13px;margin:18px 0 0">Solo se muestran tu nombre de pila, tu universidad y el semestre.</p>
       </div>
     </div>
   </div>
