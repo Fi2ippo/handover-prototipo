@@ -419,7 +419,7 @@ function Globo(canvas, opz) {
 
   async function leggiGeografia(file) {
     const risposta = await fetch("data/" + file);
-    if (!risposta.ok) throw new Error("Geografia non disponibile");
+    if (!risposta.ok) throw new Error("Geografía no disponible");
     return risposta.json();
   }
 
@@ -1130,7 +1130,7 @@ function Globo(canvas, opz) {
         const [x, y] = origine;
         if (notaPartenza) etichettaMappa(partenza.nome, x + 6, y, notaPartenza, ingombri);
         else {
-          const testo = nomePaese ? partenza.nome : partenza.nome + " · parti da qui";
+          const testo = nomePaese ? partenza.nome : partenza.nome + " · Empecemos desde aquí";
           ctx.font = "800 12px " + carattere;
           const w = ctx.measureText(testo).width;
           const posto = collocaEtichetta(x, y, w, 14, false, ingombri);
@@ -1143,7 +1143,7 @@ function Globo(canvas, opz) {
       if (volo && notaVolo) dettaglio(250, () => etichettaMappa(notaVolo, volo[0], volo[1] - 6, null, ingombri));
       if (nomePaese && puntiMeta.length) dettaglio(200, () => {
         const [x, y] = puntiMeta[0].punto;
-        const testo = nomePaese.toLocaleUpperCase("it");
+        const testo = nomePaese.toLocaleUpperCase("es-ES");
         ctx.font = "800 12px " + carattere;
         const larghezza = [...testo].reduce((somma, lettera) => somma + ctx.measureText(lettera).width + 3, 0);
         const sx = limita(x - larghezza / 2, 8, Math.max(8, W - larghezza - 8));

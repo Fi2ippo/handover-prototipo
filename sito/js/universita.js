@@ -3,8 +3,8 @@ const Universita = (() => {
   const { esc } = Dati;
   const parole = /[\p{L}\p{N}][\p{L}\p{N}\p{M}]*(?:[’'ʼ][\p{L}\p{N}\p{M}]+)*/gu;
   const sinonimi = new Set(["universita", "universidad", "university", "univ"]);
-  const ordine = new Intl.Collator("it", { sensitivity: "base" });
-  const nomiPaesi = new Intl.DisplayNames("it", { type: "region" });
+  const ordine = new Intl.Collator("es-ES", { sensitivity: "base" });
+  const nomiPaesi = new Intl.DisplayNames("es-ES", { type: "region" });
 
   function normalizza(testo) {
     const termini = testo.normalize("NFD").toLowerCase().replace(/\p{M}/gu, "")
@@ -27,8 +27,7 @@ const Universita = (() => {
         ...vocaboli([...nomi, ...alias]),
         ...vocaboli([istituto.nome, ...istituto.alias].map(t => normalizza(t.replace(/[’'ʼ]/gu, " ")))),
       ])];
-      const altreCitta = sede && normalizza(sede.nome) === normalizza(istituto.citta)
-        ? [sede.nomeUfficiale, ...sede.alias] : [];
+      const altreCitta = sede ? [sede.nome, sede.nomeUfficiale, ...sede.alias] : [];
       const paroleLuogo = vocaboli([istituto.citta, paese, istituto.paese, ...altreCitta.filter(Boolean)].map(normalizza));
       return { istituto, paese, nomi, alias, paroleNome, paroleLuogo };
     }).sort((a, b) => (a.istituto.tipo !== "universita") - (b.istituto.tipo !== "universita")
@@ -88,7 +87,7 @@ const Universita = (() => {
     const campo = $("cerca-bando"), elenco = $("elenco-bandi"), manuale = $("bando-personale");
     const risultatiFacolta = $("risultati-facolta"), elencoFacolta = $("elenco-facolta");
     const istruzione = $("bando-vuoto"), scrivi = $("scrivi-bando"), stato = $("stato-universita");
-    const istruzioneIniziale = "Scrivi il nome, la sigla o la città della tua università";
+    const istruzioneIniziale = "Escribe el nombre, las siglas o la ciudad de tu universidad";
     let modo = "istituto", attivo = -1, risultati = [], aperto = false;
     let indice, carico, errore = false, scelto, salvato, catalogoCitta = [];
     let aree, caricoFacolta, erroreFacolta = false, timerCorso;
@@ -103,7 +102,7 @@ const Universita = (() => {
       errore = false;
       carico ??= Promise.all([
         fetch("data/universita.json").then(r => {
-          if (!r.ok) throw new Error("Elenco ECHE non disponibile");
+          if (!r.ok) throw new Error("Lista ECHE no disponible");
           return r.json();
         }),
         citta,
@@ -119,7 +118,7 @@ const Universita = (() => {
       if (aree || caricoFacolta) return;
       erroreFacolta = false;
       caricoFacolta = fetch("data/facolta.json").then(r => {
-        if (!r.ok) throw new Error("Elenco delle facoltà non disponibile");
+        if (!r.ok) throw new Error("Lista de facultades no disponibles");
         return r.json();
       }).then(dati => {
         aree = dati.map(({ nome, corsi }) => ({ nome, corsi: corsi.map(corso => ({ corso, chiave: chiaveCorso(corso) })) }));
@@ -154,16 +153,16 @@ const Universita = (() => {
       risultati = [];
       if (modo === "istituto") {
         if (query.replace(/ /g, "").length < 2) {
-          messaggio = ricerca ? "Scrivi almeno due lettere" : istruzioneIniziale;
+          messaggio = ricerca ? "Escribe al menos dos letras" : istruzioneIniziale;
         } else if (!indice) {
-          messaggio = errore ? "L’elenco delle università non è disponibile." : "Caricamento delle università…";
+          messaggio = errore ? "La lista de universidades no está disponible." : "Cargando universidades...";
           manualeDisponibile = errore;
         } else {
           risultati = cerca(indice, query).map(voce => ({
             istituto: voce.istituto, html: rigaUniversita(voce, query),
           }));
           if (!risultati.length) {
-            messaggio = `Nessuna università trovata con "${ricerca}"`;
+            messaggio = `No hay universidades que coincidan con «${ricerca}»`;
             manualeDisponibile = true;
           }
         }
@@ -213,13 +212,13 @@ const Universita = (() => {
         </div>`;
       });
       const messaggio = aree ? "" : erroreFacolta
-        ? "Elenco non disponibile. Puoi scrivere la tua facoltà." : "Caricamento delle facoltà…";
+        ? "Lista no disponible. Puedes escribir tu facultad." : "Cargando facultades...";
       elencoFacolta.innerHTML = (scorciatoie.length ? `<div class="mondo-facolta-pillole">${scorciatoie.join("")}</div>` : "") +
         gruppi.join("") + (messaggio ? `<p class="mondo-nota">${messaggio}</p>` : "");
       elencoFacolta.scrollTop = 0;
       aggiornaSfumatura();
       const quanti = elencoFacolta.querySelectorAll("button").length;
-      stato.textContent = messaggio || (ricerca ? quanti + (quanti === 1 ? " scelta disponibile" : " scelte disponibili") : "");
+      stato.textContent = messaggio || (ricerca ? quanti + (quanti === 1 ? " opción disponible" : " opciones disponibles") : "");
 
       const evidenziata = raggiungiSalvato && elencoFacolta.querySelector('[aria-pressed="true"]');
       if (evidenziata) requestAnimationFrame(() => {
@@ -247,8 +246,8 @@ const Universita = (() => {
       $("togli-universita").hidden = !rivedeScelta;
       manuale.hidden = modo !== "manuale";
       $("torna-ricerca-universita").hidden = modo !== "manuale";
-      campo.placeholder = facolta ? "Cerca o scrivi la tua facoltà" : "Nome, sigla o città";
-      $("etichetta-cerca-bando").textContent = facolta ? "Cerca o scrivi la tua facoltà" : "Cerca università";
+      campo.placeholder = facolta ? "Busca o escribe tu facultad" : "Nombre, siglas o ciudad";
+      $("etichetta-cerca-bando").textContent = facolta ? "Busca o escribe tu facultad" : "Buscar universidad";
       campo.setAttribute("aria-controls", facolta ? "elenco-facolta" : "elenco-bandi");
       if (facolta) {
         for (const attributo of ["role", "aria-autocomplete", "aria-expanded", "aria-activedescendant"]) {

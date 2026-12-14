@@ -4,7 +4,7 @@
   if (new URLSearchParams(location.search).get("demo") === "aula") {
     try { if (await Contesto.avviaAula()) return; }
     catch (_) {
-      $("home-errore").textContent = "Non riesco a caricare lo scenario della demo.";
+      $("home-errore").textContent = "No puedo cargar el escenario de la demo.";
       $("home-errore").hidden = false;
     }
   }
@@ -26,8 +26,8 @@
   const oraRichiesta = parametri.get("ora");
   const oraSimulata = /^(?:[01]?\d|2[0-3])$/.test(oraRichiesta) ? Number(oraRichiesta) : null;
   const zonaMalaga = { timeZone: "Europe/Madrid", hour: "2-digit", minute: "2-digit", hourCycle: "h23" };
-  const formatoOra = new Intl.DateTimeFormat("it-IT", zonaMalaga);
-  const formatoData = oraSimulata === null ? null : new Intl.DateTimeFormat("it-IT",
+  const formatoOra = new Intl.DateTimeFormat("es-ES", zonaMalaga);
+  const formatoData = oraSimulata === null ? null : new Intl.DateTimeFormat("es-ES",
     { ...zonaMalaga, year: "numeric", month: "numeric", day: "numeric" });
 
   function oraSole() {
@@ -72,8 +72,8 @@
       const alto = y - raggio * Math.cos(semiarco);
       arco.setAttribute("d", `M ${x - dx} ${alto} A ${raggio} ${raggio} 0 0 1 ${x + dx} ${alto}`);
 
-      // Con il carattere da 96 px, la scritta occupa circa 500 px lungo l'arco.
-      testo.setAttribute("textLength", Math.min(font * 5.25, 2 * semiarco * raggio));
+      // Con il carattere da 96 px, la scritta occupa circa 580 px lungo l'arco.
+      testo.setAttribute("textLength", Math.min(font * 6.05, 2 * semiarco * raggio));
 
       // Alcuni motori centrano il testo prima di applicare textLength.
       parti[0].removeAttribute("dx");
@@ -139,24 +139,24 @@
     const stato = Contesto.leggi();
     bando = stato.bando;
     const riepilogo = $("riepilogo-bando");
-    riepilogo.textContent = bando ? Contesto.testoBando(bando) + " ✓" : "Scegli università e facoltà ▾";
+    riepilogo.textContent = bando ? Contesto.testoBando(bando) + " ✓" : "Elige universidad y facultad ▾";
     if (bando) riepilogo.title = [bando.universita, bando.corso].join(" · ");
     else riepilogo.removeAttribute("title");
-    $("bando-stato").textContent = bando?.esempio ? " · esempio" : "";
+    $("bando-stato").textContent = bando?.esempio ? " · ejemplo" : "";
     const bozza = aperto === "quando" ? faseErasmus.bozza() : null;
     const fase = bozza?.fase || stato.fase;
     const meta = bozza ? bozza.citta : perId.get(stato.meta);
     const semestre = bozza && fase !== "vivi" ? bozza.semestre : stato.semestre;
     const arrivo = bozza?.arrivo || stato.arrivo;
     const faseCompilata = bozza ? fase === "vivi" || Boolean(bozza.semestre) : Boolean(fase);
-    const nomeSemestre = Contesto.nomiSemestre[semestre] || (semestre === "?" ? "Non lo so ancora" : "");
-    $("riepilogo-fase").textContent = aperto === "fase" ? "Scegli qui sopra" : fase && faseCompilata
+    const nomeSemestre = Contesto.nomiSemestre[semestre] || (semestre === "?" ? "Aún no lo sé" : "");
+    $("riepilogo-fase").textContent = aperto === "fase" ? "Elige arriba" : fase && faseCompilata
       ? Contesto.fasi[fase] + (nomeSemestre && fase === "scegli" ? " · " + nomeSemestre : "") + " ✓"
-      : bando ? "Scegli qui sopra" : "Prima scegli la tua università";
-    $("etichetta-meta").textContent = fase === "vivi" ? "Dove sei?" : fase === "torna" ? "Dove sei stato?" : "Dove vuoi andare?";
-    const data = fase === "vivi" && arrivo ? " · dal " + Contesto.dataLunga(arrivo) : "";
-    $("riepilogo-meta").textContent = meta ? meta.nome + data + " ✓" : !faseCompilata ? "Prima dicci a che punto sei"
-      : fase === "scegli" ? "Una meta, o più mete da confrontare" : "Scegli la città";
+      : bando ? "Elige arriba" : "Elige primero tu universidad";
+    $("etichetta-meta").textContent = fase === "vivi" ? "¿Dónde estás?" : fase === "torna" ? "¿Dónde has estado?" : "¿Adónde quieres ir?";
+    const data = fase === "vivi" && arrivo ? " · del " + Contesto.dataLunga(arrivo) : "";
+    $("riepilogo-meta").textContent = meta ? meta.nome + data + " ✓" : !faseCompilata ? "Indica primero en qué punto estás"
+      : fase === "scegli" ? "Una meta, o más metas a comparar" : "Elige la ciudad";
     $("apri-fase").disabled = !bando && !stato.fase && aperto !== "fase" && aperto !== "quando";
     $("apri-meta").disabled = !fase || (!stato.fase && !bozza?.pronta);
     $("cerca").disabled = bozza ? (!bozza.pronta || fase === "scegli") : !fase || !ricerca;
@@ -265,7 +265,7 @@
   sincronizzaBando();
   try { destinazioni = await Contesto.destinazioni(); }
   catch (_) {
-    $("home-errore").textContent = "Non riesco a leggere le destinazioni. Apri il sito con Live Server.";
+    $("home-errore").textContent = "No puedo leer los destinos. Abre el sitio con Live Server.";
     $("home-errore").hidden = false;
     $("globo-nota").hidden = false;
     return;
@@ -289,7 +289,7 @@
 
   function scegliPaese(codice) {
     if (aperto === "bando") return;
-    const lista = destinazioni.filter(d => d.codicePaese === codice).sort((a, b) => a.nome.localeCompare(b.nome, "it"));
+    const lista = destinazioni.filter(d => d.codicePaese === codice).sort((a, b) => a.nome.localeCompare(b.nome, "es-ES"));
     if (!lista.length) return;
     $("paese-nome").textContent = lista[0].paese;
     $("paese-citta").innerHTML = lista.map(d => `<li><button type="button" data-id="${esc(d.id)}">${esc(d.nome)}</button></li>`).join("");
@@ -345,7 +345,7 @@
       const opacita = sfumaLuce(.05, -.10, s);
       document.body.style.setProperty("--opacita-cielo-notte", opacita);
       document.body.toggleAttribute("data-cielo-notte", opacita >= .5);
-      $("luce-globo").textContent = `${s < 0 ? "☾" : "☀"} Sono le ${formatoOra.format(ora)} a Málaga.`;
+      $("luce-globo").textContent = `${s < 0 ? "☾" : "☀"} Son las ${formatoOra.format(ora)} En Málaga.`;
       $("luce-notte").hidden = s >= 0;
     };
     aggiornaLuce();
@@ -361,19 +361,19 @@
     const contesto = Contesto.scegliCitta(citta.id, {}, calendario);
     const annoEsempio = Number(Contesto.partenzaEsempio.slice(0, 4));
     const anni = new Set([annoEsempio, ...[...String(contesto.periodo).matchAll(/\b20\d{2}\b/g)].map(v => Number(v[0]))]);
-    const periodi = [...anni].flatMap(anno => [`Autunno ${anno}`, `Primavera ${anno + 1}`,
-      `Anno intero ${anno}/${(anno + 1) % 100}`]);
+    const periodi = [...anni].flatMap(anno => [`Otoño ${anno}`, `Primavera ${anno + 1}`,
+      `Curso completo ${anno}/${(anno + 1) % 100}`]);
     const form = $("modifica-preparativi");
     function opzioni(nome, valori) {
       const campo = form.elements[nome];
-      campo.replaceChildren(...["", ...valori].map(valore => new Option(valore || "Scegli…", valore)));
+      campo.replaceChildren(...["", ...valori].map(valore => new Option(valore || "Elige...", valore)));
       campo.value = contesto[nome];
     }
-    opzioni("periodo", [...new Set([...periodi, contesto.periodo || `Autunno ${annoEsempio}`, "Non lo so ancora"])]);
-    if (!contesto.periodo) form.elements.periodo.value = `Autunno ${annoEsempio}`;
-    opzioni("casa", ["No, devo trovarla", "Sì, ho già una sistemazione", "Non lo so ancora"]);
+    opzioni("periodo", [...new Set([...periodi, contesto.periodo || `Otoño ${annoEsempio}`, "Aún no lo sé"])]);
+    if (!contesto.periodo) form.elements.periodo.value = `Otoño ${annoEsempio}`;
+    opzioni("casa", ["No, tengo que buscarlo", "Sí, ya tengo alojamiento", "Aún no lo sé"]);
     form.elements.origine.value = contesto.origine;
-    $("titolo-preparativi").textContent = "Il tuo Erasmus a " + citta.nome;
+    $("titolo-preparativi").textContent = "Tu Erasmus en " + citta.nome;
     form.addEventListener("submit", async e => {
       e.preventDefault();
       const dati = Object.fromEntries(new FormData(form));
@@ -381,7 +381,7 @@
       if (anno) {
         const primavera = dati.periodo.startsWith("Primavera");
         const annoInizio = primavera ? anno - 1 : anno;
-        const semestre = primavera ? "2" : dati.periodo.startsWith("Autunno") ? "1" : "anno";
+        const semestre = primavera ? "2" : dati.periodo.startsWith("Otoño") ? "1" : "anno";
         Contesto.scegliCitta(citta.id, { ...dati, semestre, annoAccademico: annoInizio + "/" + String(annoInizio + 1).slice(-2),
           ...(contesto.fase ? { fase: "prepara", arrivo: "" } : {}) }, calendario);
       } else Contesto.aggiorna(dati);

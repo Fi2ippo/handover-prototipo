@@ -10,7 +10,7 @@ const Contesto = (() => {
     ["lisbona", "pt-lisbon"], ["praga", "cz-prague"],
   ]);
   const idCitta = id => precedenti.get(id) ?? id;
-  const tappe = [["scegli", "Scegli"], ["preparati", "Preparati"], ["vivi", "Vivi"], ["torna", "Torna"]];
+  const tappe = [["scegli", "Elige"], ["preparati", "Prepárate"], ["vivi", "Vive"], ["torna", "Vuelve"]];
   const giorno = 86400000;
   const pad = numero => String(numero).padStart(2, "0");
   const dataLocale = data => [data.getFullYear(), pad(data.getMonth() + 1), pad(data.getDate())].join("-");
@@ -18,10 +18,12 @@ const Contesto = (() => {
   const partenzaEsempio = "2027-09-05";
   const fineEsempio = "2028-01-31";
   const fasi = {
-    scegli: "Sto scegliendo", prepara: "Ho la meta, devo partire", vivi: "Sono già in Erasmus", torna: "Sono tornato",
+    scegli: "Estoy eligiendo", prepara: "Ya me han seleccionado", vivi: "Ya estoy allí", torna: "Ya he vuelto",
   };
+  const periodiItaliani = { Autunno: "Otoño", "Anno intero": "Curso completo", "Non lo so ancora": "Aún no lo sé" };
+  const preferenzeItaliane = { Mite: "Suave", Caldo: "Cálido", Indifferente: "Me da igual", "Conta molto": "Mucho", Abbastanza: "Bastante", Base: "Básico", Avanzato: "Avanzado", Fluente: "Fluido", Inglese: "Inglés" };
   const tappaFase = { scegli: "scegli", prepara: "preparati", vivi: "vivi", torna: "torna" };
-  const nomiSemestre = { 1: "1° semestre", 2: "2° semestre", anno: "Anno intero" };
+  const nomiSemestre = { 1: "1.er semestre", 2: "2.º semestre", anno: "Curso completo" };
   const annoAccademico = anno => `${anno}/${pad((anno + 1) % 100)}`;
   const annoInCorso = oggi => oggi.getFullYear() - Number(oggi.getMonth() < 8);
   const giorniTra = (da, a) => (istante(a) - istante(da)) / giorno;
@@ -30,9 +32,9 @@ const Contesto = (() => {
 
   function periodoErasmus(semestre, anno) {
     const inizio = Number(String(anno).slice(0, 4));
-    if (semestre === "1") return "Autunno " + inizio;
+    if (semestre === "1") return "Otoño " + inizio;
     if (semestre === "2") return "Primavera " + (inizio + 1);
-    return semestre === "anno" ? "Anno intero " + anno : "Non lo so ancora";
+    return semestre === "anno" ? "Curso completo " + anno : "Aún no lo sé";
   }
 
   function profiloFase(fase, semestre, arrivo = "", oggi = new Date()) {
@@ -70,8 +72,8 @@ const Contesto = (() => {
     passo: 1,
     controlli: [],
     citta: [],
-    priorita: { budget: 600, clima: "Mite", sociale: "Conta molto",
-      lingue: [{ lingua: "Inglese", livello: "Avanzato" }] }
+    priorita: { budget: 600, clima: "Suave", sociale: "Mucho",
+      lingue: [{ lingua: "Inglés", livello: "Avanzado" }] }
   });
   const datiScelta = () => ({ meta: "", citta: "", sceltaIl: "", partenza: "", fine: "", dateEsempio: true, arrivo: "", origine: "",
     casa: "", fatti: {}, passiPreparati: {}, lette: [], preferenzeChecklist: null });
@@ -94,13 +96,20 @@ const Contesto = (() => {
       const salvato = JSON.parse(leggiAula() ?? localStorage.getItem(CHIAVE)) || {};
       const c = Object.assign(vuoto(), salvato);
       c.account ||= c.erasmo?.account || null;
+      c.periodo = (c.periodo || "").replace(/^(Autunno|Anno intero|Non lo so ancora)\b/, nome => periodiItaliani[nome]);
+      const priorita = c.shaker?.priorita ?? shakerVuoto().priorita;
+      const preferenza = valore => preferenzeItaliane[valore] ?? valore;
+      c.shaker = { ...shakerVuoto(), ...c.shaker, priorita: { ...priorita,
+        clima: preferenza(priorita.clima), sociale: preferenza(priorita.sociale),
+        lingue: priorita.lingue.map(({ lingua, livello }) => ({ lingua: preferenza(lingua), livello: preferenza(livello) })) } };
+      if (c.casa === "Sì, ho già una sistemazione") c.casa = "Sí, ya tengo alojamiento";
       c.erasmo = { ...erasmoVuoto(), ...c.erasmo, account: c.account };
       c.modalita = c.account ? "account" : c.modalita === "prova" ? "prova" : null;
       c.meta = c.citta = idCitta(salvato.meta ?? salvato.citta ?? "");
       if (c.meta) {
         c.partenza ||= partenzaEsempio;
         c.fine ||= fineEsempio;
-        if (c.casa === "Sì, ho già una sistemazione" && !Object.hasOwn(c.fatti, "casa")) c.fatti.casa = true;
+        if (c.casa === "Sí, ya tengo alojamiento" && !Object.hasOwn(c.fatti, "casa")) c.fatti.casa = true;
       }
       if (c.fatti.la && !Object.hasOwn(c.fatti, "learning-agreement")) c.fatti["learning-agreement"] = true;
       return c;
@@ -130,7 +139,7 @@ const Contesto = (() => {
   }
   async function json(percorso) {
     const risposta = await fetch(percorso);
-    if (!risposta.ok) throw new Error("Impossibile leggere " + percorso);
+    if (!risposta.ok) throw new Error("No se puede leer " + percorso);
     return risposta.json();
   }
   let catalogo, registro, idSchede, piloti, percorso, esempiCitta, datiErasmo, datiVivere, datiAula;
@@ -200,7 +209,7 @@ const Contesto = (() => {
     },
     dataLunga(data, opzioni = { day: "numeric", month: "long" }) {
       return data && Number.isFinite(istante(data))
-        ? new Intl.DateTimeFormat("it", { ...opzioni, timeZone: "UTC" }).format(istante(data)) : "";
+        ? new Intl.DateTimeFormat("es-ES", { ...opzioni, timeZone: "UTC" }).format(istante(data)) : "";
     },
     testoBando(bando, separatore = " · ") {
       return bando ? [bando.nomeBreve || bando.universita, bando.corso].join(separatore) : "";
@@ -307,7 +316,7 @@ const Contesto = (() => {
       if (!testo || testo.length > 280) return null;
       const c = leggi();
       const id = "mio-" + Array.from(crypto.getRandomValues(new Uint32Array(2)), n => n.toString(36)).join("-");
-      const racconto = { id, citta, nome: nome.trim() || "Studente Erasmus", uniPartenza, uniArrivo, periodo,
+      const racconto = { id, citta, nome: nome.trim() || "Estudiante Erasmus", uniPartenza, uniArrivo, periodo,
         tema, frase: testo, personale: true };
       c.racconti.unshift(racconto);
       scrivi(c);

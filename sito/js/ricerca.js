@@ -22,7 +22,7 @@ function Ricerca(form, destinazioni, { onScelta, conferma = false, onMostra, onC
       else if (paesi.some(x => x.includes(n))) punti = 1;
       return { d, punti };
     }).filter(r => r.punti && disponibile(r.d.id))
-      .sort((a, b) => b.punti - a.punti || a.d.nome.localeCompare(b.d.nome, "it"))
+      .sort((a, b) => b.punti - a.punti || a.d.nome.localeCompare(b.d.nome, "es-ES"))
       .map(r => r.d);
   }
 
@@ -60,7 +60,7 @@ function Ricerca(form, destinazioni, { onScelta, conferma = false, onMostra, onC
       <li id="${lista.id}-${esc(d.id)}" role="option" data-id="${esc(d.id)}" aria-selected="false">
         <span class="pin" aria-hidden="true"></span><span class="nome">${evidenzia(d.nome, q)}</span>
         <span class="paese">${evidenzia(d.paese, q)}</span>
-      </li>`).join("") : `<li class="vuoto" role="option" aria-disabled="true">Nessuna destinazione per «${esc(q)}».</li>`;
+      </li>`).join("") : `<li class="vuoto" role="option" aria-disabled="true">No hay destinos que coincidan con «${esc(q)}».</li>`;
     lista.hidden = false;
     lista.scrollTop = 0;
     campo.setAttribute("aria-expanded", "true");

@@ -12,21 +12,21 @@
   dialogo.innerHTML = `
     <div class="account-intestazione">
       <img src="img/mondo/mondino.svg" width="52" height="65" alt="">
-      <button class="account-chiudi" type="button" aria-label="Chiudi" autofocus>✕</button>
+      <button class="account-chiudi" type="button" aria-label="Cerrar" autofocus>✕</button>
     </div>
-    <h2 id="account-titolo">Salviamo il tuo Erasmus?</h2>
-    <p>Con un account ritrovi meta, scadenze e cose fatte su ogni dispositivo. Basta la tua email dell'università.</p>
+    <h2 id="account-titolo">¿Salvamos tu Erasmus?</h2>
+    <p>Con una cuenta encuentras meta, plazos y cosas hechas en cada dispositivo, basta con tu correo electrónico de la universidad.</p>
     <form class="account-form">
-      <label for="account-email">Email universitaria</label>
+      <label for="account-email">Correo electrónico universitario</label>
       <input id="account-email" name="email" type="email" autocomplete="email" required>
-      <button class="account-invia" type="submit">Ricevi il link per entrare</button>
-      <p class="account-nota">Niente password: ti mandiamo un link via email.<br>In questa simulazione, i dati restano su questo browser.</p>
+      <button class="account-invia" type="submit">Obtenga el enlace para entrar</button>
+      <p class="account-nota">Sin contraseña: te enviaremos un enlace por correo electrónico.<br>En esta simulación, los datos permanecen en este navegador.</p>
       <p class="account-esito" role="status" hidden></p>
     </form>
     <div class="account-prova">
-      <div><b>Vuoi solo provare?</b>
-        <p>Vai avanti senza account: i progressi restano solo su questo browser.</p></div>
-      <button type="button">Continua per provare</button>
+      <div><b>¿Sólo quieres probar?</b>
+        <p>Continúa sin cuenta: el progreso sólo queda en este navegador.</p></div>
+      <button type="button">Continuar para probar</button>
     </div>`;
   document.body.append(dialogo);
 
@@ -80,19 +80,19 @@
     (evento.shiftKey ? voci.at(-1) : voci[0]).focus();
   });
   email.addEventListener("input", () => email.setCustomValidity(""));
-  email.addEventListener("invalid", () => email.setCustomValidity("Inserisci un indirizzo email valido."));
+  email.addEventListener("invalid", () => email.setCustomValidity("Introduzca una dirección de correo electrónico válida."));
   form.addEventListener("submit", evento => {
     evento.preventDefault();
     if (invia.disabled) return;
     const indirizzo = email.value.trim();
     if (!/^[^@]+@[^@]+\.[^@]+$/.test(indirizzo)) {
-      email.setCustomValidity("Inserisci un indirizzo email valido.");
+      email.setCustomValidity("Introduzca una dirección de correo electrónico válida.");
       email.reportValidity();
       return;
     }
     email.readOnly = invia.disabled = prova.disabled = true;
     esito.hidden = false;
-    esito.textContent = "Link inviato · di prova";
+    esito.textContent = "Enlace enviado · de prueba";
     invio = setTimeout(() => termina(() => Contesto.creaAccount(indirizzo)), 1000);
   });
   prova.addEventListener("click", () => termina(() => Contesto.continuaPerProvare()));
@@ -101,8 +101,8 @@
   avviso.className = "account-avviso";
   avviso.hidden = true;
   avviso.innerHTML = `<p role="status"><span aria-hidden="true">✓</span>
-    <strong>Fatto.</strong> Per ora lo ricordiamo solo su questo browser.</p>
-    <button type="button" data-apri-account>Salvalo con un account</button>`;
+    <strong>Fatto.</strong> Por ahora sólo lo recordamos en este navegador.</p>
+    <button type="button" data-apri-account>Guardar con una cuenta</button>`;
   document.body.append(avviso);
   window.addEventListener("handover:compito-prova", () => {
     if (!["preparati", "vivi", "torna", "casa"].includes(document.body.dataset.pagina)) return;

@@ -1,14 +1,14 @@
 /* Ripristino del prototipo dalle pagine del sito. */
 (() => {
   const etichetta = "Azzera";
-  const conferma = "Sicuro? Clicca di nuovo";
+  const conferma = "¿Seguro? Haz clic de nuevo";
   const attesa = 3000;
   const piede = document.querySelector("footer");
   const pulsante = document.createElement("button");
   pulsante.type = "button";
   pulsante.className = piede ? "azzera" : "azzera azzera-fissa";
   pulsante.textContent = etichetta;
-  pulsante.setAttribute("aria-label", "Azzera i dati del prototipo");
+  pulsante.setAttribute("aria-label", "Reiniciar los datos del prototipo");
 
   const stato = document.createElement("span");
   stato.className = "azzera-stato";

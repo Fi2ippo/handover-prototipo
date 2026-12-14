@@ -2,8 +2,8 @@
 const FaseErasmus = (() => {
   const { esc } = Dati;
   const testi = {
-    scegli: "Confronto le mete della mia università", prepara: "Documenti, casa, volo",
-    vivi: "I primi giorni, il gruppo, le uscite", torna: "Gli esami e il mio racconto",
+    scegli: "Comparo los destinos de mi universidad", prepara: "Documentos, alojamiento y vuelo",
+    vivi: "Los primeros días, el grupo y los planes", torna: "Las asignaturas y mi experiencia",
   };
   const icone = {
     scegli: '<circle cx="16" cy="16" r="11"/><path d="m20 12-2 6-6 2 2-6z" fill="currentColor" stroke="none"/>',
@@ -11,13 +11,13 @@ const FaseErasmus = (() => {
     vivi: '<circle cx="16" cy="16" r="4.8" fill="currentColor" stroke="none"/><path d="M16 4v3m0 18v3M4 16h3m18 0h3M8 8l2 2m12 12 2 2m0-16-2 2M10 22l-2 2"/>',
     torna: '<path d="M24 13a9 9 0 1 0 1 7m0-12v6h-6"/>',
   };
-  const periodoNota = { 1: "da settembre a gennaio", 2: "da febbraio a giugno", anno: "da settembre a giugno" };
+  const periodoNota = { 1: "de septiembre a enero", 2: "De febrero a junio", anno: "De septiembre a junio" };
   const icona = fase => `<span class="fase-icona" aria-hidden="true"><svg viewBox="0 0 32 32">${icone[fase]}</svg></span>`;
   const dataUtc = (anno, mese, giorno = 1) => new Date(Date.UTC(anno, mese, giorno));
   const iso = data => data.toISOString().slice(0, 10);
 
   function passo(fase) {
-    return `<span>${icona(fase)}${Contesto.fasi[fase]}</span><button class="fase-link" type="button" data-cambia-fase>← cambia</button>`;
+    return `<span>${icona(fase)}${Contesto.fasi[fase]}</span><button class="fase-link" type="button" data-cambia-fase>← Cambiar</button>`;
   }
 
   function crea(pannello, griglia, { onFase, onAggiorna, onCambia, onInvio }) {
@@ -31,7 +31,7 @@ const FaseErasmus = (() => {
       return Boolean(citta && (fase === "vivi" ? Contesto.dataValida(arrivo) && arrivo <= oggi() : semestre));
     }
     griglia.innerHTML = Object.entries(Contesto.fasi).map(([id, titolo], i) => `<button type="button" class="fase-card" data-fase="${id}">
-      <span class="fase-card-testa">${icona(id)}<small>Tappa ${i + 1}</small></span>
+      <span class="fase-card-testa">${icona(id)}<small>Paso ${i + 1}</small></span>
       <strong>${titolo}</strong><span>${testi[id]}</span></button>`).join("");
     griglia.addEventListener("click", e => {
       const bottone = e.target.closest("[data-fase]");
@@ -40,50 +40,50 @@ const FaseErasmus = (() => {
 
     function scelte(titolo, sconosciuto) {
       const opzioni = Object.entries(Contesto.nomiSemestre);
-      if (sconosciuto) opzioni.push(["?", "Non lo so ancora"]);
+      if (sconosciuto) opzioni.push(["?", "Aún no lo sé"]);
       return `<fieldset class="fase-semestri">
         <legend class="nascosto">${titolo}</legend>
         ${opzioni.map(([id, nome]) => `<label class="fase-semestre">
           <input type="radio" name="semestre" value="${id}"${id === semestre ? " checked" : ""}>
           <span><strong>${nome}</strong>
-          <small>${id === "?" ? "ti mostriamo tutto l'anno" : profilo().annoAccademico + " · " + periodoNota[id]}</small></span>
+          <small>${id === "?" ? "Te enseñamos todo el año" : profilo().annoAccademico + " · " + periodoNota[id]}</small></span>
         </label>`).join("")}
       </fieldset>`;
     }
 
     function scegli() {
       return `<div class="fase-intestazione fase-quando-testa">
-        <h2 id="titolo-quando" class="mondo-h2" tabindex="-1">Quando vorresti partire?</h2>
-        <p class="mondo-nota">serve per il meteo, le feste e le scadenze giuste</p>
+        <h2 id="titolo-quando" class="mondo-h2" tabindex="-1">¿Cuándo te gustaría irte?</h2>
+        <p class="mondo-nota">sirve para el tiempo, las fiestas y los plazos adecuados</p>
       </div>
-      ${scelte("Quando vorresti partire?", true)}
-      <div class="fase-dritta">${icona("vivi")}<div><b>Sei già in Erasmus adesso?</b>
-        <p>Ti portiamo nella tua città: il gruppo, le uscite di questa settimana, le cose dei primi giorni.</p></div>
-        <button class="fase-link fase-arancio" type="button" data-vivi>Sono già lì →</button></div>
+      ${scelte("¿Cuándo te gustaría irte?", true)}
+      <div class="fase-dritta">${icona("vivi")}<div><b>¿Ya estás en Erasmus?</b>
+        <p>Te llevaremos a tu ciudad: el grupo, los planes de esta semana, las cosas de los primeros días.</p></div>
+        <button class="fase-link fase-arancio" type="button" data-vivi>Ya estoy allí →</button></div>
       <div class="fase-piede">
-        <p>Le date esatte cambiano da università a università: le prendiamo noi dalla meta.</p>
-        <button class="mondo-btn mondo-primario" type="button" data-conferma>Avanti →</button>
+        <p>Las fechas exactas cambian de universidad a universidad: las tomamos de la meta.</p>
+        <button class="mondo-btn mondo-primario" type="button" data-conferma>Siguiente →</button>
       </div>`;
     }
 
     function ricercaCitta(titolo) {
       return `<form class="fase-ricerca" role="search" aria-label="${titolo}">
         <div class="mondo-ricerca">
-          <label class="nascosto" for="fase-campo">Scrivi la tua città</label>
-          <input id="fase-campo" type="text" autocomplete="off" placeholder="Scrivi la tua città" role="combobox"
+          <label class="nascosto" for="fase-campo">Escribe el nombre de tu ciudad</label>
+          <input id="fase-campo" type="text" autocomplete="off" placeholder="Escribe el nombre de tu ciudad" role="combobox"
             aria-autocomplete="list" aria-controls="fase-suggerimenti" aria-expanded="false">
         </div>
-        <ul class="suggerimenti" id="fase-suggerimenti" role="listbox" aria-label="Città trovate" hidden></ul>
+        <ul class="suggerimenti" id="fase-suggerimenti" role="listbox" aria-label="Ciudades encontradas" hidden></ul>
       </form><button class="fase-citta-scelta" type="button" data-modifica-citta hidden></button>`;
     }
 
     function soggiorno() {
       const vivi = fase === "vivi", torna = fase === "torna";
-      const cittaTitolo = vivi ? "Dove sei?" : torna ? "Dove sei stato?" : "Dove vai?";
-      const dateTitolo = vivi ? "Da quando?" : torna ? "Quando?" : "Quando parti?";
-      const nota = vivi ? "Ti portiamo nella tappa <b>Vivi</b>: le cose dei primi giorni, il gruppo WhatsApp della città e le uscite di questa settimana."
-        : torna ? "Ritrova gli esami e lascia un consiglio a chi partirà dopo di te."
-          : "Ti portiamo nella tappa <b>Preparati</b>: documenti, casa, volo e le cose da fare prima di partire.";
+      const cittaTitolo = vivi ? "¿Dónde estás?" : torna ? "¿Dónde has estado?" : "¿Adónde vas?";
+      const dateTitolo = vivi ? "¿Desde cuándo?" : torna ? "¿Cuándo?" : "¿Cuándo te vas?";
+      const nota = vivi ? "En <b>Vive</b> tienes los pasos de los primeros días, el grupo de WhatsApp y los planes de esta semana."
+        : torna ? "Encuentra las asignaturas y dale un consejo a quien se vaya después de ti."
+          : "En <b>Prepárate</b> tienes todo lo que necesitas antes de salir: documentos, alojamiento y vuelo.";
       return `<div class="fase-soggiorno">
         <div>
           <h2 id="titolo-quando" class="mondo-h2" tabindex="-1">${cittaTitolo}</h2>
@@ -93,9 +93,9 @@ const FaseErasmus = (() => {
           <div class="fase-intestazione fase-calendario-testa">
             <h3 class="mondo-h2">${dateTitolo}</h3>
             ${vivi ? `<div class="fase-calendario-nav">
-              <button type="button" data-mese="-1" aria-label="Mese precedente">‹</button>
+              <button type="button" data-mese="-1" aria-label="Mes anterior">‹</button>
               <span id="fase-mese" aria-live="polite"></span>
-              <button type="button" data-mese="1" aria-label="Mese successivo">›</button>
+              <button type="button" data-mese="1" aria-label="Mes siguiente">›</button>
               </div>` : ""}
           </div>
           ${vivi ? '<div class="fase-calendario" role="group" aria-labelledby="fase-mese"></div>' : scelte(dateTitolo, false)}
@@ -104,7 +104,7 @@ const FaseErasmus = (() => {
       ${vivi ? '<div class="fase-anteprime"></div>' : ""}
       <div class="fase-piede">
         <p id="fase-riepilogo" aria-live="polite"></p>
-        ${vivi ? '<button class="mondo-btn fase-whatsapp" type="button" data-conferma="gruppo">Entra nel gruppo</button>' : ""}
+        ${vivi ? '<button class="mondo-btn fase-whatsapp" type="button" data-conferma="gruppo">Entra en el grupo</button>' : ""}
         <button class="mondo-btn mondo-primario" type="button" data-conferma></button>
       </div>`;
     }
@@ -134,35 +134,35 @@ const FaseErasmus = (() => {
       const vicine = gite.filter(gita => gita.data >= iso(lunedi) && gita.data <= iso(domenica));
       const uscite = vicine.length ? vicine : gite.slice(0, 3);
       $(".fase-anteprime").innerHTML = `<div>${prova?.uscite?.length ? '<span class="fase-wa-icona" aria-hidden="true">W</span>' : ""}
-        <div><b>Il gruppo Erasmus${citta ? " " + esc(citta.nome) : ""}</b>
-        <p>${prova?.studenti ? prova.studenti + " studenti · di prova" : citta && metaDati ? "Gruppo in arrivo" : "Il gruppo della tua città"}</p></div></div>
-        <div><div><b>${uscite.length ? (vicine.length ? (vicine.length === 1 ? "1 uscita questa settimana" : vicine.length + " uscite questa settimana")
-          : uscite.length + " uscite del gruppo") : "Le uscite di questa settimana"}</b>
-        <p>${uscite.length ? esc(uscite.slice(0, 2).map(gita => gita.titolo).join(" · ")) + " · di prova" : "Le attività della tua meta"}</p></div></div>
-        <div><div><b>I primi giorni</b><p>certificato di arrivo, tessera dei bus…</p></div></div>`;
+        <div><b>El Grupo Erasmus${citta ? " " + esc(citta.nome) : ""}</b>
+        <p>${prova?.studenti ? prova.studenti + " estudiantes · de prueba" : citta && metaDati ? "Grupo pendiente" : "El grupo de tu ciudad"}</p></div></div>
+        <div><div><b>${uscite.length ? (vicine.length ? (vicine.length === 1 ? "1 plan esta semana" : vicine.length + " planes esta semana")
+          : uscite.length + " planes del grupo") : "Los planes de esta semana"}</b>
+        <p>${uscite.length ? esc(uscite.slice(0, 2).map(gita => gita.titolo).join(" · ")) + " · de prueba" : "Las actividades de tu destino"}</p></div></div>
+        <div><div><b>Los primeros días</b><p>certificado de llegada, tarjeta de autobús...</p></div></div>`;
     }
 
     function aggiorna() {
       if (fase !== "scegli") {
         const stato = profilo();
         const date = Contesto.dateSoggiorno(stato, metaDati?.calendario);
-        const esempio = date.dateEsempio ? " · data di esempio" : "";
+        const esempio = date.dateEsempio ? " · fecha de ejemplo" : "";
         let testo = "";
-        let titolo = "Inizia a prepararti →";
+        let titolo = "Empieza a prepararte →";
         if (fase === "vivi") {
           const giorni = Contesto.giorniTra(arrivo, oggi());
           const fine = Contesto.dataLunga(date.fine, { month: "long", year: "numeric" });
-          testo = `Sei lì da <b>${giorni} ${giorni === 1 ? "giorno" : "giorni"}</b> · fino a ${fine}${esempio}`;
-          titolo = citta ? `Vai alla mia ${citta.nome} →` : "Vai a Vivi →";
+          testo = `Estás ahí desde.. <b>${giorni} ${giorni === 1 ? "día" : "días"}</b> · hasta ${fine}${esempio}`;
+          titolo = citta ? `Ir a ${citta.nome} →` : "Ir a «Vive» →";
           anteprime();
           $("[data-conferma='gruppo']").disabled = !citta || !metaDati?.prova?.uscite?.length || occupato;
         } else if (fase === "torna") {
-          titolo = "Racconta il tuo Erasmus →";
-          if (semestre) testo = `Periodo concluso a ${Contesto.dataLunga(date.fine, { month: "long", year: "numeric" })}${esempio}`;
+          titolo = "Cuenta tu experiencia →";
+          if (semestre) testo = `Período concluido a ${Contesto.dataLunga(date.fine, { month: "long", year: "numeric" })}${esempio}`;
         } else if (semestre) {
           const giorni = Contesto.giorniTra(oggi(), date.partenza);
-          testo = (giorni < 0 ? "Data di partenza trascorsa" : giorni === 0 ? "Parti oggi"
-            : `Parti tra <b>${giorni} ${giorni === 1 ? "giorno" : "giorni"}</b>`) + esempio;
+          testo = (giorni < 0 ? "La fecha de salida ya ha pasado" : giorni === 0 ? "Te vas hoy"
+            : `Te vas en <b>${giorni} ${giorni === 1 ? "día" : "días"}</b>`) + esempio;
         }
         $("#fase-riepilogo").innerHTML = testo;
         $("[data-conferma='']").textContent = titolo;
@@ -180,7 +180,7 @@ const FaseErasmus = (() => {
       bottone.innerHTML = `<span class="percorso-paese" data-paese="${esc(citta.codicePaese)}" aria-hidden="true"></span>
         <b>${esc(citta.nome)}</b><span class="fase-citta-dati">${esc([citta.paese, universita].filter(Boolean).join(" · "))}</span>
         <strong aria-hidden="true">✓</strong>`;
-      bottone.setAttribute("aria-label", "Cambia città, " + citta.nome);
+      bottone.setAttribute("aria-label", "Cambiar la ciudad, " + citta.nome);
     }
 
     async function impostaCitta(meta) {

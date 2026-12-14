@@ -3,9 +3,9 @@ const Anteprima = (() => {
   const $ = id => document.getElementById(id);
   const { esc, metadati, euroInteri, gradiInteri, medieStagionali } = Dati;
   const card = $("scelta");
-  const numero = new Intl.NumberFormat("it-IT", { useGrouping: "always" });
-  const elenco = new Intl.ListFormat("it");
-  const stagioni = { inverno: "Inverno", primavera: "Primavera", estate: "Estate", autunno: "Autunno" };
+  const numero = new Intl.NumberFormat("es-ES", { useGrouping: "always" });
+  const elenco = new Intl.ListFormat("es-ES");
+  const stagioni = { inverno: "Invierno", primavera: "Primavera", estate: "Verano", autunno: "Otoño" };
   const icone = {
     lingua: '<path d="M5 6.5h14v9H10l-4 3v-3H5z"/>',
     ora: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
@@ -25,7 +25,7 @@ const Anteprima = (() => {
         <div class="ant-contenuto">
           <div class="ant-testa">
             <span class="ant-etichetta" id="scelta-paese"></span>
-            <button class="chiudi" id="scelta-chiudi" type="button" aria-label="Chiudi la scheda">×</button>
+            <button class="chiudi" id="scelta-chiudi" type="button" aria-label="Cerrar la ficha">×</button>
           </div>
           <div class="ant-identita">
             <h2 class="ant-nome" id="scelta-nome"></h2>
@@ -43,14 +43,14 @@ const Anteprima = (() => {
           <button type="button" class="ant-piu" id="ant-piu" aria-expanded="false" aria-controls="ant-dettagli" hidden>
             <span id="ant-piu-testo"></span><span class="ant-freccia" aria-hidden="true">↓</span>
           </button>
-          <div class="ant-dettagli" id="ant-dettagli" role="region" aria-label="Dettagli della città" hidden>
+          <div class="ant-dettagli" id="ant-dettagli" role="region" aria-label="Detalles de la ciudad" hidden>
             <div class="ant-dettagli-contenuto"></div>
           </div>
         </div>
       </div>
       <div class="ant-azioni">
         <button class="btn btn-pieno" id="inizia" type="button"></button>
-        <a class="btn btn-linea" id="apri" href="#">Scopri di più</a>
+        <a class="btn btn-linea" id="apri" href="#">Aprender más</a>
       </div>
     </div>`;
   const corpo = card.querySelector(".ant-corpo");
@@ -66,7 +66,7 @@ const Anteprima = (() => {
 
   function aggiornaPulsante() {
     const aperta = !dettagli.hidden;
-    $("ant-piu-testo").textContent = (aperta ? "Meno su " : "Di più su ") + nomeCitta;
+    $("ant-piu-testo").textContent = (aperta ? "Menos sobre " : "Más sobre ") + nomeCitta;
     piu.querySelector(".ant-freccia").textContent = affiancata() ? "←" : aperta ? "↑" : "↓";
   }
 
@@ -88,7 +88,7 @@ const Anteprima = (() => {
   function ora(fuso) {
     const adesso = new Date();
     const scarto = zona => {
-      const parti = new Intl.DateTimeFormat("it-IT", {
+      const parti = new Intl.DateTimeFormat("es-ES", {
         timeZone: zona, hour: "2-digit", minute: "2-digit", hourCycle: "h23",
       }).formatToParts(adesso);
       const ore = parti.find(p => p.type === "hour").value;
@@ -98,7 +98,7 @@ const Anteprima = (() => {
     const locale = scarto(fuso);
     const qui = scarto(Intl.DateTimeFormat().resolvedOptions().timeZone);
     const diff = (locale.minuti - qui.minuti + 2160) % 1440 - 720;
-    if (diff === 0) return { confronto: "Stessa ora tua", hhmm: locale.hhmm };
+    if (diff === 0) return { confronto: "La misma hora que en Italia", hhmm: locale.hhmm };
     const ore = Math.floor(Math.abs(diff) / 60), minuti = Math.abs(diff) % 60;
     const durata = [ore === 1 ? "Un'ora" : ore && ore + " ore", minuti === 1 ? "1 minuto" : minuti && minuti + " minuti"]
       .filter(Boolean).join(" e ");
@@ -109,7 +109,7 @@ const Anteprima = (() => {
     try {
       const { confronto, hhmm } = ora(fuso);
       $("ant-fuso").textContent = confronto;
-      $("ant-ora").textContent = "ora sono le " + hhmm;
+      $("ant-ora").textContent = "Ahora son las siguientes: " + hhmm;
       $("ant-orario").hidden = false;
       $("ant-contesto").hidden = false;
     } catch (_) { $("ant-orario").hidden = true; }
@@ -135,11 +135,11 @@ const Anteprima = (() => {
     const voci = testo(dato?.riga).toLowerCase().split(/\s*(?:·|,|\be\b)\s*/);
     const mezzi = [
       ["metro", /^metro(?:politana)?$/],
-      ["tram", /^(?:tram\b|metro leggera$)/],
-      ["bus", /^(?:auto)?bus\b/]
+      ["tram", /^(?:tranvía\b|metro ligero$)/],
+      ["bus", /^(?:autobús|bus)\b/]
     ].filter(([, regola]) => voci.some(voce => regola.test(voce))).map(([nome]) => nome);
     if (!mezzi.length) return "";
-    return riquadro("Ti muovi così", `<span class="ant-mezzi">${mezzi.map(icona).join("")}</span>`, elenco.format(mezzi));
+    return riquadro("Cómo moverte", `<span class="ant-mezzi">${mezzi.map(icona).join("")}</span>`, elenco.format(mezzi));
   }
 
   function quartieri(dato) {
@@ -149,7 +149,7 @@ const Anteprima = (() => {
       return testo(nome) ? `<li class="ant-riga">${icona("quartiere")}
         <strong>${esc(testo(nome))}</strong>${testo(carattere) ? `<span>${esc(testo(carattere))}</span>` : ""}</li>` : "";
     }).join("");
-    return righe ? `<section class="ant-quartieri"><h3 class="ant-etichetta">Dove vivono gli studenti</h3>
+    return righe ? `<section class="ant-quartieri"><h3 class="ant-etichetta">Dónde viven los estudiantes</h3>
       <ul>${righe}</ul></section>` : "";
   }
 
@@ -157,7 +157,7 @@ const Anteprima = (() => {
     const disponibili = Object.entries(stagioni).filter(([chiave]) => Number.isFinite(medie[chiave]));
     if (!disponibili.length) return "";
     return `<section class="ant-clima" aria-label="Clima">
-      <div class="selettore ant-stagioni" role="tablist" aria-label="Stagione">
+      <div class="selettore ant-stagioni" role="tablist" aria-label="Temporada">
         ${disponibili.map(([chiave, nome]) => `<button type="button" id="ant-tab-${chiave}" role="tab"
           data-stagione="${chiave}" aria-selected="false" aria-controls="ant-stagione" tabindex="-1">${nome}</button>`).join("")}
       </div>
@@ -166,10 +166,10 @@ const Anteprima = (() => {
   }
 
   function fraseStagione(gradi) {
-    if (gradi < 8) return "Cappotto, sciarpa e ombrello sempre in borsa.";
-    if (gradi < 14) return "Giornate fresche: si vive a strati.";
-    if (gradi <= 20) return "Clima mite, ma tieni una felpa per la sera.";
-    return "Fa caldo: vestiti leggeri e acqua sempre con te.";
+    if (gradi < 8) return "Abrigo, bufanda y paraguas siempre en la bolsa.";
+    if (gradi < 14) return "Días frescos: se vive en capas.";
+    if (gradi <= 20) return "Clima suave, pero guarda una sudadera por la noche.";
+    return "Hace calor: ropa ligera y agua siempre contigo.";
   }
 
   function mostraStagione(tab, spostaFocus = false) {
@@ -192,8 +192,8 @@ const Anteprima = (() => {
 
   function stagioneIniziale() {
     const periodo = testo(Contesto.leggi().periodo).toLowerCase();
-    if (periodo.startsWith("anno intero")) return "autunno";
-    return Object.keys(stagioni).find(chiave => periodo.startsWith(chiave)) ?? "inverno";
+    if (periodo.startsWith("curso completo")) return "autunno";
+    return Object.keys(stagioni).find(chiave => periodo.startsWith(stagioni[chiave].toLowerCase())) ?? "inverno";
   }
 
   function espandi(aperta) {
@@ -225,11 +225,11 @@ const Anteprima = (() => {
     const fontePilota = (dato, stato) => ({
       verification_status: stato, periodo: dato.periodo, fonte: { nome: dato.fonte },
     });
-    const costoPilota = dato => ({ ...fontePilota(dato, "estimated"), value: dato.valore, unit: "EUR/mese" });
+    const costoPilota = dato => ({ ...fontePilota(dato, "estimated"), value: dato.valore, unit: "EUR/mes" });
     const affitto = pilota ? costoPilota(pilota.affitto) : scheda?.costi?.affitto_stanza_condivisa;
     const resto = pilota ? costoPilota(pilota.spese_studente) : scheda?.costi?.costo_vita_senza_affitto;
-    const soldi = conFonte(costo(affitto, "La tua stanza", "al mese, in appartamento condiviso"), "Affitto della stanza", affitto) +
-      conFonte(costo(resto, "Il resto del mese", "spesa, trasporti e uscite"), "Spese senza affitto", resto);
+    const soldi = conFonte(costo(affitto, "Tu habitación", "por mes, en apartamento compartido"), "Alquiler de la habitación", affitto) +
+      conFonte(costo(resto, "Los demás gastos del mes", "compra, transporte y planes"), "Gastos sin alquiler", resto);
     $("ant-numeri").innerHTML = soldi;
     $("ant-numeri").hidden = !soldi;
 
@@ -237,34 +237,34 @@ const Anteprima = (() => {
     const locale = disponibile(lingue) ? testo(lingue?.etichetta).toLowerCase() : "";
     const corsi = lingue?.corsi ?? scheda?.lingua_corsi;
     const linguaCorsi = disponibile(corsi) ? testo(corsi?.etichetta ?? corsi).toLowerCase() : "";
-    $("scelta-lingua").textContent = locale ? "Si parla " + locale : "";
-    $("ant-corsi").textContent = linguaCorsi ? (linguaCorsi === locale ? "anche nei corsi" : "corsi in " + linguaCorsi) : "";
+    $("scelta-lingua").textContent = locale ? "Se habla " + locale : "";
+    $("ant-corsi").textContent = linguaCorsi ? (linguaCorsi === locale ? "también en las clases" : "clases en " + linguaCorsi) : "";
     $("ant-corsi").hidden = !locale || !linguaCorsi;
     $("ant-lingue").hidden = !locale;
     $("ant-contesto").hidden = !locale && $("ant-orario").hidden;
-    conFonte(locale, "Lingua della città", lingue);
-    conFonte(locale && linguaCorsi, "Lingua dei corsi", corsi);
+    conFonte(locale, "Lengua de la ciudad", lingue);
+    conFonte(locale && linguaCorsi, "Lengua de los cursos", corsi);
     if (scheda?.fonti?.includes("geonames")) {
-      conFonte(citta.paese, $("ant-orario").hidden ? "Paese" : "Paese e fuso orario", { source_id: "geonames" });
+      conFonte(citta.paese, $("ant-orario").hidden ? "País" : "País y zona horaria", { source_id: "geonames" });
     }
 
     const climaPilota = pilota?.clima;
     const clima = climaPilota ? fontePilota(climaPilota, climaPilota.stato === "ufficiale" ? "official" : "verified") :
       scheda?.climaStagioni;
     medie = climaPilota ? medieStagionali(climaPilota) : disponibile(clima) ? clima?.temperatura_media_c ?? {} : {};
-    const riquadroClima = conFonte(riquadroStagioni(), "Temperature medie stagionali", clima);
+    const riquadroClima = conFonte(riquadroStagioni(), "Temperatura media estacional", clima);
     const pratiche = scheda?.pratiche;
     const vita = pratiche?.vita_erasmus;
     const conteggio = disponibile(vita) ? /^\s*(\d+)\s+università\b/.exec(testo(vita?.testo))?.[1] : undefined;
     const universita = conteggio === undefined ? citta.universita : Number(conteggio);
-    const cartaErasmus = Number.isFinite(universita) ? riquadro("Non sarai solo", cifra(numero.format(universita)), "università Erasmus") : "";
-    const info = conFonte(cartaErasmus, "Università Erasmus", conteggio === undefined
+    const cartaErasmus = Number.isFinite(universita) ? riquadro("Hay más gente de Erasmus", cifra(numero.format(universita)), "Universidad Erasmus") : "";
+    const info = conFonte(cartaErasmus, "Universidad Erasmus", conteggio === undefined
       ? { source_id: "eche_2026", verification_status: "estimated" } : vita) +
-      conFonte(trasporti(pratiche?.trasporti), "Trasporti", pratiche?.trasporti);
-    const zone = conFonte(quartieri(pratiche?.quartieri_studenti), "Quartieri degli studenti", pratiche?.quartieri_studenti);
+      conFonte(trasporti(pratiche?.trasporti), "Transporte", pratiche?.trasporti);
+    const zone = conFonte(quartieri(pratiche?.quartieri_studenti), "Cuarteles de estudiantes", pratiche?.quartieri_studenti);
     const elencoFonti = fonti.length ? `<div class="ant-fonti">
       <a href="#ant-elenco-fonti" aria-expanded="false" aria-controls="ant-elenco-fonti">
-        ${icona("info")}<span>Fonti e affidabilità dei dati</span></a>
+        ${icona("info")}<span>Fuentes y fiabilidad de los datos</span></a>
       <ul id="ant-elenco-fonti" hidden>${fonti.join("")}</ul></div>` : "";
 
     contenutoDettagli.innerHTML = riquadroClima + (info ? `<div class="ant-griglia">${info}</div>` : "") + zone + elencoFonti;
@@ -281,7 +281,7 @@ const Anteprima = (() => {
     contenutoDettagli.replaceChildren();
     $("scelta-paese").textContent = citta.paese;
     $("scelta-nome").textContent = citta.nome;
-    $("inizia").textContent = "Scegli " + citta.nome;
+    $("inizia").textContent = "Elige " + citta.nome;
     $("apri").href = "destinazione.html?id=" + encodeURIComponent(citta.id);
     if (citta.fuso) {
       const aggiorna = () => aggiornaOra(citta.fuso);

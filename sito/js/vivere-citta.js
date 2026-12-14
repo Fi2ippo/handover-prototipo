@@ -37,14 +37,14 @@ const VivereCitta = (() => {
     if (scelta === "1" || scelta === "anno") {
       const anno = annoAccademico || annoPeriodo || annoDati;
       return { anno, mese: 8, durata: scelta === "1" ? 5 : 10,
-        titolo: scelta === "1" ? `1° semestre ${anno}/${String(anno + 1).slice(-2)}` : `Anno intero ${anno}/${String(anno + 1).slice(-2)}` };
+        titolo: scelta === "1" ? `1.er semestre ${anno}/${String(anno + 1).slice(-2)}` : `Curso completo ${anno}/${String(anno + 1).slice(-2)}` };
     }
     if (scelta === "2") {
       const anno = annoAccademico ? annoAccademico + 1 : annoPeriodo || annoDati;
-      return { anno, mese: 1, durata: 5, titolo: `2° semestre ${anno}` };
+      return { anno, mese: 1, durata: 5, titolo: `2.º semestre ${anno}` };
     }
-    if (/^Autunno\b/i.test(periodo) || /^Anno intero\b/i.test(periodo)) {
-      return { anno: annoPeriodo || annoDati, mese: 8, durata: /^Autunno\b/i.test(periodo) ? 5 : 10, titolo: periodo };
+    if (/^Otoño\b/i.test(periodo) || /^Curso completo\b/i.test(periodo)) {
+      return { anno: annoPeriodo || annoDati, mese: 8, durata: /^Otoño\b/i.test(periodo) ? 5 : 10, titolo: periodo };
     }
     if (/^Primavera\b/i.test(periodo)) {
       return { anno: annoPeriodo || annoDati, mese: 1, durata: 5, titolo: periodo };
@@ -53,7 +53,7 @@ const VivereCitta = (() => {
     const autunno = meseDati === 0 || meseDati >= 8;
     const anno = annoDati - Number(meseDati === 0), mese = autunno ? 8 : 1;
     return { anno, mese, durata: Math.max(5, meseDati - mese + 1), predefinito: true,
-      titolo: autunno ? `1° semestre ${anno}/${String(anno + 1).slice(-2)}` : `2° semestre ${anno}` };
+      titolo: autunno ? `1.er semestre ${anno}/${String(anno + 1).slice(-2)}` : `2.º semestre ${anno}` };
   }
 
   function riquadroData(evento) {
@@ -76,9 +76,9 @@ const VivereCitta = (() => {
 
   function calendario(dati, periodo, eventi) {
     return `<div class="vivere-card-testa vivere-testa-semestre">
-      <h3 class="mondo-etichetta">1 · Il tuo semestre</h3>
+      <h3 class="mondo-etichetta">1 · Tu semestre</h3>
       <p>${esc(periodo.predefinito && dati.titolo_destra ? dati.titolo_destra : periodo.titolo)}</p>
-      ${eventi.length ? '<button class="vivere-azione" type="button" data-scarica-calendario>+ aggiungi al mio calendario</button>' : ""}
+      ${eventi.length ? '<button class="vivere-azione" type="button" data-scarica-calendario>+ añadir a mi calendario</button>' : ""}
     </div>
     ${eventi.length ? `<ul class="vivere-feste">${eventi.map(evento => `
       <li style="--vivere-colore:${colore(evento.colore)}">
@@ -89,7 +89,7 @@ const VivereCitta = (() => {
           <p class="vivere-nota">${esc(evento.testo)}</p>
           ${evento.etichetta ? `<span class="vivere-festa-tipo">${esc(evento.etichetta)}</span>` : ""}
         </div>
-      </li>`).join("")}</ul>` : '<p class="mondo-nota">Nessun evento in calendario per questo periodo.</p>'}
+      </li>`).join("")}</ul>` : '<p class="mondo-nota">No hay eventos en el calendario para este período.</p>'}
     ${dati.fonte ? fonte(dati.fonte) : ""}`;
   }
 
@@ -109,7 +109,7 @@ const VivereCitta = (() => {
       }
       return risultato;
     }
-    const righe = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//HANDOVER//Calendario Erasmus//IT", "CALSCALE:GREGORIAN"];
+    const righe = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//HANDOVER//Calendario Erasmus//ES", "CALSCALE:GREGORIAN"];
     eventi.forEach(evento => {
       const fine = daIso(evento.al);
       fine.setUTCDate(fine.getUTCDate() + 1);
@@ -163,25 +163,25 @@ const VivereCitta = (() => {
       fascia?.nome && fascia.orario && Number.isFinite(fascia.da) && Number.isFinite(fascia.a) && fascia.a > fascia.da);
     if (!dati.titolo || !fasce.length) return "";
     return `<article class="mondo-vetro vivere-card vivere-card-giornata">
-      <h3 class="mondo-etichetta">2 · La giornata</h3>
+      <h3 class="mondo-etichetta">2 · El día</h3>
       <p class="vivere-strumento-titolo">${esc(dati.titolo)}</p>
       <div class="vivere-giornata">${orologio(fasce)}
         <ul>${fasce.map(fascia => `<li style="--vivere-colore:${colore(fascia.colore)}">
           <div><b>${esc(fascia.nome)}</b><p>${esc(fascia.orario)}</p></div>
         </li>`).join("")}</ul>
       </div>
-      <p class="vivere-fonte">${esc(dati.nota || "Orari tipici, non regole")}${dati.prova ? " · " + bollino("di prova") : ""}</p>
+      <p class="vivere-fonte">${esc(dati.nota || "Horarios típicos, no reglas")}${dati.prova ? " · " + bollino("de prueba") : ""}</p>
     </article>`;
   }
 
   function biglietto(dati) {
     return `<article class="mondo-vetro vivere-card">
       <h3 class="mondo-etichetta">3 · Gratis</h3>
-      <p class="vivere-strumento-titolo">Il Museo Picasso non lo paghi</p>
+      <p class="vivere-strumento-titolo">El Museo Picasso no le paga</p>
       <div class="vivere-biglietto">
-        <span class="vivere-biglietto-lato" aria-hidden="true"><span>INGRESSO</span></span>
+        <span class="vivere-biglietto-lato" aria-hidden="true"><span>ENTRADA</span></span>
         <div class="vivere-biglietto-corpo">
-          <p class="mondo-etichetta">${esc(dati.luogo)}</p><p class="vivere-biglietto-titolo">Biglietto d'ingresso</p>
+          <p class="mondo-etichetta">${esc(dati.luogo)}</p><p class="vivere-biglietto-titolo">Boleto de entrada</p>
           <dl>${dati.righe.map(([perChi, quando]) => `<div><dt>${esc(perChi)}</dt><dd>${esc(quando)}</dd></div>`).join("")}</dl>
           <p class="vivere-biglietto-timbro"><span>GRATIS</span></p>
         </div>
@@ -197,10 +197,10 @@ const VivereCitta = (() => {
     const minima = Math.min(...ore.map(voce => voce.gradi));
     const ampiezza = Math.max(...ore.map(voce => voce.gradi)) - minima;
     return `<article class="mondo-vetro vivere-card">
-      <h3 class="mondo-etichetta">4 · Il terral</h3>
+      <h3 class="mondo-etichetta">4 · El terral</h3>
       <p class="vivere-strumento-titolo">${esc(dati.titolo)}</p>
       <div class="vivere-terral">
-        <div class="vivere-terral-testa"><b>${esc(dati.citta || citta.nome)}</b><span>⚠ terral</span></div>
+        <div class="vivere-terral-testa"><b>${esc(dati.citta || citta.nome)}</b><span>□ Terral</span></div>
         <div class="vivere-temperatura"><b>${dati.massima}°</b><span>${esc(dati.salita)}</span></div>
         <ul class="vivere-terral-ore">${ore.map(({ ora, gradi }) => {
           const altezza = ampiezza ? Math.round(15 + 55 * (gradi - minima) / ampiezza) : 70;
@@ -210,7 +210,7 @@ const VivereCitta = (() => {
           </li>`;
         }).join("")}</ul>
       </div>
-      <p class="vivere-nota">${esc(dati.testo)}${dati.esempio ? ' <span class="vivere-esempio-terral">Ore e gradi di esempio.</span>' : ""}</p>
+      <p class="vivere-nota">${esc(dati.testo)}${dati.esempio ? ' <span class="vivere-esempio-terral">Horas y grados de ejemplo.</span>' : ""}</p>
       ${dati.fonte ? fonte(dati.fonte) : ""}
     </article>`;
   }
@@ -220,7 +220,7 @@ const VivereCitta = (() => {
     if (!frasi.length) return "";
     return `<article class="mondo-vetro vivere-card vivere-dizionario">
       <div class="vivere-card-testa">
-        <h3 class="mondo-etichetta">5 · Parla come loro</h3>
+        <h3 class="mondo-etichetta">5 · Habla como ellos</h3>
         ${sottotitolo ? `<p>${esc(sottotitolo)}</p>` : ""}
       </div>
       <ul class="vivere-parole">${frasi.map(({ dove, prima, parola, dopo, significato, nota, colore: accento }) => `
@@ -245,7 +245,7 @@ const VivereCitta = (() => {
     function gruppo({ sezione, piatti }) {
       return `<section class="vivere-menu-gruppo"><h3>— ${esc(sezione)} —</h3><ul>${piatti.map(piatto => `<li>
         <div class="vivere-piatto-testa"><b lang="es">${esc(piatto.nome)}</b>
-          ${piatto.consigliato ? '<span class="vivere-consigliato">Il più consigliato</span>' : ""}
+          ${piatto.consigliato ? '<span class="vivere-consigliato">El más recomendado</span>' : ""}
           <i aria-hidden="true"></i><em>${esc(piatto.quando)}</em></div>
         <p>${esc(piatto.descrizione)} <span>· ${esc(piatto.dove)}</span></p>
       </li>`).join("")}</ul></section>`;
@@ -253,14 +253,14 @@ const VivereCitta = (() => {
     const numero = sezioni.reduce((n, sezione) => n + sezione.piatti.length, 0);
     const sinistra = Math.floor(sezioni.length / 2);
     return `<section class="vivere-sezione" id="da-assaggiare" aria-labelledby="da-assaggiare-titolo">
-      ${testata("da-assaggiare", "Da assaggiare", `il menu di ${esc(citta.nome)}`, `<p class="vivere-destra">${numero} cose da ordinare</p>`)}
+      ${testata("da-assaggiare", "Para probar", `el menú de ${esc(citta.nome)}`, `<p class="vivere-destra">${numero} Cosas que ordenar</p>`)}
       <div class="vivere-menu">
-        <header><p lang="es">${esc(citta.nome)}</p><b>La carta</b><p>cosa ordinare, quando e dove</p></header>
+        <header><p lang="es">${esc(citta.nome)}</p><b>La carta</b><p>qué pedir, cuándo y dónde</p></header>
         <div class="vivere-menu-colonne">
           <div>${sezioni.slice(0, sinistra).map(gruppo).join("")}</div>
           <div>${sezioni.slice(sinistra).map(gruppo).join("")}</div>
         </div>
-        <p class="vivere-menu-piede">A destra la stagione giusta · sotto, dove lo mangiano gli studenti</p>
+        <p class="vivere-menu-piede">A la derecha la temporada correcta · abajo, donde los estudiantes se lo comen</p>
       </div>
     </section>`;
   }
@@ -287,7 +287,7 @@ const VivereCitta = (() => {
       ${dataAgenda(dal, al)}
       <div class="vivere-gita-testo">
         ${gita?.festa ? `<p class="vivere-gita-festa" style="--vivere-colore:${colore(evento?.colore)}">${esc(gita.festa)}</p>` : ""}
-        ${!gita ? '<p class="vivere-gita-libera">libero</p>' : gita.tipo === "gruppo" ? `
+        ${!gita ? '<p class="vivere-gita-libera">libre</p>' : gita.tipo === "gruppo" ? `
           <div class="vivere-gita-gruppo">
             <span class="vivere-gita-w" aria-hidden="true">W</span>
             <div${dettagli}><b>${esc(gita.titolo)}</b><p>${[come, gita.extra].filter(Boolean).map(esc).join(" · ")}</p></div>
@@ -296,7 +296,7 @@ const VivereCitta = (() => {
           <div class="vivere-gita-idea">
             <span${dettagli}><i>idea:</i> <b>${esc(gita.titolo)}</b></span>
             <p>${esc(come)}</p>
-            <button class="vivere-azione" type="button" data-gita="${indice}" aria-pressed="false">+ salva</button>
+            <button class="vivere-azione" type="button" data-gita="${indice}" aria-pressed="false">+ guardar</button>
           </div>`}
       </div>
     </li>`;
@@ -328,13 +328,13 @@ const VivereCitta = (() => {
 
   function agenda(citta, dati, gruppo, uscite) {
     return `<section class="vivere-sezione" id="nel-weekend" aria-labelledby="nel-weekend-titolo">
-      ${testata("nel-weekend", "Nel weekend", esc(dati.agenda_sottotitolo || `l'agenda delle gite da ${citta.nome}`),
-        gruppo ? '<a class="vivere-destra" href="#gruppo">Apri il gruppo →</a>' : "")}
+      ${testata("nel-weekend", "El fin de semana", esc(dati.agenda_sottotitolo || `la agenda de excursiones de ${citta.nome}`),
+        gruppo ? '<a class="vivere-destra" href="#gruppo">Abrir grupo →</a>' : "")}
       <div class="vivere-agenda" id="vivere-pagine"></div>
       <p class="nascosto" aria-live="polite" id="vivere-agenda-periodo"></p>
       <div class="vivere-agenda-piede">
-        ${uscite.some(({ gita }) => gita.tipo === "gruppo") ? `<p>${pallino("#25D366")} gite del gruppo WhatsApp · ${bollino("di prova")}</p>` : ""}
-        <p><i>idea:</i> weekend liberi, da salvare</p>
+        ${uscite.some(({ gita }) => gita.tipo === "gruppo") ? `<p>${pallino("#25D366")} excursiones del grupo de WhatsApp · ${bollino("de prueba")}</p>` : ""}
+        <p><i>idea:</i> Fin de semana libres, para salvar</p>
         ${dati.agenda_nota ? `<p class="vivere-agenda-nota">${esc(dati.agenda_nota)}</p>` : ""}
       </div>
     </section>`;
@@ -359,14 +359,14 @@ const VivereCitta = (() => {
     const carta = lista(dati.menu).filter(sezione => sezione?.sezione && lista(sezione.piatti).length);
     const invito = document.querySelector("#gruppo a.mondo-whatsapp")?.getAttribute("href");
     const gruppo = document.getElementById("gruppo")
-      ? { href: invito || "#gruppo", testo: invito ? "Partecipa" : "Entra nel gruppo" } : null;
+      ? { href: invito || "#gruppo", testo: invito ? "Partecipa" : "Entra en el grupo" } : null;
     const meseDati = `${dati.agenda_mese_iniziale ?? ""}-01`;
     const riferimento = daIso(Contesto.dataValida(meseDati) ? meseDati
       : ricorrenze[0]?.dal ?? uscite[0]?.dal ?? `${new Date().getFullYear()}-02-01`);
 
     sezioni.innerHTML = `${ricorrenze.length || strumenti.length || parole ? `
       <section class="vivere-sezione" id="come-un-local" aria-labelledby="come-un-local-titolo">
-        ${testata("come-un-local", "Come un local", "quello che chi vive qui sa, e nessuno ti spiega")}
+        ${testata("come-un-local", "Como la gente de aquí", "lo que los que viven aquí saben, y nadie te lo explica")}
         <div class="vivere-local">
           ${ricorrenze.length ? '<article class="mondo-vetro vivere-card vivere-semestre"></article>' : ""}
           ${strumenti.length ? `<div class="vivere-strumenti"${strumenti.length < 3 ? ' data-parziale' : ""}>${strumenti.join("")}</div>` : ""}
@@ -389,7 +389,7 @@ const VivereCitta = (() => {
     function aggiornaSalvataggi(stato) {
       pagine?.querySelectorAll("[data-gita]").forEach(bottone => {
         const salvata = Contesto.gitaSalvata(citta.id, dati.agenda[bottone.dataset.gita], stato);
-        bottone.textContent = salvata ? "✓ salvata" : "+ salva";
+        bottone.textContent = salvata ? "Se ha salvado" : "+ guardar";
         bottone.setAttribute("aria-pressed", String(salvata));
       });
     }
@@ -399,7 +399,7 @@ const VivereCitta = (() => {
       meseCorrente = Math.max(primoMese, Math.min(ultimoVisibile(), meseCorrente));
       const unaPagina = schermoPiccolo.matches || primoMese === ultimoMese;
       const successivo = meseCorrente + (unaPagina ? 1 : 2);
-      const nomeAdiacente = indice => nomeMese(meseBreve(daMese(indice))).toLocaleLowerCase("it");
+      const nomeAdiacente = indice => nomeMese(meseBreve(daMese(indice))).toLocaleLowerCase("es-ES");
       const prima = `<button type="button" data-mese-agenda="-1"${meseCorrente === primoMese ? " disabled" : ""}>‹ ${nomeAdiacente(meseCorrente - 1)}</button>`;
       const dopo = `<button type="button" data-mese-agenda="1"${meseCorrente >= ultimoVisibile() ? " disabled" : ""}>${nomeAdiacente(successivo)} ›</button>`;
       const anelli = '<div class="vivere-anelli" aria-hidden="true">' + "<span></span>".repeat(9) + "</div>";

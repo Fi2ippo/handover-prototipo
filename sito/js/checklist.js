@@ -10,11 +10,11 @@ const Checklist = (() => {
     prossimo: lista.find(v => !fatta(v, fatti)),
   });
   const barra = ({ fatte, totale }) => `<progress class="percorso-avanza" value="${fatte}" max="${totale}"
-    aria-label="${fatte} cose fatte su ${totale}"></progress>`;
+    aria-label="${fatte} cosas hechas sobre ${totale}"></progress>`;
 
   function casella(voce, fatta) {
     return `<button class="percorso-spunta" type="button" data-spunta="${esc(voce.id)}"
-      aria-pressed="${Boolean(fatta)}" aria-label="Segna come fatto: ${esc(voce.titolo)}">
+      aria-pressed="${Boolean(fatta)}" aria-label="Marcar como hecho: ${esc(voce.titolo)}">
       <span aria-hidden="true">${fatta ? "✓" : ""}</span>
     </button>`;
   }
@@ -25,18 +25,18 @@ const Checklist = (() => {
       <button class="tappa-testa" type="button" id="${id}-testa" aria-expanded="${aperta}" aria-controls="${id}">
         <span class="tappa-numero" aria-hidden="true" ${numero || completata ? "" : "hidden"}>${completata ? "✓" : numero ?? ""}</span>
         <span class="tappa-titolo">${esc(voce.titolo)}</span>
-        <span class="tappa-quando">${completata ? "Fatto" : esc(voce.quando || "")}</span>
+        <span class="tappa-quando">${completata ? "Hecho" : esc(voce.quando || "")}</span>
         <span class="tappa-freccia" aria-hidden="true">⌄</span>
       </button>
       <div class="tappa-corpo" id="${id}" role="region" aria-labelledby="${id}-testa"${aperta ? "" : " hidden"}>
         ${voce.descrizione ? `<p>${esc(voce.descrizione)}</p>` : ""}
-        ${voce.passi?.length || voce.link ? `<details class="come"><summary>Come si fa</summary>
+        ${voce.passi?.length || voce.link ? `<details class="come"><summary>Cómo se hace</summary>
           ${voce.passi?.length ? `<ol>${voce.passi.map(passo => `<li>${esc(passo)}</li>`).join("")}</ol>` : ""}
           ${voce.link ? `<p><a href="${esc(voce.link.href)}">${esc(voce.link.testo)}</a></p>` : ""}
         </details>` : ""}
         <div class="adesso-azioni">
-          <button class="fatto" type="button" data-conferma-tappa aria-pressed="${completata}">${completata ? "Fatto ✓" : "L'ho fatto"}</button>
-          <div class="fonte">${voce.fonte ? `<span>${esc(voce.fonte)}</span>` : ""}<span class="preparati-prova">di prova</span></div>
+          <button class="fatto" type="button" data-conferma-tappa aria-pressed="${completata}">${completata ? "Hecho ✓" : "Hecho"}</button>
+          <div class="fonte">${voce.fonte ? `<span>${esc(voce.fonte)}</span>` : ""}<span class="preparati-prova">de prueba</span></div>
         </div>
       </div>
     </li>`;
@@ -84,9 +84,9 @@ const Checklist = (() => {
           riga.classList.toggle("fatta", completata);
           cerchio.hidden = !numero && !completata;
           cerchio.textContent = completata ? "✓" : numero ?? "";
-          data.textContent = completata ? "Fatto" : voce.quando || "";
+          data.textContent = completata ? "Hecho" : voce.quando || "";
           conferma.setAttribute("aria-pressed", String(completata));
-          conferma.textContent = completata ? "Fatto ✓" : "L'ho fatto";
+          conferma.textContent = completata ? "Hecho ✓" : "Hecho";
         }
       });
       aggiornaAvanzamento(stato(voci, fatti));
@@ -119,7 +119,7 @@ const Checklist = (() => {
       const seguenti = [...voci.slice(indice + 1), ...voci.slice(0, indice)];
       aperta = completata ? stato(seguenti, fatti).prossimo?.id : id;
       Contesto.spunta(id, completata);
-      annuncio.textContent = completata ? "Fatto: " + voce.titolo : "Da fare: " + voce.titolo;
+      annuncio.textContent = completata ? "Fatto: " + voce.titolo : "Pendiente: " + voce.titolo;
       const { testa } = elementi.get(aperta || id);
       testa.focus({ preventScroll: true });
       mostraIntestazione(testa);

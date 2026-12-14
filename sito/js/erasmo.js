@@ -15,11 +15,11 @@
 
   const partenza = document.createElement("button");
   partenza.type = "button";
-  partenza.setAttribute("aria-label", "Chiedi a Erasmo");
+  partenza.setAttribute("aria-label", "Pregúntale a Erasmo");
   partenza.setAttribute("aria-haspopup", "dialog");
   partenza.setAttribute("aria-controls", "erasmo-dialogo");
   partenza.innerHTML = `<span class="erasmo-ritratto"><img src="${avatar}" alt=""></span>
-    <span class="erasmo-etichetta"><span class="erasmo-invito">Chiedi a </span>Erasmo</span>`;
+    <span class="erasmo-etichetta"><span class="erasmo-invito">Pregúntale a </span>Erasmo</span>`;
   const ritratto = partenza.querySelector("img");
   function posizionaPulsante() {
     partenza.classList.toggle("erasmo-riposo", telefono.matches);
@@ -40,11 +40,11 @@
     <section class="erasmo-card" aria-labelledby="erasmo-titolo">
       <header class="erasmo-testa">
         <b id="erasmo-titolo">Erasmo</b>
-        <span class="erasmo-sottotitolo">risponde con i racconti e le fonti</span>
+        <span class="erasmo-sottotitolo">responde con las experiencias y las fuentes</span>
         <span class="erasmo-contesto"></span>
-        <button class="erasmo-chiudi" type="button" aria-label="Chiudi Erasmo">✕</button>
+        <button class="erasmo-chiudi" type="button" aria-label="Cerrar Erasmo">✕</button>
       </header>
-      <div class="erasmo-scroll" tabindex="0" aria-label="Conversazione con Erasmo">
+      <div class="erasmo-scroll" tabindex="0" aria-label="Conversación con Erasmo">
         <div class="erasmo-messaggi"></div>
         <div class="erasmo-ricerca" role="status" hidden></div>
         <div class="erasmo-suggerimenti"></div>
@@ -55,14 +55,14 @@
     <div class="erasmo-binario">
       <form class="erasmo-barra">
         <img class="erasmo-avatar-barra" src="${avatar}" alt="">
-        <label class="nascosto" for="erasmo-domanda">Domanda a Erasmo</label>
+        <label class="nascosto" for="erasmo-domanda">Pregunta a Erasmo</label>
         <input id="erasmo-domanda" name="domanda" maxlength="500" autocomplete="off" enterkeyhint="send" required>
-        <button class="erasmo-invia" type="submit" aria-label="Invia domanda">
+        <button class="erasmo-invia" type="submit" aria-label="Enviar solicitud">
           <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3M4 9l6-6 6 6"/></svg>
         </button>
       </form>
     </div>
-    <p class="erasmo-avvertenza">Erasmo risponde con i racconti e le fonti di HANDOVER · può sbagliare, controlla sempre le fonti</p>`;
+    <p class="erasmo-avvertenza">Erasmo responde con las experiencias y las fuentes de HANDOVER · puede equivocarse, siempre controla las fuentes</p>`;
   corpo.append(modale);
 
   const $ = selettore => modale.querySelector(selettore);
@@ -85,33 +85,33 @@
     return { ...stato, pagina, tappa: Contesto.tappa(stato), idMeta: Contesto.idCitta(meta),
       meta: leggiCitta(Contesto.idCitta(meta)) || "Málaga",
       universita: stato.bando?.nomeBreve || stato.bando?.universita || stato.origine.split(" — ")[0] || "IULM",
-      facolta: stato.bando?.facolta || stato.bando?.corso || stato.origine.split(" — ")[1] || "Ingegneria",
-      sede: stato.bando?.citta || leggiCitta(stato.bando?.partenza) || "Padova" };
+      facolta: stato.bando?.facolta || stato.bando?.corso || stato.origine.split(" — ")[1] || "Ingeniería",
+      sede: stato.bando?.citta || leggiCitta(stato.bando?.partenza) || "Padua" };
   }
 
   function aggiornaIntestazione() {
     const c = contestoDomanda();
     const { account, usate, limite } = Contesto.usoErasmo();
     let etichetta = c.meta;
-    if (pagina === "index") etichetta = account ? `${usate} domande di oggi su ${limite}` : `${usate} domande di prova su ${limite}`;
+    if (pagina === "index") etichetta = account ? `${usate} preguntas de hoy sobre ${limite}` : `${usate} preguntas de prueba sobre ${limite}`;
     if (pagina === "shaker") {
       const n = c.shaker.citta.length;
-      etichetta = n === 0 ? "Confronta le mete" : n === 1 ? "La tua meta" : `Le tue ${n} mete`;
+      etichetta = n === 0 ? "Compara los destinos" : n === 1 ? "Tu destino" : `Tus ${n} destinos`;
     }
     if (pagina === "preparati") {
-      etichetta = "Preparati";
+      etichetta = "Prepárate";
       Contesto.percorso().then(dati => {
         const stato = Contesto.leggi();
         const aggiunti = Contesto.compitiErasmo(pagina, stato.meta || "es-malaga");
         const { prossimo } = Checklist.stato([...dati.preparati.flatMap(gruppo => gruppo.compiti), ...aggiunti], stato.fatti);
-        $(".erasmo-contesto").textContent = prossimo ? "Il prossimo passo: " + prossimo.titolo.replace(/^Firma il /, "") : "Preparati";
+        $(".erasmo-contesto").textContent = prossimo ? "El siguiente paso: " + prossimo.titolo.replace(/^Firma el /, "") : "Prepárate";
       }).catch(() => {});
     }
     if (pagina === "vivi") {
       const giorni = Contesto.giorniDaArrivo(c);
-      if (c.partenza && giorni >= 0) etichetta = `Sei a ${c.meta} da ${giorni} ${giorni === 1 ? "giorno" : "giorni"}`;
+      if (c.partenza && giorni >= 0) etichetta = `Llevas ${giorni} ${giorni === 1 ? "día" : "días"} en ${c.meta}`;
     }
-    if (pagina === "torna") etichetta = "Il tuo racconto";
+    if (pagina === "torna") etichetta = "Tu experiencia";
     $(".erasmo-contesto").textContent = etichetta;
   }
 
@@ -119,9 +119,9 @@
     const { account, usate, limite } = Contesto.usoErasmo();
     campo.readOnly = usate >= limite && !inCorso;
     campo.placeholder = campo.readOnly
-      ? (account ? "Hai usato le domande di oggi…" : "Crea l'account per continuare…")
-      : dialogo.length ? "Scrivi un'altra domanda…"
-        : pagina === "index" ? "Chiedi a Erasmo: dove andare, quanto costa…" : "Chiedi a Erasmo: documenti, casa, Málaga…";
+      ? (account ? "Usaste las preguntas de hoy..." : "Crear una cuenta para continuar...")
+      : dialogo.length ? "Escribe otra pregunta."
+        : pagina === "index" ? "Pregúntale a Erasmo dónde ir, cuánto cuesta..." : "Pregúntale a Erasmo: documentos, casa, Málaga...";
     invia.disabled = campo.readOnly || inCorso;
   }
 
@@ -156,12 +156,12 @@
     const { account, usate, limite } = Contesto.usoErasmo();
     if (usate < limite || inCorso) spazioQuota.replaceChildren();
     else if (account) {
-      spazioQuota.textContent = "Hai usato tutte le 20 domande di oggi. Puoi continuare domani.";
+      spazioQuota.textContent = "Usaste las 20 preguntas de hoy, puedes continuar mañana.";
     } else if (!spazioQuota.firstElementChild) {
       spazioQuota.innerHTML = `<div class="erasmo-account">
-        <b>Ti è piaciuto? Crea il tuo account per continuare a chiedermi cose.</b>
-        <button class="erasmo-crea-account" type="button" data-apri-account>Crea account</button>
-        <button class="erasmo-tardi" type="button">Più tardi · puoi continuare a usare il sito anche senza account</button>
+        <b>Crea tu cuenta para seguir preguntándome cosas.</b>
+        <button class="erasmo-crea-account" type="button" data-apri-account>Crear cuenta</button>
+        <button class="erasmo-tardi" type="button">Más tarde · puedes seguir usando el sitio incluso sin cuenta</button>
       </div>`;
       $(".erasmo-tardi").addEventListener("click", () => chiudi());
     }
@@ -175,14 +175,14 @@
     const c = Contesto.leggi();
     for (const bottone of messaggi.querySelectorAll("[data-meta]")) {
       const presente = c.shaker.citta.includes(bottone.dataset.meta);
-      bottone.textContent = presente ? "Nel confronto ✓" : "+ Al confronto";
+      bottone.textContent = presente ? "En la comparación " : "+ Comparando";
       bottone.disabled = presente || c.shaker.citta.length >= Contesto.massimoMete;
       bottone.setAttribute("aria-pressed", String(presente));
     }
     for (const bottone of messaggi.querySelectorAll("[data-completa]")) {
       const fatto = Boolean(c.fatti[bottone.dataset.completa]);
       bottone.disabled = fatto;
-      bottone.textContent = fatto ? "Fatto ✓" : "Segna come fatto ✓";
+      bottone.textContent = fatto ? "Hecho ✓" : "Marcar como hecho ✓";
     }
     for (const bottone of messaggi.querySelectorAll("[data-aggiunta-erasmo]")) {
       const { aggiuntaErasmo: id, tappa, meta } = bottone.dataset;
@@ -332,7 +332,7 @@
       if (risposta.escludi?.some(contiene)) continue;
       if (risposta.meta && contesto.idMeta !== risposta.meta && !contiene("malaga") && !contiene("teatinos")) continue;
       const punteggio = risposta.parole.reduce((somma, parola) => somma + (contiene(parola)
-        ? parola.includes(" ") ? 3 : parola.length >= 7 && !["trasporti", "registrazione"].includes(parola) ? 2 : 1
+        ? parola.includes(" ") ? 3 : parola.length >= 7 && !["transporte", "registro"].includes(parola) ? 2 : 1
         : 0), 0);
       if (punteggio < 2) continue;
       const totale = punteggio + (risposta.pagine.includes(contesto.pagina) ? .25 : 0);
@@ -348,8 +348,8 @@
     }
     if (!migliore) return {
       id: "ignoto", cerca: { fonti: 0, racconti: 0 }, fonti: [],
-      testo: "Su questo non ho trovato una fonte sicura. Meglio chiedere all'ufficio per gli studenti in arrivo della UMA.",
-      azioni: [{ testo: "Scrivi all'ufficio →", tipo: "apri", valore: dati?.ufficio || "mailto:incoming@uma.es" }]
+      testo: "No encontré una fuente segura en eso, así que pregúntale a la oficina de estudiantes de la UMA.",
+      azioni: [{ testo: "Escribe a la oficina →", tipo: "apri", valore: dati?.ufficio || "mailto:incoming@uma.es" }]
     };
     return { ...migliore, testo: migliore.testo.replace(/\{(\w+)\}/g, (_, chiave) => contesto[chiave] || "") };
   }
@@ -384,7 +384,7 @@
   function testoRisposta(testo, id) {
     function formato(frase) {
       return esc(frase).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
-        .replace(/ *\[(\d+)\]/g, (_, n) => `<a class="erasmo-citazione" href="#erasmo-fonte-${id}-${n}" aria-label="Fonte ${n}">${n}</a>`);
+        .replace(/ *\[(\d+)\]/g, (_, n) => `<a class="erasmo-citazione" href="#erasmo-fonte-${id}-${n}" aria-label="Fuente ${n}">${n}</a>`);
     }
     const righe = testo.split("\n");
     if (righe.length > 1 && righe.slice(1).every(riga => /^\d+\. /.test(riga))) {
@@ -404,7 +404,7 @@
   function statoRicerca(cerca, finita) {
     rigaRicerca.hidden = false;
     rigaRicerca.classList.toggle("erasmo-cercato", finita);
-    rigaRicerca.innerHTML = `<span aria-hidden="true"></span>${finita ? "Ho cercato" : "Cerco"} in ${cerca.fonti} ${cerca.fonti === 1 ? "fonte ufficiale" : "fonti ufficiali"} e ${cerca.racconti} ${cerca.racconti === 1 ? "racconto" : "racconti"}${finita ? "" : "…"}`;
+    rigaRicerca.innerHTML = `<span aria-hidden="true"></span>${finita ? "He buscado" : "Estoy buscando"} in ${cerca.fonti} ${cerca.fonti === 1 ? "Fuente oficial" : "fuentes oficiales"} e ${cerca.racconti} ${cerca.racconti === 1 ? "experiencia" : "experiencias"}${finita ? "" : "…"}`;
     barra.classList.toggle("erasmo-sta-cercando", !finita);
     fondo();
   }
@@ -415,14 +415,14 @@
     riga.className = "erasmo-risposta";
     const fonti = risposta.fonti.map((fonte, i) => `
       <a class="erasmo-fonte" id="erasmo-fonte-${numero}-${i + 1}" href="${esc(linkSicuro(fonte.link))}" target="_blank" rel="noopener">
-        <span class="erasmo-numero">${i + 1}</span><span class="erasmo-tipo" data-tipo="${esc(fonte.tipo)}">${esc(fonte.tipo)}</span>
+        <span class="erasmo-numero">${i + 1}</span><span class="erasmo-tipo" data-tipo="${esc(fonte.tipo)}">${esc({ dati: "Datos", ufficiale: "Oficial", racconto: "Experiencia" }[fonte.tipo] ?? fonte.tipo)}</span>
         <span class="erasmo-fonte-testo"><b>${esc(fonte.titolo)}</b><small>${esc(fonte.dettaglio)}</small></span><span aria-hidden="true">↗</span>
       </a>`).join("");
     riga.innerHTML = `<span class="erasmo-autore" aria-hidden="true"><img src="${avatar}" alt=""></span>
       <div class="erasmo-risposta-corpo">
         <div class="erasmo-bolla"></div>
         ${risposta.bozze ? '<div class="erasmo-bozza"></div>' : ""}
-        ${fonti ? '<div class="erasmo-fonti"><b>Fonti</b>' + fonti + '</div>' : ""}
+        ${fonti ? '<div class="erasmo-fonti"><b>Fuentes</b>' + fonti + '</div>' : ""}
         ${risposta.mete ? '<div class="erasmo-mete"></div>' : ""}
         ${risposta.azioni.length ? '<div class="erasmo-azioni"></div>' : ""}
       </div>`;
@@ -435,8 +435,8 @@
       scheda.innerHTML = `<div class="erasmo-meta-foto"><img alt="" src="img/citta/${esc(meta.id)}/copertina.jpg">
         <span>${esc(meta.etichetta)}</span></div>
         <div class="erasmo-meta-testo"><b>${esc(meta.nome)}</b><small>${esc(meta.paese)}</small>
-          <p><b>${esc(meta.prezzo)}</b> al mese · ${esc(meta.temperature)}</p>
-          <button type="button" data-meta="${esc(meta.id)}">+ Al confronto</button></div>`;
+          <p><b>${esc(meta.prezzo)}</b> al mes · ${esc(meta.temperature)}</p>
+          <button type="button" data-meta="${esc(meta.id)}">+ Comparando</button></div>`;
       scheda.querySelector("button").addEventListener("click", () => Contesto.aggiungiMetaConfronto(meta.id));
       mete.append(scheda);
     }
@@ -585,9 +585,9 @@
       bottone.hidden = true;
       const conferma = document.createElement("div");
       conferma.className = "erasmo-conferma";
-      conferma.innerHTML = `<span aria-hidden="true">✓</span><div role="status"><b>Aggiunto alle tue cose da fare</b>
+      conferma.innerHTML = `<span aria-hidden="true">✓</span><div role="status"><b>Añadido a tus tareas</b>
         <small>${esc(nomeTappa(valore.tappa))} · «${esc(valore.sezione)}» · ${esc(valore.titolo)}</small></div>
-        <button type="button">Annulla</button>`;
+        <button type="button">Cancelar</button>`;
       rigaUtente(azione.testo, " erasmo-utente-scelta");
       const scelta = messaggi.lastElementChild;
       messaggi.append(conferma);

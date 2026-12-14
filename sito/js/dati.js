@@ -1,25 +1,26 @@
 /* Formati, attribuzioni e stati condivisi da anteprima e pagina città. */
 const Dati = (() => {
-  const mancante = "Dato non ancora disponibile";
+  const mancante = "Dato pendiente";
   const stati = {
-    official: "ufficiale",
-    verified: "verificato",
-    estimated: "stima",
-    experience_based: "racconti",
-    unverified: "da verificare",
+    official: "oficial",
+    verified: "verificado",
+    estimated: "estimación",
+    experience_based: "experiencias",
+    unverified: "pendiente de comprobar",
     unavailable: mancante,
   };
   const mesi = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"];
-  const nomiMesi = ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto",
-    "Settembre", "Ottobre", "Novembre", "Dicembre"];
-  const formatoNumero = new Intl.NumberFormat("it-IT");
-  const formatoIntero = new Intl.NumberFormat("it-IT", { useGrouping: "always", maximumFractionDigits: 0 });
+  const nomiMesi = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto",
+    "Septiembre", "Octubre", "Noviembre", "Diciembre"];
+  const formatoNumero = new Intl.NumberFormat("es-ES");
+  const formatoIntero = new Intl.NumberFormat("es-ES", { useGrouping: "always", maximumFractionDigits: 0 });
   const euroInteri = valore => formatoIntero.format(valore) + " €";
   const gradiInteri = valore => formatoIntero.format(valore).replace("-", "−");
   const esc = (valore) => String(valore ?? "").replace(/[&<>"']/g, c =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const nomeMese = (mese) => nomiMesi[mesi.indexOf(mese)];
-  const periodoEche = "Elenco aggiornato al 24/09/2026";
+  const meseCorto = (mese) => nomeMese(mese)?.slice(0, 3).toLowerCase();
+  const periodoEche = "Lista actualizada al 24/09/2026";
 
   function medieStagionali(clima) {
     const { temperatura_massima_c: massime, temperatura_minima_c: minime } = clima;
@@ -53,11 +54,11 @@ const Dati = (() => {
     const voce = dato.fonte ?? registro?.get(dato.source_id);
     const periodo = dato.reference_period ?? dato.periodo;
     const consultazione = dato.consultata ?? voce?.consultata;
-    const riferimento = periodo ?? (consultazione ? "Consultata il " + consultazione : "");
+    const riferimento = periodo ?? (consultazione ? "Consultado el " + consultazione : "");
     const titolo = [voce?.nome, riferimento && !voce?.nome?.toLowerCase().includes(riferimento.toLowerCase()) ? riferimento : ""]
       .filter(Boolean).join(" · ");
     const url = urlSicuro(voce?.url);
-    const etichetta = nomeFonte && voce?.nome ? esc(voce.nome) : "Fonte";
+    const etichetta = nomeFonte && voce?.nome ? esc(voce.nome) : "Fuente";
     const fonte = url ? `<a href="${esc(url)}" title="${esc(titolo)}" aria-label="${esc(titolo)}">${etichetta}</a>` : esc(titolo);
     return stato || fonte ? `<small class="ant-num-cosa">${[stato, fonte].filter(Boolean).join(" · ")}</small>` : "";
   }
@@ -68,7 +69,7 @@ const Dati = (() => {
     const [unita, periodo] = dato.unit.split("/");
     const valuta = unita === "EUR" ? "€" : unita;
     const valore = typeof dato.value === "number" ? formatoNumero.format(dato.value) : dato.value;
-    return [valore, valuta, periodo ? "/ " + periodo : ""].filter(Boolean).join(" ");
+    return [valore, valuta, periodo ? "al " + periodo : ""].filter(Boolean).join(" ");
   }
 
   function conteggio(citta, registro) {
@@ -85,17 +86,17 @@ const Dati = (() => {
       ${metadati({ ...consigli, periodo: clima.periodo }, registro)}`;
   }
 
-  const datoInArrivo = "dato in arrivo";
-  const orari = { PT: "−1 ora", IE: "−1 ora", GB: "−1 ora", UK: "−1 ora",
-    GR: "+1 ora", FI: "+1 ora", EE: "+1 ora", LV: "+1 ora",
-    LT: "+1 ora", RO: "+1 ora", BG: "+1 ora", CY: "+1 ora" };
+  const datoInArrivo = "Dato pendiente";
+  const orari = { PT: "−1 hora", IE: "−1 hora", GB: "−1 hora", UK: "−1 hora",
+    GR: "+1 hora", FI: "+1 hora", EE: "+1 hora", LV: "+1 hora",
+    LT: "+1 hora", RO: "+1 hora", BG: "+1 hora", CY: "+1 hora" };
 
   function costo(valore, valuta = "EUR") {
     return Number.isFinite(valore) ? { valore, valuta } : null;
   }
 
   function costiMensili(scheda, pilota) {
-    const daScheda = dato => dato?.verification_status !== "unavailable" && dato?.unit?.endsWith("/mese")
+    const daScheda = dato => dato?.verification_status !== "unavailable" && dato?.unit?.endsWith("/mes")
       ? costo(dato.value, dato.unit.split("/")[0]) : null;
     const affitto = costo(pilota?.affitto?.valore) ?? daScheda(scheda?.costi?.affitto_stanza_condivisa);
     const spese = costo(pilota?.spese_studente?.valore) ?? daScheda(scheda?.costi?.costo_vita_senza_affitto);
@@ -110,8 +111,8 @@ const Dati = (() => {
   }
 
   function periodoMeteo(periodo) {
-    if (periodo === "Non lo so ancora") return mesi;
-    if (/^Anno intero\b/i.test(periodo)) return [...mesi.slice(8), ...mesi.slice(0, 6)];
+    if (periodo === "Aún no lo sé") return mesi;
+    if (/^Curso completo\b/i.test(periodo)) return [...mesi.slice(8), ...mesi.slice(0, 6)];
     if (/^Primavera\b/i.test(periodo)) return mesi.slice(1, 6);
     return [...mesi.slice(8), "gen"];
   }
@@ -136,7 +137,7 @@ const Dati = (() => {
         <svg viewBox="0 0 28 ${altezza}" height="${altezza}" preserveAspectRatio="none" aria-hidden="true">
           <rect width="28" height="${altezza}" rx="4" class="mondo-temp-${tono}"/>
         </svg>
-        <span aria-hidden="true">${mese[0].toUpperCase()}</span>
+        <span aria-hidden="true">${nomeMese(mese)[0].toUpperCase()}</span>
       </div>`;
     });
     return `<div class="mondo-temperature${temperature.length > 5 ? " mondo-temperature-estese" : ""}">${colonne.join("")}</div>`;
@@ -163,9 +164,9 @@ const Dati = (() => {
   }
 
   return {
-    mancante, mesi, nomeMese, esc, metadati, misura, conteggio, valigia, formatoNumero,
+    mancante, mesi, nomeMese, meseCorto, esc, metadati, misura, conteggio, valigia, formatoNumero,
     euroInteri, gradiInteri, medieStagionali, datoInArrivo, costiMensili, importo, periodoMeteo,
     meteoSemestre, graficoTemperature, barraCosti, distanzaKm, urlSicuro,
-    oraItaliana: codice => orari[codice] ?? "stessa ora",
+    oraItaliana: codice => orari[codice] ?? "misma hora",
   };
 })();
