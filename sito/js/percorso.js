@@ -128,9 +128,9 @@
     ];
     return `<div class="mondo-contenitore">
       <section class="percorso-casa-eroe" aria-labelledby="titolo-pagina">
-        <div><a href="preparati.html?passo=casa" class="percorso-indietro">□ Prepárate</a>
+        <div><a href="preparati.html?passo=casa" class="percorso-indietro">← Prepárate</a>
           <h1 class="mondo-grande" id="titolo-pagina">Buscar alojamiento</h1>
-          <p class="mondo-intro">El paso más difícil, dicen los estudiantes. Aquí encuentras las áreas, cómo buscar y qué evitar, con los consejos de quién ha estado allí.</p>
+          <p class="mondo-intro">Según otros estudiantes, esta es la parte más difícil. Descubre en qué barrios buscar, cómo encontrar piso y qué conviene evitar.</p>
         </div>
         <div class="percorso-casa-tempo">
           <div class="mondo-vetro-leggero"><small>por lo general se busca · ejemplo</small><b>6 a 3 semanas antes</b></div>
@@ -140,7 +140,7 @@
       <section class="percorso-zone" aria-labelledby="titolo-zone">
         <div class="percorso-zone-testa"><p class="mondo-etichetta">Paso 1 <span></span> Seleccione la zona</p>
           <h2 id="titolo-zone" class="mondo-grande">Dónde vivir</h2>
-          <p>Tres zonas, tres maneras de vivir Málaga. Precio de una habitación por mes.</p>${prova}</div>
+          <p>Tres zonas, tres maneras de vivir Málaga. Precio mensual de una habitación.</p>${prova}</div>
         <img class="percorso-zone-mappa" src="img/mondo/zone-malaga.svg" alt="Mapa ilustrado con el campus en el oeste, el puerto en el centro y el mar en el sur">
         <ul>${zone.map(([zona, prezzo, testo], i) => `<li class="percorso-zona">
           <span class="percorso-zona-pin" aria-hidden="true"></span><div>
@@ -240,18 +240,18 @@
       ? `${nome} · Erasmus concluido a ${esc(mese)}${contesto.dateEsempio ? " · fecha de ejemplo" : ""}`
       : esc(mese) + " · las últimas semanas · ejemplo";
     return `<div class="torna-foto">
-        <figure><img src="${immagini}copertina.jpg" alt="Málaga dall’alto al tramonto">
+        <figure><img src="${immagini}copertina.jpg" alt="Vista de Málaga al atardecer">
           <figcaption>Foto: Willian Justen de Vasconcellos · Unsplash</figcaption></figure>
         <header class="mondo-contenitore colonna-semplice semplice-testa">
           <h1>Vuelve</h1>
-          <p>Tu Erasmus en ${nome} Te quedan tres cosas.</p>
+          <p>Tu Erasmus en ${nome} está a punto de terminar. Te quedan tres cosas.</p>
           <p class="torna-periodo">${riga}</p>
         </header>
       </div>
       <div class="mondo-contenitore colonna-semplice">
         <section class="blocco" aria-labelledby="titolo-compiti">
           <div class="blocco-titolo"><span class="numero ora" aria-hidden="true">1</span>
-            <h2 id="titolo-compiti">Cerrar</h2><p id="conta-compiti" aria-live="polite"></p></div>
+            <h2 id="titolo-compiti">Cierra los trámites</h2><p id="conta-compiti" aria-live="polite"></p></div>
           <ol class="tappe" id="tappe-rientro" aria-label="Pasos para la vuelta"></ol>
         </section>
         <section class="blocco" aria-labelledby="titolo-esami">
@@ -259,7 +259,7 @@
           ${esami()}
         </section>
         <section class="blocco" aria-labelledby="titolo-scrittura">
-          <div class="blocco-titolo"><span class="numero" aria-hidden="true">3</span><h2 id="titolo-scrittura">Pasa el testigo</h2></div>
+          <div class="blocco-titolo"><span class="numero" aria-hidden="true">3</span><h2 id="titolo-scrittura">Cuenta tu experiencia</h2></div>
           <form id="pubblica-racconto" class="adesso">
             <p class="adesso-quando">Tres respuestas breves</p>
             <h3>Lo que querías saber</h3>
@@ -278,15 +278,15 @@
             </div>
             <div class="firma">
               <input type="text" name="nome" aria-label="Tu nombre" autocomplete="given-name" maxlength="50" placeholder="Tu nombre">
-              <label><input type="checkbox" role="switch" name="anonimo"> Mantente anónimo</label>
+              <label><input type="checkbox" role="switch" name="anonimo"> Publicar de forma anónima</label>
               <button class="fatto" type="submit">Publicar</button>
             </div>
             <p id="racconto-esito" role="status"></p>
           </form>
         </section>
         <section class="fondo-semplice">
-          <div><h2>El círculo se cierra</h2><p>Tu historia aparecerá en la página de ${nome}Primero para los que vienen de tu universidad.</p></div>
-          <a class="mondo-vetro" href="${paginaCitta}">Revise la página de ${nome}</a>
+          <div><h2>El círculo se cierra</h2><p>Tu experiencia aparecerá en la página de ${nome}. La verán primero quienes salgan de tu universidad.</p></div>
+          <a class="mondo-vetro" href="${paginaCitta}">Vuelve a ver la página de ${nome}</a>
         </section>
       </div>`;
   }
@@ -295,7 +295,7 @@
   main.innerHTML = await viste[pagina]();
   const fondo = {
     vivi: () => Testata.fondo("Al final del semestre", "Te ayudamos a cerrar los papeles y a que reconozcas las asignaturas.",
-      { etichetta: "Siguiente: Volver →", href: "torna.html", tappa: "torna" }),
+      { etichetta: "Siguiente: Vuelve →", href: "torna.html", tappa: "torna" }),
   };
   if (fondo[pagina]) main.insertAdjacentHTML("beforeend", `<section class="percorso-fondo">${fondo[pagina]()}</section>`);
   main.append(annuncio);
@@ -402,7 +402,7 @@
       }
       testi.forEach(testo => { testo.value = ""; });
       aggiornaAnteprima();
-      const messaggio = risposte.length === 1 ? "Cuento guardado" : `${risposte.length} cuentos guardados`;
+      const messaggio = risposte.length === 1 ? "Experiencia guardada" : `${risposte.length} experiencias guardadas`;
       esito.innerHTML = `${messaggio} en este navegador. <a href="${paginaCitta}#racconti">Leer en la página de ${nome} →</a>`;
     });
     window.dispatchEvent(new Event("handover:percorso-pronto"));

@@ -157,8 +157,8 @@
   const contesto = Contesto.leggi();
   const fatti = [["Idioma", lingua], ["Moneda", moneta], ["Zona horaria", fuso === "misma hora" ? "como en Italia" : fuso]];
   if (aeroporto) fatti.push(["Dall'aeroporto", aeroporto, !aeroportoDocumentato]);
-  const notaCosti = speseDiProva || zoneDiProva ? "Dinero y casa: cifras de prueba" :
-    costi.affitto || costi.spese ? "Dinero y hogar: estimaciones y datos disponibles" : "Dinero y casa: datos entrante";
+  const notaCosti = speseDiProva || zoneDiProva ? "Costes y alojamiento: cifras de prueba" :
+    costi.affitto || costi.spese ? "Costes y alojamiento: estimaciones y datos disponibles" : "Costes y alojamiento: datos pendientes";
   const notaMeteo = meteoSemestre(scheda, pilota, contesto.periodo).some(t => Number.isFinite(t.massima))
     ? "Temperatura: medias indicativas" : "Temperaturas: datos entrantes";
   const haMeteo = meteoSemestre(scheda, pilota, contesto.periodo).some(t => Number.isFinite(t.massima));
@@ -249,7 +249,7 @@
     $("meteo-citta").querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true });
   });
   $("invito-gruppo")?.addEventListener("click", () => {
-    $("stato-invito").textContent = "Grupo de ensayo · convocatoria no disponible.";
+    $("stato-invito").textContent = "Grupo de prueba · invitación no disponible.";
   });
   window.addEventListener("pageshow", e => {
     if (!e.persisted) return;

@@ -98,10 +98,10 @@ const Contesto = (() => {
       c.account ||= c.erasmo?.account || null;
       c.periodo = (c.periodo || "").replace(/^(Autunno|Anno intero|Non lo so ancora)\b/, nome => periodiItaliani[nome]);
       const priorita = c.shaker?.priorita ?? shakerVuoto().priorita;
-      const preferenza = valore => preferenzeItaliane[valore] ?? valore;
+      const preferenza = valore => Object.hasOwn(preferenzeItaliane, valore) ? preferenzeItaliane[valore] : valore;
       c.shaker = { ...shakerVuoto(), ...c.shaker, priorita: { ...priorita,
         clima: preferenza(priorita.clima), sociale: preferenza(priorita.sociale),
-        lingue: priorita.lingue.map(({ lingua, livello }) => ({ lingua: preferenza(lingua), livello: preferenza(livello) })) } };
+        lingue: (priorita.lingue ?? shakerVuoto().priorita.lingue).map(({ lingua, livello }) => ({ lingua: preferenza(lingua), livello: preferenza(livello) })) } };
       if (c.casa === "Sì, ho già una sistemazione") c.casa = "Sí, ya tengo alojamiento";
       c.erasmo = { ...erasmoVuoto(), ...c.erasmo, account: c.account };
       c.modalita = c.account ? "account" : c.modalita === "prova" ? "prova" : null;

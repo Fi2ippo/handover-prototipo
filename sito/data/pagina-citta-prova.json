@@ -84,21 +84,21 @@
     ],
     "uscite": [
       {
-        "data": "Sab 11 set",
-        "titolo": "Welcome fiesta ESN",
-        "luogo": "in centro · ore 21:00",
+        "data": "Sáb. 11 sep.",
+        "titolo": "Fiesta de bienvenida de ESN",
+        "luogo": "en el centro · a las 21:00",
         "sottotitolo": "gratis · 120 inscritos"
       },
       {
-        "data": "Sab 18 set",
+        "data": "Sáb. 18 sep.",
         "titolo": "Nerja y Frigiliana",
-        "luogo": "pullman del gruppo · 1 h 20",
+        "luogo": "autobús del grupo · 1 h 20 min",
         "sottotitolo": "45 inscritos"
       },
       {
-        "data": "Sab 25 set",
+        "data": "Sáb. 25 sep.",
         "titolo": "Caminito del Rey",
-        "luogo": "pullman alle 8:00 · 1 h",
+        "luogo": "autobús a las 8:00 · 1 h",
         "sottotitolo": "31 registrados"
       }
     ],
@@ -125,12 +125,12 @@
     ],
     "uscite": [
       {
-        "data": "sabato 11 settembre",
+        "data": "Sábado 11 de septiembre",
         "titolo": "Viaje a Sintra",
         "sottotitolo": "Palacios coloridos en el bosque, en tren con el grupo"
       },
       {
-        "data": "venerdì 17 settembre",
+        "data": "Viernes 17 de septiembre",
         "titolo": "Lección de surf",
         "sottotitolo": "ondas verdaderas en Costa da Caparica, incluida la mesa"
       },
@@ -163,12 +163,12 @@
     ],
     "uscite": [
       {
-        "data": "sabato 4 settembre",
+        "data": "Sábado 4 de septiembre",
         "titolo": "Montserrat",
         "sottotitolo": "la montaña del monasterio, en tren con el grupo"
       },
       {
-        "data": "venerdì 10 settembre",
+        "data": "Viernes 10 de septiembre",
         "titolo": "Park Güell",
         "sottotitolo": "Gaudí y la ciudad de arriba"
       },
@@ -201,12 +201,12 @@
     ],
     "uscite": [
       {
-        "data": "sabato 11 settembre",
+        "data": "Sábado 11 de septiembre",
         "titolo": "Jefe Sunio",
         "sottotitolo": "el templo de Poseidón sobre el mar, en autobús"
       },
       {
-        "data": "sabato 25 settembre",
+        "data": "Sábado 25 de septiembre",
         "titolo": "Fin de semana en Egina",
         "sottotitolo": "Una hora de ferry y estás en una isla."
       },
@@ -239,12 +239,12 @@
     ],
     "uscite": [
       {
-        "data": "sabato 11 settembre",
+        "data": "Sábado 11 de septiembre",
         "titolo": "Český Krumlov",
         "sottotitolo": "el pueblo sobre el río, en autobús con el grupo"
       },
       {
-        "data": "venerdì 17 settembre",
+        "data": "Viernes 17 de septiembre",
         "titolo": "Kutná Hora",
         "sottotitolo": "la catedral gótica y la ciudad de plata"
       },
@@ -277,12 +277,12 @@
     ],
     "uscite": [
       {
-        "data": "sabato 11 settembre",
+        "data": "Sábado 11 de septiembre",
         "titolo": "Potsdam y Sanssouci",
         "sottotitolo": "palacios y jardines, en S-Bahn con el grupo"
       },
       {
-        "data": "domenica 19 settembre",
+        "data": "Domingo 19 de septiembre",
         "titolo": "Karaoke en Mauerpark",
         "sottotitolo": "el mercado del domingo y el karaoke al aire libre"
       },
@@ -315,12 +315,12 @@
     ],
     "uscite": [
       {
-        "data": "sabato 11 settembre",
+        "data": "Sábado 11 de septiembre",
         "titolo": "Museo Luisiana",
         "sottotitolo": "arte moderno sobre el mar, en tren con el grupo"
       },
       {
-        "data": "sabato 25 settembre",
+        "data": "Sábado 25 de septiembre",
         "titolo": "Castillo de Kronborg",
         "sottotitolo": "el castillo de Hamlet en Helsingør"
       },
@@ -350,12 +350,12 @@
     ],
     "uscite": [
       {
-        "data": "primo venerdì del semestre",
+        "data": "Primer viernes del semestre",
         "titolo": "Aperitivo de bienvenida",
         "sottotitolo": "Un primer encuentro entre estudiantes en {citta}"
       },
       {
-        "data": "secondo sabato del semestre",
+        "data": "Segundo sábado del semestre",
         "titolo": "Giro del centro con el grupo",
         "sottotitolo": "Un paseo entre las plazas de {citta}"
       },

@@ -57,7 +57,7 @@
         <img class="erasmo-avatar-barra" src="${avatar}" alt="">
         <label class="nascosto" for="erasmo-domanda">Pregunta a Erasmo</label>
         <input id="erasmo-domanda" name="domanda" maxlength="500" autocomplete="off" enterkeyhint="send" required>
-        <button class="erasmo-invia" type="submit" aria-label="Enviar solicitud">
+        <button class="erasmo-invia" type="submit" aria-label="Enviar pregunta">
           <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3M4 9l6-6 6 6"/></svg>
         </button>
       </form>
@@ -119,9 +119,9 @@
     const { account, usate, limite } = Contesto.usoErasmo();
     campo.readOnly = usate >= limite && !inCorso;
     campo.placeholder = campo.readOnly
-      ? (account ? "Usaste las preguntas de hoy..." : "Crear una cuenta para continuar...")
-      : dialogo.length ? "Escribe otra pregunta."
-        : pagina === "index" ? "Pregúntale a Erasmo dónde ir, cuánto cuesta..." : "Pregúntale a Erasmo: documentos, casa, Málaga...";
+      ? (account ? "Ya has usado las preguntas de hoy…" : "Crea una cuenta para continuar…")
+      : dialogo.length ? "Escribe otra pregunta…"
+        : pagina === "index" ? "Pregúntale a Erasmo dónde ir, cuánto cuesta..." : "Pregúntale a Erasmo por documentos, alojamiento, Málaga…";
     invia.disabled = campo.readOnly || inCorso;
   }
 
@@ -156,7 +156,7 @@
     const { account, usate, limite } = Contesto.usoErasmo();
     if (usate < limite || inCorso) spazioQuota.replaceChildren();
     else if (account) {
-      spazioQuota.textContent = "Usaste las 20 preguntas de hoy, puedes continuar mañana.";
+      spazioQuota.textContent = "Ya has usado las 20 preguntas de hoy. Puedes seguir mañana.";
     } else if (!spazioQuota.firstElementChild) {
       spazioQuota.innerHTML = `<div class="erasmo-account">
         <b>Crea tu cuenta para seguir preguntándome cosas.</b>
@@ -175,7 +175,7 @@
     const c = Contesto.leggi();
     for (const bottone of messaggi.querySelectorAll("[data-meta]")) {
       const presente = c.shaker.citta.includes(bottone.dataset.meta);
-      bottone.textContent = presente ? "En la comparación " : "+ Comparando";
+      bottone.textContent = presente ? "En la comparación ✓" : "+ Añadir a la comparación";
       bottone.disabled = presente || c.shaker.citta.length >= Contesto.massimoMete;
       bottone.setAttribute("aria-pressed", String(presente));
     }
@@ -404,7 +404,7 @@
   function statoRicerca(cerca, finita) {
     rigaRicerca.hidden = false;
     rigaRicerca.classList.toggle("erasmo-cercato", finita);
-    rigaRicerca.innerHTML = `<span aria-hidden="true"></span>${finita ? "He buscado" : "Estoy buscando"} in ${cerca.fonti} ${cerca.fonti === 1 ? "Fuente oficial" : "fuentes oficiales"} e ${cerca.racconti} ${cerca.racconti === 1 ? "experiencia" : "experiencias"}${finita ? "" : "…"}`;
+    rigaRicerca.innerHTML = `<span aria-hidden="true"></span>${finita ? "He buscado" : "Busco"} en ${cerca.fonti} ${cerca.fonti === 1 ? "Fuente oficial" : "fuentes oficiales"} y ${cerca.racconti} ${cerca.racconti === 1 ? "experiencia" : "experiencias"}${finita ? "" : "…"}`;
     barra.classList.toggle("erasmo-sta-cercando", !finita);
     fondo();
   }
@@ -436,7 +436,7 @@
         <span>${esc(meta.etichetta)}</span></div>
         <div class="erasmo-meta-testo"><b>${esc(meta.nome)}</b><small>${esc(meta.paese)}</small>
           <p><b>${esc(meta.prezzo)}</b> al mes · ${esc(meta.temperature)}</p>
-          <button type="button" data-meta="${esc(meta.id)}">+ Comparando</button></div>`;
+          <button type="button" data-meta="${esc(meta.id)}">+ Añadir a la comparación</button></div>`;
       scheda.querySelector("button").addEventListener("click", () => Contesto.aggiungiMetaConfronto(meta.id));
       mete.append(scheda);
     }

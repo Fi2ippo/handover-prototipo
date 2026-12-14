@@ -347,7 +347,7 @@
             "titolo": "Registro de ciudadanos de la UE",
             "descrizione": "Verificar documentos y cita para la inscripción · de prueba",
             "fonte": "UE",
-            "sezione": "I primi giorni"
+            "sezione": "Los primeros días"
           }
         }
       ],
@@ -371,9 +371,9 @@
       "domandaSuggerita": "Ayúdame a contar mi experiencia con el alojamiento.",
       "testo": "He preparado un borrador con lo que me has contado estos meses. Cámbialo para que suene a ti [1].",
       "bozze": {
-        "originale": "Buscad casa en Teatinos y firmad siempre un contrato escrito: yo sólo lo tenía en voz alta y el depósito me lo hicieron a la mitad. Las habitaciones las veis en directo, no sólo en videollamada.",
-        "corta": "Busquen en Teatinos, vean las habitaciones en vivo y firmen un contrato escrito. Yo no lo hice y perdí la mitad del depósito.",
-        "ironica": "En Teatinos aprendí que no es un contrato. Me costó la mitad de la fianza. Visite la habitación en vivo y haga que lo ponga todo por escrito."
+        "originale": "Busca alojamiento en Teatinos y firma siempre un contrato por escrito. Yo tenía un acuerdo de palabra y solo me devolvieron media fianza. Visita las habitaciones en persona antes de decidirte.",
+        "corta": "Busca en Teatinos, visita la habitación y firma un contrato por escrito. Yo perdí la mitad de la fianza por no hacerlo.",
+        "ironica": "En Teatinos aprendí lo que cuesta confiar en un acuerdo de palabra: media fianza. Visita la habitación y pide que quede todo por escrito."
       },
       "fonti": [
         {

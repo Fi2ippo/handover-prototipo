@@ -5,7 +5,7 @@
       "titolo_destra": "las fechas a marcar, de septiembre de 2027 a enero de 2028",
       "eventi": [
         {
-          "nome": "Ponte di Todos los Santos",
+          "nome": "Puente de Todos los Santos",
           "dal": "2027-10-30",
           "al": "2027-11-01",
           "quando": "Del 30 de octubre al 1 de noviembre",
@@ -14,7 +14,7 @@
           "testo": "tres días libres para el primer viaje largo"
         },
         {
-          "nome": "Luci di calle Larios",
+          "nome": "Alumbrado de calle Larios",
           "dal": "2027-11-26",
           "al": "2027-11-26",
           "quando": "Viernes 26 de noviembre (fecha indicativa)",
@@ -23,7 +23,7 @@
           "testo": "se encienden las luces de Navidad en el centro"
         },
         {
-          "nome": "Ponte di dicembre",
+          "nome": "Puente de diciembre",
           "dal": "2027-12-04",
           "al": "2027-12-08",
           "quando": "Del 4 al 8 de diciembre",
@@ -32,7 +32,7 @@
           "testo": "Constitución e Inmaculada: cinco días casi libres"
         },
         {
-          "nome": "Navidad e Reyes",
+          "nome": "Navidad y Reyes",
           "dal": "2027-12-18",
           "al": "2028-01-06",
           "quando": "Del 18 de diciembre al 6 de enero",
@@ -47,14 +47,14 @@
       "titolo": "Se come tarde, se sale muy tarde.",
       "fasce": [
         {
-          "nome": "Colazione",
+          "nome": "Desayuno",
           "da": 9,
           "a": 10,
           "orario": "9:00 – 10:00",
           "colore": "#F2B705"
         },
         {
-          "nome": "Pranzo",
+          "nome": "Comida",
           "da": 14.5,
           "a": 16,
           "orario": "14:30 – 16:00",
@@ -68,7 +68,7 @@
           "colore": "#3B6FD8"
         },
         {
-          "nome": "Si esce",
+          "nome": "Salir",
           "da": 24.5,
           "a": 27,
           "orario": "00:30 – 3:00",
@@ -161,7 +161,7 @@
         "prima": "Estoy ",
         "parola": "guarnío",
         "dopo": ".",
-        "significato": "Cansado muerto.",
+        "significato": "Muerto de cansancio.",
         "nota": "después de una noche alrededor",
         "colore": "#7B5CD6"
       },
@@ -187,11 +187,11 @@
     "parole_fonte": "espressioni malagueñe raccolte da Matador Network e Vozpópuli",
     "menu": [
       {
-        "sezione": "Dal mare",
+        "sezione": "Del mar",
         "piatti": [
           {
             "nome": "Espeto de sardinas",
-            "descrizione": "Sardinas apuñaladas en una caña y horneadas en la brasa, en la playa.",
+            "descrizione": "Sardinas ensartadas en una caña y asadas a la brasa en la playa.",
             "quando": "De mayo a septiembre",
             "dove": "chiringuitos de El Palo y Pedregalejo",
             "consigliato": true
@@ -249,7 +249,7 @@
         ]
       },
       {
-        "sezione": "Da bere",
+        "sezione": "Para beber",
         "piatti": [
           {
             "nome": "Vino dulce de Málaga",
@@ -264,7 +264,7 @@
     "agenda": [
       {
         "data": "2027-09-11",
-        "titolo": "Welcome fiesta ESN",
+        "titolo": "Fiesta de bienvenida de ESN",
         "testo": "la primera noche con todo el grupo",
         "come": "en el centro · a las 21:00 horas",
         "tipo": "gruppo",
@@ -325,7 +325,7 @@
         "come": "autobuses y ferry · 3 días",
         "tipo": "gruppo",
         "extra": "inscripciones a partir de septiembre",
-        "festa": "Ponte di Todos los Santos"
+        "festa": "Puente de Todos los Santos"
       },
       {
         "data": "2027-11-06",
@@ -350,7 +350,7 @@
         "come": "a pie del centro",
         "tipo": "idea",
         "extra": "",
-        "festa": "Luci di calle Larios"
+        "festa": "Alumbrado de calle Larios"
       },
       {
         "data": "2027-12-04/2027-12-08",
@@ -359,7 +359,7 @@
         "come": "Autobús · 2 h",
         "tipo": "idea",
         "extra": "",
-        "festa": "Ponte di dicembre"
+        "festa": "Puente de diciembre"
       },
       {
         "data": "2027-12-11",

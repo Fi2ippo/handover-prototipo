@@ -75,7 +75,7 @@
         <span aria-hidden="true">${i + 1}</span>
         ${prima ? "<b>Tu primer destino</b>" : '<button class="mondo-link" type="button" data-aggiungi>+ Añadir un destino</button>'}
       </div>
-      <p class="mondo-attesa">${prima ? "Aparecer aquí tan pronto como la escribas arriba." : ""}</p>
+      <p class="mondo-attesa">${prima ? "Aparecerá aquí cuando lo añadas." : ""}</p>
       <div class="mondo-scheletro-gruppo">
         <div class="mondo-etichetta">Al mes</div>
         <div class="mondo-scheletro mondo-scheletro-cifra" aria-hidden="true"></div>
@@ -182,7 +182,7 @@
     $("sh-titolo").textContent = pieno ? `Tus ${quanti} destinos` : "¿Adónde puedes ir?";
     $("sh-intro").textContent = pieno
       ? "Las diferencias principales, ahora mismo. No hay cuestionario: si quieres, añade tus preferencias y la clasificación se ajusta a ti."
-      : "Escribe los destinos que encuentras en la proscripción de tu universidad: las ponemos en el mapa y te las comparamos ahora mismo.";
+      : "Añade los destinos que figuran en la convocatoria de tu universidad. Los verás en el mapa y podrás compararlos.";
     $("sh-azioni").hidden = !pieno;
     $("sh-apri-ricerca").disabled = quanti >= massimo;
     $("sh-apri-ricerca").setAttribute("aria-expanded", String(pieno && inserimento));
@@ -278,13 +278,13 @@
     conosciute.set("italiano", livelli.indexOf("Fluido"));
     const locale = locali.find(lingua => conosciute.get(lingua.toLowerCase()) >= livelli.indexOf("Intermedio"));
     const inglese = conosciute.get("inglés") >= livelli.indexOf("Avanzado");
-    if (esempio?.corsi_in_inglese && inglese) return risultato("Idiomas", "Inglés", "en los cursos", true);
+    if (esempio?.corsi_in_inglese && inglese) return risultato("Idiomas", "Inglés", "en clase", true);
     if (locale) return risultato("Idiomas", locale, "idioma de la ciudad", true);
     if (!locali.length || (inglese && typeof esempio?.corsi_in_inglese !== "boolean")) {
       return risultato("Idiomas", null, "Dato pendiente", false, "falta de datos sobre idiomas");
     }
     if (esempio?.corsi_in_inglese) {
-      return risultato("Idiomas", "Inglés", "en los cursos", false, "necesita al menos un inglés avanzado o un idioma intermedio de la ciudad");
+      return risultato("Idiomas", "Inglés", "en clase", false, "necesita al menos un inglés avanzado o un idioma intermedio de la ciudad");
     }
     return risultato("Idiomas", locali[0], "idioma de la ciudad", false, "necesita al menos un nivel intermedio en " + elenco.format(locali.map(l => l.toLowerCase())));
   }
@@ -343,7 +343,7 @@
     pagina.innerHTML = `
       <div class="sh-vincitrice">
         <div class="sh-risultato">
-          <p class="sh-classifica-intro">Entre los destinos de tu proscripción, la que más se parece a ti es</p>
+          <p class="sh-classifica-intro">De los destinos de tu convocatoria, el que mejor encaja contigo es</p>
           <h1 class="sh-titolo sh-vincitrice-nome ${classeNome}" tabindex="-1">${esc(nome)}.</h1>
           <p class="sh-sintesi">${prima.punti === 4 ? "Respeta tus cuatro prioridades." : `Rispetta ${prima.punti} De tus cuatro prioridades.`}</p>
           <div class="sh-carte">${prima.carte.map(carta => `

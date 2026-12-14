@@ -1,6 +1,6 @@
 /* Ripristino del prototipo dalle pagine del sito. */
 (() => {
-  const etichetta = "Azzera";
+  const etichetta = "Reiniciar";
   const conferma = "¿Seguro? Haz clic de nuevo";
   const attesa = 3000;
   const piede = document.querySelector("footer");

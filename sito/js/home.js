@@ -156,7 +156,7 @@
     $("etichetta-meta").textContent = fase === "vivi" ? "¿Dónde estás?" : fase === "torna" ? "¿Dónde has estado?" : "¿Adónde quieres ir?";
     const data = fase === "vivi" && arrivo ? " · del " + Contesto.dataLunga(arrivo) : "";
     $("riepilogo-meta").textContent = meta ? meta.nome + data + " ✓" : !faseCompilata ? "Indica primero en qué punto estás"
-      : fase === "scegli" ? "Una meta, o más metas a comparar" : "Elige la ciudad";
+      : fase === "scegli" ? "Elige un destino o compara varios" : "Elige la ciudad";
     $("apri-fase").disabled = !bando && !stato.fase && aperto !== "fase" && aperto !== "quando";
     $("apri-meta").disabled = !fase || (!stato.fase && !bozza?.pronta);
     $("cerca").disabled = bozza ? (!bozza.pronta || fase === "scegli") : !fase || !ricerca;
@@ -345,7 +345,7 @@
       const opacita = sfumaLuce(.05, -.10, s);
       document.body.style.setProperty("--opacita-cielo-notte", opacita);
       document.body.toggleAttribute("data-cielo-notte", opacita >= .5);
-      $("luce-globo").textContent = `${s < 0 ? "☾" : "☀"} Son las ${formatoOra.format(ora)} En Málaga.`;
+      $("luce-globo").textContent = `${s < 0 ? "☾" : "☀"} Son las ${formatoOra.format(ora)} en Málaga.`;
       $("luce-notte").hidden = s >= 0;
     };
     aggiornaLuce();

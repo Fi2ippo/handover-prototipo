@@ -26,7 +26,7 @@
     },
     {
       "id": "barcellona_esm_2023",
-      "nome": "Ajuntament de Barcelona – Enquesta de Serveis Municipals 2023 (lingua abituale)",
+      "nome": "Ajuntament de Barcelona – Enquesta de Serveis Municipals 2023 (idioma habitual)",
       "ente": "Ajuntament de Barcelona",
       "url": "https://naciodigital.cat/societat/catala-nomes-supera-castella-en-districte-barcelona.html",
       "consultata": "2026-11-19",
@@ -82,7 +82,7 @@
     },
     {
       "id": "csb_lv_2011",
-      "nome": "CSB Lettonia – censimento 2011, lingua usata in casa",
+      "nome": "CSB de Letonia – censo de 2011, idioma usado en casa",
       "ente": "Centrālā statistikas pārvalde",
       "url": "https://stat.gov.lv/en/statistics-themes/education/level-education/press-releases/4645-home-latvian-spoken-62-latvian",
       "consultata": "2026-11-19",
@@ -147,7 +147,7 @@
     {
       "id": "ha_q3_2026",
       "nome": "HousingAnywhere International Rent Index by City, Q3 2026 (versione italiana)",
-      "ente": "HousingAnywhere (piattaforma di affitti per studenti)",
+      "ente": "HousingAnywhere (plataforma de alquiler para estudiantes)",
       "url": "https://housinganywhere.com/it/indice-dei-prezzi-per-citta",
       "consultata": "2026-11-19",
       "licenza": "Dato citable con fuente"
@@ -170,7 +170,7 @@
     },
     {
       "id": "hk_census_2021",
-      "nome": "Hong Kong 2021 Population Census – lingua abituale",
+      "nome": "Hong Kong 2021 Population Census – idioma habitual",
       "ente": "Census and Statistics Department",
       "url": "https://en.wikipedia.org/wiki/Languages_of_Hong_Kong",
       "consultata": "2026-11-19",
@@ -186,7 +186,7 @@
     },
     {
       "id": "hsl_2026",
-      "nome": "HSL – sconto studenti in scambio",
+      "nome": "HSL – descuento para estudiantes de intercambio",
       "ente": "Helsingin seudun liikenne",
       "url": "https://www.hsl.fi/",
       "consultata": "2026-11-19",
@@ -258,7 +258,7 @@
     },
     {
       "id": "jeminforme_bxl",
-      "nome": "Jeminforme / Infor Jeunes – forbice degli affitti dei kot a Bruxelles",
+      "nome": "Jeminforme / Infor Jeunes – precios del alquiler de habitaciones para estudiantes en Bruselas",
       "ente": "Infor Jeunes",
       "url": "https://www.jeminforme.be/",
       "consultata": "2026-11-19",
@@ -434,7 +434,7 @@
     },
     {
       "id": "singstat_2020",
-      "nome": "Singapore Census of Population 2020 – lingua più usata in casa",
+      "nome": "Singapore Census of Population 2020 – idioma más usado en casa",
       "ente": "Singapore Department of Statistics",
       "url": "https://www.singstat.gov.sg/modules/infographics/-/media/Files/visualising_data/infographics/c2020/census2020.pdf",
       "consultata": "2026-11-19",
@@ -450,7 +450,7 @@
     },
     {
       "id": "sssb_2026",
-      "nome": "SSSB – affitti delle stanze in corridoio (luglio 2026)",
+      "nome": "SSSB – alquiler de habitaciones con zonas comunes (julio de 2026)",
       "ente": "Stiftelsen Stockholms Studentbostäder",
       "url": "https://sssb.se/",
       "consultata": "2026-11-19",
@@ -498,7 +498,7 @@
     },
     {
       "id": "wiki_clima",
-      "nome": "Wikipedia (en) – tabelle climatiche delle città pilota",
+      "nome": "Wikipedia (en) – tablas climáticas de las ciudades piloto",
       "ente": "Wikipedia, che cita AEMET, IPMA, CHMI, DWD, NOAA",
       "url": "https://en.wikipedia.org/",
       "consultata": "2026-11-19",

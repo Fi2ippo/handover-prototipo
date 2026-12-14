@@ -58,7 +58,7 @@
   <script>
   Contesto.destinazioni().then(lista => {
     const c = Contesto.leggi(); const d = lista.find(x => x.id === c.citta) || lista[0];
-    document.getElementById("kicker-racconti").textContent = "Racconti · " + d.nome;
+    document.getElementById("kicker-racconti").textContent = "Experiencias · " + d.nome;
     Racconti.disegna(document.getElementById("elenco-racconti"), d.id);
   });
   </script>

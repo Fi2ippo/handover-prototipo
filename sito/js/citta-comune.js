@@ -10,11 +10,11 @@ const CittaComune = (() => {
     if (partenza && partenza.id !== id && partenza.codicePaese !== citta.codicePaese) {
       const minuti = Math.round((distanzaKm(partenza, citta) / 750 + .5) * 4) * 15;
       const ore = Math.floor(minuti / 60), resto = minuti % 60;
-      notaVolo = "aprox " + (ore ? ore + "h" + (resto ? String(resto).padStart(2, "0") : "") : resto + " min") +
+      notaVolo = "✈ Aprox. " + (ore ? ore + "h" + (resto ? String(resto).padStart(2, "0") : "") : resto + " min") +
         " de vuelo desde " + partenza.nome;
       const volo = demo?.volo;
       if (volo && id === demo.meta.citta && partenza.id === demo.studente.universita.partenza) {
-        notaVolo = `✈ ${volo.andata.durata} de Bérgamo · ${volo.stato}`;
+        notaVolo = `✈ ${volo.andata.durata} de Bérgamo · ejemplo`;
       }
     }
     const vicine = destinazioni.filter(d => d.id !== id && d.id !== partenza?.id)
@@ -46,7 +46,7 @@ const CittaComune = (() => {
     const invito = Dati.urlSicuro(prova.invito);
     return `<section id="gruppo" aria-labelledby="titolo-gruppo">
       <div class="mondo-sezione-testa"><h2 class="mondo-h2" id="titolo-gruppo">${inVivi ? "Esta semana" : "El grupo de WhatsApp"}</h2>
-        <p class="mondo-nota">${inVivi ? "en el grupo" : "donde se organiza todo"}</p></div>
+        <p class="mondo-nota">${inVivi ? "en el grupo de WhatsApp" : "donde se organiza todo"}</p></div>
       <div class="mondo-chat">
         <div class="mondo-chat-testa">
           <svg aria-hidden="true" viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#25D366"/>
@@ -54,9 +54,9 @@ const CittaComune = (() => {
             <path d="m17 16 2-1 2 4-2 1c1 3 3 4 5 5l2-2 4 2-1 3c-3 3-10-2-12-6-2-3-2-5 0-6Z" fill="#075E54"/>
           </svg>
           <div><b>Erasmus ${nome} ${esc(anno)}</b>
-            <span>${Number.isFinite(prova.studenti) ? formatoNumero.format(prova.studenti) + " participantes · de ensayo" : "Grupo de ensayo"}</span>
+            <span>${Number.isFinite(prova.studenti) ? formatoNumero.format(prova.studenti) + " participantes · de prueba" : "Grupo de prueba"}</span>
           </div>
-          ${inVivi ? '<span class="percorso-chat-stato" aria-label="Estás adentro, estado de prueba">Estás dentro.</span>' : ""}
+          ${inVivi ? '<span class="percorso-chat-stato" aria-label="Estás dentro, estado de prueba">Estás dentro ✓</span>' : ""}
         </div>
         <div class="mondo-chat-messaggi">${prova.uscite.map(voce => `<article class="mondo-messaggio">
           <span>Admin del grupo</span>

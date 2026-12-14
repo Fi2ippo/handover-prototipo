@@ -49,7 +49,7 @@ const Racconti = (() => {
     velo.innerHTML = `<div class="finestra">
       <div class="finestra-testa"><span>Experiencia · ${esc(r.uniArrivo)}</span><button class="chiudi" type="button" data-chiudi aria-label="Cerrar">×</button></div>
       <div class="finestra-corpo">
-        <div class="autore"><span class="avatar grande">${esc(r.nome[0])}</span><span><b style="font-size:18px">${esc(r.nome)}</b><span>${[r.uniPartenza, r.area].filter(Boolean).map(esc).join(" · ")} → ${esc(r.uniArrivo)} · ${esc(r.periodo)}</span></span><span class="prova" style="margin-left:auto">${r.personale ? "Tu historia" : "cuento de prueba"}</span></div>
+        <div class="autore"><span class="avatar grande">${esc(r.nome[0])}</span><span><b style="font-size:18px">${esc(r.nome)}</b><span>${[r.uniPartenza, r.area].filter(Boolean).map(esc).join(" · ")} → ${esc(r.uniArrivo)} · ${esc(r.periodo)}</span></span><span class="prova" style="margin-left:auto">${r.personale ? "Tu experiencia" : "experiencia de prueba"}</span></div>
         <h2 class="h1" style="font-size:40px;margin-top:22px">“${esc(r.frase)}”</h2>
         ${r.esami ? `<div class="sezioni-racconto">
           <div class="scheda"><div class="etichetta">Presupuesto</div><div class="numero" style="font-size:44px;margin-top:8px">${r.spesa} € al mes</div><p class="grigio" style="font-size:14px;margin:8px 0 0">De los cuales: ${r.affitto} € de alquiler.</p></div>
@@ -100,9 +100,9 @@ const Racconti = (() => {
       const mostrati = opz.max ? visibili.slice(0, opz.max) : visibili;
       el.innerHTML = `<div class="filtri" role="group" aria-label="Filtrar historias">${f.map(x =>
           `<button type="button" class="filtro${x.id === attivo ? " attivo" : ""}" data-filtro="${x.id}" aria-pressed="${x.id === attivo}">${x.nome}${x.nota ? ` <small>${esc(x.nota)}</small>` : ""} <small>${x.n}</small></button>`).join("")}
-          <span class="prova" style="margin-left:auto;align-self:center">cuentos de prueba</span></div>
+          <span class="prova" style="margin-left:auto;align-self:center">experiencias de prueba</span></div>
         <div class="racconti">${mostrati.map(r => scheda(r, c)).join("")}</div>
-        ${opz.max && visibili.length > opz.max ? `<p style="margin:18px 0 0"><a class="vai" href="racconti.html">Todos los ${visibili.length} cuentos →</a></p>` : ""}`;
+        ${opz.max && visibili.length > opz.max ? `<p style="margin:18px 0 0"><a class="vai" href="racconti.html">Las ${visibili.length} experiencias →</a></p>` : ""}`;
     }
     function apri(id, dalPulsante = false) {
       const r = personali().find(x => x.id === id) ?? vetrina?.find(x => x.id === id) ?? lista.find(x => x.id === id);

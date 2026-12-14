@@ -40,7 +40,7 @@ const Preparati = (() => {
         const mancanti = numero - fatte;
         fondo.innerHTML = mancanti ? `<div><h2>${mancanti === 1 ? "Te falta 1 paso" : `Te faltan ${mancanti} pasos`}</h2>
           <p>Al llegar a ${nome}, en «Vive» te esperan los pasos de los primeros días, el grupo y los planes.</p></div>
-          <a class="mondo-vetro" href="vivi.html">Ver Vive en vista previa</a>`
+          <a class="mondo-vetro" href="vivi.html">Ver «Vive»</a>`
           : '<h2>Estás listo para irte</h2><a class="mondo-btn mondo-primario" href="vivi.html" data-avanti="vivi">Siguiente: Vive →</a>';
       },
     });

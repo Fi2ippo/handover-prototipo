@@ -175,5 +175,5 @@
    }
   }
  ],
- "nota_anteprima": "Ogni dato dell'anteprima ha uno 'stato': ufficiale (con fonte e periodo), stima, racconti, dimostrativo, da_verificare. Se un dato manca, la scheda lo dice invece di inventarlo. I campi 'filtri' preparano i filtri futuri (budget, clima, lingua) senza cambiare la ricerca."
+ "nota_anteprima": "Cada dato de la vista previa indica su estado: oficial (con fuente y periodo), estimado, basado en experiencias, de prueba o pendiente de comprobar. La ficha señala los datos pendientes. Los campos de filtros reservan el presupuesto, el clima y el idioma para posibles filtros futuros."
 }

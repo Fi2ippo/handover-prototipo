@@ -260,7 +260,7 @@ const VivereCitta = (() => {
           <div>${sezioni.slice(0, sinistra).map(gruppo).join("")}</div>
           <div>${sezioni.slice(sinistra).map(gruppo).join("")}</div>
         </div>
-        <p class="vivere-menu-piede">A la derecha la temporada correcta · abajo, donde los estudiantes se lo comen</p>
+        <p class="vivere-menu-piede">A la derecha, cuándo pedirlo. Debajo, dónde lo comen los estudiantes.</p>
       </div>
     </section>`;
   }
@@ -334,7 +334,7 @@ const VivereCitta = (() => {
       <p class="nascosto" aria-live="polite" id="vivere-agenda-periodo"></p>
       <div class="vivere-agenda-piede">
         ${uscite.some(({ gita }) => gita.tipo === "gruppo") ? `<p>${pallino("#25D366")} excursiones del grupo de WhatsApp · ${bollino("de prueba")}</p>` : ""}
-        <p><i>idea:</i> Fin de semana libres, para salvar</p>
+        <p><i>idea:</i> Fines de semana libres para guardar</p>
         ${dati.agenda_nota ? `<p class="vivere-agenda-nota">${esc(dati.agenda_nota)}</p>` : ""}
       </div>
     </section>`;

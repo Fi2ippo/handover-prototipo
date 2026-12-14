@@ -50,7 +50,7 @@ const Anteprima = (() => {
       </div>
       <div class="ant-azioni">
         <button class="btn btn-pieno" id="inizia" type="button"></button>
-        <a class="btn btn-linea" id="apri" href="#">Aprender más</a>
+        <a class="btn btn-linea" id="apri" href="#">Ver la ciudad</a>
       </div>
     </div>`;
   const corpo = card.querySelector(".ant-corpo");
@@ -109,7 +109,7 @@ const Anteprima = (() => {
     try {
       const { confronto, hhmm } = ora(fuso);
       $("ant-fuso").textContent = confronto;
-      $("ant-ora").textContent = "Ahora son las siguientes: " + hhmm;
+      $("ant-ora").textContent = "Ahora son las " + hhmm;
       $("ant-orario").hidden = false;
       $("ant-contesto").hidden = false;
     } catch (_) { $("ant-orario").hidden = true; }
@@ -139,7 +139,7 @@ const Anteprima = (() => {
       ["bus", /^(?:autobús|bus)\b/]
     ].filter(([, regola]) => voci.some(voce => regola.test(voce))).map(([nome]) => nome);
     if (!mezzi.length) return "";
-    return riquadro("Cómo moverte", `<span class="ant-mezzi">${mezzi.map(icona).join("")}</span>`, elenco.format(mezzi));
+    return riquadro("Cómo moverte", `<span class="ant-mezzi">${mezzi.map(icona).join("")}</span>`, elenco.format(mezzi.map(mezzo => ({ tram: "tranvía", bus: "autobús" }[mezzo] ?? mezzo))));
   }
 
   function quartieri(dato) {
@@ -255,13 +255,13 @@ const Anteprima = (() => {
     const riquadroClima = conFonte(riquadroStagioni(), "Temperatura media estacional", clima);
     const pratiche = scheda?.pratiche;
     const vita = pratiche?.vita_erasmus;
-    const conteggio = disponibile(vita) ? /^\s*(\d+)\s+università\b/.exec(testo(vita?.testo))?.[1] : undefined;
+    const conteggio = disponibile(vita) ? /^\s*(\d+)\s+universidad(?:es)?\b/.exec(testo(vita?.testo))?.[1] : undefined;
     const universita = conteggio === undefined ? citta.universita : Number(conteggio);
     const cartaErasmus = Number.isFinite(universita) ? riquadro("Hay más gente de Erasmus", cifra(numero.format(universita)), "Universidad Erasmus") : "";
     const info = conFonte(cartaErasmus, "Universidad Erasmus", conteggio === undefined
       ? { source_id: "eche_2026", verification_status: "estimated" } : vita) +
       conFonte(trasporti(pratiche?.trasporti), "Transporte", pratiche?.trasporti);
-    const zone = conFonte(quartieri(pratiche?.quartieri_studenti), "Cuarteles de estudiantes", pratiche?.quartieri_studenti);
+    const zone = conFonte(quartieri(pratiche?.quartieri_studenti), "Barrios de estudiantes", pratiche?.quartieri_studenti);
     const elencoFonti = fonti.length ? `<div class="ant-fonti">
       <a href="#ant-elenco-fonti" aria-expanded="false" aria-controls="ant-elenco-fonti">
         ${icona("info")}<span>Fuentes y fiabilidad de los datos</span></a>
