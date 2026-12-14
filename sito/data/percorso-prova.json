@@ -1,21 +1,21 @@
 {
-  "nota": "dati di esempio · scenario demo: IULM (Milano) → Universidad de Málaga, 1° semestre 2027/28",
+  "nota": "datos de ejemplo · escenario demo: IULM (Milán) → Universidad de Málaga, 1° semestre 2027/28",
   "preparati": [
     {
-      "titolo": "Le 5 tappe",
+      "titolo": "Los 5 pasos",
       "compiti": [
         {
           "id": "tappa-candidatura",
-          "titolo": "Candidati",
-          "quando": "entro il 26 febbraio",
+          "titolo": "Presenta tu solicitud",
+          "quando": "a más tardar el 26 de febrero",
           "scadenza": "2027-02-26",
           "fonte": "IULM",
-          "descrizione": "Leggi il bando, fai il test di lingua e invia la domanda con Málaga per prima.",
+          "descrizione": "Lee la convocatoria, haz la prueba de idioma y presenta la solicitud con Málaga como primera opción.",
           "passi": [
-            "Fai il test di lingua IULM entro il 31 ottobre, se non hai un certificato di spagnolo",
-            "A gennaio leggi il bando e cerca Málaga tra le mete",
-            "Invia la candidatura con fino a tre mete, Málaga per prima, e salva la ricevuta",
-            "A fine marzo controlla la graduatoria"
+            "Si aún no tienes un certificado de español, haz la prueba de IULM antes del 31 de octubre.",
+            "En enero, lee la convocatoria y busca Málaga entre los destinos.",
+            "Envía la solicitud con un máximo de tres destinos. Pon Málaga primero y guarda el justificante.",
+            "Consulta la lista de admitidos a finales de marzo."
           ],
           "comprende": [
             "test-lingua-iulm",
@@ -26,15 +26,15 @@
         },
         {
           "id": "tappa-borsa",
-          "titolo": "Accetta meta e borsa",
-          "quando": "aprile – giugno",
+          "titolo": "Acepta el destino y la beca",
+          "quando": "Abril - Junio",
           "scadenza": "2027-06-30",
           "fonte": "IULM · UMA",
-          "descrizione": "Firmi la borsa, circa 350 € al mese, e ti iscrivi alla Universidad de Málaga.",
+          "descrizione": "Firma el acuerdo de la beca Erasmus, de unos 350 € al mes, y matricúlate en la Universidad de Málaga.",
           "passi": [
-            "Firma l'accordo con la IULM entro il 16 aprile e tienine una copia",
-            "Aspetta l'email della UMA dopo la segnalazione della IULM",
-            "Compila il modulo online della UMA con documento e foto entro il 30 giugno"
+            "Firma el acuerdo con IULM antes del 16 de abril y guarda una copia.",
+            "Espera a que la UMA te escriba después de que IULM comunique tu selección.",
+            "Rellena el formulario en línea de la UMA con tu documento de identidad y las fotos antes del 30 de junio."
           ],
           "comprende": [
             "borsa",
@@ -44,19 +44,19 @@
         },
         {
           "id": "tappa-learning-agreement",
-          "titolo": "Scegli gli esami",
-          "quando": "entro il 15 luglio",
+          "titolo": "Elige las asignaturas",
+          "quando": "a más tardar el 15 de julio",
           "scadenza": "2027-07-15",
           "fonte": "IULM · UMA",
-          "descrizione": "Il Learning Agreement: gli esami che farai a Málaga, approvati da IULM e UMA.",
+          "descrizione": "En el Learning Agreement indicas qué asignaturas vas a cursar en Málaga. IULM y la UMA tienen que aprobarlo.",
           "passi": [
-            "Scegli gli esami della UMA",
-            "Trova le equivalenze con i tuoi esami IULM",
-            "Fallo firmare al tuo coordinatore",
-            "Poi fai il test di spagnolo online dell'UE (arriva per email)"
+            "Elige las asignaturas de la UMA.",
+            "Busca las equivalencias con tus asignaturas de IULM.",
+            "Pide a tu coordinador que firme el Learning Agreement.",
+            "Haz la prueba de español en línea de la UE cuando recibas el correo."
           ],
           "link": {
-            "testo": "Leggi come l'hanno fatto altri studenti",
+            "testo": "Lee cómo lo hicieron otros estudiantes.",
             "href": "destinazione.html#racconti"
           },
           "comprende": [
@@ -66,19 +66,19 @@
         },
         {
           "id": "tappa-casa",
-          "titolo": "Casa e viaggio",
-          "quando": "agosto",
+          "titolo": "Organiza el alojamiento y el viaje",
+          "quando": "Agosto",
           "scadenza": "2027-08-20",
           "fonte": "ESN",
-          "descrizione": "Trova casa, prenota il volo e controlla documenti e assicurazione.",
+          "descrizione": "Busca alojamiento, reserva el vuelo y revisa la documentación y el seguro.",
           "passi": [
-            "Scegli la zona, Teatinos o il Centro, e visita prima di pagare",
-            "Prenota il volo da Bergamo o Malpensa con 2 mesi di anticipo",
-            "Controlla carta d'identità e tessera sanitaria europea",
-            "Valuta un'assicurazione per infortuni e responsabilità civile"
+            "Elige entre Teatinos y el centro. Visita el alojamiento antes de pagar.",
+            "Reserva tu vuelo desde Bérgamo o Malpensa con dos meses de antelación.",
+            "Comprueba que tienes el documento de identidad y la Tarjeta Sanitaria Europea.",
+            "Valora si necesitas un seguro de accidentes y de responsabilidad civil."
           ],
           "link": {
-            "testo": "Guida alla casa a Málaga",
+            "testo": "Guía de la casa en Málaga",
             "href": "casa.html"
           },
           "comprende": [
@@ -90,18 +90,18 @@
         },
         {
           "id": "tappa-partenza",
-          "titolo": "Parti",
-          "quando": "entro il 5 settembre",
+          "titolo": "Prepara la salida",
+          "quando": "antes del 5 de septiembre",
           "scadenza": "2027-09-05",
           "fonte": "ESN",
-          "descrizione": "Le ultime cose prima del volo.",
+          "descrizione": "Lo último que tienes que hacer antes de volar.",
           "passi": [
-            "Attiva una carta senza commissioni all'estero, più una di riserva",
-            "Entra nel gruppo WhatsApp di ESN Málaga",
-            "In valigia: costume per settembre, giacca per dicembre, adattatore"
+            "Activa una tarjeta sin comisiones en el extranjero y lleva otra de repuesto.",
+            "Entra en el grupo de WhatsApp de ESN Málaga.",
+            "Mete en la maleta un bañador para septiembre, una chaqueta para diciembre y un adaptador."
           ],
           "link": {
-            "testo": "Il gruppo WhatsApp",
+            "testo": "El grupo de WhatsApp",
             "href": "vivi.html#gruppo"
           },
           "comprende": [
@@ -116,51 +116,51 @@
   "vivi": [
     {
       "id": "certificato-arrivo",
-      "titolo": "Certificato di arrivo",
-      "descrizione": "fallo firmare all'ufficio per gli studenti in arrivo della UMA, a Teatinos",
+      "titolo": "Certificado de llegada",
+      "descrizione": "Pide que te lo firmen en la oficina de la UMA para estudiantes internacionales, en Teatinos.",
       "fonte": "UMA",
       "scadenza": "2027-09-10"
     },
     {
       "id": "tessera-bus",
-      "titolo": "La tessera dei bus",
-      "descrizione": "la ricarichi e paghi meno a viaggio",
+      "titolo": "Tarjeta de autobús",
+      "descrizione": "Recárgala para pagar menos por cada viaje.",
       "fonte": "ESN",
       "scadenza": "2027-09-13"
     },
     {
       "id": "inizio-lezioni",
-      "titolo": "Primo giorno di lezione",
-      "descrizione": "Facultad de Ciencias de la Comunicación, Teatinos (data stimata)",
+      "titolo": "Primer día de clase",
+      "descrizione": "Facultad de Ciencias de la Comunicación, Teatinos (fecha estimada).",
       "fonte": "UMA",
       "scadenza": "2027-09-20"
     },
     {
       "id": "comune",
-      "titolo": "Iscriviti al comune",
-      "descrizione": "l'«empadronamiento»: serve per alcune pratiche e sconti",
+      "titolo": "Empadrónate",
+      "descrizione": "El empadronamiento te sirve para algunos trámites y descuentos.",
       "fonte": "UMA",
       "scadenza": "2027-10-01",
-      "approfondimento": "Chiedi all'ufficio per gli studenti in arrivo quali documenti portare e come prenotare l'appuntamento al comune."
+      "approfondimento": "Pregúntale a la oficina de estudiantes entrantes qué documentos traer y cómo reservar la cita en el ayuntamiento."
     },
     {
       "id": "controlla-learning-agreement",
-      "titolo": "Controlla il Learning Agreement",
-      "descrizione": "se gli orari non tornano, cambialo nelle prime settimane",
+      "titolo": "Revisa el Learning Agreement",
+      "descrizione": "Si los horarios no encajan, cambia el acuerdo durante las primeras semanas.",
       "fonte": "IULM · UMA",
       "scadenza": "2027-10-08"
     },
     {
       "id": "registrazione-ue",
-      "titolo": "Registrati come cittadino UE",
-      "descrizione": "obbligatorio se resti più di 3 mesi in Spagna",
+      "titolo": "Regístrate como ciudadano de la UE",
+      "descrizione": "Es obligatorio si te quedas más de tres meses en España.",
       "fonte": "UE",
       "scadenza": "2027-12-03"
     },
     {
       "id": "esami",
-      "titolo": "Esami di gennaio",
-      "descrizione": "prima sessione del 1° semestre (date stimate)",
+      "titolo": "Exámenes de enero",
+      "descrizione": "Primera convocatoria del primer semestre (fechas estimadas).",
       "fonte": "UMA",
       "scadenza": "2028-01-21"
     }
@@ -168,18 +168,18 @@
   "torna": [
     {
       "id": "tappa-rientro",
-      "titolo": "Prima di lasciare Málaga",
-      "quando": "entro il 28 gennaio",
+      "titolo": "Antes de salir de Málaga",
+      "quando": "a más tardar el 28 de enero",
       "scadenza": "2028-01-28",
       "fonte": "UMA · ESN",
-      "descrizione": "Fai firmare il certificato di fine periodo e organizza la riconsegna della casa.",
+      "descrizione": "Haz que firmen el certificado de fin de periodo y organiza la entrega de la casa.",
       "passi": [
-        "Scarica il modulo dalla pagina Erasmus della tua università",
-        "Portalo all'ufficio della UMA negli ultimi giorni, non prima",
-        "Manda la scansione al tuo ufficio Erasmus e tieni l'originale",
-        "Fai le foto di ogni stanza prima di consegnare le chiavi",
-        "Leggi il contatore di luce e acqua",
-        "Chiedi per scritto quando ti ridanno la caparra"
+        "Descargar el formulario desde la página Erasmus de tu universidad",
+        "Llévalo a la oficina de la UMA en los últimos días, no antes",
+        "Envía el escaneo a tu oficina Erasmus y mantén el original",
+        "Saca fotos de cada habitación antes de entregar las llaves",
+        "Leer el contador de luz y agua",
+        "Pregúntale por escrito cuando te devuelvan el depósito."
       ],
       "comprende": [
         "certificato-fine",
@@ -188,15 +188,15 @@
     },
     {
       "id": "tappa-questionario",
-      "titolo": "Questionario dell'UE",
-      "quando": "entro il 15 febbraio",
+      "titolo": "Cuestionario de la UE",
+      "quando": "a más tardar el 15 de febrero",
       "scadenza": "2028-02-15",
       "fonte": "UE",
-      "descrizione": "Compila il questionario che arriva per email per chiudere la borsa.",
+      "descrizione": "Rellena el cuestionario que te llega por correo para cerrar los trámites de la beca Erasmus.",
       "passi": [
-        "Cerca l'email della Commissione europea (EU Survey)",
-        "Compilalo appena arriva: di solito hai circa 30 giorni",
-        "Salva la conferma: serve per il saldo della borsa"
+        "Busca el correo de la Comisión Europea (EU Survey).",
+        "Rellena el cuestionario cuando te llegue. Normalmente tienes unos 30 días.",
+        "Guarda el justificante para recibir el resto de la beca Erasmus."
       ],
       "comprende": [
         "questionario-ue"
@@ -204,18 +204,18 @@
     },
     {
       "id": "tappa-riconoscimento",
-      "titolo": "Esami riconosciuti",
-      "quando": "da metà marzo",
+      "titolo": "Convalida tus asignaturas",
+      "quando": "desde mediados de marzo",
       "scadenza": "2028-03-15",
       "fonte": "UMA · IULM",
-      "descrizione": "Controlla che il Transcript arrivi alla IULM e che gli esami compaiano sul libretto.",
+      "descrizione": "Comprueba que el Transcript of Records llega a IULM y que las asignaturas aparecen en tu expediente.",
       "passi": [
-        "Controlla che la UMA abbia tutti i tuoi voti",
-        "Chiedi all'ufficio della UMA quando lo spedisce",
-        "Verifica con il tuo ufficio Erasmus che sia arrivato",
-        "Controlla le conversioni dei voti sul libretto",
-        "Se manca un esame, scrivi al tuo coordinatore",
-        "Tieni una copia del Learning Agreement firmato"
+        "Comprueba que la UMA tiene todas tus notas.",
+        "Pregunta en la oficina de la UMA cuándo enviarán el certificado.",
+        "Confirma que ha llegado a tu oficina Erasmus.",
+        "Revisa la conversión de las notas en tu expediente.",
+        "Si falta alguna asignatura, escribe a tu coordinador.",
+        "Guarda una copia del Learning Agreement firmado."
       ],
       "comprende": [
         "transcript",
@@ -226,28 +226,28 @@
   "esami": [
     {
       "aMalaga": "Creatividad Publicitaria",
-      "aMilano": "Linguaggi della pubblicità",
+      "aMilano": "Lenguajes publicitarios",
       "crediti": 6,
       "voto": "9 → 28",
       "riconosciuto": true
     },
     {
-      "aMalaga": "Comunicación Audiovisual",
-      "aMilano": "Linguaggi audiovisivi",
+      "aMalaga": "Comunicación audiovisual",
+      "aMilano": "Lenguajes audiovisuales",
       "crediti": 6,
       "voto": "8 → 27",
       "riconosciuto": true
     },
     {
       "aMalaga": "Fotografía Publicitaria",
-      "aMilano": "Laboratorio di fotografia",
+      "aMilano": "Laboratorio de fotografía",
       "crediti": 6,
       "voto": "9,5 → 30",
       "riconosciuto": true
     },
     {
       "aMalaga": "Español B1",
-      "aMilano": "Lingua spagnola",
+      "aMilano": "Lengua española",
       "crediti": 4,
       "voto": "—",
       "riconosciuto": false
@@ -256,75 +256,75 @@
   "fonti": [
     {
       "sigla": "IULM",
-      "titolo": "Il bando della tua università",
-      "descrizione": "scadenze e documenti"
+      "titolo": "La convocatoria de tu universidad",
+      "descrizione": "Plazos y documentos"
     },
     {
       "sigla": "UMA",
       "titolo": "Universidad de Málaga",
-      "descrizione": "ufficio per gli studenti in arrivo"
+      "descrizione": "oficina para los estudiantes que llegan"
     },
     {
       "sigla": "ESN",
       "titolo": "ESN Málaga",
-      "descrizione": "gruppo, eventi e primi giorni"
+      "descrizione": "grupo, eventos y primeros días"
     },
     {
       "sigla": "UE",
-      "titolo": "Erasmus+ · Commissione europea",
-      "descrizione": "regole della borsa"
+      "titolo": "Erasmus+ · Comisión Europea",
+      "descrizione": "Normas de la beca Erasmus"
     }
   ],
   "racconti": {
     "preparati": [
       {
-        "frase": "Aspettate gli orari della UMA prima di chiudere il Learning Agreement: a me due esami si sovrapponevano.",
+        "frase": "Esperen el horario de la UMA antes de cerrar el Learning Agreement: a mí dos exámenes se superponen.",
         "nome": "Marta",
         "universita": "IULM",
-        "periodo": "Autunno 2025"
+        "periodo": "Otoño 2025"
       },
       {
-        "frase": "Ho preso il volo a maggio e l'ho pagato un terzo rispetto ai miei amici.",
+        "frase": "Cogí mi vuelo en mayo y le pagué un tercio en comparación con mis amigos.",
         "nome": "Luca",
         "universita": "Padova",
-        "periodo": "Autunno 2025"
+        "periodo": "Otoño 2025"
       }
     ],
     "casa": [
       {
-        "frase": "Cercate a Teatinos, non in centro: risparmi e vai a lezione a piedi.",
+        "frase": "Busca en Teatinos, no en el centro: ahorra y camina a clase.",
         "nome": "Giulia",
         "universita": "IULM",
-        "periodo": "Autunno 2025"
+        "periodo": "Otoño 2025"
       },
       {
-        "frase": "Ho visto 5 stanze in due giorni e ho scelto quella con il terrazzo. Da lontano non l'avrei mai trovata.",
+        "frase": "Vi cinco habitaciones en dos días y elegí la que tenía terraza. Desde lejos no la habría encontrado.",
         "nome": "Sara",
         "universita": "Bologna",
-        "periodo": "Autunno 2025"
+        "periodo": "Otoño 2025"
       }
     ],
     "vivi": [
       {
-        "tema": "Amici",
-        "frase": "Il martedì il gruppo va a fare intercambio di lingua: è lì che ho conosciuto i miei amici spagnoli.",
+        "tema": "Amigos",
+        "frase": "El martes el grupo va a hacer intercambio de idioma: allí es donde conocí a mis amigos españoles.",
         "nome": "Giulia",
         "universita": "IULM",
-        "periodo": "Autunno 2025"
+        "periodo": "Otoño 2025"
       },
       {
-        "tema": "Soldi",
-        "frase": "La spesa costa meno al mercato di Atarazanas che al supermercato.",
+        "tema": "Dinero",
+        "frase": "El gasto cuesta menos en el mercado de Atarazanas que en el supermercado.",
         "nome": "Luca",
         "universita": "Padova",
-        "periodo": "Autunno 2025"
+        "periodo": "Otoño 2025"
       },
       {
-        "tema": "Casa",
-        "frase": "A dicembre di sera fa freddo in casa: portatevi un pigiama pesante.",
+        "tema": "Alojamiento",
+        "frase": "En diciembre por la noche hace frío en la casa: traigan un pijama pesado.",
         "nome": "Marta",
         "universita": "IULM",
-        "periodo": "Autunno 2025"
+        "periodo": "Otoño 2025"
       }
     ]
   },
@@ -334,14 +334,14 @@
       "credito": "Maksim Shutov · Unsplash",
       "tipo": "gita di un giorno",
       "titolo": "Caminito del Rey",
-      "descrizione": "Il sentiero sospeso nella gola, a un'ora da Málaga. Si prenota prima."
+      "descrizione": "El sendero colgado en la garganta, a una hora de Málaga."
     },
     {
       "foto": "uscita-3.jpg",
       "credito": "Susie Mullen · Unsplash",
       "tipo": "weekend",
-      "titolo": "Granada e l'Alhambra",
-      "descrizione": "Due ore di pullman. Il gruppo la organizza ogni semestre."
+      "titolo": "Granada y la Alhambra",
+      "descrizione": "El grupo lo organiza cada semestre."
     }
   ]
 }

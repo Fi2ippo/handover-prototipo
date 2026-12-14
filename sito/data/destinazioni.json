@@ -1,14 +1,14 @@
 {
- "nota": "Unica fonte per ricerca, marcatori del globo e pagine destinazione. Nome, paese, coordinate, lingua e valuta sono fatti reali; non ci sono numeri di studenti, alloggi o gruppi: arriveranno solo con dati veri.",
+ "nota": "Única fuente de búsqueda, marcadores del globo y páginas de destino. Nombre, país, coordenadas, idioma y moneda son hechos reales; no hay números de estudiantes, alojamientos o grupos: sólo llegarán con datos reales.",
  "destinazioni": [
   {
    "id": "malaga",
    "nome": "Málaga",
-   "paese": "Spagna",
+   "paese": "España",
    "codicePaese": "ES",
    "lat": 36.7213,
    "lon": -4.4214,
-   "lingua": "Spagnolo",
+   "lingua": "Español",
    "valuta": "Euro",
    "alias": [
     "Malaga",
@@ -25,15 +25,15 @@
     "fasciaBudget": "media",
     "clima": "mite",
     "lingue": [
-     "Spagnolo"
+     "Español"
     ]
    },
    "anteprima": {
-    "descrizione": "Città di mare di medie dimensioni. L'università è grande e il campus principale, Teatinos, è fuori dal centro: dove abiti cambia molto la tua giornata.",
+    "descrizione": "Ciudad de mar de tamaño medio. La universidad es grande y el campus principal, Teatinos, está fuera del centro: donde vives cambia mucho tu día.",
     "affitto": {
      "min": 350,
      "max": 480,
-     "cosa": "Stanza singola in appartamento condiviso, al mese",
+     "cosa": "Habitación individual en apartamento compartido, por mes",
      "stato": "dimostrativo",
      "fonte": null,
      "periodo": null
@@ -41,26 +41,26 @@
     "budget": {
      "min": 450,
      "max": 650,
-     "cosa": "Al mese, affitto escluso: spesa, trasporti, telefono, uscite",
+     "cosa": "Por mes, alquiler excluido: gastos, transporte, teléfono, salidas",
      "stato": "dimostrativo",
      "fonte": null,
      "periodo": null
     },
     "corsiInglese": {
-     "testo": "Soprattutto spagnolo · in inglese da verificare",
+     "testo": "Sobre todo español · en inglés a verificar",
      "stato": "da_verificare"
     },
     "vita": {
-     "testo": "Città universitaria ma non caotica. Di giorno la vita è a Teatinos, dove c'è il campus; la sera ci si sposta in centro e verso il mare. Si vive molto all'aperto.",
+     "testo": "Ciudades universitarias pero no caóticas. De día la vida está en Teatinos, donde está el campus; por la noche se viaja al centro y al mar. Se vive mucho al aire libre.",
      "stato": "dimostrativo"
     },
     "clima": {
-     "testo": "Inverni miti, primavera già calda, estate calda e secca. Piove poco, soprattutto tra novembre e marzo.",
+     "testo": "Inviernos suaves, primavera ya caliente, verano caliente y seco. Llueve poco, sobre todo entre noviembre y marzo.",
      "stato": "da_verificare"
     },
     "valigia": {
-     "primavera": "Da febbraio: giacca leggera per la sera, un maglione per casa (molti appartamenti non hanno riscaldamento), costume già da maggio.",
-     "autunno": "Da settembre: vestiti estivi fino a ottobre, poi un ombrello e qualcosa di caldo per le sere d'inverno.",
+     "primavera": "Desde febrero: chaqueta ligera para la noche, un suéter para el hogar (muchos apartamentos no tienen calefacción), disfraz ya desde mayo.",
+     "autunno": "Desde septiembre: ropa de verano hasta octubre, luego un paraguas y algo caliente para las noches de invierno.",
      "stato": "dimostrativo"
     }
    }
@@ -68,11 +68,11 @@
   {
    "id": "madrid",
    "nome": "Madrid",
-   "paese": "Spagna",
+   "paese": "España",
    "codicePaese": "ES",
    "lat": 40.4168,
    "lon": -3.7038,
-   "lingua": "Spagnolo",
+   "lingua": "Español",
    "valuta": "Euro",
    "alias": [
     "Madrid"
@@ -88,14 +88,14 @@
     "fasciaBudget": null,
     "clima": null,
     "lingue": [
-     "Spagnolo"
+     "Español"
     ]
    }
   },
   {
    "id": "barcellona",
-   "nome": "Barcellona",
-   "paese": "Spagna",
+   "nome": "Barcelona",
+   "paese": "España",
    "codicePaese": "ES",
    "lat": 41.3874,
    "lon": 2.1686,
@@ -122,12 +122,12 @@
   },
   {
    "id": "lisbona",
-   "nome": "Lisbona",
-   "paese": "Portogallo",
+   "nome": "Lisboa",
+   "paese": "Portugal",
    "codicePaese": "PT",
    "lat": 38.7223,
    "lon": -9.1393,
-   "lingua": "Portoghese",
+   "lingua": "Portugués",
    "valuta": "Euro",
    "alias": [
     "Lisbon",
@@ -142,7 +142,7 @@
     "fasciaBudget": null,
     "clima": null,
     "lingue": [
-     "Portoghese"
+     "Portugués"
     ]
    }
   },
@@ -153,7 +153,7 @@
    "codicePaese": "CZ",
    "lat": 50.0755,
    "lon": 14.4378,
-   "lingua": "Ceco",
+   "lingua": "Checo",
    "valuta": "Corona ceca",
    "alias": [
     "Prague",
@@ -170,7 +170,7 @@
     "fasciaBudget": null,
     "clima": null,
     "lingue": [
-     "Ceco"
+     "Checo"
     ]
    }
   }

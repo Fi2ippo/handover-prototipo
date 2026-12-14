@@ -1,12 +1,12 @@
 {
- "fonte": "Elenco ufficiale ECHE della Commissione europea, 24/09/2026 (solo Italia)",
- "nota": "Tutti gli istituti italiani con la Carta Erasmus per l'istruzione superiore.",
+ "fonte": "Lista oficial ECHE de la Comisión Europea, 24/09/2026 (sólo Italia)",
+ "nota": "Todos los centros italianos con la Carta Erasmus para la Educación Superior.",
  "istituti": [
   {
    "codice": "I BOLOGNA01",
    "nome": "Alma Mater Studiorum - Università di Bologna",
    "breve": "Università di Bologna",
-   "citta": "Bologna",
+   "citta": "Bolonia",
    "partenza": "it-bologna",
    "tipo": "universita"
   },
@@ -46,7 +46,7 @@
    "codice": "I PAVIA03",
    "nome": "Istituto Universitario di Studi Superiori ( I.u.s.s.) di Pavia",
    "breve": "Istituto Universitario di Studi Superiori ( I.u.s.s.) di Pavia",
-   "citta": "Pavia",
+   "citta": "Pavía",
    "partenza": "it-pavia",
    "tipo": "universita"
   },
@@ -70,7 +70,7 @@
    "codice": "I MILANO05",
    "nome": "Libera Università di Lingue e Comunicazione IULM",
    "breve": "Libera Università di Lingue e Comunicazione IULM",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "universita"
   },
@@ -126,7 +126,7 @@
    "codice": "I MILANO02",
    "nome": "Politecnico di Milano",
    "breve": "Politecnico di Milano",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "universita"
   },
@@ -134,7 +134,7 @@
    "codice": "I TORINO02",
    "nome": "Politecnico di Torino",
    "breve": "Politecnico di Torino",
-   "citta": "Torino",
+   "citta": "Turín",
    "partenza": "it-turin",
    "tipo": "universita"
   },
@@ -190,7 +190,7 @@
    "codice": "I VENEZIA01",
    "nome": "Università Ca' Foscari Venezia",
    "breve": "Università Ca' Foscari Venezia",
-   "citta": "Venezia",
+   "citta": "Venecia",
    "partenza": "it-venice",
    "tipo": "universita"
   },
@@ -214,7 +214,7 @@
    "codice": "I MILANO03",
    "nome": "Università Cattolica del Sacro Cuore",
    "breve": "Università Cattolica del Sacro Cuore",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "universita"
   },
@@ -222,7 +222,7 @@
    "codice": "I MILANO04",
    "nome": "Università Commerciale Luigi Bocconi",
    "breve": "Università Commerciale Luigi Bocconi",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "universita"
   },
@@ -318,7 +318,7 @@
    "codice": "I CAGLIAR01",
    "nome": "Università degli Studi di Cagliari",
    "breve": "Università di Cagliari",
-   "citta": "Cagliari",
+   "citta": "Cáller",
    "partenza": "it-cagliari",
    "tipo": "universita"
   },
@@ -358,7 +358,7 @@
    "codice": "I FIRENZE01",
    "nome": "Università degli Studi di Firenze",
    "breve": "Università di Firenze",
-   "citta": "Firenze",
+   "citta": "Florencia",
    "partenza": "it-florence",
    "tipo": "universita"
   },
@@ -374,7 +374,7 @@
    "codice": "I GENOVA01",
    "nome": "Università degli Studi di Genova",
    "breve": "Università di Genova",
-   "citta": "Genova",
+   "citta": "Génova",
    "partenza": "it-genoa",
    "tipo": "universita"
   },
@@ -390,7 +390,7 @@
    "codice": "I MESSINA01",
    "nome": "Università degli Studi di Messina",
    "breve": "Università di Messina",
-   "citta": "Messina",
+   "citta": "Mesina",
    "partenza": "it-messina",
    "tipo": "universita"
   },
@@ -398,7 +398,7 @@
    "codice": "I MILANO01",
    "nome": "Università degli Studi di Milano",
    "breve": "Università di Milano",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "universita"
   },
@@ -414,7 +414,7 @@
    "codice": "I NAPOLI01",
    "nome": "Università degli Studi di Napoli Federico Ii",
    "breve": "Università di Napoli Federico Ii",
-   "citta": "Napoli",
+   "citta": "Nápoles",
    "partenza": "it-naples",
    "tipo": "universita"
   },
@@ -422,7 +422,7 @@
    "codice": "I NAPOLI02",
    "nome": "Università degli Studi di Napoli l'Orientale",
    "breve": "Università di Napoli l'Orientale",
-   "citta": "Napoli",
+   "citta": "Nápoles",
    "partenza": "it-naples",
    "tipo": "universita"
   },
@@ -430,7 +430,7 @@
    "codice": "I NAPOLI03",
    "nome": "Università degli Studi di Napoli Parthenope",
    "breve": "Università di Napoli Parthenope",
-   "citta": "Napoli",
+   "citta": "Nápoles",
    "partenza": "it-naples",
    "tipo": "universita"
   },
@@ -438,7 +438,7 @@
    "codice": "I PADOVA01",
    "nome": "Università degli Studi di Padova",
    "breve": "Università di Padova",
-   "citta": "Padova",
+   "citta": "Padua",
    "partenza": "it-padova",
    "tipo": "universita"
   },
@@ -462,7 +462,7 @@
    "codice": "I PAVIA01",
    "nome": "Università degli Studi di Pavia",
    "breve": "Università di Pavia",
-   "citta": "Pavia",
+   "citta": "Pavía",
    "partenza": "it-pavia",
    "tipo": "universita"
   },
@@ -470,7 +470,7 @@
    "codice": "I PERUGIA01",
    "nome": "Università degli Studi di Perugia",
    "breve": "Università di Perugia",
-   "citta": "Perugia",
+   "citta": "Perusa",
    "partenza": "it-perugia",
    "tipo": "universita"
   },
@@ -550,7 +550,7 @@
    "codice": "I TORINO01",
    "nome": "Università degli Studi di Torino",
    "breve": "Università di Torino",
-   "citta": "Torino",
+   "citta": "Turín",
    "partenza": "it-turin",
    "tipo": "universita"
   },
@@ -574,7 +574,7 @@
    "codice": "I UDINE01",
    "nome": "Università degli Studi di Udine",
    "breve": "Università di Udine",
-   "citta": "Udine",
+   "citta": "Údine",
    "partenza": "it-udine",
    "tipo": "universita"
   },
@@ -638,7 +638,7 @@
    "codice": "I REGGIO01",
    "nome": "Università degli Studi Mediterranea di Reggio Calabria",
    "breve": "Università Mediterranea di Reggio Calabria",
-   "citta": "Reggio Calabria",
+   "citta": "Regio de Calabria",
    "partenza": "it-reggio-calabria",
    "tipo": "universita"
   },
@@ -662,7 +662,7 @@
    "codice": "I NAPOLI04",
    "nome": "Università degli Studi Suor Orsola Benincasa",
    "breve": "Università Suor Orsola Benincasa",
-   "citta": "Napoli",
+   "citta": "Nápoles",
    "partenza": "it-naples",
    "tipo": "universita"
   },
@@ -710,7 +710,7 @@
    "codice": "I VENEZIA02",
    "nome": "Università Iuav di Venezia",
    "breve": "Università Iuav di Venezia",
-   "citta": "Venezia",
+   "citta": "Venecia",
    "partenza": "it-venice",
    "tipo": "universita"
   },
@@ -718,7 +718,7 @@
    "codice": "I PERUGIA06",
    "nome": "Università per Stranieri di Perugia",
    "breve": "Università per Stranieri di Perugia",
-   "citta": "Perugia",
+   "citta": "Perusa",
    "partenza": "it-perugia",
    "tipo": "universita"
   },
@@ -742,7 +742,7 @@
    "codice": "I FIRENZE09",
    "nome": "Università Telematica degli Studi Iul",
    "breve": "Università Telematica degli Studi Iul",
-   "citta": "Firenze",
+   "citta": "Florencia",
    "partenza": "it-florence",
    "tipo": "universita"
   },
@@ -774,7 +774,7 @@
    "codice": "I NAPOLI11",
    "nome": "Università Telematica Pegaso S.R.L.",
    "breve": "Università Telematica Pegaso S.R.L.",
-   "citta": "Napoli",
+   "citta": "Nápoles",
    "partenza": "it-naples",
    "tipo": "universita"
   },
@@ -798,7 +798,7 @@
    "codice": "I MILANO15",
    "nome": "Università Vita-salute San Raffaele",
    "breve": "Università Vita-salute San Raffaele",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "universita"
   },
@@ -814,7 +814,7 @@
    "codice": "I MILANO16",
    "nome": "Università' degli Studi di Milano-bicocca",
    "breve": "Università' degli Studi di Milano-bicocca",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "universita"
   },
@@ -830,7 +830,7 @@
    "codice": "I REGGIO06",
    "nome": "Università' per Stranieri Dante Alighieri",
    "breve": "Università' per Stranieri Dante Alighieri",
-   "citta": "Reggio Calabria",
+   "citta": "Regio de Calabria",
    "partenza": "it-reggio-calabria",
    "tipo": "universita"
   },
@@ -846,7 +846,7 @@
    "codice": "I TORINO04",
    "nome": "Accademia Albertina delle Belle Arti",
    "breve": "Accademia Albertina delle Belle Arti",
-   "citta": "Torino",
+   "citta": "Turín",
    "partenza": "it-turin",
    "tipo": "altro"
   },
@@ -854,7 +854,7 @@
    "codice": "I NAPOLI13",
    "nome": "Accademia della Moda",
    "breve": "Accademia della Moda",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -870,7 +870,7 @@
    "codice": "I PERUGIA04",
    "nome": "Accademia di Belle Arti \"Pietro Vannucci",
    "breve": "Accademia di Belle Arti \"Pietro Vannucci",
-   "citta": "Perugia",
+   "citta": "Perusa",
    "partenza": "it-perugia",
    "tipo": "altro"
   },
@@ -902,7 +902,7 @@
    "codice": "I BOLOGNA03",
    "nome": "Accademia di Belle Arti di Bologna",
    "breve": "Accademia di Belle Arti di Bologna",
-   "citta": "Bologna",
+   "citta": "Bolonia",
    "partenza": "it-bologna",
    "tipo": "altro"
   },
@@ -910,7 +910,7 @@
    "codice": "I MILANO08",
    "nome": "Accademia di Belle Arti di Brera",
    "breve": "Accademia di Belle Arti di Brera",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -934,7 +934,7 @@
    "codice": "I FIRENZE03",
    "nome": "Accademia di Belle Arti di Firenze",
    "breve": "Accademia di Belle Arti di Firenze",
-   "citta": "Firenze",
+   "citta": "Florencia",
    "partenza": "it-florence",
    "tipo": "altro"
   },
@@ -966,7 +966,7 @@
    "codice": "I NAPOLI06",
    "nome": "Accademia di Belle Arti di Napoli",
    "breve": "Accademia di Belle Arti di Napoli",
-   "citta": "Napoli",
+   "citta": "Nápoles",
    "partenza": "it-naples",
    "tipo": "altro"
   },
@@ -1006,7 +1006,7 @@
    "codice": "I L-AQUIL03",
    "nome": "Accademia di Belle Arti l'Aquila",
    "breve": "Accademia di Belle Arti l'Aquila",
-   "citta": "L'Aquila",
+   "citta": "L’Aquila",
    "partenza": "it-l-aquila",
    "tipo": "altro"
   },
@@ -1014,7 +1014,7 @@
    "codice": "I REGGIO07",
    "nome": "Accademia di Belle Arti Reggio Calabria",
    "breve": "Accademia di Belle Arti Reggio Calabria",
-   "citta": "Reggio Calabria",
+   "citta": "Regio de Calabria",
    "partenza": "it-reggio-calabria",
    "tipo": "altro"
   },
@@ -1022,7 +1022,7 @@
    "codice": "I GENOVA03",
    "nome": "Accademia di Belle Arti Statale \"Ligustica",
    "breve": "Accademia di Belle Arti Statale \"Ligustica",
-   "citta": "Genova",
+   "citta": "Génova",
    "partenza": "it-genoa",
    "tipo": "altro"
   },
@@ -1038,7 +1038,7 @@
    "codice": "I FIRENZE10",
    "nome": "Accademia Italiana - Arte, moda, design",
    "breve": "Accademia Italiana - Arte, moda, design",
-   "citta": "Firenze",
+   "citta": "Florencia",
    "partenza": "it-florence",
    "tipo": "altro"
   },
@@ -1062,7 +1062,7 @@
    "codice": "I UDINE05",
    "nome": "Accademia Tiepolo SRL",
    "breve": "Accademia Tiepolo SRL",
-   "citta": "Udine",
+   "citta": "Údine",
    "partenza": "it-udine",
    "tipo": "altro"
   },
@@ -1078,7 +1078,7 @@
    "codice": "I MILANO31",
    "nome": "ADLM s.r.l. a socio unico",
    "breve": "ADLM s.r.l. a socio unico",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -1118,7 +1118,7 @@
    "codice": "I MESSINA04",
    "nome": "Conservatorio di Musica \"A. Corelli\" Messina",
    "breve": "Conservatorio di Musica \"A. Corelli\" Messina",
-   "citta": "Messina",
+   "citta": "Mesina",
    "partenza": "it-messina",
    "tipo": "altro"
   },
@@ -1182,7 +1182,7 @@
    "codice": "I MILANO09",
    "nome": "Conservatorio di Musica \"G.verdi\" di Milano",
    "breve": "Conservatorio di Musica \"G.verdi\" di Milano",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -1214,7 +1214,7 @@
    "codice": "I MANTOVA01",
    "nome": "Conservatorio di Musica \"Lucio Campiani\" Mantova",
    "breve": "Conservatorio di Musica \"Lucio Campiani\" Mantova",
-   "citta": "Mantova",
+   "citta": "Mantua",
    "partenza": null,
    "tipo": "altro"
   },
@@ -1230,7 +1230,7 @@
    "codice": "I FIRENZE04",
    "nome": "Conservatorio di Musica \"Luigi Cherubini",
    "breve": "Conservatorio di Musica \"Luigi Cherubini",
-   "citta": "Firenze",
+   "citta": "Florencia",
    "partenza": "it-florence",
    "tipo": "altro"
   },
@@ -1294,7 +1294,7 @@
    "codice": "I VENEZIA04",
    "nome": "Conservatorio di Musica Benedetto Marcello di Venezia",
    "breve": "Conservatorio di Musica Benedetto Marcello di Venezia",
-   "citta": "Venezia",
+   "citta": "Venecia",
    "partenza": "it-venice",
    "tipo": "altro"
   },
@@ -1318,7 +1318,7 @@
    "codice": "I PERUGIA03",
    "nome": "Conservatorio di Musica di Perugia",
    "breve": "Conservatorio di Musica di Perugia",
-   "citta": "Perugia",
+   "citta": "Perusa",
    "partenza": "it-perugia",
    "tipo": "altro"
   },
@@ -1350,7 +1350,7 @@
    "codice": "I PAVIA02",
    "nome": "Conservatorio di Musica Franco Vittadini",
    "breve": "Conservatorio di Musica Franco Vittadini",
-   "citta": "Pavia",
+   "citta": "Pavía",
    "partenza": "it-pavia",
    "tipo": "altro"
   },
@@ -1358,7 +1358,7 @@
    "codice": "I BOLOGNA04",
    "nome": "Conservatorio di Musica G.B.Martini",
    "breve": "Conservatorio di Musica G.B.Martini",
-   "citta": "Bologna",
+   "citta": "Bolonia",
    "partenza": "it-bologna",
    "tipo": "altro"
   },
@@ -1430,7 +1430,7 @@
    "codice": "I NAPOLI07",
    "nome": "Conservatorio San Pietro a Majella",
    "breve": "Conservatorio San Pietro a Majella",
-   "citta": "Napoli",
+   "citta": "Nápoles",
    "partenza": "it-naples",
    "tipo": "altro"
   },
@@ -1486,7 +1486,7 @@
    "codice": "I TORINO05",
    "nome": "Conservatorio Statale di Musica \"Giuseppe Verdi\" Torino",
    "breve": "Conservatorio Statale di Musica \"Giuseppe Verdi\" Torino",
-   "citta": "Torino",
+   "citta": "Turín",
    "partenza": "it-turin",
    "tipo": "altro"
   },
@@ -1494,7 +1494,7 @@
    "codice": "I UDINE02",
    "nome": "Conservatorio Statale di Musica \"Jacopo Tomadini",
    "breve": "Conservatorio Statale di Musica \"Jacopo Tomadini",
-   "citta": "Udine",
+   "citta": "Údine",
    "partenza": "it-udine",
    "tipo": "altro"
   },
@@ -1534,7 +1534,7 @@
    "codice": "I PADOVA02",
    "nome": "Conservatorio Statale di Musica C. Pollini - Padova",
    "breve": "Conservatorio Statale di Musica C. Pollini - Padova",
-   "citta": "Padova",
+   "citta": "Padua",
    "partenza": "it-padova",
    "tipo": "altro"
   },
@@ -1566,7 +1566,7 @@
    "codice": "I CAGLIAR02",
    "nome": "Conservatorio Statale di Musica Giovanni Pierluigi da Palestrina di Cagliari",
    "breve": "Conservatorio Statale di Musica Giovanni Pierluigi da Palestrina di Cagliari",
-   "citta": "Cagliari",
+   "citta": "Cáller",
    "partenza": "it-cagliari",
    "tipo": "altro"
   },
@@ -1590,7 +1590,7 @@
    "codice": "I GENOVA02",
    "nome": "Conservatorio Statale di Musica Niccolò Paganini",
    "breve": "Conservatorio Statale di Musica Niccolò Paganini",
-   "citta": "Genova",
+   "citta": "Génova",
    "partenza": "it-genoa",
    "tipo": "altro"
   },
@@ -1638,7 +1638,7 @@
    "codice": "I VENEZIA03",
    "nome": "Fine Arts Academy of Venice",
    "breve": "Fine Arts Academy of Venice",
-   "citta": "Venezia",
+   "citta": "Venecia",
    "partenza": "it-venice",
    "tipo": "altro"
   },
@@ -1646,7 +1646,7 @@
    "codice": "I FIRENZE08",
    "nome": "Flores SRL",
    "breve": "Flores SRL",
-   "citta": "Firenze",
+   "citta": "Florencia",
    "partenza": "it-florence",
    "tipo": "altro"
   },
@@ -1654,7 +1654,7 @@
    "codice": "I MILANO29",
    "nome": "Fondazione Accademia d'Arti e Mestieri Dello Spettacolo Teatro alla Scala",
    "breve": "Fondazione Accademia d'Arti e Mestieri Dello Spettacolo Teatro alla Scala",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -1726,7 +1726,7 @@
    "codice": "I TORINO15",
    "nome": "Fondazione “European School of Management Italia”",
    "breve": "Fondazione “European School of Management Italia”",
-   "citta": "Torino",
+   "citta": "Turín",
    "partenza": "it-turin",
    "tipo": "altro"
   },
@@ -1766,7 +1766,7 @@
    "codice": "I BOLOGNA05",
    "nome": "Fondazione Istituto Tecnico Superiore Meccanica, Meccatronica, Motoristica, Packaging",
    "breve": "Fondazione Istituto Tecnico Superiore Meccanica, Meccatronica, Motoristica, Packaging",
-   "citta": "Bologna",
+   "citta": "Bolonia",
    "partenza": "it-bologna",
    "tipo": "altro"
   },
@@ -1798,7 +1798,7 @@
    "codice": "I MANTOVA03",
    "nome": "Fondazione Istituto Tecnico Superiore per l'Agroalimentare Sostenibile - Territorio Mantova",
    "breve": "Fondazione Istituto Tecnico Superiore per l'Agroalimentare Sostenibile - Territorio Mantova",
-   "citta": "Mantova",
+   "citta": "Mantua",
    "partenza": null,
    "tipo": "altro"
   },
@@ -1854,7 +1854,7 @@
    "codice": "I SALERNO03",
    "nome": "Fondazione Istituto Tecnico Superiore per Tecnologie Innovative per I Beni e Le Attività Culturali e Turistiche",
    "breve": "Fondazione Istituto Tecnico Superiore per Tecnologie Innovative per I Beni e Le Attività Culturali e Turistiche",
-   "citta": "Napoli",
+   "citta": "Nápoles",
    "partenza": "it-naples",
    "tipo": "altro"
   },
@@ -1862,7 +1862,7 @@
    "codice": "I LIVORNO02",
    "nome": "Fondazione Istituto Tecnico Superiore PRIME",
    "breve": "Fondazione Istituto Tecnico Superiore PRIME",
-   "citta": "Firenze",
+   "citta": "Florencia",
    "partenza": "it-florence",
    "tipo": "altro"
   },
@@ -1878,7 +1878,7 @@
    "codice": "I MILANO34",
    "nome": "Fondazione Istituto Tecnico Superiore Technologies Talent Factory",
    "breve": "Fondazione Istituto Tecnico Superiore Technologies Talent Factory",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -1886,7 +1886,7 @@
    "codice": "I TORINO13",
    "nome": "Fondazione Istituto Tecnico Superiore Turismo e Attività Culturali",
    "breve": "Fondazione Istituto Tecnico Superiore Turismo e Attività Culturali",
-   "citta": "Torino",
+   "citta": "Turín",
    "partenza": "it-turin",
    "tipo": "altro"
   },
@@ -1902,7 +1902,7 @@
    "codice": "I UDINE03",
    "nome": "Fondazione Istituto Tecnologico Superiore - Academy Udine",
    "breve": "Fondazione Istituto Tecnologico Superiore - Academy Udine",
-   "citta": "Udine",
+   "citta": "Údine",
    "partenza": "it-udine",
    "tipo": "altro"
   },
@@ -1918,7 +1918,7 @@
    "codice": "I GENOVA07",
    "nome": "Fondazione ITS Academy - Accademia Italiana della Marina Mercantile",
    "breve": "Fondazione ITS Academy - Accademia Italiana della Marina Mercantile",
-   "citta": "Genova",
+   "citta": "Génova",
    "partenza": "it-genoa",
    "tipo": "altro"
   },
@@ -1926,7 +1926,7 @@
    "codice": "I NAPOLI15",
    "nome": "Fondazione ITS ACADEMY CASA CAMPANIA",
    "breve": "Fondazione ITS ACADEMY CASA CAMPANIA",
-   "citta": "Napoli",
+   "citta": "Nápoles",
    "partenza": "it-naples",
    "tipo": "altro"
   },
@@ -1934,7 +1934,7 @@
    "codice": "I PADOVA06",
    "nome": "Fondazione ITS ACADEMY COSMO - SISTEMA MODA",
    "breve": "Fondazione ITS ACADEMY COSMO - SISTEMA MODA",
-   "citta": "Padova",
+   "citta": "Padua",
    "partenza": "it-padova",
    "tipo": "altro"
   },
@@ -1974,7 +1974,7 @@
    "codice": "I MILANO36",
    "nome": "Fondazione ITS Innovaprofessioni",
    "breve": "Fondazione ITS Innovaprofessioni",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -1998,7 +1998,7 @@
    "codice": "I NAPOLI16",
    "nome": "Fondazione ITS Ma.De. - Manifattura e Design - Academy",
    "breve": "Fondazione ITS Ma.De. - Manifattura e Design - Academy",
-   "citta": "Napoli",
+   "citta": "Nápoles",
    "partenza": "it-naples",
    "tipo": "altro"
   },
@@ -2014,7 +2014,7 @@
    "codice": "I CAGLIAR03",
    "nome": "Fondazione ITS MO.SO.S",
    "breve": "Fondazione ITS MO.SO.S",
-   "citta": "Cagliari",
+   "citta": "Cáller",
    "partenza": "it-cagliari",
    "tipo": "altro"
   },
@@ -2054,7 +2054,7 @@
    "codice": "I REGGIO08",
    "nome": "Fondazione ITS per l'Efficienza Energetica di Reggio Calabria",
    "breve": "Fondazione ITS per l'Efficienza Energetica di Reggio Calabria",
-   "citta": "Reggio Calabria",
+   "citta": "Regio de Calabria",
    "partenza": "it-reggio-calabria",
    "tipo": "altro"
   },
@@ -2126,7 +2126,7 @@
    "codice": "I MILANO14",
    "nome": "Fondazione Scuole Civiche di Milano",
    "breve": "Fondazione Scuole Civiche di Milano",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2134,7 +2134,7 @@
    "codice": "I MANTOVA02",
    "nome": "Fondazione Univermantova",
    "breve": "Fondazione Univermantova",
-   "citta": "Mantova",
+   "citta": "Mantua",
    "partenza": null,
    "tipo": "altro"
   },
@@ -2150,7 +2150,7 @@
    "codice": "I L-AQUIL02",
    "nome": "Gran Sasso Science Institute",
    "breve": "Gran Sasso Science Institute",
-   "citta": "L'Aquila",
+   "citta": "L’Aquila",
    "partenza": "it-l-aquila",
    "tipo": "altro"
   },
@@ -2158,7 +2158,7 @@
    "codice": "I TORINO17",
    "nome": "Holden SRL",
    "breve": "Holden SRL",
-   "citta": "Torino",
+   "citta": "Turín",
    "partenza": "it-turin",
    "tipo": "altro"
   },
@@ -2166,7 +2166,7 @@
    "codice": "I MILANO33",
    "nome": "I-CREA Academy - Fondazione ITS per le imprese culturali e il territorio",
    "breve": "I-CREA Academy - Fondazione ITS per le imprese culturali e il territorio",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2206,7 +2206,7 @@
    "codice": "I PERUGIA07",
    "nome": "I.T.S. Umbria Made in Italy-Innovazione, Tecnologia e Sviluppo",
    "breve": "I.T.S. Umbria Made in Italy-Innovazione, Tecnologia e Sviluppo",
-   "citta": "Perugia",
+   "citta": "Perusa",
    "partenza": "it-perugia",
    "tipo": "altro"
   },
@@ -2214,7 +2214,7 @@
    "codice": "I TORINO09",
    "nome": "Iada SRL Istituto Arte e Design Applicati",
    "breve": "Iada SRL Istituto Arte e Design Applicati",
-   "citta": "Torino",
+   "citta": "Turín",
    "partenza": "it-turin",
    "tipo": "altro"
   },
@@ -2222,7 +2222,7 @@
    "codice": "I MILANO18",
    "nome": "IED Istituto Europeo di Design Societa' per Azioni - Societa' Benefit",
    "breve": "IED Istituto Europeo di Design Societa' per Azioni - Societa' Benefit",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2230,7 +2230,7 @@
    "codice": "I BOLOGNA06",
    "nome": "Iformed Istituto per la Formazione e la Mediazione SRL",
    "breve": "Iformed Istituto per la Formazione e la Mediazione SRL",
-   "citta": "Bologna",
+   "citta": "Bolonia",
    "partenza": "it-bologna",
    "tipo": "altro"
   },
@@ -2262,7 +2262,7 @@
    "codice": "I MILANO37",
    "nome": "Istituto Carlo Secoli S.r.l.",
    "breve": "Istituto Carlo Secoli S.r.l.",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2278,7 +2278,7 @@
    "codice": "I QUARTUS01",
    "nome": "Istituto Generale Istruzione Superiore S.R.L.",
    "breve": "Istituto Generale Istruzione Superiore S.R.L.",
-   "citta": "Cagliari",
+   "citta": "Cáller",
    "partenza": "it-cagliari",
    "tipo": "altro"
   },
@@ -2286,7 +2286,7 @@
    "codice": "I PERUGIA08",
    "nome": "Istituto Italiano di Design SRL",
    "breve": "Istituto Italiano di Design SRL",
-   "citta": "Perugia",
+   "citta": "Perusa",
    "partenza": "it-perugia",
    "tipo": "altro"
   },
@@ -2350,7 +2350,7 @@
    "codice": "I FIRENZE05",
    "nome": "Istituto Superiore per le Industrie Artistiche",
    "breve": "Istituto Superiore per le Industrie Artistiche",
-   "citta": "Firenze",
+   "citta": "Florencia",
    "partenza": "it-florence",
    "tipo": "altro"
   },
@@ -2406,7 +2406,7 @@
    "codice": "I MESSINA05",
    "nome": "Istituto Tecnico Superiore Albatros",
    "breve": "Istituto Tecnico Superiore Albatros",
-   "citta": "Messina",
+   "citta": "Mesina",
    "partenza": "it-messina",
    "tipo": "altro"
   },
@@ -2414,7 +2414,7 @@
    "codice": "I MILANO19",
    "nome": "Istituto Tecnico Superiore Angelo Rizzoli per le Tecnologie dell'Informazione e della Comunicazione",
    "breve": "Istituto Tecnico Superiore Angelo Rizzoli per le Tecnologie dell'Informazione e della Comunicazione",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2430,7 +2430,7 @@
    "codice": "I L-AQUIL05",
    "nome": "Istituto Tecnico Superiore Efficienza Energetica-L'Aquila",
    "breve": "Istituto Tecnico Superiore Efficienza Energetica-L'Aquila",
-   "citta": "L'Aquila",
+   "citta": "L’Aquila",
    "partenza": "it-l-aquila",
    "tipo": "altro"
   },
@@ -2470,7 +2470,7 @@
    "codice": "I MILANO32",
    "nome": "Istituto tecnico superiore per le tecnologie innovative per i beni e le attività culturali - I Cantieri Dell'Arte",
    "breve": "Istituto tecnico superiore per le tecnologie innovative per i beni e le attività culturali - I Cantieri Dell'Arte",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2518,7 +2518,7 @@
    "codice": "I TORINO10",
    "nome": "Istituto Tecnologico Superiore Academy per Le Tecnologie della Informazione e della Comunicazione del Piemonte",
    "breve": "Istituto Tecnologico Superiore Academy per Le Tecnologie della Informazione e della Comunicazione del Piemonte",
-   "citta": "Torino",
+   "citta": "Turín",
    "partenza": "it-turin",
    "tipo": "altro"
   },
@@ -2566,7 +2566,7 @@
    "codice": "I TORINO11",
    "nome": "Istituto tecnologico superiore per la mobilità sostenibile e logistica, per la meccatronica e per i servizi alle imprese e agli enti senza fini di lucro (ITS Academy)",
    "breve": "Istituto tecnologico superiore per la mobilità sostenibile e logistica, per la meccatronica e per i servizi alle imprese e agli enti senza fini di lucro (ITS Academy)",
-   "citta": "Torino",
+   "citta": "Turín",
    "partenza": "it-turin",
    "tipo": "altro"
   },
@@ -2622,7 +2622,7 @@
    "codice": "I NAPOLI14",
    "nome": "ITS Campania Moda",
    "breve": "ITS Campania Moda",
-   "citta": "Napoli",
+   "citta": "Nápoles",
    "partenza": "it-naples",
    "tipo": "altro"
   },
@@ -2630,7 +2630,7 @@
    "codice": "I GENOVA08",
    "nome": "ITS ICT Accademia digitale Liguria",
    "breve": "ITS ICT Accademia digitale Liguria",
-   "citta": "Genova",
+   "citta": "Génova",
    "partenza": "it-genoa",
    "tipo": "altro"
   },
@@ -2646,7 +2646,7 @@
    "codice": "I VENEZIA05",
    "nome": "ITS MARCO POLO - Fondazione per la mobilità sostenibile nel sistema portuale e aeroportuale",
    "breve": "ITS MARCO POLO - Fondazione per la mobilità sostenibile nel sistema portuale e aeroportuale",
-   "citta": "Venezia",
+   "citta": "Venecia",
    "partenza": "it-venice",
    "tipo": "altro"
   },
@@ -2678,7 +2678,7 @@
    "codice": "I NAPOLI10",
    "nome": "IUM Academy School",
    "breve": "IUM Academy School",
-   "citta": "Napoli",
+   "citta": "Nápoles",
    "partenza": "it-naples",
    "tipo": "altro"
   },
@@ -2694,7 +2694,7 @@
    "codice": "I FIRENZE11",
    "nome": "Libera Accademia di Belle Arti SRL (Firenze)",
    "breve": "Libera Accademia di Belle Arti SRL (Firenze)",
-   "citta": "Firenze",
+   "citta": "Florencia",
    "partenza": "it-florence",
    "tipo": "altro"
   },
@@ -2710,7 +2710,7 @@
    "codice": "I PERUGIA05",
    "nome": "Mediazione Linguistica Perugia Srl",
    "breve": "Mediazione Linguistica Perugia Srl",
-   "citta": "Perugia",
+   "citta": "Perusa",
    "partenza": "it-perugia",
    "tipo": "altro"
   },
@@ -2718,7 +2718,7 @@
    "codice": "I MILANO24",
    "nome": "Mussida Music Publishing srl",
    "breve": "Mussida Music Publishing srl",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2726,7 +2726,7 @@
    "codice": "I MILANO11",
    "nome": "Nuova Accademia SRL",
    "breve": "Nuova Accademia SRL",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2742,7 +2742,7 @@
    "codice": "I PADOVA09",
    "nome": "Parco Scientifico e Tecnologico Galileo scpa",
    "breve": "Parco Scientifico e Tecnologico Galileo scpa",
-   "citta": "Padova",
+   "citta": "Padua",
    "partenza": "it-padova",
    "tipo": "altro"
   },
@@ -2758,7 +2758,7 @@
    "codice": "I MILANO35",
    "nome": "Raffles Education Italy s.r.l con socio unico",
    "breve": "Raffles Education Italy s.r.l con socio unico",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2774,7 +2774,7 @@
    "codice": "I MILANO30",
    "nome": "Sae Italia S.R.L. International Technology College",
    "breve": "Sae Italia S.R.L. International Technology College",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2814,7 +2814,7 @@
    "codice": "I MILANO12",
    "nome": "Scuola Superiore per Interpreti e Traduttori",
    "breve": "Scuola Superiore per Interpreti e Traduttori",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2846,7 +2846,7 @@
    "codice": "I PADOVA05",
    "nome": "Scuola Superiore per Mediatori Linguistici CIELS",
    "breve": "Scuola Superiore per Mediatori Linguistici CIELS",
-   "citta": "Padova",
+   "citta": "Padua",
    "partenza": "it-padova",
    "tipo": "altro"
   },
@@ -2854,7 +2854,7 @@
    "codice": "I PADOVA04",
    "nome": "Scuola Superiore per Mediatori Linguistici di Padova",
    "breve": "Scuola Superiore per Mediatori Linguistici di Padova",
-   "citta": "Padova",
+   "citta": "Padua",
    "partenza": "it-padova",
    "tipo": "altro"
   },
@@ -2878,7 +2878,7 @@
    "codice": "I MILANO27",
    "nome": "Scuola Superiore per Mediatori Linguistici Prospero Moisé Loria",
    "breve": "Scuola Superiore per Mediatori Linguistici Prospero Moisé Loria",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2894,7 +2894,7 @@
    "codice": "I MILANO22",
    "nome": "SSML di Mantova",
    "breve": "SSML di Mantova",
-   "citta": "Milano",
+   "citta": "Milán",
    "partenza": "it-milan",
    "tipo": "altro"
   },
@@ -2910,7 +2910,7 @@
    "codice": "I TORINO12",
    "nome": "Ssml Vittoria",
    "breve": "Ssml Vittoria",
-   "citta": "Torino",
+   "citta": "Turín",
    "partenza": "it-turin",
    "tipo": "altro"
   },

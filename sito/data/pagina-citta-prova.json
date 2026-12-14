@@ -1,9 +1,9 @@
 {
   "es-malaga": {
-    "frase": "Il mare in città, il sole quasi tutto l'anno e una delle comunità Erasmus più grandi di Spagna.",
-    "regione": "Andalusia",
-    "notaMappa": "Andalusia · costa sud della Spagna",
-    "aeroporto": "12 min in treno",
+    "frase": "El mar en la ciudad, el sol casi todo el año y una de las comunidades Erasmus más grandes de España.",
+    "regione": "Andalucía",
+    "notaMappa": "Andalucía · costa sur de España",
+    "aeroporto": "12 min en tren",
     "riferimenti": [
       "es-madrid",
       "es-barcelona",
@@ -11,36 +11,36 @@
     ],
     "spese": [
       {
-        "nome": "Spesa",
+        "nome": "Gasto",
         "valore": 200
       },
       {
-        "nome": "Uscite",
+        "nome": "Planes",
         "valore": 200
       },
       {
-        "nome": "Altro",
+        "nome": "Otros",
         "valore": 120
       },
       {
-        "nome": "Trasporti",
+        "nome": "Transporte",
         "valore": 30
       }
     ],
     "zone": [
       {
         "nome": "Teatinos ★",
-        "nota": "vicino al campus",
+        "nota": "cerca del campus",
         "prezzo": "350–450 €"
       },
       {
         "nome": "Centro",
-        "nota": "a piedi da tutto",
+        "nota": "a pie de todo",
         "prezzo": "450–600 €"
       },
       {
         "nome": "El Palo",
-        "nota": "sul mare",
+        "nota": "sobre el mar",
         "prezzo": "400–500 €"
       }
     ],
@@ -52,317 +52,317 @@
       {
         "id": "r2",
         "uniPartenzaBreve": "IULM",
-        "frase": "Aspettate gli orari dell'UMA prima di chiudere il Learning Agreement."
+        "frase": "Esperen el horario de la UMA antes de cerrar el Learning Agreement."
       },
       {
         "id": "malaga-primi-giorni",
         "nome": "Luca",
-        "tema": "Primi giorni",
+        "tema": "Primeros días",
         "uniPartenza": "Università di Padova",
         "uniPartenzaBreve": "Padova",
         "uniArrivo": "Universidad de Málaga",
-        "periodo": "Autunno 2025",
-        "frase": "Il gruppo WhatsApp è la prima cosa da cercare."
+        "periodo": "Otoño 2025",
+        "frase": "El grupo de WhatsApp es lo primero que hay que buscar."
       }
     ],
     "scene": [
       {
-        "quando": "Mattina",
-        "titolo": "Lezione a Teatinos",
-        "sottotitolo": "il campus dell'università, in bus dal centro"
+        "quando": "Mañana",
+        "titolo": "Lección en Teatinos",
+        "sottotitolo": "el campus de la universidad, en autobús desde el centro"
       },
       {
-        "quando": "Pomeriggio",
+        "quando": "Tarde",
         "titolo": "La Malagueta",
-        "sottotitolo": "la spiaggia di città, a piedi dal porto"
+        "sottotitolo": "la playa de la ciudad, a pie del puerto"
       },
       {
-        "quando": "Sera",
-        "titolo": "Tapas nel Centro",
-        "sottotitolo": "vicoli, piazze e prezzi da studenti"
+        "quando": "Noche",
+        "titolo": "Tapas en el Centro",
+        "sottotitolo": "calles, plazas y precios de los estudiantes"
       }
     ],
     "uscite": [
       {
         "data": "Sab 11 set",
-        "titolo": "Welcome party ESN",
+        "titolo": "Welcome fiesta ESN",
         "luogo": "in centro · ore 21:00",
-        "sottotitolo": "gratis · 120 iscritti"
+        "sottotitolo": "gratis · 120 inscritos"
       },
       {
         "data": "Sab 18 set",
-        "titolo": "Nerja e Frigiliana",
+        "titolo": "Nerja y Frigiliana",
         "luogo": "pullman del gruppo · 1 h 20",
-        "sottotitolo": "45 iscritti"
+        "sottotitolo": "45 inscritos"
       },
       {
         "data": "Sab 25 set",
         "titolo": "Caminito del Rey",
         "luogo": "pullman alle 8:00 · 1 h",
-        "sottotitolo": "31 iscritti"
+        "sottotitolo": "31 registrados"
       }
     ],
     "studenti": 412
   },
   "pt-lisbon": {
-    "frase": "Tramonti dai belvedere, tram gialli che si arrampicano sulle colline e l'oceano a mezz'ora dal centro.",
+    "frase": "Atardeceres de miradores, tranvías amarillos trepando por las colinas y el océano a media hora del centro.",
     "scene": [
       {
-        "quando": "Mattina",
-        "titolo": "Lezione alla Cidade Universitária",
-        "sottotitolo": "il campus dell'università, in metro dal centro"
+        "quando": "Mañana",
+        "titolo": "Lección en la Ciudad Universitaria",
+        "sottotitolo": "el campus de la universidad, en metro desde el centro"
       },
       {
-        "quando": "Pomeriggio",
-        "titolo": "In tram per l'Alfama",
-        "sottotitolo": "il 28 tra i vicoli più vecchi della città"
+        "quando": "Tarde",
+        "titolo": "En tranvía para el Alfama",
+        "sottotitolo": "el 28 de los callejones más viejos de la ciudad"
       },
       {
-        "quando": "Sera",
-        "titolo": "Tramonto a Santa Catarina",
-        "sottotitolo": "il belvedere dove si ritrovano gli studenti"
+        "quando": "Noche",
+        "titolo": "Puesta de sol en Santa Catarina",
+        "sottotitolo": "el mirador donde se encuentran los estudiantes"
       }
     ],
     "uscite": [
       {
         "data": "sabato 11 settembre",
-        "titolo": "Gita a Sintra",
-        "sottotitolo": "palazzi colorati nel bosco, in treno con il gruppo"
+        "titolo": "Viaje a Sintra",
+        "sottotitolo": "Palacios coloridos en el bosque, en tren con el grupo"
       },
       {
         "data": "venerdì 17 settembre",
-        "titolo": "Lezione di surf",
-        "sottotitolo": "onde vere a Costa da Caparica, tavola compresa"
+        "titolo": "Lección de surf",
+        "sottotitolo": "ondas verdaderas en Costa da Caparica, incluida la mesa"
       },
       {
         "data": "ottobre",
-        "titolo": "Pomeriggio a Cascais",
-        "sottotitolo": "spiaggia e centro storico sul mare"
+        "titolo": "Tarde en Cascais",
+        "sottotitolo": "playa y centro histórico sobre el mar"
       }
     ],
     "studenti": 468
   },
   "es-barcelona": {
-    "frase": "Spiaggia e grande città nello stesso giorno, quartieri pieni di vita e notti che finiscono all'alba.",
+    "frase": "Playa y gran ciudad el mismo día, barrios llenos de vida y noches que terminan al amanecer.",
     "scene": [
       {
-        "quando": "Mattina",
-        "titolo": "Lezione all'Edifici Històric",
-        "sottotitolo": "i chiostri dell'università, in pieno centro"
+        "quando": "Mañana",
+        "titolo": "Lección en el Edificio Históric",
+        "sottotitolo": "los claustros de la universidad, en pleno centro"
       },
       {
-        "quando": "Pomeriggio",
+        "quando": "Tarde",
         "titolo": "La Barceloneta",
-        "sottotitolo": "la spiaggia di città, in metro dall'università"
+        "sottotitolo": "la playa de la ciudad, en metro desde la universidad"
       },
       {
-        "quando": "Sera",
-        "titolo": "Serata al Born",
-        "sottotitolo": "vicoli, piazzette e locali piccoli"
+        "quando": "Noche",
+        "titolo": "Noche en el Born",
+        "sottotitolo": "callejones, plazas y locales pequeños"
       }
     ],
     "uscite": [
       {
         "data": "sabato 4 settembre",
         "titolo": "Montserrat",
-        "sottotitolo": "la montagna del monastero, in treno con il gruppo"
+        "sottotitolo": "la montaña del monasterio, en tren con el grupo"
       },
       {
         "data": "venerdì 10 settembre",
         "titolo": "Park Güell",
-        "sottotitolo": "Gaudí e la città dall'alto"
+        "sottotitolo": "Gaudí y la ciudad de arriba"
       },
       {
         "data": "ottobre",
-        "titolo": "Giornata a Sitges",
-        "sottotitolo": "mare e paese bianco a mezz'ora di treno"
+        "titolo": "Día en Sitges",
+        "sottotitolo": "mar y país blanco a media hora de tren"
       }
     ],
     "studenti": 541
   },
   "gr-athens": {
-    "frase": "Studi sotto l'Acropoli, mangi con pochi euro e il venerdì prendi il traghetto per un'isola.",
+    "frase": "Estudia bajo la Acrópolis, come con unos pocos euros y toma el ferry a una isla los viernes.",
     "scene": [
       {
-        "quando": "Mattina",
-        "titolo": "Lezione ai Propilei",
-        "sottotitolo": "l'edificio storico dell'università, in centro"
+        "quando": "Mañana",
+        "titolo": "Lección a los Propileos",
+        "sottotitolo": "el edificio histórico de la universidad, en el centro"
       },
       {
-        "quando": "Pomeriggio",
-        "titolo": "Aperitivo a Monastiraki",
-        "sottotitolo": "una terrazza con l'Acropoli davanti"
+        "quando": "Tarde",
+        "titolo": "Aperitivo en Monastiraki",
+        "sottotitolo": "una terraza con la Acrópolis delante"
       },
       {
-        "quando": "Sera",
-        "titolo": "Tramonto sul Licabetto",
-        "sottotitolo": "tutta la città ai tuoi piedi"
+        "quando": "Noche",
+        "titolo": "Puesta de sol en el Licabetto",
+        "sottotitolo": "toda la ciudad a tus pies"
       }
     ],
     "uscite": [
       {
         "data": "sabato 11 settembre",
-        "titolo": "Capo Sunio",
-        "sottotitolo": "il tempio di Poseidone sul mare, in pullman"
+        "titolo": "Jefe Sunio",
+        "sottotitolo": "el templo de Poseidón sobre el mar, en autobús"
       },
       {
         "data": "sabato 25 settembre",
-        "titolo": "Weekend a Egina",
-        "sottotitolo": "un'ora di traghetto e sei su un'isola"
+        "titolo": "Fin de semana en Egina",
+        "sottotitolo": "Una hora de ferry y estás en una isla."
       },
       {
         "data": "ottobre",
-        "titolo": "Gita a Delfi",
-        "sottotitolo": "il santuario tra le montagne"
+        "titolo": "Viaje a Delphi",
+        "sottotitolo": "el santuario entre las montañas"
       }
     ],
     "studenti": 287
   },
   "cz-prague": {
-    "frase": "Una città da fiaba che di sera si riempie di studenti, con prezzi che ti lasciano spazio per viaggiare.",
+    "frase": "Una ciudad de cuentos de hadas que por la noche se llena de estudiantes, con precios que te dejan espacio para viajar.",
     "scene": [
       {
-        "quando": "Mattina",
-        "titolo": "Lezione al Carolinum",
-        "sottotitolo": "l'università più antica d'Europa centrale"
+        "quando": "Mañana",
+        "titolo": "Lección en Carolinum",
+        "sottotitolo": "la universidad más antigua de Europa Central"
       },
       {
-        "quando": "Pomeriggio",
-        "titolo": "Sulla collina di Petřín",
-        "sottotitolo": "giardini e la città dall'alto"
+        "quando": "Tarde",
+        "titolo": "En la colina de Petřín",
+        "sottotitolo": "jardines y la ciudad de arriba"
       },
       {
-        "quando": "Sera",
-        "titolo": "Serata a Náplavka",
-        "sottotitolo": "il lungofiume con barche e bancarelle"
+        "quando": "Noche",
+        "titolo": "Noche en Náplavka",
+        "sottotitolo": "el largo río con barcos y puestos"
       }
     ],
     "uscite": [
       {
         "data": "sabato 11 settembre",
         "titolo": "Český Krumlov",
-        "sottotitolo": "il paese sul fiume, in pullman con il gruppo"
+        "sottotitolo": "el pueblo sobre el río, en autobús con el grupo"
       },
       {
         "data": "venerdì 17 settembre",
         "titolo": "Kutná Hora",
-        "sottotitolo": "la cattedrale gotica e la città d'argento"
+        "sottotitolo": "la catedral gótica y la ciudad de plata"
       },
       {
         "data": "ottobre",
-        "titolo": "Castello di Karlštejn",
-        "sottotitolo": "un castello vero a un'ora di treno"
+        "titolo": "Castillo de Karlštejn",
+        "sottotitolo": "un castillo de verdad a una hora en tren"
       }
     ],
     "studenti": 356
   },
   "de-berlin": {
-    "frase": "Arte ovunque, parchi enormi e una vita notturna che non dorme mai: qui ognuno trova il suo posto.",
+    "frase": "Arte por todas partes, parques enormes y una vida nocturna que nunca duerme: aquí cada uno encuentra su lugar.",
     "scene": [
       {
-        "quando": "Mattina",
-        "titolo": "Lezione sull'Unter den Linden",
-        "sottotitolo": "l'edificio storico della Humboldt"
+        "quando": "Mañana",
+        "titolo": "Lección sobre Unter den Linden",
+        "sottotitolo": "el edificio histórico del Humboldt"
       },
       {
-        "quando": "Pomeriggio",
+        "quando": "Tarde",
         "titolo": "Tempelhofer Feld",
-        "sottotitolo": "un vecchio aeroporto diventato parco"
+        "sottotitolo": "un viejo aeropuerto convertido en parque"
       },
       {
-        "quando": "Sera",
-        "titolo": "Lungo la Spree",
-        "sottotitolo": "la East Side Gallery e i locali sul fiume"
+        "quando": "Noche",
+        "titolo": "A lo largo del Spree",
+        "sottotitolo": "la Galería East Side y los locales en el río"
       }
     ],
     "uscite": [
       {
         "data": "sabato 11 settembre",
-        "titolo": "Potsdam e Sanssouci",
-        "sottotitolo": "palazzi e giardini, in S-Bahn con il gruppo"
+        "titolo": "Potsdam y Sanssouci",
+        "sottotitolo": "palacios y jardines, en S-Bahn con el grupo"
       },
       {
         "data": "domenica 19 settembre",
-        "titolo": "Karaoke al Mauerpark",
-        "sottotitolo": "il mercato della domenica e il karaoke all'aperto"
+        "titolo": "Karaoke en Mauerpark",
+        "sottotitolo": "el mercado del domingo y el karaoke al aire libre"
       },
       {
         "data": "ottobre",
         "titolo": "Teufelsberg",
-        "sottotitolo": "la vecchia stazione d'ascolto piena di murales"
+        "sottotitolo": "la vieja estación de escucha llena de murales"
       }
     ],
     "studenti": 498
   },
   "dk-copenhagen": {
-    "frase": "Tutto in bici, case colorate sui canali e una città che funziona così bene da sembrare un'idea.",
+    "frase": "Todo en bicicleta, casas de colores en los canales y una ciudad que funciona tan bien que parece una idea.",
     "scene": [
       {
-        "quando": "Mattina",
-        "titolo": "Lezione a Frue Plads",
-        "sottotitolo": "l'edificio storico dell'università, in centro"
+        "quando": "Mañana",
+        "titolo": "Lección en Frue Plads",
+        "sottotitolo": "el edificio histórico de la universidad, en el centro"
       },
       {
-        "quando": "Pomeriggio",
-        "titolo": "In bici a Christianshavn",
-        "sottotitolo": "canali, barche e piste ciclabili ovunque"
+        "quando": "Tarde",
+        "titolo": "En bicicleta en Christianshavn",
+        "sottotitolo": "canales, barcos y carriles bici por todas partes"
       },
       {
-        "quando": "Sera",
+        "quando": "Noche",
         "titolo": "Street food a Reffen",
-        "sottotitolo": "cibo da tutto il mondo sul porto"
+        "sottotitolo": "comida de todo el mundo en el puerto"
       }
     ],
     "uscite": [
       {
         "data": "sabato 11 settembre",
-        "titolo": "Louisiana Museum",
-        "sottotitolo": "arte moderna sul mare, in treno con il gruppo"
+        "titolo": "Museo Luisiana",
+        "sottotitolo": "arte moderno sobre el mar, en tren con el grupo"
       },
       {
         "data": "sabato 25 settembre",
-        "titolo": "Castello di Kronborg",
-        "sottotitolo": "il castello di Amleto a Helsingør"
+        "titolo": "Castillo de Kronborg",
+        "sottotitolo": "el castillo de Hamlet en Helsingør"
       },
       {
         "data": "ottobre",
-        "titolo": "Malmö oltre il ponte",
-        "sottotitolo": "in Svezia in mezz'ora, sul ponte dell'Øresund"
+        "titolo": "Malmö fuera del puente",
+        "sottotitolo": "en Suecia en media hora, en el puente del Øresund"
       }
     ],
     "studenti": 214
   },
   "predefinita": {
-    "frase": "Un semestre a {citta} tra lezioni, nuovi amici e una città da scoprire.",
+    "frase": "Un semestre a {citta} entre clases, nuevos amigos y una ciudad por descubrir.",
     "scene": [
       {
-        "titolo": "Lezione all'università",
-        "sottotitolo": "{universita} · una mattina di studio a {citta}"
+        "titolo": "Lecciones en la universidad",
+        "sottotitolo": "{universita} · una mañana de estudio en {citta}"
       },
       {
-        "titolo": "In giro per {zona}",
-        "sottotitolo": "a piedi tra strade, piazze e caffè"
+        "titolo": "Caminando por {zona}",
+        "sottotitolo": "a pie entre calles, plazas y café"
       },
       {
-        "titolo": "Una serata in centro",
-        "sottotitolo": "una cena con i compagni di corso a {citta}"
+        "titolo": "Una noche en el centro",
+        "sottotitolo": "una cena con sus compañeros de curso en {citta}"
       }
     ],
     "uscite": [
       {
         "data": "primo venerdì del semestre",
-        "titolo": "Aperitivo di benvenuto",
-        "sottotitolo": "Un primo incontro tra studenti a {citta}"
+        "titolo": "Aperitivo de bienvenida",
+        "sottotitolo": "Un primer encuentro entre estudiantes en {citta}"
       },
       {
         "data": "secondo sabato del semestre",
-        "titolo": "Giro del centro con il gruppo",
-        "sottotitolo": "Una passeggiata tra le piazze di {citta}"
+        "titolo": "Giro del centro con el grupo",
+        "sottotitolo": "Un paseo entre las plazas de {citta}"
       },
       {
         "data": "a metà semestre",
-        "titolo": "Gita di un giorno",
-        "sottotitolo": "Una giornata insieme fuori città"
+        "titolo": "Viaje de un día",
+        "sottotitolo": "Un día juntos fuera de la ciudad"
       }
     ],
     "intervalloStudenti": [

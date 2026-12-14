@@ -19,7 +19,7 @@
       "posizione": "mattina",
       "richiesta": "students walking sunny university campus Spain palm trees",
       "candidati": [],
-      "nota": "Nessuna foto adatta del campus di Teatinos."
+      "nota": "No hay fotos adecuadas del campus de Teatinos."
     },
     {
       "citta": "es-malaga",
@@ -57,14 +57,14 @@
           "provino": "provini/es-malaga/pomeriggio-3.jpg"
         }
       ],
-      "nota": "La Malagueta in pieno giorno. Le riserve sono attribuite alla costa di Málaga."
+      "nota": "La Malagueta a plena luz del día. Las reservas se atribuyen a la costa de Málaga."
     },
     {
       "citta": "es-malaga",
       "posizione": "sera",
       "richiesta": "tapas bar friends evening Spain",
       "candidati": [],
-      "nota": "Nessuna foto adatta di un locale di tapas nel centro di Málaga."
+      "nota": "Ninguna foto adecuada de un local de tapas en el centro de Málaga."
     },
     {
       "citta": "es-malaga",
@@ -108,7 +108,7 @@
       "posizione": "uscita-2",
       "richiesta": "Spanish tapas table friends",
       "candidati": [],
-      "nota": "Nessuna foto adatta di un gruppo a tavola per le tapas a Málaga."
+      "nota": "Ninguna foto adecuada de un grupo en la mesa para tapas en Málaga."
     },
     {
       "citta": "es-malaga",
@@ -164,7 +164,7 @@
       "posizione": "mattina",
       "richiesta": "students university Lisbon sunny",
       "candidati": [],
-      "nota": "Nessuna foto adatta della Cidade Universitária."
+      "nota": "No hay fotos adecuadas de la Ciudad de la Universidad."
     },
     {
       "citta": "pt-lisbon",
@@ -202,7 +202,7 @@
           "provino": "provini/pt-lisbon/pomeriggio-3.jpg"
         }
       ],
-      "nota": "La foto scelta è documentata in Alfama. Le riserve mostrano il tram di Lisbona."
+      "nota": "La foto seleccionada está documentada en Alfama. Las reservas muestran el tranvía de Lisboa."
     },
     {
       "citta": "pt-lisbon",
@@ -289,7 +289,7 @@
           "provino": "provini/pt-lisbon/uscita-2-3.jpg"
         }
       ],
-      "nota": "Costa da Caparica al tramonto. Nella foto scelta si vede la spiaggia, la lezione di surf resta fuori campo."
+      "nota": "Costa de Caparica al atardecer. En la foto elegida se ve la playa, la lección de surf permanece fuera del campo."
     },
     {
       "citta": "pt-lisbon",
@@ -345,7 +345,7 @@
       "posizione": "mattina",
       "richiesta": "Universitat de Barcelona courtyard cloister",
       "candidati": [],
-      "nota": "Nessuna foto adatta del chiostro dell’Edifici Històric."
+      "nota": "No hay fotos adecuadas del claustro del edificio Históric."
     },
     {
       "citta": "es-barcelona",
@@ -412,7 +412,7 @@
           "provino": "provini/es-barcelona/sera-2.jpg"
         }
       ],
-      "nota": "Due inquadrature serali dello stesso locale al Born."
+      "nota": "Dos escenas nocturnas del mismo club en el Born."
     },
     {
       "citta": "es-barcelona",
@@ -542,7 +542,7 @@
       "posizione": "mattina",
       "richiesta": "students campus Athens sunny",
       "candidati": [],
-      "nota": "Nessuna foto adatta dei Propilei dell’Università di Atene."
+      "nota": "No hay fotos adecuadas de los Propilei de la Universidad de Atenas."
     },
     {
       "citta": "gr-athens",
@@ -592,7 +592,7 @@
           "provino": "provini/gr-athens/sera-3.jpg"
         }
       ],
-      "nota": "Il Licabetto è documentato nella foto scelta, scattata con luce diffusa. Le riserve mostrano Atene al tramonto."
+      "nota": "El Licabetto se documenta en la foto elegida, tomada con luz difundida. Las reservas muestran Atenas al atardecer."
     },
     {
       "citta": "gr-athens",
@@ -722,7 +722,7 @@
       "posizione": "mattina",
       "richiesta": "Prague Old Town students autumn golden",
       "candidati": [],
-      "nota": "Nessuna foto adatta del Carolinum."
+      "nota": "No hay fotos adecuadas de Carolinum."
     },
     {
       "citta": "cz-prague",
@@ -789,7 +789,7 @@
           "provino": "provini/cz-prague/sera-2.jpg"
         }
       ],
-      "nota": "Il battello e il lungofiume di Náplavka con luce diurna."
+      "nota": "El barco y la orilla del río Náplavka con luz diurna."
     },
     {
       "citta": "cz-prague",
@@ -942,7 +942,7 @@
           "provino": "provini/de-berlin/mattina-2.jpg"
         }
       ],
-      "nota": "Due foto degli edifici della Humboldt. Il contesto universitario è riconoscibile, con poche persone in scena."
+      "nota": "Dos fotos de los edificios de Humboldt. El contexto universitario es reconocible, con poca gente en escena."
     },
     {
       "citta": "de-berlin",
@@ -1146,7 +1146,7 @@
       "posizione": "mattina",
       "richiesta": "University of Copenhagen students",
       "candidati": [],
-      "nota": "Nessuna foto adatta dell’Università di Copenaghen a Frue Plads."
+      "nota": "No hay fotos adecuadas de la Universidad de Copenhague en Frue Plads."
     },
     {
       "citta": "dk-copenhagen",
@@ -1184,7 +1184,7 @@
           "provino": "provini/dk-copenhagen/pomeriggio-3.jpg"
         }
       ],
-      "nota": "Il canale di Christianshavn è documentato. Le barche caratterizzano la scena."
+      "nota": "El canal de Christianshavn está documentado. Los barcos caracterizan la escena."
     },
     {
       "citta": "dk-copenhagen",
@@ -1206,7 +1206,7 @@
           "provino": "provini/dk-copenhagen/sera-1.jpg"
         }
       ],
-      "nota": "Una foto documentata di Reffen al crepuscolo."
+      "nota": "Una foto documentada de Reffen al anochecer."
     },
     {
       "citta": "dk-copenhagen",
@@ -1244,7 +1244,7 @@
           "provino": "provini/dk-copenhagen/uscita-1-3.jpg"
         }
       ],
-      "nota": "Tre viste documentate del museo e dei suoi spazi all’aperto, con luce diurna."
+      "nota": "Tres vistas documentadas del museo y de sus espacios al aire libre, con luz diurna."
     },
     {
       "citta": "dk-copenhagen",

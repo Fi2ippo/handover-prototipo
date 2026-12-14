@@ -1,132 +1,132 @@
 [
   {
-    "nome": "Ingegneria e architettura",
+    "nome": "Ingeniería y arquitectura",
     "corsi": [
-      "Ingegneria civile",
-      "Ingegneria edile",
-      "Ingegneria meccanica",
-      "Ingegneria elettronica",
-      "Ingegneria elettrica",
-      "Ingegneria informatica",
-      "Ingegneria gestionale",
-      "Ingegneria biomedica",
-      "Ingegneria chimica",
-      "Ingegneria aerospaziale",
-      "Ingegneria energetica",
-      "Ingegneria per l'ambiente e il territorio",
-      "Ingegneria delle telecomunicazioni",
-      "Architettura",
-      "Pianificazione e urbanistica",
-      "Design"
+      "Ingeniería civil",
+      "Ingeniería de la construcción",
+      "Ingeniería mecánica",
+      "Ingeniería electrónica",
+      "Ingeniería eléctrica",
+      "Ingeniería informática",
+      "Ingeniería de gestión",
+      "Ingeniería biomédica",
+      "Ingeniería química",
+      "Ingeniería aeroespacial",
+      "Ingeniería energética",
+      "Ingeniería medioambiental y territorial",
+      "Ingeniería de telecomunicaciones",
+      "Arquitectura",
+      "Planificación y planificación urbana",
+      "Diseño"
     ]
   },
   {
-    "nome": "Scienze",
+    "nome": "Ciencias",
     "corsi": [
-      "Matematica",
-      "Fisica",
-      "Chimica",
-      "Informatica",
-      "Biologia",
-      "Biotecnologie",
-      "Scienze naturali",
-      "Scienze geologiche",
-      "Scienze ambientali",
-      "Astronomia",
-      "Statistica"
+      "Matemáticas",
+      "Física",
+      "Química",
+      "Informática",
+      "Biología",
+      "Biotecnologías",
+      "Ciencias naturales",
+      "Ciencias geológicas",
+      "Ciencias ambientales",
+      "Astronomía",
+      "Estadísticas"
     ]
   },
   {
-    "nome": "Salute e medicina",
+    "nome": "Salud y medicina",
     "corsi": [
-      "Medicina e chirurgia",
-      "Odontoiatria",
+      "Medicina y cirugía",
+      "Odontología",
       "Farmacia",
-      "Chimica e tecnologia farmaceutiche",
-      "Infermieristica",
-      "Ostetricia",
+      "Química y tecnología farmacéutica",
+      "Enfermería",
+      "Obstetricia",
       "Fisioterapia",
       "Logopedia",
-      "Dietistica e scienze della nutrizione",
-      "Tecniche di laboratorio biomedico",
-      "Scienze motorie",
+      "Dietística y ciencias de la nutrición",
+      "Técnicas de laboratorio biomédico",
+      "Ciencias motoras",
       "Medicina veterinaria"
     ]
   },
   {
-    "nome": "Economia e management",
+    "nome": "Economía y gestión",
     "corsi": [
-      "Economia",
-      "Economia aziendale",
-      "Management",
-      "Finanza",
+      "Economía",
+      "Economía empresarial",
+      "Gestión",
+      "Finanzas",
       "Marketing",
-      "Economia del turismo"
+      "Economía del turismo"
     ]
   },
   {
-    "nome": "Giurisprudenza",
+    "nome": "Jurisprudencia",
     "corsi": [
-      "Giurisprudenza",
-      "Scienze dei servizi giuridici",
-      "Criminologia"
+      "Jurisprudencia",
+      "Ciencias de los servicios jurídicos",
+      "Criminología"
     ]
   },
   {
-    "nome": "Scienze politiche e sociali",
+    "nome": "Ciencias políticas y sociales",
     "corsi": [
-      "Scienze politiche",
-      "Relazioni internazionali",
-      "Sociologia",
-      "Servizio sociale",
-      "Scienze della comunicazione",
-      "Giornalismo ed editoria",
-      "Scienze del turismo"
+      "Ciencias políticas",
+      "Relaciones internacionales",
+      "Sociología",
+      "Servicio social",
+      "Ciencias de la comunicación",
+      "Periodismo y edición",
+      "Ciencias del turismo"
     ]
   },
   {
-    "nome": "Lettere, lingue e filosofia",
+    "nome": "Cartas, idiomas y filosofía",
     "corsi": [
-      "Lettere",
-      "Filosofia",
-      "Storia",
-      "Beni culturali",
-      "Archeologia",
-      "Lingue e letterature straniere",
-      "Mediazione linguistica e traduzione",
-      "Scienze religiose"
+      "Cartas",
+      "Filosofía",
+      "Historia",
+      "Bienes culturales",
+      "Arqueología",
+      "Lenguas y literatura extranjeras",
+      "Mediación lingüística y traducción",
+      "Ciencias religiosas"
     ]
   },
   {
-    "nome": "Psicologia e formazione",
+    "nome": "Psicología y formación",
     "corsi": [
-      "Psicologia",
-      "Scienze della formazione primaria",
-      "Scienze dell'educazione",
-      "Pedagogia"
+      "Psicología",
+      "Ciencias de la formación primaria",
+      "Ciencias de la educación",
+      "Pedagogía"
     ]
   },
   {
-    "nome": "Agraria e alimentazione",
+    "nome": "Agricultura y alimentación",
     "corsi": [
-      "Scienze agrarie",
-      "Scienze e tecnologie alimentari",
-      "Scienze forestali",
-      "Viticoltura ed enologia",
-      "Scienze zootecniche"
+      "Ciencias agrarias",
+      "Ciencias y tecnologías alimentarias",
+      "Ciencias forestales",
+      "Viticultura y enología",
+      "Ciencias biotecnológicas"
     ]
   },
   {
-    "nome": "Arte, musica e spettacolo",
+    "nome": "Arte, música y espectáculo",
     "corsi": [
-      "Belle arti",
+      "Hermosas artes",
       "Moda",
-      "DAMS (arte, musica e spettacolo)",
-      "Cinema e audiovisivi",
-      "Musica (Conservatorio)",
-      "Danza",
+      "DAMS (arte, música y espectáculo)",
+      "Cine y audiovisual",
+      "Música (Conservador)",
+      "Baile",
       "Teatro",
-      "Restauro"
+      "Restauración"
     ]
   }
 ]

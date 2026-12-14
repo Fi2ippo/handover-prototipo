@@ -1,17 +1,17 @@
 {
   "aggiornato": "2026-11-24",
   "cambi": "BCE 17/11/2026: 1 € = 24,387 CZK = 7,4749 DKK",
-  "nota": "Valori medi o stimati. affitto e spese_studente vanno mostrati come stima; spese_numbeo è il riferimento per una persona adulta qualsiasi.",
+  "nota": "Valores medios o estimados. alquiler y gastos_estudiantes se muestran como estimación; gastos_numbeo es la referencia para cualquier persona adulta.",
   "citta": {
     "es-malaga": {
       "nome": "Málaga",
       "universita": "Universidad de Málaga",
-      "lingua": "spagnolo",
+      "lingua": "español",
       "affitto": {
         "valore": 450,
         "valuta_originale": "EUR",
-        "fonte": "idealista, stanze in appartamento condiviso",
-        "periodo": "2º trim. 2026",
+        "fonte": "idealista, habitaciones en apartamento compartido",
+        "periodo": "2o trim. 2026",
         "stato": "stima da annunci"
       },
       "spese_studente": {
@@ -20,19 +20,19 @@
           350,
           750
         ],
-        "fonte": "idealista, guida per studenti internazionali in Spagna: 800–1.200 € al mese affitto compreso, meno l'affitto di Málaga",
+        "fonte": "idealista, guía para estudiantes internacionales en España: 800-1.200 € por mes alquiler incluido, menos alquiler de Málaga",
         "stato": "stima"
       },
       "spese_numbeo": 724.9,
       "trasporti": {
         "intero": 23.95,
-        "studenti": "Tarjeta Estudiante EMT (sconto per studenti)",
+        "studenti": "Tarjeta Estudiante EMT (descuento para estudiantes)",
         "fonte": "EMT Málaga 2026"
       },
       "clima": {
         "stazione": "Málaga Aeropuerto",
         "periodo": "1991–2020",
-        "fonte": "Normali OMM 1991–2020 (AEMET)",
+        "fonte": "Normales OMM 1991/2020 (AEMET)",
         "stato": "ufficiale",
         "temperatura_massima_c": {
           "gen": 17.4,
@@ -80,14 +80,14 @@
       "totale_mese": 1000
     },
     "pt-lisbon": {
-      "nome": "Lisbona",
+      "nome": "Lisboa",
       "universita": "Universidade de Lisboa",
-      "lingua": "portoghese",
+      "lingua": "portugués",
       "affitto": {
         "valore": 570,
         "valuta_originale": "EUR",
-        "fonte": "idealista Portogallo",
-        "periodo": "2º trim. 2026",
+        "fonte": "idealista Portugal",
+        "periodo": "2o trim. 2026",
         "stato": "stima da annunci"
       },
       "spese_studente": {
@@ -96,14 +96,14 @@
           290,
           360
         ],
-        "fonte": "Universidade Católica Portuguesa: in media 860 € al mese, alloggio da 500 €",
+        "fonte": "Universidade Católica Portuguesa: media 860 € por mes, alojamiento de 500 €",
         "stato": "stima"
       },
       "spese_numbeo": 757.8,
       "trasporti": {
         "intero": 40,
-        "studenti": "Gratis fino a 23 anni (Navegante sub23; da dicembre 2024 anche per chi non studia). Serve un profilo Navegante con documento d'identità; per gli Erasmus con dichiarazione di iscrizione dell'università di Lisbona. Sopra i 23 anni: 40 € (30 € solo città)",
-        "fonte": "Governo portoghese e Metro de Lisboa"
+        "studenti": "Gratis hasta 23 años (Navegante sub23; desde diciembre 2024 incluso para los que no estudian). Se necesita un perfil Navegante con documento de identidad; para los Erasmus con declaración de inscripción de la Universidad de Lisboa. Sobre 23 años: 40 € (30 € sólo ciudad)",
+        "fonte": "Gobierno portugués y Metro de Lisboa"
       },
       "clima": {
         "stazione": "Lisboa / Gago Coutinho",
@@ -156,14 +156,14 @@
       "totale_mese": 900
     },
     "es-barcelona": {
-      "nome": "Barcellona",
+      "nome": "Barcelona",
       "universita": "Universitat de Barcelona",
       "lingua": "spagnolo e catalano",
       "affitto": {
         "valore": 600,
         "valuta_originale": "EUR",
-        "fonte": "idealista, rapporto stanze",
-        "periodo": "1º–2º trim. 2026",
+        "fonte": "idealista, relaciones habitaciones",
+        "periodo": "1.er–2.º trimestre de 2026",
         "stato": "stima da annunci"
       },
       "spese_studente": {
@@ -172,19 +172,19 @@
           550,
           750
         ],
-        "fonte": "UPC (Universitat Politècnica de Catalunya): almeno 1.200 € al mese, stanza 450–650 €",
+        "fonte": "UPC (Universitat Politècnica de Catalunya): al menos 1.200 € al mes, con habitaciones de 450 a 650 €",
         "stato": "stima"
       },
       "spese_numbeo": 833.7,
       "trasporti": {
         "intero": 22.8,
-        "studenti": "T-jove: 45,50 € per 90 giorni (circa 15 € al mese), sotto i 30 anni, tutte le zone",
-        "fonte": "TMB/ATM, tariffe 2026"
+        "studenti": "T-jove: 45,50 € por 90 días (aproximadamente 15 € por mes), menores de 30 años, todas las zonas",
+        "fonte": "TMB/ATM, tarifas 2026"
       },
       "clima": {
         "stazione": "Barcelona Aeropuerto",
         "periodo": "1991–2020",
-        "fonte": "AEMET 1991–2020 (tabella riportata da Wikipedia)",
+        "fonte": "AEMET 1991/2020 (cuadro de Wikipedia)",
         "stato": "verificato",
         "temperatura_massima_c": {
           "gen": 14.0,
@@ -232,14 +232,14 @@
       "totale_mese": 1250
     },
     "gr-athens": {
-      "nome": "Atene",
+      "nome": "Atenas",
       "universita": "Università Nazionale Kapodistriaca di Atene",
-      "lingua": "greco",
+      "lingua": "griego",
       "affitto": {
         "valore": 415,
         "valuta_originale": "EUR",
         "fonte": "HousingAnywhere, International Rent Index",
-        "periodo": "3º trim. 2026",
+        "periodo": "3o trim. 2026",
         "stato": "stima da annunci"
       },
       "spese_studente": {
@@ -248,19 +248,19 @@
           285,
           785
         ],
-        "fonte": "Commissione europea, profilo Grecia: 700–1.200 € al mese in tutto, meno l'affitto",
+        "fonte": "Comisión Europea, perfil Grecia: 700-1.200 € al mes en total, menos alquiler",
         "stato": "stima"
       },
       "spese_numbeo": 838.8,
       "trasporti": {
         "intero": 30,
-        "studenti": "Metà prezzo (15 € al mese) con la tessera universitaria greca, Erasmus compresi; prima del rilascio vale la tessera dell'università di casa sotto i 25 anni",
-        "fonte": "OASA; Università di Atene"
+        "studenti": "Medio precio (15 € por mes) con la tarjeta universitaria griega, incluyendo Erasmus; antes de la expedición vale la tarjeta de la universidad de menor de 25 años",
+        "fonte": "OASA; Universidad de Atenas"
       },
       "clima": {
         "stazione": "Atene centro",
         "periodo": "1991–2020",
-        "fonte": "Tabella 1991–2020 riportata da Wikipedia, coerente con la serie dell'Osservatorio nazionale di Atene (Thissio)",
+        "fonte": "Cuadro 1991/2020 de Wikipedia, coherente con la serie del Observatorio Nacional de Atenas (Thissio)",
         "stato": "verificato",
         "temperatura_massima_c": {
           "gen": 13.3,
@@ -310,12 +310,12 @@
     "cz-prague": {
       "nome": "Praga",
       "universita": "Univerzita Karlova",
-      "lingua": "ceco",
+      "lingua": "checo",
       "affitto": {
         "valore": 490,
         "valuta_originale": "11.950 CZK",
-        "fonte": "Sreality.cz (Seznam.cz), valore mediano stanze, via ČTK 17/08/2026",
-        "periodo": "estate 2026",
+        "fonte": "Sreality.cz (Seznam.cz), promedio de habitaciones, calle ČTK 17/08/2026",
+        "periodo": "Verano 2026",
         "stato": "stima da annunci"
       },
       "spese_studente": {
@@ -324,19 +324,19 @@
           250,
           455
         ],
-        "fonte": "UCT Prague (VŠCHT): cibo 4.000–7.000 CZK, trasporti 130 CZK, altro 2.000–4.000 CZK al mese",
+        "fonte": "UCT Prague (VŠCHT): comida, 4.000–7.000 CZK; transporte, 130 CZK; otros gastos, 2.000–4.000 CZK al mes",
         "stato": "stima"
       },
       "spese_numbeo": 791.9,
       "trasporti": {
         "intero": 22.55,
-        "studenti": "Sconto per studenti 18–26 anni",
+        "studenti": "Descuento para estudiantes de 18 de junio de 26 años",
         "fonte": "PID 2026 (550 CZK)"
       },
       "clima": {
         "stazione": "Praha Libuš",
         "periodo": "1991–2020",
-        "fonte": "Normali OMM 1991–2020 (ČHMÚ)",
+        "fonte": "Normales climatológicas de la OMM 1991–2020 (ČHMÚ)",
         "stato": "ufficiale",
         "temperatura_massima_c": {
           "gen": 2.7,
@@ -384,13 +384,13 @@
       "totale_mese": 840
     },
     "de-berlin": {
-      "nome": "Berlino",
+      "nome": "Berlín",
       "universita": "Humboldt-Universität zu Berlin",
-      "lingua": "tedesco",
+      "lingua": "alemán",
       "affitto": {
         "valore": 659,
         "valuta_originale": "EUR",
-        "fonte": "MLP, stanze in appartamento condiviso",
+        "fonte": "MLP, habitaciones en apartamento compartido",
         "periodo": "2026",
         "stato": "stima"
       },
@@ -400,19 +400,19 @@
           300,
           500
         ],
-        "fonte": "Humboldt-Universität: altre spese (cibo, telefono, internet, tempo libero) 300–500 € al mese",
+        "fonte": "Humboldt-Universität: otros gastos (alimento, teléfono, internet, ocio) 300-500 € por mes",
         "stato": "stima"
       },
       "spese_numbeo": 1046.9,
       "trasporti": {
         "intero": 63,
-        "studenti": "Deutschlandsemesterticket: 37,80 € al mese (nella quota d'iscrizione)",
+        "studenti": "Deutschlandsemesterticket: 37,80 € por mes (en la cuota de inscripción)",
         "fonte": "BVG 2026"
       },
       "clima": {
         "stazione": "Berlin-Tempelhof",
         "periodo": "1991–2020",
-        "fonte": "Normali OMM 1991–2020 (DWD)",
+        "fonte": "Normales climatológicas de la OMM 1991–2020 (DWD)",
         "stato": "ufficiale",
         "temperatura_massima_c": {
           "gen": 3.6,
@@ -460,13 +460,13 @@
       "totale_mese": 1059
     },
     "dk-copenhagen": {
-      "nome": "Copenaghen",
+      "nome": "Copenhague",
       "universita": "Københavns Universitet",
-      "lingua": "danese",
+      "lingua": "danés",
       "affitto": {
         "valore": 800,
         "valuta_originale": "6.000 DKK",
-        "fonte": "Università di Copenaghen: la maggior parte delle stanze costa 4.000–8.000 DKK; nessuna fonte affidabile pubblica una media",
+        "fonte": "Universidad de Copenhague: la mayoría de las habitaciones cuestan entre 4.000 y 8.000 DKK. Las fuentes fiables consultadas no publican una media.",
         "periodo": "2026",
         "stato": "stima (valore centrale)"
       },
@@ -476,19 +476,19 @@
           730,
           745
         ],
-        "fonte": "Università di Copenaghen: 1.280–1.800 € al mese in tutto, meno la stanza",
+        "fonte": "Universidad de Copenhague: 1.280 ....1.800 € por mes en total, menos la habitación",
         "stato": "stima"
       },
       "spese_numbeo": 1200.0,
       "trasporti": {
         "intero": 80,
-        "studenti": "Ungdomskort per studenti",
-        "fonte": "DOT (fonte secondaria, 600 DKK)"
+        "studenti": "Ungdomskort para estudiantes",
+        "fonte": "DOT (fuente secundaria, 600 DKK)"
       },
       "clima": {
         "stazione": "Copenaghen",
         "periodo": "1991–2020",
-        "fonte": "Temperature: climatestotravel.com 1991–2020 (minime invernali sotto zero confermate); pioggia: DMI, København Landbohøjskolen 1991–2020",
+        "fonte": "Temperaturas: climatestotravel.com, 1991–2020 (mínimas invernales por debajo de cero). Lluvia: DMI, København Landbohøjskolen, 1991–2020.",
         "stato": "verificato",
         "temperatura_massima_c": {
           "gen": 3.4,
