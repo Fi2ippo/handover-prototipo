@@ -162,7 +162,7 @@ const Testata = (() => {
       const prossimo = avanzamento.prossimo;
       const sottotitoli = citta ? [
         citta.nome + (c.sceltaIl ? ", elegir el " + Contesto.dataLunga(c.sceltaIl) : ""),
-        avanzamento.totale ? avanzamento.fatte + " di " + avanzamento.totale + " tappe" : "",
+        avanzamento.totale ? avanzamento.fatte + " de " + avanzamento.totale + " etapas" : "",
         "Desde el " + Contesto.dataLunga(c.arrivo || c.partenza) + (c.arrivo ? "" : ", cuando llegues" + (c.dateEsempio ? " · ejemplo" : "")),
         "A " + Contesto.dataLunga(c.fine, { month: "long" }) + ": convalidación de asignaturas y tu experiencia" + (c.dateEsempio ? " · ejemplo" : "")
       ] : [...primaScelta];

@@ -19,7 +19,7 @@ const Racconti = (() => {
       { id: "come", nome: "Como tú", nota: uni && area ? `${uni} · ${area}` : "", prova: r => uni && r.uniPartenza === uni && r.area === area },
       { id: "uni", nome: "La misma universidad", nota: uni || "", prova: r => uni && r.uniPartenza === uni },
       { id: "periodo", nome: "El mismo período", nota: c.periodo ? stagione(c.periodo) : "", prova: r => c.periodo && stagione(r.periodo) === stagione(c.periodo) },
-      { id: "tutti", nome: "Tutti", nota: "", prova: () => true }
+      { id: "tutti", nome: "Todas", nota: "", prova: () => true }
     ];
     return f.map(x => Object.assign(x, { n: lista.filter(x.prova).length })).filter(x => x.id === "tutti" || x.n > 0);
   }
@@ -39,7 +39,7 @@ const Racconti = (() => {
     const percorso = [r.area, r.uniPartenza].filter(Boolean).join(", ") + (nomeCitta ? " → " + nomeCitta : "");
     return `<button type="button" class="citta-racconto" data-racconto="${esc(r.id)}">
       <span class="citta-citazione">«${esc(r.frase)}»</span>
-      <span class="citta-autore">Cuento de prueba · ${esc(percorso)}</span>
+      <span class="citta-autore">Experiencia de prueba · ${esc(percorso)}</span>
     </button>`;
   }
 

@@ -19,7 +19,7 @@
   let dati, destinazioni;
   try { [dati, destinazioni] = await Promise.all([Contesto.percorso(), Contesto.destinazioni()]); }
   catch (_) {
-    main.innerHTML = '<p class="mondo-contenitore mondo-errore">No puedo cargar el camino. <a href="index.html">Volver a la casa</a></p>';
+    main.innerHTML = '<p class="mondo-contenitore mondo-errore">No se ha podido cargar tu itinerario. <a href="index.html">Volver al inicio</a></p>';
     return;
   }
   const contesto = Contesto.leggi();
@@ -174,7 +174,7 @@
     const giorni = Contesto.giorniDaArrivo(contesto);
     const durata = `${giorni} ${giorni === 1 ? "día" : "días"}`;
     const riga = contesto.arrivo && !Contesto.tappaDemo()
-      ? `¿Estás bien? ${nome} da ${durata}${contesto.fine ? " · hasta " + Contesto.dataLunga(contesto.fine, { month: "long", year: "numeric" }) +
+      ? `Llevas ${durata} en ${nome}${contesto.fine ? " · hasta " + Contesto.dataLunga(contesto.fine, { month: "long", year: "numeric" }) +
         (contesto.dateEsempio ? " · fin de ejemplo" : "") : ""}`
       : `${nome} · ${date()} · Fechas de ejemplo`;
     return eroe("Vive", riga, "Las cosas de los primeros días, el grupo, los planes y los consejos de aquellos que vivieron en Málaga antes que tú.",
@@ -346,7 +346,7 @@
       aggiunti: () => Contesto.compitiErasmo("torna", citta.id),
       annuncio,
       aggiornaAvanzamento({ fatte, totale }) {
-        const testo = fatte + " di " + totale;
+        const testo = fatte + " de " + totale;
         if (contatore.textContent !== testo) contatore.textContent = testo;
       },
     });

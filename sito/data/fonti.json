@@ -2,7 +2,7 @@
   "fonti": [
     {
       "id": "amron_2026",
-      "nome": "Por otra parte, el informe de alojamiento de estudiantes de 2026",
+      "nome": "AMRON – informe de alojamiento estudiantil 2026",
       "ente": "AMRON / Związek Banków Polskich",
       "url": "https://www.amron.pl/",
       "consultata": "2026-11-19",
@@ -10,15 +10,15 @@
     },
     {
       "id": "astat_2024",
-      "nome": "ASTAT – Censimento linguistico 2024 (dato provinciale)",
-      "ente": "Provincia autonoma di Bolzano",
+      "nome": "ASTAT – Censo lingüístico 2024 (dato provincial)",
+      "ente": "Provincia autónoma de Bolzano",
       "url": "https://works.eurac.edu/Rapporto-autonomia-Alto-Adige-2025.pdf",
       "consultata": "2026-11-19",
       "licenza": "Consulta; citar la fuente"
     },
     {
       "id": "atac_2026",
-      "nome": "ATAC – titoli di viaggio",
+      "nome": "ATAC – billetes y abonos",
       "ente": "ATAC / Roma Mobilità",
       "url": "https://www.atac.roma.it/",
       "consultata": "2026-11-19",
@@ -42,7 +42,7 @@
     },
     {
       "id": "bolius_boligportal",
-      "nome": "Bolius su dati BoligPortal (stanze private, dati 2022)",
+      "nome": "Bolius con datos de BoligPortal (habitaciones privadas, datos de 2022)",
       "ente": "Bolius / BoligPortal",
       "url": "https://www.bolius.dk/",
       "consultata": "2026-11-19",
@@ -67,7 +67,7 @@
     {
       "id": "bx1_2026",
       "nome": "BX1 coste medio de un alojamiento estudiantil en Bruselas",
-      "ente": "BX1 (emittente regionale)",
+      "ente": "BX1 (cadena regional)",
       "url": "https://bx1.be/",
       "consultata": "2026-11-19",
       "licenza": "Consulta; citar la fuente, no reproducir"
@@ -90,7 +90,7 @@
     },
     {
       "id": "cushman_cz_2026",
-      "nome": "Cushman & Wakefield – Student Accommodation 2026 (Repubblica Ceca)",
+      "nome": "Cushman & Wakefield – Student Accommodation 2026 (República Checa)",
       "ente": "Cushman & Wakefield",
       "url": "https://www.cushmanwakefield.com/en/czech-republic/news/2026/09/student-housing-2026",
       "consultata": "2026-11-19",
@@ -98,7 +98,7 @@
     },
     {
       "id": "daft_q1_2026",
-      "nome": "Daft.ie Rental Report Q1 2026 (PDF pubblicato su rte.ie)",
+      "nome": "Daft.ie Rental Report Q1 2026 (PDF publicado en rte.ie)",
       "ente": "Daft.ie",
       "url": "https://www.daft.ie/report",
       "consultata": "2026-11-19",
@@ -106,7 +106,7 @@
     },
     {
       "id": "dot_dk_2026",
-      "nome": "DOT / Ungdomskort e rapporto Greenpeace sul Pendlerkort",
+      "nome": "DOT / Ungdomskort e informe de Greenpeace sobre el Pendlerkort",
       "ente": "Din Offentlige Transport; Greenpeace Danmark",
       "url": "https://dinoffentligetransport.dk/",
       "consultata": "2026-11-19",
@@ -115,14 +115,14 @@
     {
       "id": "eche_2026",
       "nome": "Higher education institutions holding an ECHE 2021-2027 (lista actualizada el 24/09/2026)",
-      "ente": "Commissione europea – Erasmus+",
+      "ente": "Comisión Europea – Erasmus+",
       "url": "https://erasmus-plus.ec.europa.eu/resources-and-tools/documents-and-guidelines/higher-education-institutions-holding-an-eche-2021-2027",
       "consultata": "2026-11-19",
       "licenza": "Contenido de la Comisión. Se permite reutilizarlo citando la fuente (Decisión 2011/833/UE)"
     },
     {
       "id": "emt_malaga_2026",
-      "nome": "EMT Málaga e comunicati malaga.eu",
+      "nome": "EMT Málaga y comunicados de malaga.eu",
       "ente": "Ayuntamiento de Málaga / EMT",
       "url": "https://www.emtmalaga.es/",
       "consultata": "2026-11-19",
@@ -138,7 +138,7 @@
     },
     {
       "id": "gvb_2026",
-      "nome": "GVB – abbonamenti",
+      "nome": "GVB – abonos",
       "ente": "GVB Amsterdam",
       "url": "https://www.gvb.nl/",
       "consultata": "2026-11-19",
@@ -146,7 +146,7 @@
     },
     {
       "id": "ha_q3_2026",
-      "nome": "HousingAnywhere International Rent Index by City, Q3 2026 (versione italiana)",
+      "nome": "HousingAnywhere International Rent Index by City, Q3 2026 (versión italiana)",
       "ente": "HousingAnywhere (plataforma de alquiler para estudiantes)",
       "url": "https://housinganywhere.com/it/indice-dei-prezzi-per-citta",
       "consultata": "2026-11-19",
@@ -163,7 +163,7 @@
     {
       "id": "handover_redazione",
       "nome": "Equipo editorial de HANDOVER",
-      "ente": "Progetto HANDOVER",
+      "ente": "Proyecto HANDOVER",
       "url": "https://github.com/Fi2ippo/handover-prototipo",
       "consultata": "2026-11-19",
       "licenza": "del proyecto"
@@ -179,7 +179,7 @@
     {
       "id": "hoas_2026",
       "nome": "HOAS - alojamiento para estudiantes en intercambio 2026",
-      "ente": "HOAS (fondazione per gli alloggi studenteschi di Helsinki)",
+      "ente": "HOAS (fundación de alojamiento estudiantil de Helsinki)",
       "url": "https://www.hoas.fi/",
       "consultata": "2026-11-19",
       "licenza": "Consulta; citar la fuente, no reproducir"
@@ -203,7 +203,7 @@
     {
       "id": "idealista_hab_2t2026",
       "nome": "idealista – informe de precios de habitaciones, 2º trimestre 2026",
-      "ente": "idealista (portale immobiliare)",
+      "ente": "idealista (portal inmobiliario)",
       "url": "https://www.mallorca.com/es/magazin/mallorca-noticias/habitaciones-compartidas-palma",
       "consultata": "2026-11-19",
       "licenza": "Dato citable con fuente"
@@ -218,7 +218,7 @@
     },
     {
       "id": "idescat_eulp_2023",
-      "nome": "Idescat – Enquesta d'usos lingüístics de la població 2023, risultati territoriali",
+      "nome": "Idescat – Enquesta d'usos lingüístics de la població 2023, resultados territoriales",
       "ente": "Idescat / Generalitat de Catalunya",
       "url": "https://idescat.cat/novetats/?id=5382",
       "consultata": "2026-11-19",
@@ -234,7 +234,7 @@
     },
     {
       "id": "immobiliare_europa_2025",
-      "nome": "Immobiliare.it Insights – confronto stanze in città europee, agosto 2025",
+      "nome": "Immobiliare.it Insights – comparativa de habitaciones en ciudades europeas, agosto de 2025",
       "ente": "Immobiliare.it Insights",
       "url": "https://www.verbanonews.it/canali-tematici/economia-varese/2025/08/19/immobiliare-prezzi-in-crescita-per-le-stanze-singole-milano-supera-i-730-euro-mese-per-una-singola/1007440/?output=pdf",
       "consultata": "2026-11-19",
@@ -242,7 +242,7 @@
     },
     {
       "id": "immobiliare_stanze_2026",
-      "nome": "Immobiliare.it Insights – osservatorio stanze singole, agosto 2026",
+      "nome": "Immobiliare.it Insights – observatorio de habitaciones individuales, agosto de 2026",
       "ente": "Immobiliare.it Insights",
       "url": "https://www.lanazione.it/economia/affitti-studenti-ku3sb2w6",
       "consultata": "2026-11-19",
@@ -250,7 +250,7 @@
     },
     {
       "id": "immojeune_2026",
-      "nome": "ImmoJeune – Baromètre des loyers étudiants, giugno 2026",
+      "nome": "ImmoJeune – Baromètre des loyers étudiants, junio de 2026",
       "ente": "ImmoJeune",
       "url": "https://www.immojeune.com/",
       "consultata": "2026-11-19",
@@ -290,7 +290,7 @@
     },
     {
       "id": "otodom_2026",
-      "nome": "Otodom – analisi affitti Varsavia, aprile 2026",
+      "nome": "Otodom – análisis de alquileres en Varsovia, abril de 2026",
       "ente": "Otodom",
       "url": "https://www.otodom.pl/",
       "consultata": "2026-11-19",
@@ -298,7 +298,7 @@
     },
     {
       "id": "pid_2026",
-      "nome": "PID – jízdné (tariffe)",
+      "nome": "PID – jízdné (tarifas)",
       "ente": "Pražská integrovaná doprava",
       "url": "https://pid.cz/",
       "consultata": "2026-11-19",
@@ -458,7 +458,7 @@
     },
     {
       "id": "stat_ee_2021",
-      "nome": "Statistics Estonia – censimento 2021, lingue",
+      "nome": "Statistics Estonia – censo de 2021, idiomas",
       "ente": "Statistikaamet",
       "url": "https://www.stat.ee/en/news/population-census-76-estonias-population-speak-foreign-language",
       "consultata": "2026-11-19",
@@ -466,7 +466,7 @@
     },
     {
       "id": "statcan_2021",
-      "nome": "Statistics Canada – censimento 2021, lingue",
+      "nome": "Statistics Canada – censo de 2021, idiomas",
       "ente": "Statistics Canada",
       "url": "https://www.cbc.ca/lite/story/1.6553939",
       "consultata": "2026-11-19",
@@ -474,7 +474,7 @@
     },
     {
       "id": "stib_2026",
-      "nome": "STIB-MIVB – abbonamenti",
+      "nome": "STIB-MIVB – abonos",
       "ente": "STIB-MIVB",
       "url": "https://www.stib-mivb.be/",
       "consultata": "2026-11-19",
@@ -482,7 +482,7 @@
     },
     {
       "id": "tfi_2026",
-      "nome": "Transport for Ireland – tariffe Leap",
+      "nome": "Transport for Ireland – tarifas Leap",
       "ente": "National Transport Authority",
       "url": "https://www.transportforireland.ie/",
       "consultata": "2026-11-19",
@@ -499,7 +499,7 @@
     {
       "id": "wiki_clima",
       "nome": "Wikipedia (en) – tablas climáticas de las ciudades piloto",
-      "ente": "Wikipedia, che cita AEMET, IPMA, CHMI, DWD, NOAA",
+      "ente": "Wikipedia, que cita AEMET, IPMA, CHMI, DWD, NOAA",
       "url": "https://en.wikipedia.org/",
       "consultata": "2026-11-19",
       "licenza": "CC BY-SA 4.0"
@@ -522,8 +522,8 @@
     },
     {
       "id": "wmo_normals_9120",
-      "nome": "WMO Climatological Normals 1991–2020 (archivio NOAA NCEI 0253808)",
-      "ente": "Organizzazione meteorologica mondiale, dati dei servizi meteo nazionali",
+      "nome": "WMO Climatological Normals 1991–2020 (archivo NOAA NCEI 0253808)",
+      "ente": "Organización Meteorológica Mundial, datos de los servicios meteorológicos nacionales",
       "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-6-WMO-Normals-9120/",
       "consultata": "2026-11-19",
       "licenza": "Datos WMO/NOAA de dominio público en EE.UU.; citar WMO y el servicio meteorológico nacional"
@@ -531,14 +531,14 @@
     {
       "id": "wmo_normals_9120_composite",
       "nome": "WMO Climatological Normals 1991–2020 · archivos compuestos TAVG, TMAX, TMIN y PRCP (archivo NOAA NCEI 0253808)",
-      "ente": "Organizzazione meteorologica mondiale / NOAA NCEI",
+      "ente": "Organización Meteorológica Mundial / NOAA NCEI",
       "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/data-composite-primary-parameters/",
       "consultata": "2026-11-19",
       "licenza": "Consulta; citar la fuente"
     },
     {
       "id": "zmarta_2026",
-      "nome": "Zmarta – affitti di seconda mano a Stoccolma",
+      "nome": "Zmarta – alquileres de segunda mano en Estocolmo",
       "ente": "Zmarta",
       "url": "https://www.zmarta.se/",
       "consultata": "2026-11-19",
@@ -547,7 +547,7 @@
     {
       "id": "ztm_waw_2026",
       "nome": "Warszawa 19115 / ZTM – bilety 30-dniowe",
-      "ente": "Comune di Varsavia",
+      "ente": "Ayuntamiento de Varsovia",
       "url": "https://warszawa19115.pl/",
       "consultata": "2026-11-19",
       "licenza": "Consulta; citar la fuente, no reproducir"

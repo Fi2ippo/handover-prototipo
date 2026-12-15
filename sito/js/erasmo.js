@@ -404,7 +404,7 @@
   function statoRicerca(cerca, finita) {
     rigaRicerca.hidden = false;
     rigaRicerca.classList.toggle("erasmo-cercato", finita);
-    rigaRicerca.innerHTML = `<span aria-hidden="true"></span>${finita ? "He buscado" : "Busco"} en ${cerca.fonti} ${cerca.fonti === 1 ? "Fuente oficial" : "fuentes oficiales"} y ${cerca.racconti} ${cerca.racconti === 1 ? "experiencia" : "experiencias"}${finita ? "" : "…"}`;
+    rigaRicerca.innerHTML = `<span aria-hidden="true"></span>${finita ? "He buscado" : "Busco"} en ${cerca.fonti} ${cerca.fonti === 1 ? "fuente oficial" : "fuentes oficiales"} y ${cerca.racconti} ${cerca.racconti === 1 ? "experiencia" : "experiencias"}${finita ? "" : "…"}`;
     barra.classList.toggle("erasmo-sta-cercando", !finita);
     fondo();
   }

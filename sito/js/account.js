@@ -14,7 +14,7 @@
       <img src="img/mondo/mondino.svg" width="52" height="65" alt="">
       <button class="account-chiudi" type="button" aria-label="Cerrar" autofocus>✕</button>
     </div>
-    <h2 id="account-titolo">¿Salvamos tu Erasmus?</h2>
+    <h2 id="account-titolo">¿Guardamos tu Erasmus?</h2>
     <p>Con una cuenta encuentras meta, plazos y cosas hechas en cada dispositivo, basta con tu correo electrónico de la universidad.</p>
     <form class="account-form">
       <label for="account-email">Correo electrónico universitario</label>
@@ -101,7 +101,7 @@
   avviso.className = "account-avviso";
   avviso.hidden = true;
   avviso.innerHTML = `<p role="status"><span aria-hidden="true">✓</span>
-    <strong>Fatto.</strong> Por ahora sólo lo recordamos en este navegador.</p>
+    <strong>Hecho.</strong> Por ahora sólo lo recordamos en este navegador.</p>
     <button type="button" data-apri-account>Guardar con una cuenta</button>`;
   document.body.append(avviso);
   window.addEventListener("handover:compito-prova", () => {

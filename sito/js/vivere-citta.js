@@ -1,14 +1,14 @@
 /* Calendario, abitudini e gite nella pagina città. */
 const VivereCitta = (() => {
   const { esc, mesi, nomeMese } = Dati;
-  const giorni = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"];
+  const giorni = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"];
   const dataUtc = (anno, mese, giorno = 1) => new Date(Date.UTC(anno, mese, giorno));
   const iso = data => data.toISOString().slice(0, 10);
   const daIso = data => new Date(data + "T00:00:00Z");
   const annoDi = testo => Number(String(testo ?? "").match(/\b\d{4}\b/)?.[0]);
   const colore = valore => /^#[\da-f]{6}$/i.test(valore) ? valore : "#0F1E3A";
   const meseBreve = data => mesi[data.getUTCMonth()];
-  const fonte = testo => `<p class="vivere-fonte">Fonte: ${esc(testo)}</p>`;
+  const fonte = testo => `<p class="vivere-fonte">Fuente: ${esc(testo)}</p>`;
   const bollino = testo => `<span class="vivere-bollino">${esc(testo)}</span>`;
   const lista = dati => Array.isArray(dati) ? dati : [];
   const pallino = valore => `<i class="vivere-pallino" aria-hidden="true" style="--vivere-colore:${colore(valore)}"></i>`;
@@ -204,7 +204,7 @@ const VivereCitta = (() => {
         <div class="vivere-temperatura"><b>${dati.massima}°</b><span>${esc(dati.salita)}</span></div>
         <ul class="vivere-terral-ore">${ore.map(({ ora, gradi }) => {
           const altezza = ampiezza ? Math.round(15 + 55 * (gradi - minima) / ampiezza) : 70;
-          return `<li aria-label="${esc(ora)}:00, ${gradi} gradi"${gradi >= 36 ? ' class="vivere-terral-caldo"' : ""}>
+          return `<li aria-label="${esc(ora)}:00, ${gradi} grados"${gradi >= 36 ? ' class="vivere-terral-caldo"' : ""}>
             <b aria-hidden="true">${gradi}°</b><span class="vivere-terral-barra" aria-hidden="true" style="--vivere-altezza:${altezza}px"></span>
             <small aria-hidden="true">${esc(ora)}</small>
           </li>`;
@@ -359,7 +359,7 @@ const VivereCitta = (() => {
     const carta = lista(dati.menu).filter(sezione => sezione?.sezione && lista(sezione.piatti).length);
     const invito = document.querySelector("#gruppo a.mondo-whatsapp")?.getAttribute("href");
     const gruppo = document.getElementById("gruppo")
-      ? { href: invito || "#gruppo", testo: invito ? "Partecipa" : "Entra en el grupo" } : null;
+      ? { href: invito || "#gruppo", testo: invito ? "Participa" : "Entra en el grupo" } : null;
     const meseDati = `${dati.agenda_mese_iniziale ?? ""}-01`;
     const riferimento = daIso(Contesto.dataValida(meseDati) ? meseDati
       : ricorrenze[0]?.dal ?? uscite[0]?.dal ?? `${new Date().getFullYear()}-02-01`);

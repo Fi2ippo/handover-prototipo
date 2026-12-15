@@ -158,7 +158,7 @@
     "es-barcelona": {
       "nome": "Barcelona",
       "universita": "Universitat de Barcelona",
-      "lingua": "spagnolo e catalano",
+      "lingua": "español y catalán",
       "affitto": {
         "valore": 600,
         "valuta_originale": "EUR",
@@ -258,7 +258,7 @@
         "fonte": "OASA; Universidad de Atenas"
       },
       "clima": {
-        "stazione": "Atene centro",
+        "stazione": "Centro de Atenas",
         "periodo": "1991–2020",
         "fonte": "Cuadro 1991/2020 de Wikipedia, coherente con la serie del Observatorio Nacional de Atenas (Thissio)",
         "stato": "verificato",
@@ -486,7 +486,7 @@
         "fonte": "DOT (fuente secundaria, 600 DKK)"
       },
       "clima": {
-        "stazione": "Copenaghen",
+        "stazione": "Copenhague",
         "periodo": "1991–2020",
         "fonte": "Temperaturas: climatestotravel.com, 1991–2020 (mínimas invernales por debajo de cero). Lluvia: DMI, København Landbohøjskolen, 1991–2020.",
         "stato": "verificato",

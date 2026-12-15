@@ -59,7 +59,7 @@
         "nome": "Luca",
         "tema": "Primeros días",
         "uniPartenza": "Università di Padova",
-        "uniPartenzaBreve": "Padova",
+        "uniPartenzaBreve": "Padua",
         "uniArrivo": "Universidad de Málaga",
         "periodo": "Otoño 2025",
         "frase": "El grupo de WhatsApp es lo primero que hay que buscar."
@@ -131,11 +131,11 @@
       },
       {
         "data": "Viernes 17 de septiembre",
-        "titolo": "Lección de surf",
-        "sottotitolo": "ondas verdaderas en Costa da Caparica, incluida la mesa"
+        "titolo": "Clase de surf",
+        "sottotitolo": "Surf en Costa da Caparica, con tabla incluida"
       },
       {
-        "data": "ottobre",
+        "data": "octubre",
         "titolo": "Tarde en Cascais",
         "sottotitolo": "playa y centro histórico sobre el mar"
       }
@@ -173,7 +173,7 @@
         "sottotitolo": "Gaudí y la ciudad de arriba"
       },
       {
-        "data": "ottobre",
+        "data": "octubre",
         "titolo": "Día en Sitges",
         "sottotitolo": "mar y país blanco a media hora de tren"
       }
@@ -202,7 +202,7 @@
     "uscite": [
       {
         "data": "Sábado 11 de septiembre",
-        "titolo": "Jefe Sunio",
+        "titolo": "Cabo Sunión",
         "sottotitolo": "el templo de Poseidón sobre el mar, en autobús"
       },
       {
@@ -211,8 +211,8 @@
         "sottotitolo": "Una hora de ferry y estás en una isla."
       },
       {
-        "data": "ottobre",
-        "titolo": "Viaje a Delphi",
+        "data": "octubre",
+        "titolo": "Excursión a Delfos",
         "sottotitolo": "el santuario entre las montañas"
       }
     ],
@@ -249,7 +249,7 @@
         "sottotitolo": "la catedral gótica y la ciudad de plata"
       },
       {
-        "data": "ottobre",
+        "data": "octubre",
         "titolo": "Castillo de Karlštejn",
         "sottotitolo": "un castillo de verdad a una hora en tren"
       }
@@ -287,7 +287,7 @@
         "sottotitolo": "el mercado del domingo y el karaoke al aire libre"
       },
       {
-        "data": "ottobre",
+        "data": "octubre",
         "titolo": "Teufelsberg",
         "sottotitolo": "la vieja estación de escucha llena de murales"
       }
@@ -325,7 +325,7 @@
         "sottotitolo": "el castillo de Hamlet en Helsingør"
       },
       {
-        "data": "ottobre",
+        "data": "octubre",
         "titolo": "Malmö fuera del puente",
         "sottotitolo": "en Suecia en media hora, en el puente del Øresund"
       }
@@ -360,7 +360,7 @@
         "sottotitolo": "Un paseo entre las plazas de {citta}"
       },
       {
-        "data": "a metà semestre",
+        "data": "a mitad de semestre",
         "titolo": "Viaje de un día",
         "sottotitolo": "Un día juntos fuera de la ciudad"
       }

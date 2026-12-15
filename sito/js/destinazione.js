@@ -156,7 +156,7 @@
 
   const contesto = Contesto.leggi();
   const fatti = [["Idioma", lingua], ["Moneda", moneta], ["Zona horaria", fuso === "misma hora" ? "como en Italia" : fuso]];
-  if (aeroporto) fatti.push(["Dall'aeroporto", aeroporto, !aeroportoDocumentato]);
+  if (aeroporto) fatti.push(["Desde el aeropuerto", aeroporto, !aeroportoDocumentato]);
   const notaCosti = speseDiProva || zoneDiProva ? "Costes y alojamiento: cifras de prueba" :
     costi.affitto || costi.spese ? "Costes y alojamiento: estimaciones y datos disponibles" : "Costes y alojamiento: datos pendientes";
   const notaMeteo = meteoSemestre(scheda, pilota, contesto.periodo).some(t => Number.isFinite(t.massima))

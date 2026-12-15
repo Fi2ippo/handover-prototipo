@@ -364,7 +364,7 @@
         <li>
           <span class="sh-posizione" aria-hidden="true">${i + 2}</span>
           <div class="sh-altra-meta">
-            <div class="sh-nome-paese"><b>${esc(r.d.nome)}</b><span>${esc(r.d.paese)} · ${r.punti === 1 ? "1 prioridad" : r.punti + " priorità"} de 4</span></div>
+            <div class="sh-nome-paese"><b>${esc(r.d.nome)}</b><span>${esc(r.d.paese)} · ${r.punti === 1 ? "1 prioridad" : r.punti + " prioridades"} de 4</span></div>
             <p>${esc(compromesso(r))}</p>
           </div>
           <a class="sh-link" href="destinazione.html?id=${encodeURIComponent(r.d.id)}" aria-label="Ver la ciudad: ${esc(r.d.nome)}">Ver la ciudad</a>

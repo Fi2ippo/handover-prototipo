@@ -38,7 +38,7 @@
           "quando": "Del 18 de diciembre al 6 de enero",
           "etichetta": "vacaciones",
           "colore": "#E2241B",
-          "testo": "sin lecciones; el 5 de enero el desfile de los Reyes Magos"
+          "testo": "sin clases; el 5 de enero el desfile de los Reyes Magos"
         }
       ],
       "fonte": "calendario festivo de Málaga 2027 · vacaciones estimadas en el calendario UMA 2026/27"
@@ -82,11 +82,11 @@
       "luogo": "Museo Picasso Málaga",
       "righe": [
         [
-          "Estudiantes de UMA",
+          "Estudiantes de la UMA",
           "Siempre"
         ],
         [
-          "Todos.",
+          "Todos",
           "Domingo, últimas 2 horas"
         ]
       ],
@@ -97,7 +97,7 @@
       "titolo": "Cuando llegue, cierra las ventanas.",
       "citta": "Málaga",
       "massima": 40,
-      "salita": "+16° in sei ore",
+      "salita": "+16° en seis horas",
       "ore": [
         {
           "ora": "10",
@@ -135,11 +135,11 @@
         "parola": "quillo",
         "dopo": "?",
         "significato": "Amigo, chico.",
-        "nota": "a partir del 1 de enero de 2016",
+        "nota": "de «chiquillo»; también solo «illo»",
         "colore": "#3B6FD8"
       },
       {
-        "dove": "En cola",
+        "dove": "En la cola",
         "prima": "Había una ",
         "parola": "pechá",
         "dopo": " de gente.",
@@ -148,7 +148,7 @@
         "colore": "#FF7A1A"
       },
       {
-        "dove": "al mercado",
+        "dove": "En el mercado",
         "prima": "¡Estate ",
         "parola": "aliquindoi",
         "dopo": "!",
@@ -157,16 +157,16 @@
         "colore": "#17803D"
       },
       {
-        "dove": "después de la noche",
+        "dove": "Después de salir",
         "prima": "Estoy ",
         "parola": "guarnío",
         "dopo": ".",
         "significato": "Muerto de cansancio.",
-        "nota": "después de una noche alrededor",
+        "nota": "después de una noche de fiesta",
         "colore": "#7B5CD6"
       },
       {
-        "dove": "a las presentaciones",
+        "dove": "Al presentarte",
         "prima": "Soy ",
         "parola": "boquerón",
         "dopo": ".",
@@ -175,16 +175,16 @@
         "colore": "#00507A"
       },
       {
-        "dove": "delante de la puesta del sol",
+        "dove": "Ante la puesta de sol",
         "prima": "¡Qué ",
         "parola": "perita",
         "dopo": "!",
         "significato": "Eso es genial, guapo.",
-        "nota": "el cháchara de Málaga",
+        "nota": "el «guay» de Málaga",
         "colore": "#E2241B"
       }
     ],
-    "parole_fonte": "espressioni malagueñe raccolte da Matador Network e Vozpópuli",
+    "parole_fonte": "expresiones malagueñas recogidas por Matador Network y Vozpópuli",
     "menu": [
       {
         "sezione": "Del mar",
@@ -200,13 +200,13 @@
             "nome": "Pescaíto frito",
             "descrizione": "Pescado pequeño frito: boquerones, calamares, rosada.",
             "quando": "todo el año",
-            "dove": "locales en el mar de El Palo",
+            "dove": "locales frente al mar en El Palo",
             "consigliato": false
           }
         ]
       },
       {
-        "sezione": "Freddi",
+        "sezione": "Fríos",
         "piatti": [
           {
             "nome": "Ajoblanco",
@@ -225,7 +225,7 @@
         ]
       },
       {
-        "sezione": "Caldi",
+        "sezione": "Calientes",
         "piatti": [
           {
             "nome": "Gazpachuelo",
@@ -237,7 +237,7 @@
         ]
       },
       {
-        "sezione": "Al volo",
+        "sezione": "Al paso",
         "piatti": [
           {
             "nome": "Campero",
@@ -253,7 +253,7 @@
         "piatti": [
           {
             "nome": "Vino dulce de Málaga",
-            "descrizione": "Vino dulce servido por el barril, de pie en el estrado.",
+            "descrizione": "Vino dulce servido del barril, de pie en la barra.",
             "quando": "Siempre",
             "dove": "Antigua Casa de Guardia",
             "consigliato": false
@@ -284,7 +284,7 @@
         "testo": "el sendero suspendido en la garganta",
         "come": "Autobús a las 8:00 · 1 h",
         "tipo": "gruppo",
-        "extra": "31 registrados"
+        "extra": "31 inscritos"
       },
       {
         "data": "2027-10-02",
@@ -308,7 +308,7 @@
         "testo": "día entero, autobús organizado",
         "come": "Autobús · 1 h 30",
         "tipo": "gruppo",
-        "extra": "Lugares restringidos · 18 inscritos"
+        "extra": "Plazas limitadas · 18 inscritos"
       },
       {
         "data": "2027-10-23",
@@ -338,7 +338,7 @@
       {
         "data": "2027-11-20",
         "titolo": "Cádiz",
-        "testo": "la ciudad del mar más antigua de Europa",
+        "testo": "la ciudad junto al mar más antigua de Europa",
         "come": "Autobús · 3 h 30",
         "tipo": "idea",
         "extra": ""
@@ -347,7 +347,7 @@
         "data": "2027-11-26",
         "titolo": "Encendido de las luces de Navidad",
         "testo": "Quedamos en calle Larios a las 19:00.",
-        "come": "a pie del centro",
+        "come": "a pie desde el centro",
         "tipo": "idea",
         "extra": "",
         "festa": "Alumbrado de calle Larios"
@@ -371,7 +371,7 @@
       }
     ],
     "agenda_nota": "tiempo desde la estación María Zambrano o los autobuses · precios indicativos",
-    "parole_sottotitolo": "6 palabras que no te enseñan en la lección, como las oirás en la calle",
+    "parole_sottotitolo": "6 palabras que no te enseñan en clase, como las oirás en la calle",
     "agenda_sottotitolo": "la agenda de excursiones desde Málaga, de septiembre a enero",
     "agenda_mese_iniziale": "2027-09"
   }

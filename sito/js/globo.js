@@ -1452,7 +1452,7 @@ function Globo(canvas, opz) {
   }
 
   function etichettaPaese({ nome, totale, x, y }) {
-    const testo = `${nome} · ${totale} città`;
+    const testo = `${nome} · ${totale} ciudades`;
     ctx.font = "600 13px " + carattere;
     const w = Math.min(ctx.measureText(testo).width + 16, W - 4), h = 24;
     const lx = x + w + 14 <= W ? x + 12 : Math.max(2, x - w - 12);

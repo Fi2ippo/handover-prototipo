@@ -119,7 +119,7 @@ const Checklist = (() => {
       const seguenti = [...voci.slice(indice + 1), ...voci.slice(0, indice)];
       aperta = completata ? stato(seguenti, fatti).prossimo?.id : id;
       Contesto.spunta(id, completata);
-      annuncio.textContent = completata ? "Fatto: " + voce.titolo : "Pendiente: " + voce.titolo;
+      annuncio.textContent = completata ? "Hecho: " + voce.titolo : "Pendiente: " + voce.titolo;
       const { testa } = elementi.get(aperta || id);
       testa.focus({ preventScroll: true });
       mostraIntestazione(testa);

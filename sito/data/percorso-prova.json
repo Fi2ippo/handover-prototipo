@@ -286,7 +286,7 @@
       {
         "frase": "Cogí mi vuelo en mayo y le pagué un tercio en comparación con mis amigos.",
         "nome": "Luca",
-        "universita": "Padova",
+        "universita": "Padua",
         "periodo": "Otoño 2025"
       }
     ],
@@ -314,14 +314,14 @@
       },
       {
         "tema": "Dinero",
-        "frase": "El gasto cuesta menos en el mercado de Atarazanas que en el supermercado.",
+        "frase": "La compra cuesta menos en el mercado de Atarazanas que en el supermercado.",
         "nome": "Luca",
-        "universita": "Padova",
+        "universita": "Padua",
         "periodo": "Otoño 2025"
       },
       {
         "tema": "Alojamiento",
-        "frase": "En diciembre por la noche hace frío en la casa: traigan un pijama pesado.",
+        "frase": "En diciembre por la noche hace frío en casa: llevaos un pijama de abrigo.",
         "nome": "Marta",
         "universita": "IULM",
         "periodo": "Otoño 2025"
@@ -332,14 +332,14 @@
     {
       "foto": "uscita-1.jpg",
       "credito": "Maksim Shutov · Unsplash",
-      "tipo": "gita di un giorno",
+      "tipo": "excursión de un día",
       "titolo": "Caminito del Rey",
       "descrizione": "El sendero colgado en la garganta, a una hora de Málaga."
     },
     {
       "foto": "uscita-3.jpg",
       "credito": "Susie Mullen · Unsplash",
-      "tipo": "weekend",
+      "tipo": "fin de semana",
       "titolo": "Granada y la Alhambra",
       "descrizione": "El grupo lo organiza cada semestre."
     }

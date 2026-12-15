@@ -100,9 +100,9 @@ const Anteprima = (() => {
     const diff = (locale.minuti - qui.minuti + 2160) % 1440 - 720;
     if (diff === 0) return { confronto: "La misma hora que en Italia", hhmm: locale.hhmm };
     const ore = Math.floor(Math.abs(diff) / 60), minuti = Math.abs(diff) % 60;
-    const durata = [ore === 1 ? "Un'ora" : ore && ore + " ore", minuti === 1 ? "1 minuto" : minuti && minuti + " minuti"]
-      .filter(Boolean).join(" e ");
-    return { confronto: durata + (diff > 0 ? " avanti" : " indietro"), hhmm: locale.hhmm };
+    const durata = [ore === 1 ? "Una hora" : ore && ore + " horas", minuti === 1 ? "1 minuto" : minuti && minuti + " minutos"]
+      .filter(Boolean).join(" y ");
+    return { confronto: durata + (diff > 0 ? " más" : " menos"), hhmm: locale.hhmm };
   }
 
   function aggiornaOra(fuso) {
