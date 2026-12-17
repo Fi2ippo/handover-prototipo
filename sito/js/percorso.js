@@ -314,7 +314,7 @@
     const aggiunti = Contesto.compitiErasmo(pagina, citta.id);
     const compiti = [...(dati[pagina] ?? []), ...aggiunti];
     const { fatte, totale, prossimo } = Checklist.stato(compiti, stato.fatti);
-    $("conta-compiti").textContent = fatte + (fatte === 1 ? " hecho sobre " : " Hechos en ") + totale;
+    $("conta-compiti").textContent = fatte + " de " + totale + (totale === 1 ? " hecho" : " hechos");
     elenco.innerHTML = compiti.map(v => rigaCompito(v, stato.fatti, prossimo)).join("");
     const id = fuoco?.spunta || fuoco?.aiuto;
     if (id) {

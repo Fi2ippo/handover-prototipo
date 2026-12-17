@@ -176,7 +176,7 @@ const Universita = (() => {
       istruzione.textContent = messaggio;
       istruzione.hidden = !messaggio;
       scrivi.hidden = !manualeDisponibile;
-      stato.textContent = messaggio || (ricerca && risultati.length ? risultati.length + (risultati.length === 1 ? " risultato" : " risultati") : "");
+      stato.textContent = messaggio || (ricerca && risultati.length ? risultati.length + (risultati.length === 1 ? " resultado" : " resultados") : "");
     }
 
     function annullaCorso() {

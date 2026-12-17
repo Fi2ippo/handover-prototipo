@@ -1,0 +1,17 @@
+HANDOVER · Presentación (versione in spagnolo)
+
+Come si apre
+Doppio clic su index.html (Chrome o Edge). Funziona anche senza internet.
+
+Tasti
+→  o  Spazio     slide successiva (durante il video: salta il video)
+←                slide precedente
+F                schermo intero
+R                riparte l'animazione della slide
+Home / Fine      prima / ultima slide
+
+Slide 1 · Prova audio
+Ogni clic su "Probar" fa partire il suono di prova.
+
+Video
+Parte da solo dopo la prova audio e, quando finisce, passa da solo alla slide successiva.
